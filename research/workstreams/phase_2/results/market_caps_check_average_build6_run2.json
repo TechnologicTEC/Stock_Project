@@ -1,0 +1,804 @@
+{
+  "what_it_is": "\nTHE FOUR STANDING CHECKS OF THE LAB'S MARKET CAPS (the owner, 25 Dec 2026, on issue 8 of the review: \"They run when the table is made, not in the hook\"). The rules are\nthis text, committed before the first run. A table made again passes all four before it is used. NO RETURN IS READ, NO CALL IS MADE. Each is a run of its\nown with a result of its own, so the four can run beside each other.\n\n  rebuild    the table is what today's code and files give: the build's own function makes every row again, and no row differs in any column\n  average    an ordinary count beside the quarter's average the same company filed (at most 280 days old, on one share basis). REWRITTEN ON 26 DEC 2026 to the owner's\n             ruling F. EVERY MEMBER MONTH whose count is outside 0.8 to 1.25 times the average is flagged, however few its name has, and no name passes whole.\n             A flagged month passes as ANOTHER SCALE only where all of this holds:\n               the two differ by about a thousand or a million times, within the same 0.8 to 1.25 once that is taken out;\n               the lab's count is in line with the company's OTHER FILED COUNTS (cover page and balance sheet, days within 400 days of this one's, on one share basis, three\n               or more): within 0.8 to 1.25 of the middle one. So the average is the one at fault;\n               and, stricter than the ruling, net income over earnings per share for the average's own quarter, where both are filed, is nearer to the lab's\n               count than to the average. A company whose every count is a thousand times off agrees with itself, and this alone tells it. Where neither is filed\n               the first two decide, and such months are counted\n             Every other flagged month is read, and let through by market_caps_average_read.csv: its name, company number, months, the lowest and highest ratio, the cause and the\n             filing that shows the lab's figure is right. A row opens exactly the months it says. PASSES where no flagged month is left, every row fits, and the plants are seen\n  close      the close beside another pull of the same day (raw/alpaca/raw_and_split, Phase 0's, from 10 Nov 2020). PASSES where no close is more than 0.1%\n             off. A name or a day with nothing beside it is counted, not passed\n  filings    whose company number each row has, held to what the lab's lists were not made from, by the sixth check of the filed figures\n             (filed_check_right_company, its screen and its record of what was read) put to this table's numbers. The member months a ruling already\n             gives another company in the filed figures (filed_for_rulings.csv) are left out and counted. Of what was not read before, the cases that say who a company IS\n             (the ticker lists, the names, the press releases, today's numbers) are ALL written out (the owner's ruling G, 26 Dec 2026: the first 200 were, before), and\n             each is read once and let through by market_caps_filings_read.csv: its name, company number and months, with the filing. A new month or another\n             number is flagged again. The other lists speak of gaps between reports, which this table does not carry filings across, and are counted alone.\n             PASSES where no such case is left, every row fits, and the plants are seen\n\nTHE PLANTS, made again at every run, in memory and never in a file.\n  average    in every member month with an average beside it, one at a time: the count in use a thousand times too large, and a thousand times too small. Each must be flagged\n             and not let through, unless the average is itself about a thousand times off the same way and hides it: those are named. Counted and deciding nothing: every\n             count the company filed a thousand times too large (told by its earnings alone), and the count of the next name in the alphabet, another company's filings: this\n             check sees that one only where the two are not of a size\n  filings    another company's filings: (1) each of the red team's eight names is handed the number its ticker has today, in every month; (2) each of the eight, and each name\n             market_caps_filings_read.csv lets through, is handed the next name's number. Every name must be told. A count at another scale is not this check's to see: it reads\n             no count\nA failure is brought to the owner, but for a case where the lab's figure is right and the filing that shows it is named (ruling H): that one is read and recorded.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_checks rebuild|average|close|filings [<ending>] [as=<name>]\nwhere the ending names a table not in use yet (build6); with none, the table in use. as= gives the result a name of its own\n",
+  "run": {
+    "repo_commit": "f9779195e22a2753a6db524b3990773e7869e83a",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "check": "average",
+  "table": "universe_<index>_build6.parquet",
+  "passes": false,
+  "found": {
+    "sp500": {
+      "member_months_beside_an_average": 59157,
+      "with_none_to_set_beside": 1100,
+      "passed_as_another_scale": 205,
+      "passed_as_another_scale_by_name": {
+        "AXP": 3,
+        "CHD": 9,
+        "CNX": 2,
+        "COP": 49,
+        "DLR": 6,
+        "FLIR": 48,
+        "FMC": 3,
+        "GRMN": 17,
+        "KO": 14,
+        "MCD": 31,
+        "MDLZ": 4,
+        "PCAR": 5,
+        "TER": 6,
+        "UDR": 2,
+        "WAT": 6
+      },
+      "of_them_with_no_earnings_to_ask": 0,
+      "flagged": 198,
+      "flagged_by_name": {
+        "AAL": 2,
+        "ADI": 2,
+        "AMCR": 13,
+        "AVGO": 3,
+        "BG": 3,
+        "BMY": 3,
+        "CB": 3,
+        "CNC": 5,
+        "COF": 4,
+        "COP": 3,
+        "CPAY": 4,
+        "CPGX": 3,
+        "CTRA": 2,
+        "CVS": 3,
+        "CXO": 2,
+        "CZR": 2,
+        "DD": 3,
+        "DVN": 3,
+        "DWDP": 6,
+        "EQT": 2,
+        "EXE": 1,
+        "EXR": 3,
+        "FANG": 9,
+        "FIS": 3,
+        "GPN": 7,
+        "HBAN": 3,
+        "IFF": 6,
+        "IP": 3,
+        "JBHT": 3,
+        "JCI": 3,
+        "KEY": 3,
+        "LHX": 2,
+        "LITE": 3,
+        "LUMN": 6,
+        "MAR": 6,
+        "MPC": 6,
+        "MTB": 3,
+        "NEM": 5,
+        "O": 3,
+        "OKE": 9,
+        "OMC": 2,
+        "PCG": 5,
+        "PXD": 2,
+        "RRC": 6,
+        "SW": 3,
+        "SWKS": 1,
+        "SWN": 3,
+        "TFC": 2,
+        "TMUS": 3,
+        "VICI": 1,
+        "WAB": 3,
+        "WAT": 3,
+        "WTW": 3,
+        "XRAY": 3
+      },
+      "let_through_as_read": 186,
+      "left": 12,
+      "plants": {
+        "a thousand times too large": {
+          "planted": 59157,
+          "caught": 59149
+        },
+        "a thousand times too small": {
+          "planted": 59157,
+          "caught": 59026
+        },
+        "every count filed a thousand times too large": {
+          "planted": 59157,
+          "caught": 57754
+        },
+        "the next name's count": {
+          "planted": 59026,
+          "caught": 51203
+        }
+      },
+      "plants_not_caught": {
+        "hidden_by_an_average_at_another_scale": {
+          "CNX": 2,
+          "FLIR": 48,
+          "TER": 6,
+          "UDR": 2,
+          "WAT": 6,
+          "FMC": 3,
+          "COP": 49,
+          "DLR": 6,
+          "GRMN": 17
+        },
+        "for_another_reason": []
+      }
+    },
+    "sp400": {
+      "member_months_beside_an_average": 47077,
+      "with_none_to_set_beside": 1236,
+      "passed_as_another_scale": 363,
+      "passed_as_another_scale_by_name": {
+        "AIRC": 12,
+        "ARRS": 5,
+        "ASH": 29,
+        "ATGE": 13,
+        "BRKR": 39,
+        "BYD": 15,
+        "CLB": 2,
+        "CNX": 14,
+        "CRC": 1,
+        "CYTK": 33,
+        "KEX": 21,
+        "NBR": 11,
+        "NNN": 12,
+        "NTNX": 15,
+        "OHI": 9,
+        "PB": 3,
+        "QCP": 15,
+        "RGEN": 57,
+        "ROL": 15,
+        "SWAV": 5,
+        "SYNA": 24,
+        "TGNA": 4,
+        "VMI": 9
+      },
+      "of_them_with_no_earnings_to_ask": 29,
+      "flagged": 262,
+      "flagged_by_name": {
+        "AA": 1,
+        "ALEX": 2,
+        "AVAV": 2,
+        "AZPN": 3,
+        "BLDR": 3,
+        "BRBR": 3,
+        "CAA": 3,
+        "CDE": 2,
+        "CHFC": 4,
+        "CHRD": 3,
+        "CHX": 2,
+        "CNXC": 6,
+        "COHR": 9,
+        "COLB": 6,
+        "CUZ": 8,
+        "CZR": 7,
+        "DINO": 3,
+        "EQT": 3,
+        "ETRN": 3,
+        "EXE": 8,
+        "FHN": 3,
+        "FNB": 3,
+        "GXO": 3,
+        "GXP": 6,
+        "HOMB": 3,
+        "HR": 3,
+        "JHG": 3,
+        "KMPR": 4,
+        "KRG": 3,
+        "LDOS": 6,
+        "LIVN": 4,
+        "LOPE": 3,
+        "MAC": 3,
+        "MDR": 3,
+        "MODG": 2,
+        "MPW": 4,
+        "OLN": 2,
+        "ONB": 3,
+        "PB": 3,
+        "PEB": 1,
+        "PENN": 5,
+        "PNFP": 3,
+        "PR": 11,
+        "PSN": 4,
+        "PTEN": 3,
+        "QDEL": 3,
+        "RCM": 3,
+        "RGA": 3,
+        "RGLD": 6,
+        "RRX": 4,
+        "RUN": 6,
+        "RYN": 3,
+        "SAIC": 3,
+        "SBRA": 3,
+        "SM": 1,
+        "SNV": 3,
+        "SNX": 12,
+        "SSB": 3,
+        "STL": 6,
+        "TEX": 3,
+        "THS": 3,
+        "TMHC": 3,
+        "UBSI": 3,
+        "UMBF": 3,
+        "VAC": 6,
+        "VAL": 3,
+        "VLY": 2,
+        "VYX": 2,
+        "WBS": 3
+      },
+      "let_through_as_read": 243,
+      "left": 19,
+      "plants": {
+        "a thousand times too large": {
+          "planted": 47077,
+          "caught": 47046
+        },
+        "a thousand times too small": {
+          "planted": 47077,
+          "caught": 46828
+        },
+        "every count filed a thousand times too large": {
+          "planted": 47077,
+          "caught": 45334
+        },
+        "the next name's count": {
+          "planted": 46946,
+          "caught": 38728
+        }
+      },
+      "plants_not_caught": {
+        "hidden_by_an_average_at_another_scale": {
+          "ATGE": 13,
+          "OHI": 9,
+          "PB": 3,
+          "AIRC": 12,
+          "QCP": 15,
+          "CNX": 14,
+          "PSN": 4,
+          "BYD": 15,
+          "KEX": 21,
+          "TGNA": 4,
+          "ROL": 15,
+          "NNN": 12,
+          "VMI": 9,
+          "ARRS": 5,
+          "NBR": 11,
+          "RGEN": 57,
+          "SWAV": 5,
+          "COHR": 6,
+          "CLB": 2,
+          "CYTK": 33,
+          "NTNX": 15
+        },
+        "for_another_reason": []
+      }
+    },
+    "rows_that_do_not_fit": [],
+    "to_read": [
+      {
+        "index": "sp400",
+        "key": "AA",
+        "cik": "0001675149",
+        "first_as_of": "2024-10-31",
+        "last_as_of": "2024-10-31",
+        "months": 1,
+        "ratio_from": 0.77396,
+        "ratio_to": 0.77396,
+        "shares": 179559688.0,
+        "count_on": "2024-04-29",
+        "source": "cover page",
+        "count_filing": {
+          "val": 179559688,
+          "form": "10-Q",
+          "filed": "2024-05-02",
+          "accn": "0000950170-24-052174"
+        },
+        "average": 232000000.0,
+        "average_on": "2024-09-30",
+        "average_filing": {
+          "val": 197000000,
+          "form": "10-Q",
+          "filed": "2024-10-31",
+          "accn": "0000950170-24-119557"
+        },
+        "middle_of_the_other_counts": 178472186.0,
+        "other_counts": 6,
+        "by_earnings": 230769230.76923075,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2024-09-30",
+          "filed": "2024-10-31",
+          "average": 232000000.0,
+          "the_count_over_it": 0.77396,
+          "filing": {
+            "val": 197000000,
+            "form": "10-Q",
+            "filed": "2024-10-31",
+            "accn": "0000950170-24-119557"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp400",
+        "key": "CZR",
+        "cik": "0001590895",
+        "first_as_of": "2020-10-30",
+        "last_as_of": "2020-10-30",
+        "months": 1,
+        "ratio_from": 2.00907,
+        "ratio_to": 2.00907,
+        "shares": 160833608.0,
+        "count_on": "2020-07-31",
+        "source": "cover page",
+        "count_filing": {
+          "val": 160833608,
+          "form": "10-Q",
+          "filed": "2020-08-06",
+          "accn": "0001590895-20-000007"
+        },
+        "average": 80053676.0,
+        "average_on": "2020-06-30",
+        "average_filing": {
+          "val": 79009373,
+          "form": "10-Q",
+          "filed": "2020-08-06",
+          "accn": "0001590895-20-000007"
+        },
+        "middle_of_the_other_counts": 77811178.0,
+        "other_counts": 15,
+        "by_earnings": 79996800.0,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2021-03-31",
+          "filed": "2021-05-05",
+          "average": 208000000.0,
+          "the_count_over_it": 0.77324,
+          "filing": {
+            "val": 208000000,
+            "form": "10-Q",
+            "filed": "2021-05-05",
+            "accn": "0001590895-21-000101"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": [
+          "2020-07-21"
+        ]
+      },
+      {
+        "index": "sp400",
+        "key": "GXO",
+        "cik": "0001852244",
+        "first_as_of": "2023-05-31",
+        "last_as_of": "2023-07-31",
+        "months": 3,
+        "ratio_from": 1.52442,
+        "ratio_to": 1.52442,
+        "shares": 181072412.0,
+        "count_on": "2023-05-08",
+        "source": "cover page",
+        "count_filing": {
+          "val": 181072412,
+          "form": "10-Q",
+          "filed": "2023-05-10",
+          "accn": "0001852244-23-000019"
+        },
+        "average": 118781000.0,
+        "average_on": "2023-03-31",
+        "average_filing": {
+          "val": 118781000,
+          "form": "10-Q",
+          "filed": "2023-05-10",
+          "accn": "0001852244-23-000019"
+        },
+        "middle_of_the_other_counts": 118910500.0,
+        "other_counts": 16,
+        "by_earnings": 119047619.04761904,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2023-09-30",
+          "filed": "2023-11-08",
+          "average": 118941000.0,
+          "the_count_over_it": 1.52237,
+          "filing": {
+            "val": 118883000,
+            "form": "10-Q",
+            "filed": "2023-11-08",
+            "accn": "0001852244-23-000039"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp400",
+        "key": "PR",
+        "cik": "0001658566",
+        "first_as_of": "2023-09-29",
+        "last_as_of": "2023-10-31",
+        "months": 2,
+        "ratio_from": 1.79573,
+        "ratio_to": 1.79573,
+        "shares": 565955410.0,
+        "count_on": "2023-07-31",
+        "source": "cover page",
+        "count_filing": {
+          "val": 565955410,
+          "form": "10-Q",
+          "filed": "2023-08-03",
+          "accn": "0001658566-23-000079"
+        },
+        "average": 315168000.0,
+        "average_on": "2023-06-30",
+        "average_filing": {
+          "val": 305593000,
+          "form": "10-Q",
+          "filed": "2023-08-03",
+          "accn": "0001658566-23-000079"
+        },
+        "middle_of_the_other_counts": 540789758.0,
+        "other_counts": 7,
+        "by_earnings": 319126086.95652175,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2024-03-31",
+          "filed": "2024-05-08",
+          "average": 552472000.0,
+          "the_count_over_it": 1.02441,
+          "filing": {
+            "val": 552472000,
+            "form": "10-Q",
+            "filed": "2024-05-08",
+            "accn": "0001658566-24-000053"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp400",
+        "key": "PR",
+        "cik": "0001658566",
+        "first_as_of": "2024-02-29",
+        "last_as_of": "2024-04-30",
+        "months": 3,
+        "ratio_from": 1.66576,
+        "ratio_to": 1.66576,
+        "shares": 540789758.0,
+        "count_on": "2023-12-31",
+        "source": "engine tag",
+        "count_filing": {
+          "val": 540789758,
+          "form": "10-K",
+          "filed": "2024-02-29",
+          "accn": "0001658566-24-000018"
+        },
+        "average": 324650000.0,
+        "average_on": "2023-09-30",
+        "average_filing": {
+          "val": 312015000,
+          "form": "10-Q",
+          "filed": "2023-11-08",
+          "accn": "0001658566-23-000092"
+        },
+        "middle_of_the_other_counts": 703774082.0,
+        "other_counts": 7,
+        "by_earnings": 324521428.57142854,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2024-03-31",
+          "filed": "2024-05-08",
+          "average": 552472000.0,
+          "the_count_over_it": 0.97885,
+          "filing": {
+            "val": 552472000,
+            "form": "10-Q",
+            "filed": "2024-05-08",
+            "accn": "0001658566-24-000053"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": [
+          "2023-11-03"
+        ]
+      },
+      {
+        "index": "sp400",
+        "key": "PR",
+        "cik": "0001658566",
+        "first_as_of": "2024-05-31",
+        "last_as_of": "2024-07-31",
+        "months": 3,
+        "ratio_from": 1.39365,
+        "ratio_to": 1.39365,
+        "shares": 769949894.0,
+        "count_on": "2024-04-30",
+        "source": "cover page",
+        "count_filing": {
+          "val": 769949894,
+          "form": "10-Q",
+          "filed": "2024-05-08",
+          "accn": "0001658566-24-000053"
+        },
+        "average": 552472000.0,
+        "average_on": "2024-03-31",
+        "average_filing": {
+          "val": 552472000,
+          "form": "10-Q",
+          "filed": "2024-05-08",
+          "accn": "0001658566-24-000053"
+        },
+        "middle_of_the_other_counts": 703774082.0,
+        "other_counts": 7,
+        "by_earnings": 542870370.3703704,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2024-09-30",
+          "filed": "2024-11-07",
+          "average": 693692000.0,
+          "the_count_over_it": 1.10993,
+          "filing": {
+            "val": 619741000,
+            "form": "10-Q",
+            "filed": "2024-11-07",
+            "accn": "0001658566-24-000109"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp400",
+        "key": "PR",
+        "cik": "0001658566",
+        "first_as_of": "2024-08-30",
+        "last_as_of": "2024-10-31",
+        "months": 3,
+        "ratio_from": 1.3108,
+        "ratio_to": 1.3108,
+        "shares": 802536888.0,
+        "count_on": "2024-07-31",
+        "source": "cover page",
+        "count_filing": {
+          "val": 802536888,
+          "form": "10-Q",
+          "filed": "2024-08-07",
+          "accn": "0001658566-24-000080"
+        },
+        "average": 612248000.0,
+        "average_on": "2024-06-30",
+        "average_filing": {
+          "val": 582360000,
+          "form": "10-Q",
+          "filed": "2024-08-07",
+          "accn": "0001658566-24-000080"
+        },
+        "middle_of_the_other_counts": 769949894.0,
+        "other_counts": 7,
+        "by_earnings": 618684210.5263158,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2025-03-31",
+          "filed": "2025-05-08",
+          "average": 704035000.0,
+          "the_count_over_it": 1.13991,
+          "filing": {
+            "val": 704035000,
+            "form": "10-Q",
+            "filed": "2025-05-08",
+            "accn": "0001658566-25-000041"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp400",
+        "key": "RGA",
+        "cik": "0000898174",
+        "first_as_of": "2020-05-29",
+        "last_as_of": "2020-07-31",
+        "months": 3,
+        "ratio_from": 1.27642,
+        "ratio_to": 1.27642,
+        "shares": 79137758.0,
+        "count_on": "2020-03-31",
+        "source": "engine tag",
+        "count_filing": {
+          "val": 79137758,
+          "form": "10-Q",
+          "filed": "2020-05-07",
+          "accn": "0000898174-20-000022"
+        },
+        "average": 62000000.0,
+        "average_on": "2020-03-31",
+        "average_filing": {
+          "val": 62000000,
+          "form": "10-Q",
+          "filed": "2020-05-07",
+          "accn": "0000898174-20-000022"
+        },
+        "middle_of_the_other_counts": 62759976.0,
+        "other_counts": 14,
+        "by_earnings": 62411347.5177305,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2020-06-30",
+          "filed": "2020-08-06",
+          "average": 63000000.0,
+          "the_count_over_it": 1.25615,
+          "filing": {
+            "val": 63000000,
+            "form": "10-Q",
+            "filed": "2020-08-06",
+            "accn": "0000898174-20-000029"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp500",
+        "key": "CPAY",
+        "cik": "0001175454",
+        "first_as_of": "2018-11-30",
+        "last_as_of": "2019-02-28",
+        "months": 4,
+        "ratio_from": 1.38883,
+        "ratio_to": 1.38883,
+        "shares": 122850784.0,
+        "count_on": "2018-11-01",
+        "source": "cover page",
+        "count_filing": {
+          "val": 122850784,
+          "form": "10-Q",
+          "filed": "2018-11-08",
+          "accn": "0001175454-18-000032"
+        },
+        "average": 88456000.0,
+        "average_on": "2018-09-30",
+        "average_filing": {
+          "val": 89126000,
+          "form": "10-Q",
+          "filed": "2018-11-08",
+          "accn": "0001175454-18-000032"
+        },
+        "middle_of_the_other_counts": 88376611.0,
+        "other_counts": 17,
+        "by_earnings": 88592134.83146067,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2019-03-31",
+          "filed": "2019-05-10",
+          "average": 85941000.0,
+          "the_count_over_it": 1.42948,
+          "filing": {
+            "val": 85941000,
+            "form": "10-Q",
+            "filed": "2019-05-10",
+            "accn": "0001175454-19-000017"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp500",
+        "key": "JBHT",
+        "cik": "0000728535",
+        "first_as_of": "2021-02-26",
+        "last_as_of": "2021-04-30",
+        "months": 3,
+        "ratio_from": 0.79181,
+        "ratio_to": 0.79181,
+        "shares": 83657096.0,
+        "count_on": "2021-02-16",
+        "source": "cover page",
+        "count_filing": {
+          "val": 83657096,
+          "form": "10-K",
+          "filed": "2021-02-23",
+          "accn": "0001437749-21-003667"
+        },
+        "average": 105653000.0,
+        "average_on": "2020-09-30",
+        "average_filing": {
+          "val": 105714000,
+          "form": "10-Q",
+          "filed": "2020-10-29",
+          "accn": "0001437749-20-021952"
+        },
+        "middle_of_the_other_counts": 105483928.0,
+        "other_counts": 10,
+        "by_earnings": 105458823.52941176,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2021-06-30",
+          "filed": "2021-08-03",
+          "average": 105509000.0,
+          "the_count_over_it": 0.79289,
+          "filing": {
+            "val": 105594000,
+            "form": "10-Q",
+            "filed": "2021-08-03",
+            "accn": "0001437749-21-018301"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp500",
+        "key": "PCG",
+        "cik": "0001004980",
+        "first_as_of": "2023-07-31",
+        "last_as_of": "2023-09-29",
+        "months": 3,
+        "ratio_from": 1.2724,
+        "ratio_to": 1.2724,
+        "shares": 2568984928.0,
+        "count_on": "2023-07-19",
+        "source": "cover page",
+        "count_filing": {
+          "val": 2568984928,
+          "form": "10-Q",
+          "filed": "2023-07-27",
+          "accn": "0001004980-23-000135"
+        },
+        "average": 2019000000.0,
+        "average_on": "2023-06-30",
+        "average_filing": {
+          "val": 2005000000,
+          "form": "10-Q",
+          "filed": "2023-07-27",
+          "accn": "0001004980-23-000135"
+        },
+        "middle_of_the_other_counts": 2137460355.0,
+        "other_counts": 17,
+        "by_earnings": 2030000000.0,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2024-03-31",
+          "filed": "2024-04-25",
+          "average": 2134000000.0,
+          "the_count_over_it": 1.20384,
+          "filing": {
+            "val": 2134000000,
+            "form": "10-Q",
+            "filed": "2024-04-25",
+            "accn": "0001004980-24-000056"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      },
+      {
+        "index": "sp500",
+        "key": "PCG",
+        "cik": "0001004980",
+        "first_as_of": "2025-02-28",
+        "last_as_of": "2025-03-31",
+        "months": 2,
+        "ratio_from": 1.25003,
+        "ratio_to": 1.25003,
+        "shares": 2671320389.0,
+        "count_on": "2025-02-05",
+        "source": "cover page",
+        "count_filing": {
+          "val": 2671320389,
+          "form": "10-K",
+          "filed": "2025-02-13",
+          "accn": "0001004980-25-000010"
+        },
+        "average": 2137000000.0,
+        "average_on": "2024-09-30",
+        "average_filing": {
+          "val": 2136000000,
+          "form": "10-Q",
+          "filed": "2024-11-07",
+          "accn": "0001004980-24-000121"
+        },
+        "middle_of_the_other_counts": 2404654770.0,
+        "other_counts": 16,
+        "by_earnings": 2133333333.3333333,
+        "first_whole_quarter_after_the_count": {
+          "ends": "2025-06-30",
+          "filed": "2025-07-31",
+          "average": 2198000000.0,
+          "the_count_over_it": 1.21534,
+          "filing": {
+            "val": 2196000000,
+            "form": "10-Q",
+            "filed": "2025-07-31",
+            "accn": "0001004980-25-000132"
+          }
+        },
+        "deals_reported_from_the_averages_quarter_to_the_count": []
+      }
+    ]
+  }
+}

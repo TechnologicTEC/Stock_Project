@@ -2497,3 +2497,26 @@ own choice of tests.
 
 **Waiting on the owner**
 - The three rulings at the top of `HANDOFF.md`.
+
+## 2026-12-26 · Lead · THE MARKET CAPS: rulings F and G carried out, three of the four checks pass, and the fourth found wrong market caps. STOPPED by ruling H, the new table still NOT IN USE (first commit 8:02am, written from 8:19am NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `f9ba3dd` the two checks in line with rulings F and G, their rules committed before their data was read; the new tests seen to fail first.
+- `f977919` what they asked to have read, read: a row for each count, with its filing.
+- The commit that holds this line: the four checks run again from `f977919`, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/market_caps_check_*_build6_run2.json`)
+- Beside the average: 106,234 member months, 568 pass as another scale, 460 flagged, 429 let through, 31 left.
+- Whose filings: 329 cases, six names, all under their own new holding company. Passes. The rebuild and the closes pass.
+- Planted: a count a thousand times off is caught in 212,049 of 212,468 and the other 419 are named; another company's filings are told in 21 of 21.
+- Wrong or in doubt: CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR, 76 member months, 36 in the test window (counted by hand). The table in use today has the same counts.
+
+**Failed, or not as it should be**
+- The old line of six months hid six of the eight names, and the list of names read then hid the other two. Six were in the list of 170 jumps since 25 Dec, of which only the 20 largest were read.
+- One test's expectation was wrong and was put right; another test found that earnings exactly halfway let a month through, which the rule did not mean.
+
+**Not done**
+- Ruling E in the code, the table in use, issues 9 to 11, 13 and 14, report 02c, the baseline, the shorter hand-over, the pull request. No call was made, and no entry, gate or price was touched.
+
+**Waiting on the owner**
+- What to do with the eight names: the top of `HANDOFF.md`, ways A and B.

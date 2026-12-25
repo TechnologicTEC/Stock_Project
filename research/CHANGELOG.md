@@ -10622,3 +10622,23 @@ the check read the merge the same wrong way for both.
 - The engine is not changed: its own function is handed the share counts with the three rules already put to them.
 - A blanked row keeps its count, its source and the unchecked figure; `market_cap` alone is empty, with the reason beside it.
 - A row is put down to the last ruling that changed it. None was changed by two.
+
+## 2026-12-26 (THE MARKET CAPS: two of the four standing checks rewritten to rulings F and G)
+
+**The rulings** are word for word in `HANDOFF.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| Beside the average: every member month outside the band is flagged, where a name needed six; the review's names no longer pass whole | `phase_2/market_caps_checks.py` | Ruling F |
+| A month passes as another scale only where the lab's count is in line with the company's other filed counts, and the average is not | the same | Ruling F |
+| Every other flagged month is let through by name, number, months and ratio, with its filing | `phase_2/market_caps_average_read.csv`, written by `market_caps_average_rows.py` | Ruling F |
+| Whose filings: every case written out, and let through by name, number and months | `phase_2/market_caps_filings_read.csv` | Ruling G |
+| Both plant a wrong count, or another company's filings, at every run | `phase_2/market_caps_checks.py` | The owner's prompt of 26 Dec 2026 |
+
+**Readings settled by the lead, for the owner to strike**
+- "Every other flagged month" is read as every month outside the band, however few its name has.
+- "In line" is within 0.8 to 1.25 of the middle one of three or more other counts, of days within 400 days of this one's.
+- Added, stricter than the ruling: net income over earnings per share must not side with the average.
+- A row holds its ratio too, so another count in the same month is flagged again.
+
+**Not changed**: any table, price, list or rule of the lab.

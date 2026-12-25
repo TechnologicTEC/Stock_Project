@@ -1,8 +1,8 @@
-# Research hand-over: the market caps, the new table made and NOT IN USE, ruled on and to be finished; and what a workstream starts from
+# Research hand-over: the market caps, STOPPED on eight names whose share count is wrong or in doubt (ruling H); and what a workstream starts from
 
 **No workstream starts before the returns are put right** (the owner, 25 Dec 2026). WS-01 waits for that and for part B.
 
-Brought up to date 25 Dec 2026, from 11:32pm NZ (from the clock), by the lead, on branch
+Brought up to date 26 Dec 2026, from 8:18am NZ (from the clock), by the lead, on branch
 `lead/market-caps-review`. **The next section is where the work stands.** WS-02, quality, is closed and on `main`: all eight
 entries not shown. What it leaves for the lead is under "The lead's open list". The faster hook is on `main` too.
 The section after the next, on the filed figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
@@ -10,10 +10,52 @@ section on WS-02. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
-## The market caps: the new table is made, and a fresh session finishes
+## The market caps: the checks are in line with the rulings, and ruling H stops the work
 
-**In one line**: the sixth build of the universe table stands in a new file beside the fifth, and **it is not in use: two of its four checks do not pass, and one cell moved
-that ruling B did not allow.** Rulings E to H, below, answer all three. **None of them is carried out yet. A fresh session does it.** Nothing is pushed.
+**In one line**: rulings F and G are carried out and three of the four checks pass; the fourth, beside the quarter's average, found **market caps that are wrong**, so the work
+stopped where ruling H says to. The sixth build is **still not in use**, and nothing after the checks is begun (ruling E's line in the code included). Nothing is pushed.
+
+### What needs a ruling (26 Dec 2026)
+
+The check now flags every member month outside its band, with no line of six months and no name let through whole. It flagged 460 more than another scale explains. 429 are let through, each
+row with its filing (`market_caps_average_read.csv`). **31 of eight names are left**. Six of the eight have five flagged months or fewer, which the old line hid; PR and CZR were let through whole, as names the review had read:
+
+| Name | Months wrong | In the test window | What the table uses | What the filings on disk say | Off by |
+|---|---|---|---|---|---|
+| CPAY (FleetCor) | Nov 2018 to Feb 2019: 4 | 4 | 122,850,784, the cover | That is the shares issued. The same report's balance sheet: 88,648,486 outstanding | +39% |
+| GXO | May to Jul 2023: 3 | 3 | 181,072,412, the cover | The same report's balance sheet: 118,889,000. The covers before and after: 118.8 and 118.9 million | +52% |
+| JBHT | Feb to Apr 2021: 3 | 3 | 83,657,096, the cover | The same report's balance sheet: 105,653,644. The covers before and after: 105.7 million | -21% |
+| RGA | May to Jul 2020: 3 | 3 | 79,137,758, the balance sheet | That is the shares issued, filed with no treasury shares. The report before has 16,481,656 of them, so 62,656,102 | +26% |
+| PCG (PG&E) | Oct 2022 to Nov 2026: 50, of which the check sees 5 | 19 | the cover, 2.47 to 2.68 billion | Each cover since Jul 2021 is 477.7 million over the same report's balance sheet (506 million once). What those shares are is in no filing read here | +22 to +25% |
+| PR (Permian) | Feb to Apr of 2024, 2025 and 2026: 9 | 3 | 540,789,758 in 2024, the balance sheet | The covers before and after give 566.0 and 769.9 million. Likely class A alone against both classes; not read in a filing. The 8 other flagged months, on the cover, look right | -30% in 2024 |
+| AA (Alcoa) | Aug to Oct 2024: 3, of which the check sees 1 | 0 | 179,559,688, of 29 Apr 2024 | From before the deal reported on 1 Aug 2024 (item 2.01). It had no S-4, so ruling 1 does not reach it. 258,360,908 on 31 Dec 2024 | -31% |
+| CZR | 30 Oct 2020: 1 | 1 | 160,833,608, of 31 Jul 2020 | Right for its day. The next cover, of 30 Oct, is 208,277,138: shares were sold in between | -23% |
+
+**That is 76 member months, 36 of them in the test window.** The months and the sizes were counted by hand from the table and SEC's facts on disk; the flagged ones are in
+`market_caps_check_average_build6_run2.json`, `to_read`. None is the sixth build's doing: the fifth, in use today, has the same counts. No recorded verdict rests on `market_cap`
+(report 02c, Section 4). Six of the eight (all but PCG and AA) were in the deal measurement's list of 170 jumps; only the 20 largest jumps had been read.
+
+**The two ways on, for the owner:**
+- **A, the lead's suggestion.** Put the sixth build in use as it stands, with these 76 months named as a known limit and let through as such, and correct them in one seventh build in the returns session, after its last fix.
+  These months are the same in the table in use today, and that one lacks the 952 rows the rulings of 25 Dec put right.
+- **B.** Rule each count now (the balance sheet's for CPAY, GXO, JBHT and PCG; 62,656,102 for RGA; a blank for PR, AA and CZR), and make the table a seventh time before any is used. The starter said not to make it again.
+
+**What the check still cannot see**: a count wrong by less than a quarter. PG&E's 45 other months came to light only because five crossed the line. How many more names have a cover that differs from its own balance sheet was not measured.
+
+### What came out of the four checks (26 Dec 2026, from commit `f977919`, each `market_caps_check_<name>_build6_run2.json`)
+
+| Check | Result |
+|---|---|
+| rebuild | Passes: no row differs |
+| close | Passes: none of 65,406 closes is off |
+| filings | Passes: all 329 cases are six names under their own new holding company (ASH, NWE, PRG, SWX, XRX, XOM), read and let through (`market_caps_filings_read.csv`). Another company's filings planted: told in all 21 plants |
+| average | **Does not pass**: the 31 months above. 568 months pass as another scale. A count planted a thousand times off is caught in 212,049 of 212,468; the 419 others are hidden by an average that is itself a thousand times off, and are named |
+
+- **What was added to ruling F, stricter than its words**: net income over earnings per share must not side with the average. A company whose every count is a thousand times too large agrees with itself, and only this tells it.
+  Planted that way, 103,088 of 106,234 are caught; the rest were not looked at one by one. 29 of the 568 had no earnings to ask.
+- **What neither check can do**: the filings check reads no count, so a wrong scale is not its to see. Beside the average, another company's count is told only where the two are not of a size (89,931 of 105,972).
+- The first lists, before anything was read, are kept as `market_caps_check_average_build6_to_read.json` and `market_caps_check_filings_build6_to_read.json`.
+- `feature_tables_record.py` will refuse the sixth build as it is written: it wants the market cap counts of 12 Dec 2026. Its rule has to say that they move by 720 blanks and 6 new figures.
 
 ### Rulings E to H, word for word (the owner, 25 Dec 2026)
 
@@ -24,10 +66,7 @@ that ruling B did not allow.** Rulings E to H, below, answer all three. **None o
 > G. The check of whose filings: write out all 329 months, not the first 200. Read each name once against its filings, and let it through by name, company number and months. A new month or another number is flagged again.
 > H. For F and G you need not stop for a case where the lab's figure is right and the filing that shows it is named. Stop for any market cap that is wrong, any company that is not the index member, or anything known too early.
 
-What the files do not say, for F: the check flags a name today only where six member months or more are outside its band, and passes every name the review had listed
-(`measures.json`, part 5) whole, whatever its months. So a flagged month of a listed name, or of a name with five or fewer, is in no result file yet.
-
-### What the three were about
+### What the three were about (as they stood on 25 Dec 2026; F and G are carried out since)
 
 1. **Under Armour's `adv_dollar` on 30 Dec 2016** moved too, from 112.2 to 135.1 million dollars. Ruling B allows the 8 as-of days to 30 Nov "and nowhere else". It is an
    average over 21 trading days, so on 30 Dec it still reaches back over class A's bars to 6 Dec. The new figure is class A's own. Nothing else moved that day.
@@ -41,7 +80,7 @@ What the files do not say, for F: the check flags a name today only where six me
    numbers are the same in both builds, in every row. These names changed company number, and the filed figures join both companies' filings where this table has the later number
    alone. That is the likely reason, not a checked one: no filing of theirs was read for it.
 
-**What is left**, in this order: the checks brought in line with the rulings, tests first, and run again under a new name; the fifth build's files renamed `_build5` and the sixth put under
+**What is left**, in this order, once the eight names are ruled: ruling E in `not_allowed` of `market_caps_table_changes.py`, tests first, and that comparison run again under a new name; the fifth build's files renamed `_build5` and the sixth put under
 `universe_<index>.parquet` (the folder is shared: until this branch is merged, `main` will refuse the table by its hash); `feature_tables_record.py` run again, its earlier result renamed first; issues 9
 to 11 written down as known limits; issues 13 and 14 (the README, the skill, `MARKET_CAP_LIMIT`) from the new table's figures; report 02c; the baseline (say first what can reach it, commit its rule,
 run it once); then the search of the commits, the push command and the pull request's text.
@@ -180,7 +219,8 @@ Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews
 | Ruling 5, the rule on running entries again, as a line in `RULES.md` | Done, in the commit that holds this line, before any price was changed |
 | Ruling 6, the Phase 4 list (`registry/ws-00.yaml`, `phase_4_list`) | Done |
 | Part B's rules and data, tests first; WS-02 in `CLOSED` | Done, `16bd64e` to `5436987` |
-| The table in use; issues 9 to 11, 13 and 14; report 02c; the baseline | Not done: they come after rulings E to H are carried out |
+| Rulings F and G, the two checks, and all four run again | Done, 26 Dec 2026. The average check found the eight names above |
+| Ruling E; the table in use; issues 9 to 11, 13 and 14; report 02c; the baseline; this hand-over made shorter | Not done: ruling H stopped the work before them |
 | The search of the branch's commits for what `RULES.md` keeps out | Done up to the commit that holds this line, over every line the branch's commits add and their messages: none. To be done again after the last commit |
 | The log and the changelog on these rulings | Written up to the stop |
 | Anything pushed | No |
