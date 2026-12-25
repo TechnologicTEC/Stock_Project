@@ -1,0 +1,37 @@
+index,key,first_as_of,last_as_of,looks_right,shown_by,note
+sp500,A,2016-03-31,2016-11-30,cover,treasury,The balance sheet's tag holds the shares issued
+sp400,AHR,2026-08-31,2026-10-30,cover,between,Shares were being sold: each count is above the one before it
+sp400,AM,2019-09-30,2020-01-31,cover,scale,The balance sheet's count is filed in thousands
+sp400,AMG,2019-12-31,2021-10-29,cover,treasury,The balance sheet's tag holds the shares issued
+sp500,AMG,2019-02-28,2019-11-29,cover,treasury,The balance sheet's tag holds the shares issued
+sp500,AMT,2020-04-30,2020-06-30,cover,scale,The balance sheet's count is filed in thousands
+sp400,AVAV,2025-07-31,2025-08-29,cover,between,A completed deal was reported between the two days
+sp500,CPAY,2018-11-30,2019-02-28,balance sheet,ruling J,The cover gives the shares issued
+sp500,CTXS,2018-02-28,2018-04-30,cover,average,The balance sheet's tag holds the shares issued. Shares were being bought back
+sp500,CTXS,2020-02-28,2020-04-30,cover,average,The balance sheet's tag holds the shares issued. Shares were being bought back
+sp400,CZR,2020-08-31,2020-10-30,cover,between,Right for its day. Ruling J leaves the month of 30 Oct 2020 as it is
+sp500,DLTR,2016-03-31,2016-05-31,balance sheet,neighbours,The covers before and after agree with the balance sheet and so does the next average
+sp400,EG,2016-01-29,2017-05-31,cover,treasury,The balance sheet's tag holds the shares issued
+sp500,EG,2017-06-30,2026-04-30,cover,treasury,The balance sheet's tag holds the shares issued
+sp400,FOXF,2020-09-30,2020-10-30,cover,scale,The balance sheet's count is filed in thousands
+sp400,GME,2024-06-28,2024-08-30,cover,between,Shares were being sold: each count is above the one before it
+sp400,GME,2026-09-30,2026-11-30,cannot say,nothing later,No later count is on disk yet. The one before agrees with the balance sheet
+sp400,GNW,2020-08-31,2020-10-30,balance sheet,cover is issued,The cover gives the shares issued. The covers before and after agree with the balance sheet
+sp500,GRMN,2016-01-29,2019-06-28,balance sheet,cover is issued,The balance sheet's count is filed in thousands. With that out the cover gives the shares issued: 4 to 10% too many
+sp400,GXO,2023-05-31,2023-07-31,balance sheet,ruling J,The covers before and after agree with the balance sheet
+sp500,IP,2019-02-28,2026-01-30,cover,treasury,The balance sheet's tag holds the shares issued
+sp500,JBHT,2021-02-26,2021-04-30,balance sheet,ruling J,The covers before and after agree with the balance sheet
+sp400,LGND,2019-05-31,2019-10-31,cover,scale,The balance sheet's count is filed in thousands
+sp400,MASI,2017-05-31,2018-01-31,cover,scale,The balance sheet's count is filed in thousands
+sp400,MRCY,2019-10-31,2020-04-30,cover,average,The balance sheet's count hardly moves for four reports and then steps up to the covers
+sp500,OXY,2016-01-29,2022-01-31,cover,treasury,The balance sheet's tag holds the shares issued
+sp500,PCG,2016-01-29,2018-07-31,cover,scale,The balance sheet's count is filed a million times too large
+sp500,PCG,2022-10-31,2026-11-30,balance sheet,ruling J,What the extra shares on the cover are is in no filing read here
+sp400,PSN,2024-09-30,2026-01-30,cover,issued less treasury,The balance sheet's tag holds only about half of them. Why is not shown
+sp400,PSN,2026-02-27,2026-03-31,cover,average,The balance sheet's tag holds only about half of them. Issued less treasury is 1.1% from the cover
+sp400,PSN,2026-04-30,2026-11-30,cover,issued less treasury,The balance sheet's tag holds only about half of them. Why is not shown
+sp400,RGEN,2026-10-30,2026-11-30,cannot say,nothing later,No later count is on disk yet. A completed deal was reported between the two days
+sp500,SWKS,2026-11-30,2026-11-30,cover,deal read,A completed deal was reported on 5 Oct 2026: read for the check beside the average
+sp400,TMHC,2020-02-28,2020-04-30,cover,average,A completed deal was reported between the two days
+sp400,WMS,2023-03-31,2024-04-30,cover,average,The balance sheet's count is lower in all five reports. Why is not shown
+sp400,WSM,2020-03-31,2020-05-29,cover,scale,The balance sheet's count is filed in thousands
