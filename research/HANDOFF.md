@@ -1,30 +1,51 @@
-# Research hand-over: the returns are measured (part A) and wait for rulings; then part B puts them right and makes the seventh build; and what a workstream starts from
+# Research hand-over: the returns are measured (part A) and ruled on; part B, in two halves, puts them right and then makes the seventh build; and what a workstream starts from
 
 **No workstream starts before the returns are put right** (the owner, 25 Dec 2026). WS-01 waits for that, and does not start on the sixth build.
 
-Brought up to date 26 Dec 2026, from 7:18pm NZ (from the clock), by the lead, on branch
+Brought up to date 26 Dec 2026, from 7:46pm NZ (from the clock), by the lead, on branch
 `lead/returns`. The next section is where the work stands. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
-## The returns: part A is done, and it waits for rulings
+## The returns: part A is done and ruled on; part B has not begun
 
 **In one line**: the lab's prices miss 51 events (26 confirmed in filings, 24 likely, 1 that cannot be said), carry ten at a wrong amount, and take out one that did not happen; nothing is changed yet.
-The branch is not pushed: it stops for rulings (`RULES.md`, "Who pushes").
+The branch is not pushed: its rulings are not carried out (`RULES.md`, "Who pushes").
 
-- What was found, and the eight questions: `research/reports/02d-returns.md`, Section 8. The method, committed first: `phase_2/returns_method.md`.
+- What was found, and the eight questions the rulings answer: `research/reports/02d-returns.md`, Section 8. The method, committed first: `phase_2/returns_method.md`.
 - Every event: `phase_2/returns_events.csv`, with its evidence; its size, holds and features in `phase_2/results/returns_events.json`. The sentences cited: `returns_said.csv`. The 43 days: `returns_43_days.csv`.
 - 67 calls were made at SEC, all approved. The 52 form indexes are in `raw/edgar_phase1/form_indexes`. `scratch/returns_part_a_carried.parquet` in the data folder is a working file: **delete it after any change to a price**, or the scripts read the old closes.
 
-**Part B, on the rulings, in this order:**
+### Rulings Q to Y on report 02d, word for word (the owner, 26 Dec 2026, evening)
 
-1. The dry runs, shown to the owner first: up to 25 filings at SEC (report 02d, Section 8, points 2 and 5), then up to 15 first closes at Alpaca, between noon and midnight NZ.
-2. The fixes, each by its ruling, test first: the confirmed hand-outs, the likely ones once read, the stock dividends, and HR, WTW, CHRD and TT.
-3. `returns_carried`, `returns_opposite`, `returns_same_company` and `returns_events` again, their earlier results renamed first: no ruled event may be left, and none taken out twice.
-4. The seventh build of the universe table, once: rulings J, O and P, and the share counts of any stock dividend ruled a split. "If the universe table is made again", below, has the steps.
-5. The control table, once.
-6. The bound, once, with the confirmed events only (ruling 5): `phase_2/market_caps_ic_bound.py`. If a verdict could still change, it goes to the owner. Nothing is run again before his word.
-7. The baseline, held to `market_caps_...` (below), its rule committed first. Then the records, the search of every commit, the push and one pull request.
+> Q. The confirmed events go in: hand-outs with the engine's factor as ruled on 8 Dec, and stock dividends as splits, in the prices and in the share counts. Where Alpaca lists a stock dividend's multiplier as dollars, that row comes out. Tootsie Roll's $1.03 of 2020 to 2025, and the ten that touch nothing, are known limits.
+> R. The likely ones: go for the SEC filings after a dry run, up to 25 calls, Trane's among them. An event goes in only if a filing gives its terms and its day. Any other stays out and is named. Then go for the first closes at Alpaca after a dry run, up to 30 calls with the second answers, between noon and midnight NZ. Over either limit, stop.
+> S. HR, WTW and CHRD: the dividend the company paid is taken out once, and nothing else. The company's own filing shows the amount.
+> T. TT: the ruling of 8 Dec is replaced if the filing gives the whole rate. If not, it stands.
+> U. Large cash dividends: where the lab's day is over a holder's by more than 1 point, the day gets the holder's return: the close plus the dividend, over the close before. That is VC, MLI, DPS, KDP, GEN and AIV, and HR if it still qualifies. Below 1 point is a known limit.
+> V. Of the 16 spin-offs at Alpaca's own amount: Kellogg, MDU and W. P. Carey are measured on the files on disk, and put right only if they are over 1 point off. The 13 from June 2024 on go on the Phase 3 list, to be settled before the lockbox is opened.
+> W. The 969 unread reports are a known limit. The review of this work reads a sample.
+> X. Part B is in two halves. The first is the calls, the fixes and the checks on the prices, then stop. The seventh build, the control table, the bound and the baseline wait until the lab has its own copy of the stock lists and the engine pin has moved, on main. This branch does not merge main before that.
+> Y. CLAUDE.md is brought in line with the new rule on who pushes, in a commit of its own.
+
+**None of them is carried out yet.** A fresh session goes on, on this branch, with the first half.
+
+**Part B, the first half, then stop (ruling X):**
+
+1. `CLAUDE.md`, in a commit of its own (ruling Y).
+2. The dry run and the filings at SEC, up to 25 calls; then the dry run and the first closes at Alpaca, up to 30 (ruling R).
+3. The fixes, each by its ruling, test first (Q, S, T, U and V), and the 13 of ruling V on the Phase 3 list.
+4. The checks on the prices: `returns_carried`, `returns_opposite`, `returns_same_company` and `returns_events` again, their earlier results renamed first. No ruled event may be left, and none taken out twice.
+
+**The second half waits for the lab's own copy of the stock lists and the moved engine pin, both on `main`:** the seventh build of the universe table, once (rulings J, O, P and Q; "If the universe table is made again", below, has the
+steps); the control table, once; the bound, once, with the confirmed events only (ruling 5; if a verdict could still change it goes to the owner); the baseline, its rule committed first. Then the records, the search of every commit, the push and one pull request.
+
+**Places the lead sees in the rulings, for the next session to settle with the owner before it reaches them:**
+
+- **The 25 filings counted in report 02d hold none for HR**, and ruling S asks for the company's own filing. Its $4.82 is not in SEC's facts on disk and no filing of its is saved, so the count is 26, one over the limit. (WTW's facts on
+  disk have $0.80 for a quarter and $3.02 for 2021. CHRD's filing is among the 25.)
+- **Three confirmed events are neither a hand-out of a new company nor a stock dividend**, so ruling Q does not name how they go in: Charter (0.9042 of a new share for each old one), BellRing ($2.97 in cash with the exchange), and Aimco of February 2019 (a
+  dividend part in shares, whose $1.93 the filing calls an estimate).
 
 **What part B should know:**
 
@@ -614,7 +635,7 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 ## What comes next
 
 1. The pull request of branch `lead/market-caps-review` is merged (26 Dec 2026).
-   **Now the owner's rulings on report 02d, then part B of the returns with the seventh build, on branch `lead/returns`, before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
+   **Now part B of the returns, its first half, on branch `lead/returns`, then its second half with the seventh build (ruling X, at the top), before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
    WS-02's are merged (25 Dec 2026).
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
