@@ -2568,3 +2568,34 @@ own choice of tests.
 
 **Waiting on the owner**
 - The push and the pull request. Then ruling L's list, in the returns session.
+
+## 2026-12-26 · Lead · THE RETURNS, PART A: 51 events the lab's prices miss, ten carried at a wrong amount and one that did not happen. Measured, nothing changed, stopped for rulings (first commit 6:25pm, written from 7:18pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `fa7cf7d` who pushes, in `RULES.md`, `PROGRAM.md` outside Section 6 and the hand-over. `0c5964c` rulings O and P.
+- `97c8815` the method of all seven steps, before any result. Then 67 calls at SEC, each set after its dry run: 10, 3, 2 and 52. None at Alpaca.
+- `542e6c9` the scripts and the tables read by hand. The recorded runs were made from it, but for the opposite's, made from `36011ba`.
+- The commit that holds this line: the results, report 02d and its test, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/returns_*.json`)
+- 64 rows: 51 missing (26 confirmed, 24 likely, 1 cannot be said), 10 at another amount, 1 that did not happen, 2 under another key. 45 cross a member hold: 41, 121, 235 and 479 holds at 21, 63, 126 and 252 days, to May 2024.
+- Of 63 events already right, the tag finds 35, item 2.01 54, Form 10-12B 50, none of the three 4.
+- The 43 days: 18 events, 25 real moves, IFF a real move.
+- PG&E's extra 477,743,590 shares are its own. Permian's covers count both classes: its 8 months stand.
+- Still to ask for: up to 25 filings at SEC and 15 first closes at Alpaca.
+
+**Failed, or not as it should be**
+- The approved filing for TNL and WYN is of another deal, so Wyndham's hand-out stays likely. One more call would settle it.
+- The method could not see a stock dividend, an exchange of shares, or a dividend part in shares. The search for them was added after the method was committed, and its first rule missed two known names and was widened. Both are said in the script and the report.
+- Most tests of part A's scripts were written after the code, and were not seen to fail first. The push rule's test was.
+- A shell command with a here-string was typed once and the hook refused it. Nothing ran.
+- The index result was written once from code not yet committed. It was deleted and made again from the commit.
+- The result of the opposite had copied the owner's name out of an older ruling table's notes. The search before the commit found it. It was never committed: it was deleted, the script now leaves the notes out, a test holds it to that,
+  and it was made again from the commit of that change. The same check found this entry's time one minute ahead of the clock.
+- That change's commit was refused once by the hook: it was sent without waiting for its new test, which failed (`test_a_result_takes_what_an_event_is_from_the_older_tables_and_not_their_notes`). The test read "December" as a dated note.
+
+**Not done**
+- Any change to a price, list, rule or table. No entry, gate, baseline or table was run. 969 reports of a completed deal beside a small fall are not read.
+
+**Waiting on the owner**
+- The eight questions of report 02d, Section 8. Nothing is pushed.

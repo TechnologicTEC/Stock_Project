@@ -1,11 +1,40 @@
-# Research hand-over: the market caps are done and their new table is in use; the returns come next, in a session of their own; and what a workstream starts from
+# Research hand-over: the returns are measured (part A) and wait for rulings; then part B puts them right and makes the seventh build; and what a workstream starts from
 
 **No workstream starts before the returns are put right** (the owner, 25 Dec 2026). WS-01 waits for that, and does not start on the sixth build.
 
-Brought up to date 26 Dec 2026, from 10:15am NZ (from the clock), by the lead, on branch
-`lead/market-caps-review`. The next section is where the work stands. The standing rules are `research/RULES.md`; the
+Brought up to date 26 Dec 2026, from 7:18pm NZ (from the clock), by the lead, on branch
+`lead/returns`. The next section is where the work stands. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
+
+## The returns: part A is done, and it waits for rulings
+
+**In one line**: the lab's prices miss 51 events (26 confirmed in filings, 24 likely, 1 that cannot be said), carry ten at a wrong amount, and take out one that did not happen; nothing is changed yet.
+The branch is not pushed: it stops for rulings (`RULES.md`, "Who pushes").
+
+- What was found, and the eight questions: `research/reports/02d-returns.md`, Section 8. The method, committed first: `phase_2/returns_method.md`.
+- Every event: `phase_2/returns_events.csv`, with its evidence; its size, holds and features in `phase_2/results/returns_events.json`. The sentences cited: `returns_said.csv`. The 43 days: `returns_43_days.csv`.
+- 67 calls were made at SEC, all approved. The 52 form indexes are in `raw/edgar_phase1/form_indexes`. `scratch/returns_part_a_carried.parquet` in the data folder is a working file: **delete it after any change to a price**, or the scripts read the old closes.
+
+**Part B, on the rulings, in this order:**
+
+1. The dry runs, shown to the owner first: up to 25 filings at SEC (report 02d, Section 8, points 2 and 5), then up to 15 first closes at Alpaca, between noon and midnight NZ.
+2. The fixes, each by its ruling, test first: the confirmed hand-outs, the likely ones once read, the stock dividends, and HR, WTW, CHRD and TT.
+3. `returns_carried`, `returns_opposite`, `returns_same_company` and `returns_events` again, their earlier results renamed first: no ruled event may be left, and none taken out twice.
+4. The seventh build of the universe table, once: rulings J, O and P, and the share counts of any stock dividend ruled a split. "If the universe table is made again", below, has the steps.
+5. The control table, once.
+6. The bound, once, with the confirmed events only (ruling 5): `phase_2/market_caps_ic_bound.py`. If a verdict could still change, it goes to the owner. Nothing is run again before his word.
+7. The baseline, held to `market_caps_...` (below), its rule committed first. Then the records, the search of every commit, the push and one pull request.
+
+**What part B should know:**
+
+- **DD's row cannot be copied to DWDP as it is.** DD's two events of 3 June 2019 are one row of `split_list_fixes.csv`, made on a listed factor of 0.4725. DWDP's price file lists nothing that day, so the door would refuse it: the row needs an
+  empty `list_factor`. The engine's factor for Corteva is filed under DD alone.
+- **The doors were built for other cases.** `spin_offs_in_no_list.csv` holds a row to the step Alpaca's file carries; for the missing events that step is 1. The door has never been given one. Enovis has a real split in the list the same day.
+- **For 14 of the names the close is on disk already**: LOGM, VVV, NVT, WH, CTVA, IAA, CNXC, GXO, ESAB, ADNT, BIVV, OGN, KD and VTRS are lab keys with bars that day (LOGM and VTRS are the companies merged into). Whether the pull's
+  own check of a first close is run on them is to be settled.
+- **Alpaca's cash list holds Commerce Bancshares' and M.D.C.'s multipliers as dollars** ($1.05, $1.08). A stock dividend put in as a split must take that row out too.
+- **PG&E**: the cover less 477,743,590 is the exact count; the balance sheet ruling J names is 1.4% under it in Jul to Sep 2023 alone. **Permian**: its blank months could take 771,752,591 for Feb to Apr 2024 (report 02d, Section 7).
 
 ## The market caps: done, and what they leave for the returns session
 
@@ -68,8 +97,8 @@ list, 436 reports of 128 names with both counts, is `phase_2/market_caps_cover_l
 | RGEN (Repligen) | Oct and Nov 2026: 2 | 0 | 63,923,738 | 56,692,755 | Cannot be said yet. A completed deal was reported between the two days |
 | PR (Permian), ruling N | Sep and Oct 2023, May to Oct 2024: 8 | 2 | 565,955,410; 769,949,894; 802,536,888 | None in these reports | Not confirmed in a filing |
 
-**What would settle Permian**: the text of the three reports whose covers are used, 10-Q of 3 Aug 2023 (0001658566-23-000079), of 8 May 2024 (0001658566-24-000053) and of 7 Aug 2024 (0001658566-24-000080). None is on disk:
-3 calls at SEC, after a dry run. "Looks right" is from the figures filed and not from a filing's text. The reports of the other five are in report 02c, Section B.4.
+**Permian is settled** (26 Dec 2026, evening): the covers of its three reports, 10-Q of 3 Aug 2023 (0001658566-23-000079), of 8 May 2024 (0001658566-24-000053) and of 7 Aug 2024 (0001658566-24-000080), each count
+both classes. By ruling P the cover stands in all 8 months. **So is PG&E**: the extra shares are the company's own, held by a subsidiary and by the utility. "Looks right" is from the figures filed and not from a filing's text. The reports of the other five are in report 02c, Section B.4.
 
 ### If the universe table is made again
 
@@ -411,19 +440,8 @@ candidates (YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, ENOV, WYN), KAR and TNL. Rul
 >   filing lists, and SEC's quarterly form indexes for Form 10-12B, as a
 >   dry run first.
 
-**The same session then makes the universe table's seventh build** (the owner, 26 Dec 2026), once, after its last fix. "The market caps", at the top, has what it needs:
-- ruling J, month by month, for the eight names;
-- a dry run for PG&E's filing, shown to the owner first: what the 477.7 million extra shares on its covers are;
-- ruling L's list, for rulings before the build: GNW, DLTR, GRMN, GME, RGEN, and Permian's 8 months of ruling N with 3 reports to read, after a dry run.
-
-What that session should know:
-- **DD's row cannot be copied to DWDP as it is.** DD's two events of 3 June 2019 are one row of `split_list_fixes.csv`, made on a listed factor of 0.4725. DWDP's price file lists nothing that day, so the door would refuse it: the
-  row needs an empty `list_factor`. The engine's factor for Corteva is filed under the key DD alone in the result of the first closes.
-- **Other keys of one company**: `market_caps_returns_more.json`, part 6, found three pairs whose adjusted series part on some day: DD and DWDP; EHC and HLS (1 Jul 2022); CHRD and OAS (18 Mar, 31 May and 1 Jul 2022). The last two were not looked at.
-  It compares only keys that share 20 days of bars.
-- **The 10 calls** are the 8-Ks of YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, KAR and TNL. The accession of each is in part 7 of that file. WYN's is TNL's, the same company; ENOV's is on disk (`filings_read`).
-- That file's 43 days hold real moves too, and nobody has read them one by one. IFF, 1 Feb 2021 (x 1.16), is one to read.
-- From general knowledge, in no filing read here: Citrix's was a business handed out and merged the same day into LogMeIn, which is the lab's key LOGM and already traded.
+**Part A is done** (26 Dec 2026): "The returns", at the top. **Part B then makes the universe table's seventh build**, once, after its last fix. "The market caps", at the top, has what it needs: ruling J, month by
+month, for the eight names, and rulings O and P. PG&E's and Permian's filings are read.
 
 - **The control table is made once by that session, after its last fix, and no entry runs before then** (the owner, 25 Dec 2026, ruling C).
   `panels/phase1/control_table.parquet` still holds the momentum of UAA made on its old closes.
@@ -485,8 +503,9 @@ with `harness.evaluate`**; `_the_run` refuses it. That the tests still catch wha
 it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
 `engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
 
-**The latest baseline is `faster_hook_...`**, on today's pin, at `ffde464`
-(`baseline_faster_hook_rerun.py` and its compare; 45 seconds). Hold the next one to it.
+**The latest baseline is `market_caps_...`**, on today's pin, at `197e9c9`
+(`baseline_market_caps_rerun.py` and its compare, `market_caps_baseline_compare.json`: 2,904 of 2,905 values equal to
+the one before, `faster_hook_...`, the other being the commit's name). Hold the next one to it.
 
 **An unfinished merge** (the owner, 25 Dec 2026: "the registry check must not read an unfinished merge as a finished one").
 Merge `main` in one step, whatever conflicts: the way round of 24 Dec 2026, in two steps, is not needed any more. When a merge stops at
@@ -595,7 +614,7 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 ## What comes next
 
 1. The pull request of branch `lead/market-caps-review` is merged (26 Dec 2026).
-   **Now the returns and the seventh build, in a session of their own, before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
+   **Now the owner's rulings on report 02d, then part B of the returns with the seventh build, on branch `lead/returns`, before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
    WS-02's are merged (25 Dec 2026).
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec

@@ -10675,3 +10675,28 @@ filing that would settle them." Rulings I to L are in `HANDOFF.md`.
 - Garmin is on the list though it is under 10% once the thousands are out: its cover is the shares issued in every report.
 
 **Not changed**: any price, count, list or rule the table is made with.
+
+## 2026-12-26 (evening: WHO PUSHES, rulings O and P, and part A of the returns, measured only)
+
+**The rulings** (the owner, 26 Dec 2026)
+- Who pushes: "When a piece of work is finished and every ruling on it is carried out, its session may push its own branch and open one pull request with a title and description." Before that every commit and message is searched. "A session never merges,
+  never pushes to main or to the Space, never uses --force or --tags, never skips a hook, and adds no attribution. The owner decides every merge."
+- O and P, on ruling L's list, are in `HANDOFF.md` word for word.
+
+| What changed | Where | Why |
+|---|---|---|
+| Who pushes | `RULES.md`, `PROGRAM.md` Sections 9, 9A and 11.2, `HANDOFF.md`; held by `test_the_words.py` | The ruling |
+| The method of part A, before any result | `phase_2/returns_method.md` | `RULES.md` |
+| 67 filings and indexes saved | `raw/edgar_phase1/filings_read`, `form_indexes` (new) | The approved calls |
+| 51 missing events, 10 at another amount, 1 that did not happen | `phase_2/returns_events.csv`, `results/returns_events.json` | Report 02d |
+| PG&E's extra shares are its own; Permian's covers count both classes | `phase_2/returns_said.csv`, report 02d Section 7 | Rulings J and P |
+| The hand-over names `market_caps_...` as the latest baseline | `HANDOFF.md` | It still named the one before |
+
+**Readings settled by the lead, for the owner to strike**
+- A workstream's branch counts as finished when the lead has checked it and added its last commit: no push before that.
+- A stock dividend is "confirmed" where the company's own past figures are filed again at exactly its ratio, though no sentence is cited.
+- An event whose terms a filing gives as expected (Johnson Controls) is "likely" until the report of the day is read.
+
+**Added to the method after it was committed**: the search for small stock dividends and exchanges, its two later readings, and the look at large cash dividends. Each is said where it is.
+
+**Not changed**: any price, list of prices, share count, table or result. `CLAUDE.md` still says a session never pushes: in a research session `RULES.md` wins, and it was not named in the ruling.
