@@ -2702,3 +2702,55 @@ On arrival: `lead/returns` at `dff0b92` with a clean working copy. The review ca
 > FF. Fault 2: for Aimco in February 2019, the shares paid and the reverse split cancel, so neither shows in momentum's closes or in the share count. The cash part still shows in momentum, as every cash dividend does. The day's return does not change. November 2020 is a known limit, by name, with its size. This settles ruling BB.
 > GG. A day stands where a filing gives the day of completion without the hour, the next trading day is the vendor's day, and the close fell on it. The eight days in the review stand on that. Where the three disagree, the event stays out. For Pfizer and Starwood this replaces ruling CC's sentence on the day; Occidental still needs its terms from a filing.
 > HH. Fault 3 is corrected in report 02d by a dated note, with the old words kept. Mueller's debentures are named as general knowledge, not read in a filing, and its day stands. Fault 4 is noted. The unread reports stay a known limit, with the review's figures.
+
+## 2026-12-27 · Lead · THE RETURNS: the review settled, the last six calls made, and stopped (written from 12:25pm NZ, from the clock)
+
+**Done** (branch `lead/returns`, nothing pushed, `main` not merged)
+- `2abe3d6` the four rulings. `bfb9c9b` ruling EE: the second reading and the six faults. `af9362b` ruling FF: Aimco. `389d347` their runs from the commit, the script of the six calls and its dry runs. `0374b4e` the 3 SEC calls and what each filing says.
+  `82fa0fb` Pfizer and Starwood go in; DuPont. `44c7103` the 3 Alpaca calls, what they decide, and ruling HH's note in report 02d. `6337be7` Realty Income goes in. `26e4893` the comparison of every key day, the four checks and the holds. `6da7ae1` report 02d, Part C.
+- The commit that holds this line: the hand-over and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- 57 ruled days of 44 keys, all as the second reading has them (`returns_second_reading.json`). The review's six missed faults are each seen in both layers, each control passing (`returns_second_reading_plants.json`).
+- Aimco, 21 Feb 2019: the return +1.81% before and after; momentum's day -2.18% to +0.88%; the share count's factor 0.9697 to 1. Changed: 11 member months of momentum and 3 of the share count, where the review had estimated 2.
+- Calls: 3 at SEC in 3 tries and 3 at Alpaca in 3 tries (12:01pm NZ), none failed. In: Starwood, Pfizer, Realty Income. Out: Occidental, GameStop, Park. Kellogg is 0.69 points off and W. P. Carey 0.91, under ruling V's 1 point, so both stand.
+- 3,256,220 key days held to part B's: 4 changed, the 4 named (`returns_cc_compare.json`). Against the lab before part B: 57 changed, 57 ruled.
+- Member holds changed by these rulings: 3, 9, 17 and 29 at 21, 63, 126 and 252 trading days, all in the S&P 500, 8.4% at most. Months of momentum: 36, all in the S&P 500. With part B's: 262 and 241 holds of 252 days, 179 and 231 months.
+- DuPont: the universe table's count follows the exchange offer from the month as of 26 Feb 2021. The furthest off is 1.7%. Nothing to rule.
+
+**What speaks against a ruling's result**
+- Pfizer, 17 Nov 2020: one of its two reports gives an hour, 12:01 a.m. on 16 Nov, which alone would make the 16th the day. Ruling GG was followed on the other report, which gives none. No member hold and no window of momentum starts or ends between the two days.
+
+**Failed, or not as it should be**
+- The first try at the commit of ruling EE was refused by the hook (1 failed, 4,838 passed, 196.44 s): `test_no_script_under_the_workstreams_breaks_the_rule_but_the_records_as_they_ran` (test_lab_rule_scan.py). The script of the plants wrote under a throwaway folder named `results`. It writes elsewhere now.
+- The second reading and the plants were first run before their commit, the same slip as the review's fault 4. Those runs are kept as `_run1`, and both were run again from the commit with the same result.
+- The runs of the second reading that go with a new event (56 and 57 days) and of `returns_cc_first_closes.py` were made just before their commit: the hook's test wants the tables and the result in one commit.
+- Not seen to fail first: the tests of `returns_dupont.right_for`, `returns_cc_said`'s tables, `returns_aimco.changed_months` and `returns_cc_first_closes.going_in`. They were written with the code or after it.
+- One test had a wrong day of its own (3 Jan 2022 is 49 days after the day, past the rule's 45). The test was corrected, not the rule.
+- The second reader said it remembered Pfizer's day in a general way, so that reading was not fully blind.
+- In `returns_events.json` the list's own size for Aimco's day of 2019 is not to be read: since part B it adds the cash twice. The test of the ruled days in the same file is right. It was found now and is said in report 02d, C.7; the script is not changed.
+- `returns_part_a_carried.parquet` was deleted as asked. The checks made it again, so it is there, as the lab stands now.
+
+**The hook's times** (all NZ, 27 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `2abe3d6` | 9:52am, 9:55am | 3,987 | 218.62 |
+| Refused | 10:00am, 10:04am | 4,838, 1 failed | 196.44 |
+| `bfb9c9b` | 10:04am, 10:08am | 4,839 | 259.54 |
+| `af9362b` | 10:12am, 10:15am | 4,842 | 224.40 |
+| `389d347` | 10:18am, 10:21am | 4,851 | 197.33 |
+| `0374b4e` | 10:24am, 10:28am | 4,853 | 201.55 |
+| `82fa0fb` | 10:31am, 10:34am | 4,859 | 195.31 |
+| `44c7103` | 12:02pm, 12:05pm | 4,860 | 195.66 |
+| `6337be7` | 12:09pm, 12:12pm | 4,860 | 188.82 |
+| `26e4893` | 12:15pm, 12:18pm | 4,860 | 185.57 |
+| `6da7ae1` | 12:21pm, 12:25pm | 4,867 | 186.93 |
+
+Each also skipped 3. All are under the five-minute line.
+
+**Not done**
+- No entry, gate, baseline or bound was run and no table was made. The universe table still holds the old count for Aimco's 3 months, and the control table the old momentum. Nothing is pushed.
+
+**Waiting on the owner**
+- Nothing in this work. The second half waits for the lab's own copy of the stock lists and the moved engine pin, both on `main`.

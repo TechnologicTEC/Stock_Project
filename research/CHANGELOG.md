@@ -10782,3 +10782,27 @@ Written from 9:51am NZ, from the clock. **The rulings** (the owner, 27 Dec 2026;
 > FF. Fault 2: for Aimco in February 2019, the shares paid and the reverse split cancel, so neither shows in momentum's closes or in the share count. The cash part still shows in momentum, as every cash dividend does. The day's return does not change. November 2020 is a known limit, by name, with its size. This settles ruling BB.
 > GG. A day stands where a filing gives the day of completion without the hour, the next trading day is the vendor's day, and the close fell on it. The eight days in the review stand on that. Where the three disagree, the event stays out. For Pfizer and Starwood this replaces ruling CC's sentence on the day; Occidental still needs its terms from a filing.
 > HH. Fault 3 is corrected in report 02d by a dated note, with the old words kept. Mueller's debentures are named as general knowledge, not read in a filing, and its day stands. Fault 4 is noted. The unread reports stay a known limit, with the review's figures.
+
+## 2026-12-27 (afternoon: THE RETURNS: the review settled, by rulings EE to HH, and ruling CC's six calls)
+
+Written from 12:25pm NZ, from the clock. Approved by the owner in rulings CC and EE to HH, above and on 26 Dec 2026.
+
+**Changed in how the lab reads a price**
+- Aimco, 21 Feb 2019 (ruling FF): its reverse split comes out of momentum's closes and out of the share count. A new kind of row in `phase-1/split_list_fixes.csv` does it, "remove for momentum alone" (`research/lab/split_lists.py`, `prices.py`). It is refused where the
+  day has no row in `days_as_ruled.csv` that gives its return.
+- Three hand-outs go in with the engine's factor, in `phase-1/spin_offs_in_no_list.csv`: Starwood (13 May 2016) and Pfizer (17 Nov 2020) by ruling GG, and Realty Income (15 Nov 2021) by rulings CC and GG. Their closes: `phase_2/results/returns_cc_first_closes.json`.
+
+**New: a standing check**
+- `phase_2/returns_second_reading.py` (ruling EE) holds every ruled term, day and close to a second reading, and momentum and the share count to what each kind of event does. The part that reads the tables is a test in the hook. A test also refuses its result once a table it read has changed.
+
+**Readings made, to be known**
+- Ruling GG on Pfizer: one of its reports gives no hour and the other gives 12:01 a.m. on the 16th. The first was followed, with the vendor's day and the close; the second is said in report 02d, C.4.
+- Starwood's day rests on its press release's own words, and not on a day of completion.
+- "A later copy" of SEC's list (ruling CC) was read as one within 45 days after the day, as the pull reads them. That was written before Alpaca was asked.
+- Kellogg and W. P. Carey were measured at the rates of Alpaca's typed list, as ruling V measured MDU.
+
+**Report 02d**: a dated note at the top of Part B corrects its three claims (ruling HH), the old words kept, and Part C is added.
+
+**Hand-over**: rulings Q to W and Y to CC are taken out of it, since they are carried out. They stand word for word in this file and in the log, 26 Dec 2026.
+
+**Not changed**: any price file as pulled, the review's files, the universe table, the control table, any recorded entry. The day's return for Aimco is the same.
