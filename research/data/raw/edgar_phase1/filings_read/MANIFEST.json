@@ -1,6 +1,6 @@
 {
   "source": "SEC EDGAR, single filings read for a fact (research/workstreams)",
-  "pulled_at": "2026-12-25T08:52:35.807574+00:00",
+  "pulled_at": "2026-12-26T05:42:16.099720+00:00",
   "files": [
     {
       "file": "CIK0000002969_0001193125-16-706126_d257177d8k.htm",
@@ -1130,6 +1130,13 @@
       "sha256": "2241362753b4c01c3e7fbde06c6685e650774324f509ffc0f5ad6df8fb6f8e9d"
     },
     {
+      "file": "CIK0000070866_0001193125-23-257806_d569776d8k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 136170,
+      "sha256": "15a66718e40273c4cb19af1ecac7535976b187c9323c0afc9021f26988d26ee5"
+    },
+    {
       "file": "CIK0000071691_0000071691-15-000020_index.json",
       "rows": 1,
       "query": "GET sec.gov, see the script",
@@ -1163,6 +1170,13 @@
       "query": "GET sec.gov, see the script",
       "bytes": 1572685,
       "sha256": "483a89ff2ab3f85ff481eaa7a4bd0f7e197eba964b23426dc4d0a03309f46406"
+    },
+    {
+      "file": "CIK0000077360_0000077360-18-000018_pentairproformafinancials-.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 43719,
+      "sha256": "1e5727eebb7d7b6567ff7e42294252ffcffb0767ea2c6dc741a26ac5cf248152"
     },
     {
       "file": "CIK0000091142_0000091142-21-000131_aos-20210630_htm.xml.gz",
@@ -2663,6 +2677,13 @@
       "sha256": "44e96aaa2ed766c2460dfdfa28630a1d0b4ce4666c1a8ab02aba1cdcd1a48726"
     },
     {
+      "file": "CIK0000877890_0001193125-17-031807_d261814d8k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 18340,
+      "sha256": "8cc3a6f56211bf33e67391841d09c61acf3aba05b2f972423bfd53b14cd3e8b4"
+    },
+    {
       "file": "CIK0000884394_0001193125-16-605805_d180518dn30d.htm",
       "rows": 1,
       "query": "GET sec.gov, see the script",
@@ -3447,6 +3468,20 @@
       "sha256": "7bdb1c66f15fa9f39d20a98a4883f01146c20829127be5fd5a2a22c963484e6d"
     },
     {
+      "file": "CIK0001004980_0001004980-22-000133_pcg-20220930.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4039602,
+      "sha256": "f9f4c7ef03c17248a8b998978ce5e52545aa1b1a91f56ae6987a35e0cf5d4ab9"
+    },
+    {
+      "file": "CIK0001004980_0001004980-23-000135_pcg-20230630.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2953989,
+      "sha256": "d94822c28aba97f1b6d3e01fda07acf159bf66e542a5b44d8bbcd16cf5d02e50"
+    },
+    {
       "file": "CIK0001011006_0001193125-19-252251_d808429d8k.htm",
       "rows": 1,
       "query": "GET sec.gov, see the script",
@@ -3662,6 +3697,13 @@
       "query": "GET sec.gov, see the script",
       "bytes": 34996,
       "sha256": "b578919cf723b1512b10fc5f837c9e07199f5eacb486014b51d21c9a96c22f04"
+    },
+    {
+      "file": "CIK0001041061_0001041061-16-000097_form8k11316.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 39263,
+      "sha256": "6d17f1c7a09f457b31541ab62a9bd11419b541fcf198458d600752decb22de52"
     },
     {
       "file": "CIK0001043219_0001193125-22-250257_d394917d8k.htm",
@@ -4525,6 +4567,13 @@
       "sha256": "65db86c752fe208d6642c55eff96f4d57c6e2ddc389464f6938370172a8c3c84"
     },
     {
+      "file": "CIK0001084048_0001193125-21-294838_d218119d8k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 68657,
+      "sha256": "7e6a8dc43017a6da1264b26c551a5cb0acb52e04438bb5f83e184fecfc45bee0"
+    },
+    {
       "file": "CIK0001089063_0001089063-15-000086_dks-20151031.xml.gz",
       "rows": 1,
       "query": "GET sec.gov, see the script",
@@ -5127,6 +5176,13 @@
       "sha256": "4632723d488d5a9c44d247ff82b2152cc7fcf34939d2b128536da18259fc8671"
     },
     {
+      "file": "CIK0001166003_0001628280-21-015382_xpo-20210730.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 55986,
+      "sha256": "2fe100723030f61f904d44dc207491da5f686314508d706db7bc850d152e3fae"
+    },
+    {
       "file": "CIK0001166003_0001628280-22-026700_xpo-20221017.htm",
       "rows": 1,
       "query": "GET sec.gov, see the script",
@@ -5181,6 +5237,13 @@
       "query": "GET sec.gov, see the script",
       "bytes": 6633110,
       "sha256": "faf77e79641c69c2323e9d43ca4aa1f5fa87bb80492bb3b1c493090fc05680ce"
+    },
+    {
+      "file": "CIK0001177394_0001564590-20-055926_snx-8k_20201130.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 47396,
+      "sha256": "7d563fae7cec34660a282f91183cf37aef1ad270d107c2643d575e0b751e0242"
     },
     {
       "file": "CIK0001265888_0001265888-17-000025_nsr-2017630x10q.htm",
@@ -5785,6 +5848,13 @@
       "sha256": "cc04b8fd6ffc6e6253e8556690724c0f253ee6b206498b456b605ab8c8a992dc"
     },
     {
+      "file": "CIK0001361658_0001104659-18-037246_a18-14563_18k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 47543,
+      "sha256": "2040dc137fbaa344723cfc499074bf5a069edb146b887b97f6a1b9ee9e888d78"
+    },
+    {
       "file": "CIK0001367644_0001367644-16-000070_form8kearningsq2q2016.htm",
       "rows": 1,
       "query": "GET sec.gov, see the script",
@@ -5832,6 +5902,13 @@
       "query": "GET sec.gov, see the script",
       "bytes": 6770500,
       "sha256": "55267b3ac3fd6bbcfd72280498d47d7e431a8cf1f29ca32e4e1e6f7e9602be30"
+    },
+    {
+      "file": "CIK0001395942_0001140361-19-011966_nc10002893x1_8k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 31080,
+      "sha256": "c9bfdb2016458dc97176f6a3c76cffd0d593cb88cb4d72095e68b719f683648a"
     },
     {
       "file": "CIK0001403161_0001403161-15-000013_index.json",
@@ -7577,6 +7654,27 @@
       "sha256": "2faf3008807861762a63e95a1133f28c4c16915df1897edf9a1dcdcee4f86c47"
     },
     {
+      "file": "CIK0001658566_0001658566-23-000079_cdev-20230630.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 1927651,
+      "sha256": "71d85ae80e9bc0bcefa42757fb416103e17658816aaf0d954af268ebab0d844e"
+    },
+    {
+      "file": "CIK0001658566_0001658566-24-000053_pr-20240331.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 1568287,
+      "sha256": "6e9e64508e5925f9c7e4dc270e917cf7ceaf9ca054ccb0327afba4b3bb6be4fb"
+    },
+    {
+      "file": "CIK0001658566_0001658566-24-000080_pr-20240630.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2012462,
+      "sha256": "4f5c5f4f1765b821746ad3324a538c6bf53281bb338e0558c7a18cf3795fcc4c"
+    },
+    {
       "file": "CIK0001659166_0001104659-25-057363_tm2517354d1_8k.htm",
       "rows": 1,
       "query": "GET sec.gov, see the script",
@@ -7785,6 +7883,13 @@
       "query": "GET sec.gov, see the script",
       "bytes": 66895,
       "sha256": "c6f0464654e042d022a5c587425f10968a03eca427a0661f93b00893d3030d22"
+    },
+    {
+      "file": "CIK0001674862_0001674862-17-000033_form8k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 34100,
+      "sha256": "76af67ed8d35ee50296a46be879489d9afead93459ea8f51114b2a0ec701d093"
     },
     {
       "file": "CIK0001675149_0001193125-16-741367_d73013d8k.htm",

@@ -1,0 +1,226 @@
+{
+  "what_it_is": "\nTHE SEC CALLS OF THE RETURNS SESSION (the owner, 26 Dec 2026). NOTHING IS DECIDED HERE: it saves, and says what it saved.\n\n  events    10 filings: the 8-K, with item 2.01, of each candidate day of report 02c, Section 5: YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, KAR and TNL (WYN's is TNL's)\n  permian   3 filings: the 10-Qs whose cover counts are in use in Permian's 8 months (rulings N and P)\n  pge       2 filings: the 10-Q of 27 Oct 2022, the first of ruling J's months, and the 10-Q of 27 Jul 2023, whose cover is 506 million over and not 477.7\n  indexes   SEC's list of every filing by form, one file a quarter, compressed: 2014 to today, 52 quarters. A Form 10-12B comes before the hand-out, most often by\n            months, so the first two years are there for the events of early 2016. NO MORE THAN 60 CALLS\n\nEach set is run after its own dry run, which counts with the function that fetches. 0.11 s apart, through the engine's own client. A file already saved is\nnever asked for again. No price is read, and no call is made to any other source.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<data> RESEARCH_ENV_FILE=<main .env>\n    python -m research.workstreams.phase_2.returns_filings events|permian|pge|indexes [--dry-run]\n",
+  "run": {
+    "repo_commit": "97c88158ff52605420a3afc82dd100263ac24ef2",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "asked_for": "indexes",
+  "calls": 52,
+  "allowed": 60,
+  "saved": [
+    {
+      "file": "form_2014Q1.gz",
+      "bytes": 5258458
+    },
+    {
+      "file": "form_2014Q2.gz",
+      "bytes": 4480295
+    },
+    {
+      "file": "form_2014Q3.gz",
+      "bytes": 3865916
+    },
+    {
+      "file": "form_2014Q4.gz",
+      "bytes": 3964349
+    },
+    {
+      "file": "form_2015Q1.gz",
+      "bytes": 5356582
+    },
+    {
+      "file": "form_2015Q2.gz",
+      "bytes": 4623570
+    },
+    {
+      "file": "form_2015Q3.gz",
+      "bytes": 3781554
+    },
+    {
+      "file": "form_2015Q4.gz",
+      "bytes": 3773865
+    },
+    {
+      "file": "form_2016Q1.gz",
+      "bytes": 5259963
+    },
+    {
+      "file": "form_2016Q2.gz",
+      "bytes": 4340525
+    },
+    {
+      "file": "form_2016Q3.gz",
+      "bytes": 3668422
+    },
+    {
+      "file": "form_2016Q4.gz",
+      "bytes": 3560830
+    },
+    {
+      "file": "form_2017Q1.gz",
+      "bytes": 5178916
+    },
+    {
+      "file": "form_2017Q2.gz",
+      "bytes": 4454382
+    },
+    {
+      "file": "form_2017Q3.gz",
+      "bytes": 3595099
+    },
+    {
+      "file": "form_2017Q4.gz",
+      "bytes": 3621075
+    },
+    {
+      "file": "form_2018Q1.gz",
+      "bytes": 5023747
+    },
+    {
+      "file": "form_2018Q2.gz",
+      "bytes": 4311290
+    },
+    {
+      "file": "form_2018Q3.gz",
+      "bytes": 3496418
+    },
+    {
+      "file": "form_2018Q4.gz",
+      "bytes": 3470598
+    },
+    {
+      "file": "form_2019Q1.gz",
+      "bytes": 4869291
+    },
+    {
+      "file": "form_2019Q2.gz",
+      "bytes": 4263741
+    },
+    {
+      "file": "form_2019Q3.gz",
+      "bytes": 3475895
+    },
+    {
+      "file": "form_2019Q4.gz",
+      "bytes": 3492937
+    },
+    {
+      "file": "form_2020Q1.gz",
+      "bytes": 5079824
+    },
+    {
+      "file": "form_2020Q2.gz",
+      "bytes": 4343034
+    },
+    {
+      "file": "form_2020Q3.gz",
+      "bytes": 3756079
+    },
+    {
+      "file": "form_2020Q4.gz",
+      "bytes": 3884233
+    },
+    {
+      "file": "form_2021Q1.gz",
+      "bytes": 5724270
+    },
+    {
+      "file": "form_2021Q2.gz",
+      "bytes": 4955265
+    },
+    {
+      "file": "form_2021Q3.gz",
+      "bytes": 4256023
+    },
+    {
+      "file": "form_2021Q4.gz",
+      "bytes": 4293050
+    },
+    {
+      "file": "form_2022Q1.gz",
+      "bytes": 5631857
+    },
+    {
+      "file": "form_2022Q2.gz",
+      "bytes": 4781001
+    },
+    {
+      "file": "form_2022Q3.gz",
+      "bytes": 3964576
+    },
+    {
+      "file": "form_2022Q4.gz",
+      "bytes": 3801584
+    },
+    {
+      "file": "form_2023Q1.gz",
+      "bytes": 5453497
+    },
+    {
+      "file": "form_2023Q2.gz",
+      "bytes": 5018275
+    },
+    {
+      "file": "form_2023Q3.gz",
+      "bytes": 4134957
+    },
+    {
+      "file": "form_2023Q4.gz",
+      "bytes": 4064237
+    },
+    {
+      "file": "form_2024Q1.gz",
+      "bytes": 5687479
+    },
+    {
+      "file": "form_2024Q2.gz",
+      "bytes": 5072013
+    },
+    {
+      "file": "form_2024Q3.gz",
+      "bytes": 4445623
+    },
+    {
+      "file": "form_2024Q4.gz",
+      "bytes": 4475353
+    },
+    {
+      "file": "form_2025Q1.gz",
+      "bytes": 5299611
+    },
+    {
+      "file": "form_2025Q2.gz",
+      "bytes": 5285325
+    },
+    {
+      "file": "form_2025Q3.gz",
+      "bytes": 4688480
+    },
+    {
+      "file": "form_2025Q4.gz",
+      "bytes": 4303902
+    },
+    {
+      "file": "form_2026Q1.gz",
+      "bytes": 5615353
+    },
+    {
+      "file": "form_2026Q2.gz",
+      "bytes": 5491968
+    },
+    {
+      "file": "form_2026Q3.gz",
+      "bytes": 4788787
+    },
+    {
+      "file": "form_2026Q4.gz",
+      "bytes": 4165463
+    }
+  ]
+}
