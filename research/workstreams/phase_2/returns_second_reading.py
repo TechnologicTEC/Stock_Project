@@ -117,6 +117,11 @@ def by_its_kind(one: dict, at: tuple | None = None) -> dict[str, float]:
     return {"returns": returns, "momentum": no_cash / one["close_before"], "count": one["count"]}
 
 
+def _pulled(where: Places) -> dict[tuple[str, date], dict]:
+    """The entry with a factor for each event, from the results of the closes: one with none failed its check, or its event stayed out when it was pulled."""
+    return {_at(one): one for path in where.closes for one in json.loads(path.read_text(encoding="utf-8"))["each"] if one["the_engines_spin_off_factor"] is not None}
+
+
 def _tables(where: Places) -> tuple[dict, dict, dict, dict]:
     """The rows of the four tables the price door reads, by (key, day): the fixes, the spin-offs in no list, the days as ruled, and the engine's factors."""
     from research.lab import days_as_ruled, prices, split_lists
@@ -124,7 +129,7 @@ def _tables(where: Places) -> tuple[dict, dict, dict, dict]:
     fixes = {(key, row["day"]): row for key, rows in split_lists.read_fixes(where.fixes).items() for row in rows}
     no_list = {(key, row["day"]): row for key, rows in prices.read_no_list(where.no_list).items() for row in rows}
     days = {(key, row["day"]): row for key, rows in days_as_ruled.read_table(where.days).items() for row in rows}
-    factors = {(one["key"], date.fromisoformat(one["day"])): one["the_engines_spin_off_factor"] for path in where.closes for one in json.loads(path.read_text(encoding="utf-8"))["each"]}
+    factors = {at: one["the_engines_spin_off_factor"] for at, one in _pulled(where).items()}
     return fixes, no_list, days, factors
 
 
@@ -146,7 +151,7 @@ def differences(where: Places, other: dict) -> list[str]:
     """Every place where the first reading, or what the tables made from it do, is not the second reading's. [] where they agree throughout."""
     ruled, tables = {_at(row): row for row in _rows(where.ruled)}, _tables(where)
     terms = {_at(row): row for row in _rows(where.terms) if row["goes_in"] == "yes"}
-    closes = {_at(one): one for path in where.closes for one in json.loads(path.read_text(encoding="utf-8"))["each"]}
+    closes = _pulled(where)
     out = []
     for at in sorted(set(ruled) | set(other), key=lambda at: (at[0], at[1])):
         name = f"{at[0]} {at[1]}"

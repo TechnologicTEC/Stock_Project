@@ -16,7 +16,8 @@ JCI,2016-10-31,Adient,ADNT,1/10,new,,one answer,yes,returns_b_said.csv,
 BIIB,2017-02-02,Bioverativ,BIVV,1/2,new,,two answers,yes,returns_b_said.csv,
 KLXI,2018-09-17,KLX Energy Services,KLXE,0.4,new,,,yes,returns_b_said.csv,
 SPWR,2020-08-27,Maxeon Solar,MAXN,1/8,new,,,yes,returns_b_said.csv,
-PFE,2020-11-17,Viatris,VTRS,0.124079,new,,one answer,no,returns_b_said.csv,the close is checked; the event stays out for its day
+PFE,2020-11-17,Viatris,VTRS,0.124079,new,,one answer,yes,returns_cc_said.csv,stayed out of part B for its day; in by rulings CC and GG (27 Dec 2026)
+HOT,2016-05-13,Interval Leisure Group,ILG,0.4309,trades,,two answers,yes,returns_cc_said.csv,Vistana merged into ILG; in by rulings CC and GG (27 Dec 2026)
 MRK,2021-06-03,Organon,OGN,1/10,new,0001821825,one answer,yes,returns_b_said.csv,
 IP,2021-10-01,Sylvamo,SLVM,1/11,new,0001856485,,yes,returns_b_said.csv,
 IBM,2021-11-04,Kyndryl,KD,1/5,new,0001867072,one answer,yes,returns_b_said.csv,

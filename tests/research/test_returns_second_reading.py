@@ -167,6 +167,13 @@ def test_a_factor_that_is_not_what_the_terms_and_closes_give_shows_in_momentum(t
     assert "momentum" in _said(where, handed="BB", rate=0.5, handed_close=30.0)
 
 
+def test_an_event_that_once_stayed_out_and_now_goes_in_is_read_from_the_entry_with_a_factor(tmp_path):
+    out = {**HANDED, "the_engines_spin_off_factor": None, "the_check": {"close_on_the_day": 99.0}}
+    for rows in ([out, HANDED], [HANDED, out]):
+        where = _tables(tmp_path, no_list="AA,2020-06-01,BB,spin-off factor,1.0,x\n", ruled=RULED.format(how="handed out", shares="1", cash=""), terms=TERMS, closes=rows)
+        assert _said(where, handed="BB", rate=0.5, handed_close=30.0) == ""
+
+
 def test_a_stock_dividend_missing_from_the_count_or_from_momentum_is_named(tmp_path):
     ruled = RULED.format(how="once", shares="1.05", cash="")
     right = {"form": "once", "new_shares": 1.05, "count": 1.05}

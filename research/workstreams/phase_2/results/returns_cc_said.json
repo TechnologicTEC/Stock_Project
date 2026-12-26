@@ -1,0 +1,29 @@
+{
+  "what_it_is": "\nWHAT THE LAST THREE FILINGS SAY, held to the saved filings word for word, and what follows for each event by rulings CC and GG (the owner, 26 and 27 Dec 2026). As\nreturns_b_said.py does for part B, with its functions. Written and committed before any price is changed. No call, no price, no return.\n\n  returns_cc_said.csv      each sentence: the event, what it gives, the filing. A sentence that speaks against the day is there too\n  returns_cc_decided.csv   each event the last six calls were for: goes in or stays out, and why\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_cc_said\n",
+  "run": {
+    "repo_commit": "0374b4e7d799adad2750a140b61657db8a42f17d",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "sentences_held": 10,
+  "filings": 4,
+  "decided": {
+    "PFE 2020-11-17": [
+      "yes",
+      "0.124079 of a Viatris share. Its report of 16 Nov 2020 says it was completed that day, with no hour, and that Viatris begins to trade on the 17th; the next trading day is the 17th, Alpaca's typed list says the 17th, and the close fell that day. Against it, and said: its other report gives an hour, 12:01 a.m. on the 16th, and the close fell on the 16th too"
+    ],
+    "HOT 2016-05-13": [
+      "yes",
+      "0.4309 of an ILG share. The press release of 12 May 2016 says that until the close that day a share still trades the regular way with the right to the ILG shares, so 13 May 2016 is the first day without it. That is a filing's own word on the day, not read from a completion day. The close fell on the 13th"
+    ],
+    "OXY 2020-08-03": [
+      "no",
+      "The terms are whole now: 0.125 of a warrant a share. No filing says the first day without them. They were handed out on Monday 3 Aug 2020 at no hour, which would make it the 4th, and the close rose on the 4th and fell on the 3rd: they disagree, so it stays out (ruling GG). No close of the warrants is on disk, and no call is left for one"
+    ]
+  }
+}

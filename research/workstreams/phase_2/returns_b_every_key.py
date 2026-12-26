@@ -12,6 +12,8 @@ A HOLDER'S DAY: what one old share became by the close, in new shares, in shares
 out once in the vendor's own way (the close before over that close less the dividend), and the holder's figure is shown beside it.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_b_every_key save before|after ; ... compare
+
+Since 27 Dec 2026 `compare <name>` holds another saved side to `before` (returns_b_every_key_<name>.json): `cc` is the lab after rulings FF, CC and GG.
 """
 from __future__ import annotations
 
@@ -25,6 +27,24 @@ HERE = Path(__file__).resolve().parent
 RULED, TERMS, RESULT = HERE / "returns_b_ruled.csv", HERE / "returns_b_terms.csv", HERE / "results" / "returns_b_every_key.json"
 WORKERS, SAME, HELD = 4, 1e-9, 5e-4
 FIGURES = ("returns", "momentum", "count")
+
+
+CLOSES = ("returns_b_first_closes.json", "returns_cc_first_closes.json")          # part B's, and the events that went in by rulings CC and GG
+
+
+def handed_closes(folder: Path = HERE / "results") -> dict[tuple[str, date], float]:
+    """{(key, day): the close of the company handed out} from the results of the closes. One with no factor (its check failed, or the event stayed out then) is no close; two
+    with a factor for one event are an error."""
+    out: dict = {}
+    for path in (folder / name for name in CLOSES):
+        for one in json.loads(path.read_text(encoding="utf-8"))["each"] if path.is_file() else ():
+            at = one["key"], date.fromisoformat(one["day"])
+            if one["the_engines_spin_off_factor"] is None:
+                continue
+            if at in out:
+                raise ValueError(f"{at[0]} {at[1]}: two results give its close")
+            out[at] = one["the_check"]["close_on_the_day"]
+    return out
 
 
 def days_of(stretches: list[dict]) -> dict[date, float]:
@@ -107,10 +127,11 @@ def main(argv: list[str]) -> None:
         frame.to_parquet(place(argv[1]), index=False)
         print(place(argv[1]).name, len(frame), "key days,", frame["key"].nunique(), "keys of", len(keys), "| at", engine_pin.stamp())
         return
-    before, after = pd.read_parquet(place("before")), pd.read_parquet(place("after"))
+    name = argv[1] if len(argv) > 1 else "after"
+    before, after = pd.read_parquet(place("before")), pd.read_parquet(place(name))
     changes = changed(before, after)
     terms = {(row["key"], date.fromisoformat(row["day"])): row for row in rows_of(TERMS)}
-    closes = {(one["key"], date.fromisoformat(one["day"])): one["the_check"]["close_on_the_day"] for one in json.loads((HERE / "results" / "returns_b_first_closes.json").read_text(encoding="utf-8"))["each"]}
+    closes = handed_closes()
     files, shown, as_ruled = prices.default_files(), [], {}
     now = {(one["key"], one["day"]): one for one in changes}
     for row in rows_of(RULED):
@@ -130,7 +151,7 @@ def main(argv: list[str]) -> None:
     out = {"what_it_is": __doc__, "run": engine_pin.stamp(), "key_days": [len(before), len(after)], "keys": [int(before["key"].nunique()), int(after["key"].nunique())], "changed": len(changes), "ruled": len(as_ruled),
            "changed_in": {name: sum(abs(one[f"{name}_after"] / one[f"{name}_before"] - 1) > SAME for one in changes) for name in FIGURES}, "wrong": wrong, "each": shown}
     print({word: out[word] for word in ("key_days", "keys", "changed", "ruled", "changed_in", "wrong")})
-    print(results.write_new(RESULT, out, default=str).name, "HOLDS" if not any(wrong.values()) else "DOES NOT HOLD")
+    print(results.write_new(RESULT if name == "after" else HERE / "results" / f"returns_b_every_key_{name}.json", out, default=str).name, "HOLDS" if not any(wrong.values()) else "DOES NOT HOLD")
 
 
 if __name__ == "__main__":

@@ -83,7 +83,7 @@ def ruled_gaps(at: dict) -> list[dict]:
     from research.workstreams.phase_2 import returns_b_every_key as every
 
     terms = {(row["key"], row["day"]): row["rate_after_the_day"] for row in rows_of(every.TERMS)}
-    closes = {(one["key"], one["day"]): one["the_check"]["close_on_the_day"] for one in json.loads((HERE / "results" / "returns_b_first_closes.json").read_text(encoding="utf-8"))["each"]}
+    closes = {(key, day.isoformat()): close for (key, day), close in every.handed_closes(HERE / "results").items()}
     out = []
     for row in rows_of(every.RULED):
         place, bar = (row["key"], row["day"]), at.get((row["key"], date.fromisoformat(row["day"])))

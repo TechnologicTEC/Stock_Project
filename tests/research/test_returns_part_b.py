@@ -81,8 +81,47 @@ def test_the_closes_asked_for_are_within_ruling_r(tmp_path):
 
     rows = rows_of(closes.TERMS)
     assert closes.MOST == 30 and len(closes.asks(rows, tmp_path)) == 26
-    assert len({row["symbol"] for row in rows if row["on_disk"]} - {"IR"}) == 14                    # the 14 closes on disk of report 02d, and Trane's
-    assert {row["key"] for row in rows if row["goes_in"] == "no"} == {"PFE"}
+    assert len({row["symbol"] for row in rows if row["on_disk"]} - {"IR", "ILG"}) == 14             # the 14 closes on disk of report 02d, Trane's, and Starwood's (ruling CC)
+    assert {row["key"] for row in rows if row["goes_in"] == "no"} == set()                          # Pfizer's stayed out until rulings CC and GG, 27 Dec 2026
+
+
+def test_the_closes_of_the_company_handed_out_are_read_from_both_pulls_and_one_without_a_factor_is_no_close(tmp_path):
+    import json
+    from datetime import date
+
+    from research.workstreams.phase_2 import returns_b_every_key as every
+
+    def one(key, close, factor):
+        return {"key": key, "day": "2020-01-02", "the_check": {"close_on_the_day": close}, "the_engines_spin_off_factor": factor}
+
+    def write(name, *rows):
+        (tmp_path / name).write_text(json.dumps({"each": list(rows)}), encoding="utf-8")
+
+    write(every.CLOSES[0], one("AA", 10.0, 0.9), one("BB", 20.0, None))
+    assert every.handed_closes(tmp_path) == {("AA", date(2020, 1, 2)): 10.0}
+    write(every.CLOSES[1], one("BB", 21.0, 0.8))
+    assert every.handed_closes(tmp_path) == {("AA", date(2020, 1, 2)): 10.0, ("BB", date(2020, 1, 2)): 21.0}
+    write(every.CLOSES[1], one("AA", 11.0, 0.8))
+    with pytest.raises(ValueError, match="AA 2020-01-02"):
+        every.handed_closes(tmp_path)
+
+
+def test_an_event_that_goes_in_by_ruling_cc_needs_terms_that_say_so():
+    from research.workstreams.phase_2 import returns_cc_first_closes as cc
+
+    decided = [{"key": "AA", "day": "2020-01-02", "goes_in": "yes"}, {"key": "BB", "day": "2020-01-02", "goes_in": "no"}]
+    terms = {"key": "AA", "day": "2020-01-02", "goes_in": "yes"}
+    assert cc.going_in(decided, [terms]) == [terms]
+    for wrong in ([], [{**terms, "goes_in": "no"}]):
+        with pytest.raises(ValueError):
+            cc.going_in(decided, wrong)
+
+
+def test_a_hold_a_day_did_not_change_is_not_counted_and_momentum_alone_is():
+    from research.workstreams.phase_2 import returns_b_holds as holds
+
+    one = {"key": "AA", "day": 1, "returns_before": 1.02, "returns_after": 1.02, "momentum_before": 0.97, "momentum_after": 1.0}
+    assert holds.moved(one, "returns") is None and holds.moved(one, "momentum") == pytest.approx(1 / 0.97)
 
 
 def test_a_close_that_fails_the_pulls_check_gives_no_factor_and_neither_does_an_event_that_stays_out():

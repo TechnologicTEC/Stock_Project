@@ -131,11 +131,15 @@ def default_spin_off_factors() -> tuple[Path, ...]:
     Waters). Applied by no_list_changes.
 
     The ninth (26 Dec 2026, rulings Q, R and T on report 02d): the closes on the day of the hand-outs the files miss altogether, and Trane's. Applied by
-    no_list_changes, and by the table of fixes where a reverse split came the same day (DWDP, ENOV) or the day is listed (TT)."""
+    no_list_changes, and by the table of fixes where a reverse split came the same day (DWDP, ENOV) or the day is listed (TT).
+
+    The tenth (27 Dec 2026, rulings CC and GG), named before the ninth here, whose place at the end the review's scripts rely on: the
+    hand-outs that stayed out of part B and went in after the last six calls. Applied by no_list_changes."""
     return (_LISTS / "results" / "spin_off_first_closes.json", _LISTS / "results" / "spin_off_as_is_first_closes.json",
             _LISTS / "results" / "spin_off_closes_by_rule.json", _LISTS / "results" / "spin_off_closes_by_changed_rule.json",
             _LISTS / "results" / "spin_off_no_list_first_closes.json", _LISTS / "results" / "big_steps_first_closes.json",
             _LISTS / "results" / "seven_first_closes.json", _LISTS / "results" / "seven_closes_on_the_day.json",
+            _LISTS.parent / "phase_2" / "results" / "returns_cc_first_closes.json",
             _LISTS.parent / "phase_2" / "results" / "returns_b_first_closes.json")
 
 

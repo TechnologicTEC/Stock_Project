@@ -55,6 +55,28 @@ def test_the_count_right_for_a_day_is_the_nearest_on_its_own_side_of_the_offer()
     assert dupont.right_for(date(2021, 2, 26), counts) == counts[1] and dupont.right_for(date(2021, 4, 1), counts) == counts[2]
 
 
+def test_only_the_days_named_may_differ_and_each_only_in_the_figures_its_ruling_changes():
+    from research.workstreams.phase_2 import returns_cc_compare as compare
+
+    def row(key, day, returns=(1.0, 1.0), momentum=(1.0, 1.0), count=(1.0, 1.0)):
+        return {"key": key, "day": day, **{f"{name}_{side}": pair[at] for name, pair in (("returns", returns), ("momentum", momentum), ("count", count)) for at, side in enumerate(("before", "after"))}}
+
+    named = {("AA", 1): {"returns", "momentum"}, ("BB", 1): {"momentum", "count"}}
+    right = [row("AA", 1, (0.9, 1.0), (0.9, 1.0)), row("BB", 1, momentum=(0.97, 1.0), count=(0.97, 1.0))]
+    assert compare.wrong(right, named) == []
+    assert compare.wrong(right[:1], named) == ["BB 1: named by a ruling, and nothing changed"]
+    assert compare.wrong(right + [row("CC", 1, (0.9, 1.0))], named) == ["CC 1: changed in returns, and no ruling of this session names it"]
+    assert compare.wrong([right[0], row("BB", 1, (1.0, 1.1), (0.97, 1.0), (0.97, 1.0))], named) == ["BB 1: changed in count, momentum, returns, where its ruling changes count, momentum"]
+
+
+def test_the_days_named_are_aimcos_by_ff_and_the_events_that_went_in_by_cc_and_gg():
+    from research.workstreams.phase_2 import returns_cc_compare as compare
+
+    named = compare.named()
+    assert named["AIV", date(2019, 2, 21)] == {"momentum", "count"} and named["PFE", date(2020, 11, 17)] == named["HOT", date(2016, 5, 13)] == {"returns", "momentum"}
+    assert len(named) == 3
+
+
 # --- what the answers are judged by ------------------------------------------------------------------
 
 BARS = [["2021-11-15", 21.3, 100.0, 22.0], ["2021-11-16", 21.0, 90.0, 21.0]]
