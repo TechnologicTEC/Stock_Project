@@ -218,6 +218,12 @@ def test_a_session_pushes_its_own_finished_branch_and_never_merges():
         for old in ("The owner does every push", "Delta does every push", "the owner pushes", "he pushes, opens", "the owner does it",
                     "hands him the push command", "give him the push command", "which the owner pushes"):
             assert old not in text, f"{document}: {old}"
+    # ruling Y on the returns (26 Dec 2026): the project's own file says the same, for a research session alone
+    text = _words("CLAUDE.md")
+    assert "a research session may push its own finished branch and open one pull request" in text and "`research/RULES.md`, \"Who pushes\"" in text
+    assert "never merges, never pushes to `main` or to the Space" in text and "The owner decides every merge" in text
+    for old in ("Commit only when the owner asks, and never push.", "He opens and merges every pull request"):
+        assert old not in text, f"CLAUDE.md: {old}"
 
 
 def test_the_rules_and_the_projects_own_file_keep_the_owner_out_of_git():
