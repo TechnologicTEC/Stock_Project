@@ -44,8 +44,9 @@ def test_the_holds_are_as_counted():
 
 
 def test_the_checks_and_the_plants_say_what_the_report_says():
-    assert result("events")["ruled_in"] == 54 and result("events")["ruled_in_and_still_wrong"] == []
-    assert not any(row["what"].startswith("TWICE") for row in result("opposite")["listed"])
+    events = result("events_run2")                                                                 # part B's own runs, renamed when the checks were run again on 27 Dec 2026
+    assert events["ruled_in"] == 54 and events["ruled_in_and_still_wrong"] == []
+    assert not any(row["what"].startswith("TWICE") for row in result("opposite_run2")["listed"])
     assert [len(one["seen_by"]) for one in result("b_plants")["plants"].values()] == [2, 3, 2]
     closes = result("b_first_closes")
     assert closes["calls_made_this_run"] == 26 and [row[0] for row in closes["failed_the_check"]] == ["O"]

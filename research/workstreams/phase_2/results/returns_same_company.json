@@ -1,7 +1,7 @@
 {
   "what_it_is": "\nOTHER KEYS OF ONE COMPANY, for part A of the returns (26 Dec 2026). The rules are Section 2 of returns_method.md, committed first: every ruling on a price is held\nto every other key of the same company, whether or not the two share 20 days of bars. NOTHING IS CHANGED, no call is made and no return is computed.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_same_company\n",
   "run": {
-    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "repo_commit": "6337be7fc08404f0a4711cc1c16aba477ccad7fb",
     "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
     "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
     "engine_uncommitted_changes": false,
@@ -82,7 +82,7 @@
       "UAA"
     ]
   ],
-  "rulings_that_act": 370,
+  "rulings_that_act": 374,
   "rulings_held_to_another_key": 16,
   "by_state": {
     "lacks the row and carries the same": 1,

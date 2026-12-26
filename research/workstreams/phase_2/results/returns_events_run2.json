@@ -1,0 +1,3425 @@
+{
+  "what_it_is": "\nTHE LIST OF EVERY EVENT, with what each one touches. Part A of the returns (26 Dec 2026). The rules are Sections 1, 5, 6 and 7 of returns_method.md, committed first.\nNOTHING IS CHANGED, no call is made and NO RETURN IS READ: holds are counted, and each size is a level on two days that follow each other.\n\nWhat was read by hand is in three tables beside this file, and this script holds them to the files:\n  returns_said.csv      each sentence cited, held word for word to the saved filing\n  returns_43_days.csv   the 43 days of market_caps_returns_more.json, one row each\n  returns_events.csv    every event: its class, its evidence, and how its size is worked out (size_way):\n      close   `rate` shares of `symbol` for each share, at that company's close as traded that day, on disk\n      cash    `rate` dollars a share           ratio   each old share is `rate` new ones           shares   `rate` shares of a kind with no close on disk\n      step    no close on disk: the day's fall of the close as traded against the middle move of every key. It holds the day's own news too\n\nFor each event: the lab's day (the adjusted close over the day before's), a holder's day where it can be worked out, and the gap. The holds: a member month, the entry before the day and\nthe exit on or after it. A feature's window is in traded days back from the as-of day, from its code; \"from\" leaves the latest days out.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_events\n",
+  "run": {
+    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "ruled_in": 54,
+  "ruled_in_and_still_wrong": [],
+  "the_largest_gap_of_those_ruled_in": {
+    "key": "CHRD",
+    "day": "2022-07-01",
+    "gap": 0.003063826441747297
+  },
+  "left_as_they_are": [
+    "HOT 2016-05-13",
+    "ALV 2018-07-02",
+    "ENSG 2019-10-01",
+    "PFE 2020-11-17",
+    "O 2021-11-15",
+    "LGND 2022-11-02",
+    "GME 2025-10-03",
+    "XRX 2026-02-09",
+    "TR 2026-03-05",
+    "MDC 2017-12-04",
+    "MDC 2019-02-13",
+    "MDC 2021-03-02",
+    "PK 2017-01-17",
+    "OXY 2020-08-03",
+    "HLS 2022-07-01",
+    "OAS 2022-07-01"
+  ],
+  "sentences_held": 36,
+  "days_43": {
+    "a real move": 25,
+    "an event": 18
+  },
+  "events": [
+    {
+      "key": "YUM",
+      "day": "2016-11-01",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "Yum China handed out",
+      "symbol": "YUMC",
+      "rate": "1",
+      "size_way": "step",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "YUMC",
+      "close_before": 86.28,
+      "close": 60.69,
+      "new_companys_close": null,
+      "carried": 1.43154,
+      "against_the_middle": 0.7098,
+      "the_labs_day": 0.007,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.2902,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 2,
+            "126": 5,
+            "252": 10
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CTXS",
+      "day": "2017-02-01",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "the GoTo business handed out and merged into LogMeIn the same day",
+      "symbol": "LOGM",
+      "rate": "0.171844291",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 91.19,
+      "close": 71.24,
+      "new_companys_close": 106.6,
+      "carried": 1.25714,
+      "against_the_middle": 0.7831,
+      "the_labs_day": -0.0179,
+      "a_holders_day": -0.0179,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 11
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "ASH",
+      "day": "2017-05-15",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "Valvoline handed out",
+      "symbol": "VVV",
+      "rate": "2.745338",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 121.75,
+      "close": 62.93,
+      "new_companys_close": 22.96,
+      "carried": 2.00164,
+      "against_the_middle": 0.5137,
+      "the_labs_day": 0.0346,
+      "a_holders_day": 0.0346,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "PNR",
+      "day": "2018-05-01",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "nVent handed out",
+      "symbol": "NVT",
+      "rate": "1",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 67.28,
+      "close": 44.82,
+      "new_companys_close": 22.72,
+      "carried": 1.50692,
+      "against_the_middle": 0.6645,
+      "the_labs_day": 0.0039,
+      "a_holders_day": 0.0039,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 12,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 12,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "WYN",
+      "day": "2018-06-01",
+      "group": "missing",
+      "class": "likely",
+      "what": "Wyndham Hotels handed out",
+      "symbol": "WH",
+      "rate": "1",
+      "size_way": "close",
+      "evidence": "tag, item 2.01, Form 10-12B, the fall. The approved 8-K is of another deal. 0001104659-18-037818 (4 Jun 2018) should give the terms; the rate is general knowledge",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 108.44,
+      "close": 48.71,
+      "new_companys_close": 61.4,
+      "carried": 2.26052,
+      "against_the_middle": 0.4454,
+      "the_labs_day": 0.0154,
+      "a_holders_day": 0.0154,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 2,
+            "126": 6,
+            "252": 12
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "TNL",
+      "day": "2018-06-01",
+      "group": "missing",
+      "class": "likely",
+      "what": "Wyndham Hotels handed out (WYN's later key)",
+      "symbol": "WH",
+      "rate": "1",
+      "size_way": "close",
+      "evidence": "The same as WYN's",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 108.44,
+      "close": 48.71,
+      "new_companys_close": 61.4,
+      "carried": 2.26052,
+      "against_the_middle": 0.4454,
+      "the_labs_day": 0.0154,
+      "a_holders_day": 0.0154,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "Corteva handed out with a one-for-three reverse split; ruled under DD",
+      "symbol": "CTVA",
+      "rate": "0.333333333",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 30.52,
+      "close": 76.1,
+      "new_companys_close": 24.81,
+      "carried": 0.44194,
+      "against_the_middle": 0.8247,
+      "the_labs_day": 0.102,
+      "a_holders_day": 0.1021,
+      "gap": -0.0002,
+      "size": 0.0002,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 2,
+            "126": 6,
+            "252": 12
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "KAR",
+      "day": "2019-06-28",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "IAA handed out",
+      "symbol": "IAA",
+      "rate": "1",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 62.08,
+      "close": 25.0,
+      "new_companys_close": 38.78,
+      "carried": 2.5512,
+      "against_the_middle": 0.3985,
+      "the_labs_day": 0.0274,
+      "a_holders_day": 0.0274,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 9,
+            "WS06-RSI": 2,
+            "WS06-MACD": 2,
+            "WS06-INDMOM": 3,
+            "WS06-GOLDEN": 7,
+            "WS06-HIGH52": 9,
+            "WS06-LOWVOL": 9,
+            "WS06-STEADY": 9,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 27
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "SNX",
+      "day": "2020-12-01",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "Concentrix handed out",
+      "symbol": "CNXC",
+      "rate": "1",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 160.31,
+      "close": 76.02,
+      "new_companys_close": 105.0,
+      "carried": 2.38122,
+      "against_the_middle": 0.4693,
+      "the_labs_day": 0.1292,
+      "a_holders_day": 0.1292,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 12,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 12,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "XPO",
+      "day": "2021-08-02",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "GXO handed out",
+      "symbol": "GXO",
+      "rate": "1",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 138.69,
+      "close": 83.95,
+      "new_companys_close": 63.07,
+      "carried": 1.75128,
+      "against_the_middle": 0.6073,
+      "the_labs_day": 0.0601,
+      "a_holders_day": 0.0601,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 12,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 12,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 33
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "ZD",
+      "day": "2021-10-08",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "Consensus handed out (80% of it)",
+      "symbol": "CCSI",
+      "rate": "0.333333333",
+      "size_way": "step",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "CCSI",
+      "close_before": 142.84,
+      "close": 114.1,
+      "new_companys_close": null,
+      "carried": 1.18954,
+      "against_the_middle": 0.8023,
+      "the_labs_day": -0.0498,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.1977,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 31
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "ESAB handed out (90% of it); the reverse split the same day is carried",
+      "symbol": "ESAB",
+      "rate": "0.333333333",
+      "size_way": "close",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 39.06,
+      "close": 70.45,
+      "new_companys_close": 44.88,
+      "carried": 0.54568,
+      "against_the_middle": 0.6095,
+      "the_labs_day": -0.0158,
+      "a_holders_day": -0.0158,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 25
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "VYX",
+      "day": "2023-10-17",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "NCR Atleos handed out",
+      "symbol": "NATL",
+      "rate": "0.5",
+      "size_way": "step",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "NATL",
+      "close_before": 27.08,
+      "close": 16.18,
+      "new_companys_close": null,
+      "carried": 1.65946,
+      "against_the_middle": 0.5928,
+      "the_labs_day": -0.0085,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.4072,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 2,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 3,
+            "WS06-MACD": 3,
+            "WS06-INDMOM": 3,
+            "WS06-GOLDEN": 3,
+            "WS06-HIGH52": 3,
+            "WS06-LOWVOL": 3,
+            "WS06-STEADY": 2,
+            "WS06-RESMOM": 3
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "HOT",
+      "day": "2016-05-13",
+      "group": "missing",
+      "class": "likely",
+      "what": "the Vistana business handed out and merged into ILG",
+      "symbol": "ILG",
+      "rate": "",
+      "size_way": "step",
+      "evidence": "tag, item 2.01 (0001104659-16-121436), the fall",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 80.89,
+      "close": 74.12,
+      "new_companys_close": null,
+      "carried": 1.00004,
+      "against_the_middle": 0.9238,
+      "the_labs_day": -0.0837,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0762,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 5
+          },
+          "features": {
+            "momentum (the score, the control table)": 3,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 4,
+            "WS06-GOLDEN": 4,
+            "WS06-HIGH52": 4,
+            "WS06-LOWVOL": 4,
+            "WS06-STEADY": 3,
+            "WS06-RESMOM": 4
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "JCI",
+      "day": "2016-10-31",
+      "group": "missing",
+      "class": "likely",
+      "what": "Adient handed out",
+      "symbol": "ADNT",
+      "rate": "0.1",
+      "size_way": "close",
+      "evidence": "0001104659-16-143835 gives the rate and the day as expected; item 2.01, Form 10-12B, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 43.76,
+      "close": 40.32,
+      "new_companys_close": 45.51,
+      "carried": 1.11287,
+      "against_the_middle": 0.9182,
+      "the_labs_day": 0.0254,
+      "a_holders_day": 0.0254,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 2,
+            "126": 5,
+            "252": 10
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 7,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-RESMOM": 37
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "BIIB",
+      "day": "2017-02-02",
+      "group": "missing",
+      "class": "likely",
+      "what": "Bioverativ handed out",
+      "symbol": "BIVV",
+      "rate": "0.5",
+      "size_way": "close",
+      "evidence": "tag, item 2.01 (0000875045-17-000007), Form 10-12B, the fall. The rate is general knowledge",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 281.69,
+      "close": 264.23,
+      "new_companys_close": 44.98,
+      "carried": 1.08512,
+      "against_the_middle": 0.9375,
+      "the_labs_day": 0.0179,
+      "a_holders_day": 0.0179,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 2,
+            "63": 4,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "KLXI",
+      "day": "2018-09-17",
+      "group": "missing",
+      "class": "likely",
+      "what": "KLX Energy Services handed out",
+      "symbol": "KLXE",
+      "rate": "",
+      "size_way": "step",
+      "evidence": "item 2.01 (0001104659-18-057602), Form 10-12B, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "KLXE",
+      "close_before": 73.6,
+      "close": 62.42,
+      "new_companys_close": null,
+      "carried": 1.19218,
+      "against_the_middle": 0.8527,
+      "the_labs_day": 0.0111,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.1473,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "ALV",
+      "day": "2018-07-02",
+      "group": "missing",
+      "class": "likely",
+      "what": "Veoneer handed out",
+      "symbol": "VNE",
+      "rate": "",
+      "size_way": "step",
+      "evidence": "tag, Form 10-12B, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "VNE",
+      "close_before": 143.22,
+      "close": 101.74,
+      "new_companys_close": null,
+      "carried": 0.99998,
+      "against_the_middle": 0.7085,
+      "the_labs_day": -0.2896,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.2915,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "ENSG",
+      "day": "2019-10-01",
+      "group": "missing",
+      "class": "likely",
+      "what": "Pennant handed out",
+      "symbol": "PNTG",
+      "rate": "",
+      "size_way": "step",
+      "evidence": "item 2.01, Form 10-12B, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "PNTG",
+      "close_before": 47.43,
+      "close": 40.2,
+      "new_companys_close": null,
+      "carried": 1.00009,
+      "against_the_middle": 0.8613,
+      "the_labs_day": -0.1524,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.1387,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "SPWR",
+      "day": "2020-08-27",
+      "group": "missing",
+      "class": "likely",
+      "what": "Maxeon handed out",
+      "symbol": "MAXN",
+      "rate": "0.125",
+      "size_way": "step",
+      "evidence": "tag, item 2.01, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "MAXN",
+      "close_before": 13.62,
+      "close": 11.045,
+      "new_companys_close": null,
+      "carried": 1.21503,
+      "against_the_middle": 0.8065,
+      "the_labs_day": -0.0147,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.1935,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "WS06-RESMOM": 20
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "PFE",
+      "day": "2020-11-17",
+      "group": "missing",
+      "class": "likely",
+      "what": "the Upjohn business handed out and merged into Viatris",
+      "symbol": "VTRS",
+      "rate": "0.124079",
+      "size_way": "close",
+      "evidence": "tag, item 2.01, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 37.33,
+      "close": 36.04,
+      "new_companys_close": 16.34,
+      "carried": 1.00027,
+      "against_the_middle": 0.9664,
+      "the_labs_day": -0.0343,
+      "a_holders_day": 0.0198,
+      "gap": -0.054,
+      "size": 0.054,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "MRK",
+      "day": "2021-06-03",
+      "group": "missing",
+      "class": "likely",
+      "what": "Organon handed out",
+      "symbol": "OGN",
+      "rate": "0.1",
+      "size_way": "close",
+      "evidence": "tag, item 2.01, Form 10-12B, the fall. The rate is general knowledge",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 75.87,
+      "close": 73.91,
+      "new_companys_close": 37.0,
+      "carried": 1.05006,
+      "against_the_middle": 0.9763,
+      "the_labs_day": 0.0229,
+      "a_holders_day": 0.0229,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 7,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 35
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "IP",
+      "day": "2021-10-01",
+      "group": "missing",
+      "class": "likely",
+      "what": "Sylvamo handed out",
+      "symbol": "SLVM",
+      "rate": "0.090909091",
+      "size_way": "step",
+      "evidence": "tag, Form 10-12B, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "SLVM",
+      "close_before": 55.92,
+      "close": 53.26,
+      "new_companys_close": null,
+      "carried": 1.05633,
+      "against_the_middle": 0.9389,
+      "the_labs_day": 0.0061,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0611,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 2,
+            "126": 5,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 31
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "IBM",
+      "day": "2021-11-04",
+      "group": "missing",
+      "class": "likely",
+      "what": "Kyndryl handed out",
+      "symbol": "KD",
+      "rate": "0.2",
+      "size_way": "close",
+      "evidence": "tag, item 2.01, Form 10-12B, the fall. The rate is general knowledge",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 127.13,
+      "close": 120.85,
+      "new_companys_close": 26.38,
+      "carried": 1.04366,
+      "against_the_middle": 0.9536,
+      "the_labs_day": -0.0079,
+      "a_holders_day": -0.0079,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 30
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "O",
+      "day": "2021-11-15",
+      "group": "missing",
+      "class": "likely",
+      "what": "Orion Office handed out",
+      "symbol": "ONL",
+      "rate": "0.1",
+      "size_way": "step",
+      "evidence": "tag, Form 10-12B, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "ONL",
+      "close_before": 72.74,
+      "close": 71.14,
+      "new_companys_close": null,
+      "carried": 1.00013,
+      "against_the_middle": 0.9769,
+      "the_labs_day": -0.0219,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0231,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 30
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "ZBH",
+      "day": "2022-03-01",
+      "group": "missing",
+      "class": "likely",
+      "what": "ZimVie handed out",
+      "symbol": "ZIMV",
+      "rate": "0.1",
+      "size_way": "step",
+      "evidence": "tag, item 2.01, Form 10-12B, Alpaca's typed list. The fall is 0.8%: the size cannot be told from the day's noise",
+      "sec_calls": "1",
+      "alpaca_close": "ZIMV",
+      "close_before": 127.19,
+      "close": 124.14,
+      "new_companys_close": null,
+      "carried": 1.02057,
+      "against_the_middle": 0.9925,
+      "the_labs_day": -0.0039,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0075,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 11
+          },
+          "features": {
+            "momentum (the score, the control table)": 12,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 12,
+            "WS06-SEASON": 2,
+            "WS06-RESMOM": 26
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "BDX",
+      "day": "2022-04-01",
+      "group": "missing",
+      "class": "likely",
+      "what": "Embecta handed out",
+      "symbol": "EMBC",
+      "rate": "0.2",
+      "size_way": "step",
+      "evidence": "tag, Form 10-12B, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "EMBC",
+      "close_before": 266.0,
+      "close": 262.5,
+      "new_companys_close": null,
+      "carried": 1.02324,
+      "against_the_middle": 0.9796,
+      "the_labs_day": 0.0098,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0204,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 3,
+            "126": 6,
+            "252": 11
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 25
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "LGND",
+      "day": "2022-11-02",
+      "group": "missing",
+      "class": "likely",
+      "what": "OmniAb handed out and merged the same day",
+      "symbol": "OABI",
+      "rate": "4.90007",
+      "size_way": "step",
+      "evidence": "item 2.01, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "OABI",
+      "close_before": 84.61,
+      "close": 68.0,
+      "new_companys_close": null,
+      "carried": 1.0,
+      "against_the_middle": 0.8252,
+      "the_labs_day": -0.1963,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.1748,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "FNF",
+      "day": "2022-12-01",
+      "group": "missing",
+      "class": "likely",
+      "what": "F&G handed out (15% of it)",
+      "symbol": "FG",
+      "rate": "0.068",
+      "size_way": "step",
+      "evidence": "Form 10-12B, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "FG",
+      "close_before": 40.36,
+      "close": 38.54,
+      "new_companys_close": null,
+      "carried": 1.03375,
+      "against_the_middle": 0.9555,
+      "the_labs_day": -0.0129,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0445,
+      "size_from": "the step",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 3,
+            "WS06-HIGH52": 3,
+            "WS06-LOWVOL": 3,
+            "WS06-STEADY": 3,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 8
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "FBIN",
+      "day": "2022-12-15",
+      "group": "missing",
+      "class": "likely",
+      "what": "MasterBrand handed out",
+      "symbol": "MBC",
+      "rate": "1",
+      "size_way": "step",
+      "evidence": "item 2.01, Form 10-12B, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "MBC",
+      "close_before": 61.9,
+      "close": 57.62,
+      "new_companys_close": null,
+      "carried": 1.13363,
+      "against_the_middle": 0.9532,
+      "the_labs_day": 0.0553,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0468,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 17
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "JEF",
+      "day": "2023-01-17",
+      "group": "missing",
+      "class": "likely",
+      "what": "Vitesse Energy handed out",
+      "symbol": "VTS",
+      "rate": "0.117668",
+      "size_way": "step",
+      "evidence": "Form 10-12B, Alpaca's typed list, the fall",
+      "sec_calls": "1",
+      "alpaca_close": "VTS",
+      "close_before": 40.47,
+      "close": 38.32,
+      "new_companys_close": null,
+      "carried": 1.04423,
+      "against_the_middle": 0.9495,
+      "the_labs_day": -0.0112,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0505,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 16
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "GME",
+      "day": "2025-10-03",
+      "group": "missing",
+      "class": "likely",
+      "what": "warrants handed out",
+      "symbol": "GME.WS",
+      "rate": "0.1",
+      "size_way": "step",
+      "evidence": "Alpaca's typed list, the fall. The size holds the day's own news",
+      "sec_calls": "1",
+      "alpaca_close": "GME.WS",
+      "close_before": 27.22,
+      "close": 25.38,
+      "new_companys_close": null,
+      "carried": 1.0,
+      "against_the_middle": 0.9281,
+      "the_labs_day": -0.0676,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0719,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 1,
+          "63": 3,
+          "126": 6,
+          "252": 13
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "XRX",
+      "day": "2026-02-09",
+      "group": "missing",
+      "class": "likely",
+      "what": "warrants handed out",
+      "symbol": "XRXDW",
+      "rate": "0.5",
+      "size_way": "step",
+      "evidence": "Alpaca's typed list, the fall. The size holds the day's own news",
+      "sec_calls": "1",
+      "alpaca_close": "XRXDW",
+      "close_before": 2.335,
+      "close": 2.11,
+      "new_companys_close": null,
+      "carried": 1.0001,
+      "against_the_middle": 0.904,
+      "the_labs_day": -0.0963,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.096,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "CHTR",
+      "day": "2016-05-18",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "each old share exchanged for 0.9042 of a new one",
+      "symbol": "",
+      "rate": "0.9042",
+      "size_way": "ratio",
+      "evidence": "Four averages filed again at 0.9042 times; the item 2.01 report of that day (0001193125-16-596195) is not on disk",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 203.36,
+      "close": 227.41,
+      "new_companys_close": null,
+      "carried": 0.9042,
+      "against_the_middle": 1.0125,
+      "the_labs_day": 0.0111,
+      "a_holders_day": 0.0111,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 8,
+            "WS06-RSI": 1,
+            "WS06-MACD": 1,
+            "WS06-INDMOM": 2,
+            "WS06-GOLDEN": 6,
+            "WS06-HIGH52": 8,
+            "WS06-LOWVOL": 8,
+            "WS06-STEADY": 8,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 32
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "CBSH",
+      "day": "2016-11-30",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "5% stock dividend",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Its dividends a share of the years before are filed again at 1/1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 57.5,
+      "close": 54.81,
+      "new_companys_close": null,
+      "carried": 1.05419,
+      "against_the_middle": 1.0076,
+      "the_labs_day": 0.0049,
+      "a_holders_day": 0.0048,
+      "gap": 0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 11
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 7,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 37
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2017-11-29",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "5% stock dividend",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Its dividends a share of the years before are filed again at 1/1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 58.33,
+      "close": 57.13,
+      "new_companys_close": null,
+      "carried": 1.05408,
+      "against_the_middle": 1.0244,
+      "the_labs_day": 0.0324,
+      "a_holders_day": 0.0323,
+      "gap": 0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 7,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 37
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2018-11-29",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "5% stock dividend",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Its dividends a share of the years before are filed again at 1/1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 66.28,
+      "close": 62.09,
+      "new_companys_close": null,
+      "carried": 1.05389,
+      "against_the_middle": 0.9858,
+      "the_labs_day": -0.0127,
+      "a_holders_day": -0.0128,
+      "gap": 0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 2,
+            "WS06-REVIND": 2,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 2,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 7,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 13,
+            "WS06-LOWVOL": 13,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 2,
+            "WS06-RESMOM": 37
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2019-12-02",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "5% stock dividend",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Its dividends a share of the years before are filed again at 1/1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 67.03,
+      "close": 63.55,
+      "new_companys_close": null,
+      "carried": 1.05417,
+      "against_the_middle": 1.0039,
+      "the_labs_day": -0.0006,
+      "a_holders_day": -0.0006,
+      "gap": 0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 2,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2020-12-01",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "5% stock dividend; carried as $1.05 in cash",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 65.96,
+      "close": 63.12,
+      "new_companys_close": null,
+      "carried": 1.05432,
+      "against_the_middle": 0.9945,
+      "the_labs_day": 0.0089,
+      "a_holders_day": 0.0089,
+      "gap": 0.0,
+      "size": 0.0,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 12,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 12,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2021-12-01",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "5% stock dividend; carried as $1.05 in cash",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 69.8,
+      "close": 65.25,
+      "new_companys_close": null,
+      "carried": 1.05396,
+      "against_the_middle": 0.9963,
+      "the_labs_day": -0.0147,
+      "a_holders_day": -0.0147,
+      "gap": -0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 12,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 12,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 29
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2022-12-01",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "5% stock dividend; carried as $1.05 in cash",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 74.92,
+      "close": 70.8,
+      "new_companys_close": null,
+      "carried": 1.05373,
+      "against_the_middle": 0.9929,
+      "the_labs_day": -0.0042,
+      "a_holders_day": -0.0042,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 17
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2023-12-01",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "5% stock dividend; carried as $1.05 in cash",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 50.57,
+      "close": 49.53,
+      "new_companys_close": null,
+      "carried": 1.05564,
+      "against_the_middle": 1.0095,
+      "the_labs_day": 0.0339,
+      "a_holders_day": 0.0337,
+      "gap": 0.0002,
+      "size": 0.0002,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 5,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 4,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 5,
+            "WS06-HIGH52": 5,
+            "WS06-LOWVOL": 5,
+            "WS06-STEADY": 4,
+            "WS06-RESMOM": 5
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2024-12-03",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "5% stock dividend; carried as $1.05 in cash",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 73.15,
+      "close": 68.75,
+      "new_companys_close": null,
+      "carried": 1.05389,
+      "against_the_middle": 0.9917,
+      "the_labs_day": -0.0095,
+      "a_holders_day": -0.0095,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 6
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 2,
+          "63": 3,
+          "126": 6,
+          "252": 7
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CBSH",
+      "day": "2025-12-02",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "5% stock dividend; carried as $1.05 in cash",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 54.5,
+      "close": 50.59,
+      "new_companys_close": null,
+      "carried": 1.05533,
+      "against_the_middle": 0.9775,
+      "the_labs_day": -0.0204,
+      "a_holders_day": -0.0203,
+      "gap": -0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 2,
+          "63": 3,
+          "126": 6,
+          "252": 12
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "TR",
+      "day": "2016-03-04",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "3% stock dividend",
+      "symbol": "",
+      "rate": "1.03",
+      "size_way": "ratio",
+      "evidence": "Its averages are filed again at 1.03 times",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 34.0,
+      "close": 33.45,
+      "new_companys_close": null,
+      "carried": 1.03252,
+      "against_the_middle": 1.009,
+      "the_labs_day": 0.0158,
+      "a_holders_day": 0.016,
+      "gap": -0.0002,
+      "size": 0.0002,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 3,
+            "252": 3
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "TR",
+      "day": "2017-03-03",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "3% stock dividend",
+      "symbol": "",
+      "rate": "1.03",
+      "size_way": "ratio",
+      "evidence": "Its averages are filed again at 1.03 times",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 39.65,
+      "close": 38.05,
+      "new_companys_close": null,
+      "carried": 1.03243,
+      "against_the_middle": 0.9884,
+      "the_labs_day": -0.0092,
+      "a_holders_day": -0.0093,
+      "gap": 0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 2,
+            "63": 4,
+            "126": 7,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "TR",
+      "day": "2018-03-05",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "3% stock dividend",
+      "symbol": "",
+      "rate": "1.03",
+      "size_way": "ratio",
+      "evidence": "Its averages are filed again at 1.03 times",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 33.85,
+      "close": 32.15,
+      "new_companys_close": null,
+      "carried": 1.03276,
+      "against_the_middle": 0.9686,
+      "the_labs_day": -0.0191,
+      "a_holders_day": -0.0191,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 2,
+            "63": 4,
+            "126": 7,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "TR",
+      "day": "2019-03-04",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "3% stock dividend",
+      "symbol": "",
+      "rate": "1.03",
+      "size_way": "ratio",
+      "evidence": "Its averages are filed again at 1.03 times",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 37.09,
+      "close": 36.45,
+      "new_companys_close": null,
+      "carried": 1.03233,
+      "against_the_middle": 1.0165,
+      "the_labs_day": 0.0145,
+      "a_holders_day": 0.0147,
+      "gap": -0.0001,
+      "size": 0.0001,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 2,
+            "63": 4,
+            "126": 7,
+            "252": 13
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 2,
+            "WS06-RESMOM": 33
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "TR",
+      "day": "2026-03-05",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "3% stock dividend",
+      "symbol": "",
+      "rate": "1.03",
+      "size_way": "ratio",
+      "evidence": "returns_said.csv; Alpaca's typed list",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 43.2,
+      "close": 41.39,
+      "new_companys_close": null,
+      "carried": 1.00213,
+      "against_the_middle": 0.9695,
+      "the_labs_day": -0.0399,
+      "a_holders_day": -0.0111,
+      "gap": -0.0288,
+      "size": 0.0288,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "MDC",
+      "day": "2016-12-02",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "5% stock dividend",
+      "symbol": "",
+      "rate": "1.05",
+      "size_way": "ratio",
+      "evidence": "Twelve averages filed again at 1.05 times; the day is the largest fall in that time and in no list",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 26.59,
+      "close": 25.45,
+      "new_companys_close": null,
+      "carried": 1.04997,
+      "against_the_middle": 1.0042,
+      "the_labs_day": 0.005,
+      "a_holders_day": 0.005,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 5
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "MDC",
+      "day": "2017-12-04",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "8% stock dividend",
+      "symbol": "",
+      "rate": "1.08",
+      "size_way": "ratio",
+      "evidence": "Twelve averages filed again at 1.08 times; the day is from the price",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 35.63,
+      "close": 32.91,
+      "new_companys_close": null,
+      "carried": 1.00032,
+      "against_the_middle": 0.9227,
+      "the_labs_day": -0.076,
+      "a_holders_day": -0.0024,
+      "gap": -0.0736,
+      "size": 0.0736,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "MDC",
+      "day": "2019-02-13",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "8% stock dividend",
+      "symbol": "",
+      "rate": "1.08",
+      "size_way": "ratio",
+      "evidence": "Twelve averages filed again at 1.08 times; the day is from the price",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 31.21,
+      "close": 29.14,
+      "new_companys_close": null,
+      "carried": 1.00018,
+      "against_the_middle": 0.9306,
+      "the_labs_day": -0.0662,
+      "a_holders_day": 0.0084,
+      "gap": -0.0745,
+      "size": 0.0745,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "MDC",
+      "day": "2021-03-02",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "8% stock dividend; carried as $1.08 in cash",
+      "symbol": "",
+      "rate": "1.08",
+      "size_way": "ratio",
+      "evidence": "Twelve averages filed again at 1.08 times; Alpaca's typed list",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 57.08,
+      "close": 53.83,
+      "new_companys_close": null,
+      "carried": 1.01932,
+      "against_the_middle": 0.9511,
+      "the_labs_day": -0.0387,
+      "a_holders_day": 0.0185,
+      "gap": -0.0572,
+      "size": 0.0572,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "LEN",
+      "day": "2017-11-09",
+      "group": "missing",
+      "class": "likely",
+      "what": "one class B share for each 50 shares held",
+      "symbol": "LEN.B",
+      "rate": "0.02",
+      "size_way": "shares",
+      "evidence": "Eight averages filed again at 1.02006 times, between 10 Oct 2017 and 6 Jul 2018. That it was class B, and the day, are general knowledge. Class B trades lower, so it is worth under 2%",
+      "sec_calls": "1",
+      "alpaca_close": "LEN.B",
+      "close_before": 58.56,
+      "close": 58.93,
+      "new_companys_close": null,
+      "carried": 1.01693,
+      "against_the_middle": 1.0105,
+      "the_labs_day": 0.0234,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.02,
+      "size_from": "the most it can be",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "AIV",
+      "day": "2019-02-21",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "a special dividend, part cash and part shares, on the day of a reverse split that is carried",
+      "symbol": "",
+      "rate": "1.93",
+      "size_way": "cash",
+      "evidence": "returns_said.csv. The first day without it is general knowledge: no list has the dividend",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 49.15,
+      "close": 49.58,
+      "new_companys_close": null,
+      "carried": 1.00926,
+      "against_the_middle": 0.9812,
+      "the_labs_day": 0.0181,
+      "a_holders_day": 0.0573,
+      "gap": -0.0392,
+      "size": 0.0392,
+      "size_from": "the terms",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 22
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "PK",
+      "day": "2017-01-17",
+      "group": "missing",
+      "class": "likely",
+      "what": "a special dividend, part cash and part shares",
+      "symbol": "",
+      "rate": "2.79",
+      "size_way": "cash",
+      "evidence": "the tag DividendsStock ($441 million in the quarter) and the fall. The amount is general knowledge",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 29.09,
+      "close": 26.35,
+      "new_companys_close": null,
+      "carried": 0.99966,
+      "against_the_middle": 0.9105,
+      "the_labs_day": -0.0945,
+      "a_holders_day": 0.0017,
+      "gap": -0.0962,
+      "size": 0.0962,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "WS06-RESMOM": 4
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "BRBR",
+      "day": "2022-03-11",
+      "group": "missing",
+      "class": "confirmed",
+      "what": "each old share became one new one and $2.97 in cash",
+      "symbol": "",
+      "rate": "2.97",
+      "size_way": "cash",
+      "evidence": "returns_said.csv",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 27.34,
+      "close": 24.52,
+      "new_companys_close": null,
+      "carried": 1.12113,
+      "against_the_middle": 0.9057,
+      "the_labs_day": 0.0055,
+      "a_holders_day": 0.1141,
+      "gap": -0.1086,
+      "size": 0.1086,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 26
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "HR",
+      "day": "2022-07-21",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "a special dividend of $4.82 taken out twice",
+      "symbol": "",
+      "rate": "4.82",
+      "size_way": "cash",
+      "evidence": "Alpaca's cash list has it once; the series carries $9.65",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 29.19,
+      "close": 24.51,
+      "new_companys_close": null,
+      "carried": 1.19778,
+      "against_the_middle": 0.8345,
+      "the_labs_day": 0.0057,
+      "a_holders_day": 0.0048,
+      "gap": 0.0009,
+      "size": 0.0009,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 22
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "WTW",
+      "day": "2021-12-30",
+      "group": "did not happen",
+      "class": "likely",
+      "what": "something of $9.23 taken out beside a dividend of $0.80",
+      "symbol": "",
+      "rate": "0",
+      "size_way": "cash",
+      "evidence": "No list and no filed dividend has it and the close did not fall",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 238.43,
+      "close": 237.12,
+      "new_companys_close": null,
+      "carried": 1.00337,
+      "against_the_middle": 0.9972,
+      "the_labs_day": -0.0021,
+      "a_holders_day": -0.0021,
+      "gap": -0.0,
+      "size": 0.0,
+      "size_from": "the terms",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-BOLL": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 5,
+            "WS06-MACD": 5,
+            "WS06-INDMOM": 7,
+            "WS06-GOLDEN": 10,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 29
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "CHRD",
+      "day": "2022-07-01",
+      "group": "another amount",
+      "class": "likely",
+      "what": "a special dividend of $15.00 carried as $16.70",
+      "symbol": "",
+      "rate": "15",
+      "size_way": "cash",
+      "evidence": "Alpaca's cash list has $15.00",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 121.65,
+      "close": 109.3,
+      "new_companys_close": null,
+      "carried": 1.14065,
+      "against_the_middle": 0.8858,
+      "the_labs_day": 0.0248,
+      "a_holders_day": 0.0218,
+      "gap": 0.0031,
+      "size": 0.0031,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {
+            "momentum (the score, the control table)": 4,
+            "WS06-GOLDEN": 1,
+            "WS06-HIGH52": 4,
+            "WS06-LOWVOL": 4,
+            "WS06-STEADY": 4,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 14
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "features alone"
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "group": "another amount",
+      "class": "confirmed",
+      "what": "the Industrial segment handed out and merged; left as it is by a ruling of 8 Dec 2026, since no filing read gives the whole rate",
+      "symbol": "IR",
+      "rate": "0.8824",
+      "size_way": "close",
+      "evidence": "A close of $32.80 at 0.8824 a share makes the holder's day +0.4% and the lab's is -11.4%. If the 0.8824 is not for each parent share, this is wrong",
+      "sec_calls": "1",
+      "alpaca_close": "",
+      "close_before": 129.04,
+      "close": 100.55,
+      "new_companys_close": 32.8,
+      "carried": 1.28792,
+      "against_the_middle": 0.7533,
+      "the_labs_day": 0.0036,
+      "a_holders_day": 0.0035,
+      "gap": 0.0001,
+      "size": 0.0001,
+      "size_from": "the terms and a close",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 1,
+            "63": 3,
+            "126": 6,
+            "252": 12
+          },
+          "features": {
+            "momentum (the score, the control table)": 12,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 5,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 12,
+            "WS06-SEASON": 2,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "OXY",
+      "day": "2020-08-03",
+      "group": "missing",
+      "class": "cannot be said",
+      "what": "warrants handed out",
+      "symbol": "OXY.WS",
+      "rate": "0.125",
+      "size_way": "step",
+      "evidence": "General knowledge alone",
+      "sec_calls": "1",
+      "alpaca_close": "OXY.WS",
+      "close_before": 15.74,
+      "close": 15.25,
+      "new_companys_close": null,
+      "carried": 1.00032,
+      "against_the_middle": 0.9616,
+      "the_labs_day": -0.0308,
+      "a_holders_day": null,
+      "gap": null,
+      "size": 0.0384,
+      "size_from": "the step",
+      "sp500": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 2,
+            "126": 6,
+            "252": 11
+          },
+          "features": {
+            "momentum (the score, the control table)": 11,
+            "WS06-REV1M": 1,
+            "WS06-REVIND": 1,
+            "WS06-LOWIVOL": 1,
+            "WS06-RSI": 4,
+            "WS06-MACD": 4,
+            "WS06-INDMOM": 6,
+            "WS06-GOLDEN": 9,
+            "WS06-HIGH52": 12,
+            "WS06-LOWVOL": 12,
+            "WS06-STEADY": 11,
+            "WS06-SEASON": 1,
+            "WS06-RESMOM": 36
+          }
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "holds"
+    },
+    {
+      "key": "HLS",
+      "day": "2022-07-01",
+      "group": "other key",
+      "class": "confirmed",
+      "what": "Enhabit; ruled under EHC",
+      "symbol": "EHAB",
+      "rate": "0.5",
+      "size_way": "close",
+      "evidence": "The ruling on EHC (spin_offs_in_no_list.csv)",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 56.05,
+      "close": 46.54,
+      "new_companys_close": 22.74,
+      "carried": 1.25604,
+      "against_the_middle": 0.8187,
+      "the_labs_day": 0.0429,
+      "a_holders_day": 0.0332,
+      "gap": 0.0097,
+      "size": 0.0097,
+      "size_from": "the terms and a close",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    },
+    {
+      "key": "OAS",
+      "day": "2022-07-01",
+      "group": "other key",
+      "class": "confirmed",
+      "what": "a special dividend of $15.00; listed under CHRD",
+      "symbol": "",
+      "rate": "15",
+      "size_way": "cash",
+      "evidence": "Alpaca's cash list under CHRD; two more of $3.00 and $2.94 in March and May 2022",
+      "sec_calls": "0",
+      "alpaca_close": "",
+      "close_before": 121.65,
+      "close": 109.3,
+      "new_companys_close": null,
+      "carried": 1.0,
+      "against_the_middle": 0.8858,
+      "the_labs_day": -0.1015,
+      "a_holders_day": 0.0218,
+      "gap": -0.1233,
+      "size": 0.1233,
+      "size_from": "the terms",
+      "sp400": {
+        "to_may_2024": {
+          "holds": {
+            "21": 0,
+            "63": 0,
+            "126": 0,
+            "252": 0
+          },
+          "features": {}
+        },
+        "holds_from_june_2024": {
+          "21": 0,
+          "63": 0,
+          "126": 0,
+          "252": 0
+        }
+      },
+      "touches": "nothing"
+    }
+  ],
+  "count": {
+    "missing, confirmed": 26,
+    "missing, likely": 24,
+    "missing, cannot be said": 1,
+    "another amount, confirmed": 9,
+    "another amount, likely": 1,
+    "another amount, cannot be said": 0,
+    "did not happen, confirmed": 0,
+    "did not happen, likely": 1,
+    "did not happen, cannot be said": 0,
+    "other key, confirmed": 2,
+    "other key, likely": 0,
+    "other key, cannot be said": 0
+  },
+  "touch": {
+    "holds": 45,
+    "features alone": 9,
+    "nothing": 10
+  },
+  "holds_to_may_2024": {
+    "21": 41,
+    "63": 121,
+    "126": 235,
+    "252": 479
+  },
+  "first_closes_needed": [
+    "CCSI",
+    "EMBC",
+    "FG",
+    "GME.WS",
+    "KLXE",
+    "LEN.B",
+    "MAXN",
+    "MBC",
+    "NATL",
+    "ONL",
+    "OXY.WS",
+    "SLVM",
+    "VTS",
+    "YUMC",
+    "ZIMV"
+  ],
+  "alpaca_calls": 15,
+  "sec_filings_needed": [
+    "AIV 2019-02-21",
+    "BDX 2022-04-01",
+    "BIIB 2017-02-02",
+    "CHRD 2022-07-01",
+    "CHTR 2016-05-18",
+    "FBIN 2022-12-15",
+    "FNF 2022-12-01",
+    "GME 2025-10-03",
+    "HOT 2016-05-13",
+    "IBM 2021-11-04",
+    "IP 2021-10-01",
+    "JCI 2016-10-31",
+    "JEF 2023-01-17",
+    "KLXI 2018-09-17",
+    "LEN 2017-11-09",
+    "MDC 2016-12-02",
+    "MRK 2021-06-03",
+    "O 2021-11-15",
+    "OXY 2020-08-03",
+    "PFE 2020-11-17",
+    "PK 2017-01-17",
+    "SPWR 2020-08-27",
+    "TT 2020-03-02",
+    "WYN 2018-06-01",
+    "ZBH 2022-03-01"
+  ],
+  "sec_calls": 25
+}

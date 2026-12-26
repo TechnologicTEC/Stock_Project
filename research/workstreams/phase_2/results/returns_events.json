@@ -1,7 +1,7 @@
 {
   "what_it_is": "\nTHE LIST OF EVERY EVENT, with what each one touches. Part A of the returns (26 Dec 2026). The rules are Sections 1, 5, 6 and 7 of returns_method.md, committed first.\nNOTHING IS CHANGED, no call is made and NO RETURN IS READ: holds are counted, and each size is a level on two days that follow each other.\n\nWhat was read by hand is in three tables beside this file, and this script holds them to the files:\n  returns_said.csv      each sentence cited, held word for word to the saved filing\n  returns_43_days.csv   the 43 days of market_caps_returns_more.json, one row each\n  returns_events.csv    every event: its class, its evidence, and how its size is worked out (size_way):\n      close   `rate` shares of `symbol` for each share, at that company's close as traded that day, on disk\n      cash    `rate` dollars a share           ratio   each old share is `rate` new ones           shares   `rate` shares of a kind with no close on disk\n      step    no close on disk: the day's fall of the close as traded against the middle move of every key. It holds the day's own news too\n\nFor each event: the lab's day (the adjusted close over the day before's), a holder's day where it can be worked out, and the gap. The holds: a member month, the entry before the day and\nthe exit on or after it. A feature's window is in traded days back from the as-of day, from its code; \"from\" leaves the latest days out.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_events\n",
   "run": {
-    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "repo_commit": "6337be7fc08404f0a4711cc1c16aba477ccad7fb",
     "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
     "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
     "engine_uncommitted_changes": false,
@@ -10,7 +10,7 @@
     "on_pinned_engine": true,
     "sector_classification": "unchanged"
   },
-  "ruled_in": 54,
+  "ruled_in": 57,
   "ruled_in_and_still_wrong": [],
   "the_largest_gap_of_those_ruled_in": {
     "key": "CHRD",
@@ -18,11 +18,8 @@
     "gap": 0.003063826441747297
   },
   "left_as_they_are": [
-    "HOT 2016-05-13",
     "ALV 2018-07-02",
     "ENSG 2019-10-01",
-    "PFE 2020-11-17",
-    "O 2021-11-15",
     "LGND 2022-11-02",
     "GME 2025-10-03",
     "XRX 2026-02-09",
@@ -735,9 +732,9 @@
       "close_before": 80.89,
       "close": 74.12,
       "new_companys_close": null,
-      "carried": 1.00004,
+      "carried": 1.08412,
       "against_the_middle": 0.9238,
-      "the_labs_day": -0.0837,
+      "the_labs_day": -0.0066,
       "a_holders_day": null,
       "gap": null,
       "size": 0.0762,
@@ -1067,12 +1064,12 @@
       "close_before": 37.33,
       "close": 36.04,
       "new_companys_close": 16.34,
-      "carried": 1.00027,
+      "carried": 1.05626,
       "against_the_middle": 0.9664,
-      "the_labs_day": -0.0343,
+      "the_labs_day": 0.0198,
       "a_holders_day": 0.0198,
-      "gap": -0.054,
-      "size": 0.054,
+      "gap": 0.0,
+      "size": 0.0,
       "size_from": "the terms and a close",
       "sp500": {
         "to_may_2024": {
@@ -1290,9 +1287,9 @@
       "close_before": 72.74,
       "close": 71.14,
       "new_companys_close": null,
-      "carried": 1.00013,
+      "carried": 1.02994,
       "against_the_middle": 0.9769,
-      "the_labs_day": -0.0219,
+      "the_labs_day": 0.0073,
       "a_holders_day": null,
       "gap": null,
       "size": 0.0231,
@@ -2861,11 +2858,11 @@
       "close": 49.58,
       "new_companys_close": null,
       "carried": 1.00926,
-      "against_the_middle": 0.9812,
+      "against_the_middle": 1.0118,
       "the_labs_day": 0.0181,
-      "a_holders_day": 0.0573,
-      "gap": -0.0392,
-      "size": 0.0392,
+      "a_holders_day": 0.0879,
+      "gap": -0.0698,
+      "size": 0.0698,
       "size_from": "the terms",
       "sp500": {
         "to_may_2024": {

@@ -1,0 +1,116 @@
+{
+  "what_it_is": "\nEVERY KEY AND DAY AGAIN, AFTER RULINGS FF, CC AND GG (the owner, 27 Dec 2026: \"only the days these rulings name may differ, in the returns, in momentum and in the share\ncounts\"). The lab saved as `cc` (returns_b_every_key save cc) is held to `after`, the lab as part B left it.\n\nNAMED (named):\n  ruling FF        Aimco, 21 Feb 2019: momentum and the share count, and NOT the returns\n  CC and GG        each event of returns_cc_decided.csv that went in: a company handed out, so the returns and momentum, and NOT the share count\nWRONG: a day changed that none names, one named and not changed, or one changed in another figure than its ruling changes. And each named day's three figures now are held to\nthe second reading (returns_second_reading.wrong_days). A difference under one part in a billion is rounding; how many there are, and how large, is said.\n\nNo call is made. Each figure is a level on two days that follow each other.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_cc_compare\n",
+  "run": {
+    "repo_commit": "6337be7fc08404f0a4711cc1c16aba477ccad7fb",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "key_days": [
+    3256220,
+    3256220
+  ],
+  "keys": [
+    1416,
+    1416
+  ],
+  "changed": 4,
+  "changed_in": {
+    "returns": 3,
+    "momentum": 4,
+    "count": 1
+  },
+  "named": {
+    "AIV 2019-02-21": [
+      "count",
+      "momentum"
+    ],
+    "HOT 2016-05-13": [
+      "momentum",
+      "returns"
+    ],
+    "O 2021-11-15": [
+      "momentum",
+      "returns"
+    ],
+    "PFE 2020-11-17": [
+      "momentum",
+      "returns"
+    ]
+  },
+  "wrong": [],
+  "not_as_the_second_reading": [],
+  "without_a_second_reading": [],
+  "rounding": {
+    "returns": {
+      "key_days": 962,
+      "largest": 2.220446049250313e-16,
+      "keys": [
+        "HOT",
+        "O",
+        "PFE"
+      ]
+    },
+    "momentum": {
+      "key_days": 1350,
+      "largest": 4.440892098500626e-16,
+      "keys": [
+        "AIV",
+        "HOT",
+        "O",
+        "PFE"
+      ]
+    },
+    "count": {
+      "key_days": 0,
+      "largest": 0.0,
+      "keys": []
+    }
+  },
+  "each": [
+    {
+      "key": "AIV",
+      "day": "2019-02-21",
+      "returns_before": 1.0180930826523775,
+      "momentum_before": 0.978228672985782,
+      "count_before": 0.9696806931024049,
+      "returns_after": 1.0180930826523775,
+      "momentum_after": 1.0088152522208407,
+      "count_after": 1.0
+    },
+    {
+      "key": "HOT",
+      "day": "2016-05-13",
+      "returns_before": 0.9163441128730179,
+      "momentum_before": 0.9163060946965015,
+      "count_before": 1.0,
+      "returns_after": 0.993387600445049,
+      "momentum_after": 0.9933876004450489,
+      "count_after": 1.0
+    },
+    {
+      "key": "O",
+      "day": "2021-11-15",
+      "returns_before": 0.9781283614198638,
+      "momentum_before": 0.978003849326368,
+      "count_before": 1.0,
+      "returns_after": 1.0072862249106407,
+      "momentum_after": 1.0072862249106407,
+      "count_after": 1.0
+    },
+    {
+      "key": "PFE",
+      "day": "2020-11-17",
+      "returns_before": 0.9657059467347683,
+      "momentum_before": 0.965443343155639,
+      "count_before": 1.0,
+      "returns_after": 1.0197549118671312,
+      "momentum_after": 1.0197549118671312,
+      "count_after": 1.0
+    }
+  ]
+}

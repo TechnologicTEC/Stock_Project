@@ -1,7 +1,7 @@
 {
   "what_it_is": "\nTHE OPPOSITE: an event the lab takes out twice, or one it takes out that did not happen. Part A of the returns (26 Dec 2026). The rules are Section 4 of\nreturns_method.md, committed first. NOTHING IS CHANGED, no call is made and no return is computed.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_opposite\n",
   "run": {
-    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "repo_commit": "6337be7fc08404f0a4711cc1c16aba477ccad7fb",
     "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
     "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
     "engine_uncommitted_changes": false,
@@ -13,10 +13,10 @@
   "a_large_dividend_on_a_smaller_base": [],
   "key_days_read": 3256217,
   "keys": 1416,
-  "left_over_1_percent": 438,
+  "left_over_1_percent": 442,
   "by_what": {
     "NOTHING EXPLAINS IT": 97,
-    "ruled, once": 93,
+    "ruled, once": 97,
     "a cash dividend in the company's own filings": 230,
     "a spin-off on Alpaca's typed list": 16,
     "ruled, at the vendor's own amount or by a split": 2
@@ -42,6 +42,36 @@
       "typed": null,
       "what": "NOTHING EXPLAINS IT",
       "beyond_the_ruling": null
+    },
+    {
+      "key": "AIV",
+      "day": "2019-02-21",
+      "closes_as_traded": [
+        49.15,
+        49.58
+      ],
+      "split": 1.0,
+      "dividend": 1.958902,
+      "carried": 1.009263,
+      "left": 0.969039,
+      "against_the_middle": 1.0118,
+      "ruled": {
+        "table": "days_as_ruled.csv",
+        "price_series": "holder",
+        "why": "The dividend of 2.02 a share was paid on the shares after the reverse split of the evening before, which the file carries",
+        "file_step": 0.969813,
+        "new_shares": 0.9697533917124874,
+        "cash": 1.9589018512592247
+      },
+      "engines_factor": null,
+      "did_not_happen": true,
+      "cash_it_would_be": -1.5704,
+      "filed_as_a_dividend": null,
+      "typed": [
+        "reverse_splits"
+      ],
+      "what": "ruled, once",
+      "beyond_the_ruling": 1.0
     },
     {
       "key": "AIV",
@@ -5063,6 +5093,32 @@
       "beyond_the_ruling": null
     },
     {
+      "key": "HOT",
+      "day": "2016-05-13",
+      "closes_as_traded": [
+        80.89,
+        74.12
+      ],
+      "split": 1.0,
+      "dividend": 0.0,
+      "carried": 1.084122,
+      "left": 1.084122,
+      "against_the_middle": 0.9238,
+      "ruled": {
+        "table": "spin_offs_in_no_list.csv",
+        "price_series": "spin-off factor",
+        "why": "The Vistana business, merged into Interval Leisure Group",
+        "file_step": "1.000041"
+      },
+      "engines_factor": 0.9224054078045528,
+      "did_not_happen": false,
+      "cash_it_would_be": 6.2766,
+      "filed_as_a_dividend": null,
+      "typed": null,
+      "what": "ruled, once",
+      "beyond_the_ruling": 1.0
+    },
+    {
       "key": "HPE",
       "day": "2017-04-03",
       "closes_as_traded": [
@@ -7227,6 +7283,34 @@
       "beyond_the_ruling": null
     },
     {
+      "key": "O",
+      "day": "2021-11-15",
+      "closes_as_traded": [
+        72.74,
+        71.14
+      ],
+      "split": 1.0,
+      "dividend": 0.0,
+      "carried": 1.029941,
+      "left": 1.029941,
+      "against_the_middle": 0.9769,
+      "ruled": {
+        "table": "spin_offs_in_no_list.csv",
+        "price_series": "spin-off factor",
+        "why": "Orion Office",
+        "file_step": "1.000127"
+      },
+      "engines_factor": 0.9709294390610073,
+      "did_not_happen": null,
+      "cash_it_would_be": 2.1146,
+      "filed_as_a_dividend": 2.115,
+      "typed": [
+        "spin_offs"
+      ],
+      "what": "ruled, once",
+      "beyond_the_ruling": 1.0
+    },
+    {
       "key": "OLN",
       "day": "2026-11-27",
       "closes_as_traded": [
@@ -7246,6 +7330,35 @@
       "typed": null,
       "what": "a cash dividend in the company's own filings",
       "beyond_the_ruling": null
+    },
+    {
+      "key": "PFE",
+      "day": "2020-11-17",
+      "closes_as_traded": [
+        37.33,
+        36.04
+      ],
+      "split": 1.0,
+      "dividend": 0.0,
+      "carried": 1.056256,
+      "left": 1.056256,
+      "against_the_middle": 0.9664,
+      "ruled": {
+        "table": "spin_offs_in_no_list.csv",
+        "price_series": "spin-off factor",
+        "why": "The Upjohn business, merged into Viatris",
+        "file_step": "1.000272"
+      },
+      "engines_factor": 0.9467405666994535,
+      "did_not_happen": false,
+      "cash_it_would_be": 1.9882,
+      "filed_as_a_dividend": null,
+      "typed": [
+        "spin_offs",
+        "spin_offs"
+      ],
+      "what": "ruled, once",
+      "beyond_the_ruling": 1.0
     },
     {
       "key": "PFE",
@@ -9993,27 +10106,11 @@
     }
   ],
   "adjustments_of_3_percent_or_more_read": {
-    "split": 173,
-    "dividend": 223,
-    "event": 118
+    "split": 172,
+    "dividend": 222,
+    "event": 120
   },
   "not_seen_in_the_close": [
-    {
-      "key": "AIV",
-      "day": "2019-02-21",
-      "closes_as_traded": [
-        49.15,
-        49.58
-      ],
-      "split": 0.9696806931024049,
-      "dividend": 1.958902,
-      "carried": 1.009263,
-      "left": 0.999338,
-      "against_the_middle": 0.9812,
-      "kind": "dividend",
-      "adjustment": 1.04151,
-      "the_close_moved_against_the_middle": 0.9805
-    },
     {
       "key": "AIV",
       "day": "2025-01-14",
