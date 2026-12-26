@@ -10,11 +10,22 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
 
 - **From Phase 2 on, work reaches `main` by pull request, merged with a merge
   commit, never squashed. One pull request for each finished piece of work**
-  (the owner, 22 Dec 2026). The owner does every push, opens every pull request and
-  merges it. A session commits on its own branch, in its own worktree under
-  the main folder's `.claude/worktrees/`, and does not push. The lead hands
-  him the push command and the pull request's title and description. No
-  session commits straight to `main`, the lead included.
+  (the owner, 22 Dec 2026). A session commits on its own branch, in its own
+  worktree under the main folder's `.claude/worktrees/`. No session commits
+  straight to `main`, the lead included.
+- **Who pushes** (the owner, 26 Dec 2026; until then he made every push and
+  opened every pull request):
+  - When a piece of work is finished and every ruling on it is carried out,
+    its session may push its own branch and open one pull request with a title
+    and description.
+  - Before that, every commit and message on the branch is searched for what
+    these rules keep out. Anything found: stop, no push.
+  - A session never merges, never pushes to `main` or to the Space, never uses
+    `--force` or `--tags`, never skips a hook, and adds no attribution. The
+    owner decides every merge.
+  - Work that stops for rulings is not finished, so it is not pushed. A
+    workstream's branch is finished when the lead has checked it and added its
+    last commit.
 - **Every commit on a branch becomes public** (the owner, 22 Dec 2026), because a
   merge commit carries the whole branch. So no commit or commit message holds
   the owner's email, a path on this PC, usage figures, a session id or anything per
@@ -247,8 +258,9 @@ on records, which this section replaces for it.
   on branch `research/ws-XX-<name>`, started from `main` after the Phase 1
   merge, in the main folder's `.claude/worktrees/`. It writes only inside the paths `PROGRAM.md` Section 9 lists, the
   one list of them (the owner, 14 Dec 2026).
-  **It does not push.** The lead checks the finished branch; then the owner pushes
-  it, opens its pull request and merges it (his word, 22 Dec 2026).
+  **It does not push before the lead has checked the finished branch** and
+  added its last commit. Then "Who pushes", above, holds for it. The owner
+  decides the merge.
 - **A workstream's own records.** "How to report" asks for `HANDOFF.md`,
   `LOG.md` and `CHANGELOG.md` to be brought up to date: that is the lead's.
   A workstream keeps `research/workstreams/ws_XX/HANDOFF.md` and

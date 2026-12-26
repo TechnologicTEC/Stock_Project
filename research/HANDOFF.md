@@ -10,7 +10,7 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 ## The market caps: done, and what they leave for the returns session
 
 **In one line**: the sixth build of the universe table is in use since 26 Dec 2026; it passes its four checks; 76 member months in it are known to be wrong or out of date, and the seventh build puts them right.
-Nothing is pushed until the owner does it. **Until this branch is merged, `main` refuses the new table, by its hash**, and so does any branch that has not merged it.
+Its pull request is merged (26 Dec 2026). **A branch that has not merged `main` since refuses the new table, by its hash.**
 
 - What was measured, ruled, done and found: `research/reports/02c-market-caps.md`. The review: `research/reviews/market_caps_review.md`; its files are not edited.
 - Every ruling, step and result, as this file held them: `research/archive/market-caps-handoff.md`, word for word.
@@ -131,9 +131,10 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
    lists: `research/lab/features/ws_XX/`, `research/workstreams/ws_XX/`,
    `research/registry/ws_XX.yaml`, `research/findings/ws_XX.md`,
    `tests/research/ws_XX/`, and a request in `research/requests/`. Write
-   nowhere else. Do not push: when a piece of work is finished and the lead
-   has checked it, the owner pushes the branch, opens its pull request and merges
-   it with a merge commit. Every commit on your branch becomes public that
+   nowhere else. When a piece of work is finished, the lead has checked it and
+   added its last commit, its session may push its own branch and open its pull
+   request (`RULES.md`, "Who pushes"). The owner decides the merge, which is made
+   with a merge commit. Every commit on your branch becomes public that
    way (`RULES.md`, "Where the work happens", says what none may hold).
 6. At most two workstream sessions run at once, and each starts on the owner's
    word.
@@ -537,7 +538,7 @@ fresh worktree), `gate1_baseline_compare.py`, and `engine_change_reach.py` with
 `engine_change_reach_links.py`, which say whether the lab reaches what changed.
 Each writes a new result file and never over an old one.
 
-**At a workstream's merge**: before the owner pushes its branch, check that it
+**At a workstream's merge**: before its branch is pushed, check that it
 changes nothing outside Section 9's list, `research/lab/` and the lead's
 registry files above all, but for its red team's own path
 (`research/reviews/ws_XX_review.md` and `research/reviews/ws_XX/`), and that none of its commits or commit messages
@@ -545,8 +546,8 @@ holds what `RULES.md` keeps out of them. Then add the lead's own part: one
 line in `LOG.md`, and its literature notes moved to `research/literature/`.
 It goes on the workstream's branch as the last commit before its pull request,
 after the lead has checked that the branch touches only its own paths (his
-ruling, 23 Dec). Then give him the push command and the pull request's title
-and description.
+ruling, 23 Dec). Then the branch is finished, and its session may push its own branch
+and open its pull request (`RULES.md`, "Who pushes"). The owner decides the merge.
 
 **The lists**: Phase 4 holds 20 items (`registry/ws-00.yaml`, `phase_4_list`),
 Phase 3 holds 4 (`phase_3_list`: the one lockbox run needs a code change
@@ -588,8 +589,8 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The pull request of branch `lead/market-caps-review`**, which the owner pushes, opens and merges.
-   **Then the returns and the seventh build, in a session of their own, before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
+1. The pull request of branch `lead/market-caps-review` is merged (26 Dec 2026).
+   **Now the returns and the seventh build, in a session of their own, before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
    WS-02's are merged (25 Dec 2026).
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
