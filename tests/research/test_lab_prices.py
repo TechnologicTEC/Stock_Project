@@ -686,7 +686,7 @@ def test_the_labs_own_files_name_the_table_of_spin_offs_in_no_list():
               ("SNX", "2020-12-01"), ("XPO", "2021-08-02"), ("ZD", "2021-10-08"), ("VYX", "2023-10-17"), ("JCI", "2016-10-31"), ("BIIB", "2017-02-02"), ("KLXI", "2018-09-17"),
               ("SPWR", "2020-08-27"), ("MRK", "2021-06-03"), ("IP", "2021-10-01"), ("IBM", "2021-11-04"), ("ZBH", "2022-03-01"), ("BDX", "2022-04-01"), ("FNF", "2022-12-01"),
               ("FBIN", "2022-12-15"), ("JEF", "2023-01-17"), ("LEN", "2017-11-09")]
-    by_cc_and_gg = [("PFE", "2020-11-17"), ("HOT", "2016-05-13")]                                  # stayed out of part B for their day; in by rulings CC and GG, 27 Dec 2026
+    by_cc_and_gg = [("PFE", "2020-11-17"), ("HOT", "2016-05-13"), ("O", "2021-11-15")]             # out of part B, two for their day and one for its close; in by rulings CC and GG, 27 Dec 2026
     assert {where: row["price_series"] for where, row in rows.items()} == {
         ("VAR", "2017-01-30"): "spin-off factor", ("DTE", "2021-07-01"): "spin-off factor", ("FTI", "2021-02-16"): "as is",
         **{where: "spin-off factor" for where in the_15}, **{where: "spin-off factor" for where in the_8}, **{where: "spin-off factor" for where in the_24},
@@ -695,7 +695,7 @@ def test_the_labs_own_files_name_the_table_of_spin_offs_in_no_list():
     assert all(_day(day) in factors[key] for key, day in by_cc_and_gg)
     assert all(_day(day) in factors[key] for key, day in the_24)
     assert factors["YUM"][_day("2016-11-01")] == pytest.approx(60.69 / (60.69 + 26.19)) and factors["WYN"] == factors["TNL"]
-    assert "O" not in factors                                                                      # out by ruling R: the pull's check
+    assert factors["O"][_day("2021-11-15")] == pytest.approx(71.14 / (71.14 + 0.1 * 21.3))          # out by ruling R for the pull's check; in by ruling CC
     assert all(_day(day) in factors[key] for key, day in the_8)
     assert factors["GE"][_day("2019-02-25")] == pytest.approx(0.9625, abs=5e-5)                 # Wabtec, a company that already traded
     assert factors["POST"][_day("2022-03-11")] == pytest.approx(0.6821, abs=5e-5)

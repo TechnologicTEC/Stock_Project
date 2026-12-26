@@ -16,6 +16,14 @@
    "close": 74.12,
    "symbol": "ILG",
    "handed_close": 14.47
+  },
+  {
+   "key": "O",
+   "day": "2021-11-15",
+   "close_before": 72.74,
+   "close": 71.14,
+   "symbol": "ONL",
+   "handed_close": 21.3
   }
  ]
 }
