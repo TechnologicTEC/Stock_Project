@@ -19,6 +19,9 @@ WHAT WAS DONE OTHER THAN AS THE METHOD SAYS (said, not hidden):
     the wrong day would carry that day's step. So a fourth form writes the step the file holds on the wrong day. And the door refuses a split row that scales
     a price and no count, so "a stock dividend in the price and not in the share count" could not be planted that way: a second form puts the new shares in
     the table of days as ruled and leaves the split row out, which the door allows. The first eleven are run again unchanged.
+  - RUN A THIRD TIME, with one more plant (the second run is kept as plants_run2.json). The fourth form of the wrong day was seen, by 0.17 points over the
+    events check's line of half a point, and for a reason of the plant alone: its factor was left on the closes of the right day. A pull really made for the
+    wrong day would hold that day's closes of both companies. The fifth form writes those. The first thirteen are run again unchanged.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.returns.plants
 """
@@ -48,6 +51,7 @@ PLANTS = [  # (what, key, the ruled day, the day to look at)
     ("a wrong company's close, near (4 dollars under Embecta's)", "BDX", "2022-04-01", "2022-04-01"),
     ("the wrong day: a row made on the wrong day, with that day's step, in every table", "PNR", "2018-05-01", "2018-05-02"),
     ("a stock dividend in the returns alone: new shares in the table of days as ruled and no split row", "CBSH", "2016-11-30", "2016-11-30"),
+    ("the wrong day: a row made on the wrong day, with that day's step and both closes of that day, in every table", "PNR", "2018-05-01", "2018-05-02"),
 ]
 
 
@@ -68,9 +72,10 @@ def rewritten(text: str, start: str, new_start: str) -> str:
     return "".join(lines)
 
 
-def closes_with(body: dict, key: str, day: str, *, close: float | None = None, rate: str | None = None, in_the_terms: bool = False, new_day: str | None = None) -> dict:
-    """A copy of the result file of the closes with one event changed: another close on the day, another rate (in the factor alone, or written as the rate too), or
-    another day. The factor is the engine's, as the pull would have written it from what the copy holds: the parent's close over that and rate x the new close."""
+def closes_with(body: dict, key: str, day: str, *, close: float | None = None, rate: str | None = None, in_the_terms: bool = False, new_day: str | None = None, parent: float | None = None) -> dict:
+    """A copy of the result file of the closes with one event changed: another close on the day, another rate (in the factor alone, or written as the rate too),
+    another day, or another close of the parent. The factor is the engine's, as the pull would have written it from what the copy holds: the parent's close over
+    that and rate x the new close."""
     from research.reviews.returns.own_days import number
 
     out = copy.deepcopy(body)
@@ -78,6 +83,8 @@ def closes_with(body: dict, key: str, day: str, *, close: float | None = None, r
         if one["key"] == key and one["day"] == day:
             if close is not None:
                 one["the_check"]["close_on_the_day"] = close
+            if parent is not None:
+                one["the_series"]["close_as_traded_on_the_day"] = parent
             parent = one["the_series"]["close_as_traded_on_the_day"]
             one["the_engines_spin_off_factor"] = parent / (parent + number(rate or one["rate_after_the_day"]) * one["the_check"]["close_on_the_day"])
             if rate is not None and in_the_terms:
@@ -97,7 +104,14 @@ def copies(what: str, files, folder: Path) -> dict:
         text["days"] += f"CBSH,2016-11-30,holder,1.05,0.225,{step_on('CBSH', '2016-11-30', files):.6f},planted,planted,planted\n"
     elif what.startswith("the wrong day: a row made on the wrong day"):
         text["no_list"] = rewritten(text["no_list"], "PNR,2018-05-01,NVT,spin-off factor,0.999900,", f"PNR,2018-05-02,NVT,spin-off factor,{step_on('PNR', '2018-05-02', files):.6f},")
-        closes = closes_with(closes, "PNR", "2018-05-01", new_day="2018-05-02")
+        if "both closes" in what:                # as a pull made for the wrong day would have written it: nVent's close and Pentair's, both of 2 May
+            from research.lab import prices
+            from research.reviews.returns.own_days import handed_close
+
+            closes = closes_with(closes, "PNR", "2018-05-01", new_day="2018-05-02", close=handed_close("NVT", date(2018, 5, 2)),
+                                 parent=prices.series_step("PNR", date(2018, 5, 2), files)["close_as_traded_on_the_day"])
+        else:
+            closes = closes_with(closes, "PNR", "2018-05-01", new_day="2018-05-02")
         text["ruled"], text["terms"] = rewritten(text["ruled"], "PNR,2018-05-01,", "PNR,2018-05-02,"), rewritten(text["terms"], "PNR,2018-05-01,", "PNR,2018-05-02,")
     elif what.startswith("the wrong day"):
         text["no_list"] = rewritten(text["no_list"], "PNR,2018-05-01,", "PNR,2018-05-02,")

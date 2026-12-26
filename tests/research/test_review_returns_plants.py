@@ -34,3 +34,8 @@ def test_another_rate_changes_the_factor_alone_or_the_rate_too_and_a_day_can_be_
     assert both["rate_after_the_day"] == "1"
     moved = plants.closes_with(CLOSES, "ZD", "2021-10-08", new_day="2021-10-11")["each"][1]
     assert moved["day"] == "2021-10-11" and moved["the_engines_spin_off_factor"] == pytest.approx(114.1 / (114.1 + 64.88 / 3))
+
+
+def test_a_row_made_wholly_on_another_day_takes_both_closes_of_that_day():
+    got = plants.closes_with(CLOSES, "ZD", "2021-10-08", new_day="2021-10-11", close=60.92, parent=113.0)["each"][1]
+    assert got["the_series"]["close_as_traded_on_the_day"] == 113.0 and got["the_engines_spin_off_factor"] == pytest.approx(113.0 / (113.0 + 60.92 / 3))
