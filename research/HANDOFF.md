@@ -31,6 +31,11 @@ Its pull request is merged (26 Dec 2026). **A branch that has not merged `main` 
 
 > N. Permian's 8 months on the cover count stay let through for this branch, marked "not confirmed in a filing". They go on ruling L's list for the returns session, with the filing that would settle them.
 
+### Rulings O and P on ruling L's list, word for word (the owner, 26 Dec 2026, evening), for the seventh build
+
+> O. GNW and DLTR: the same report's balance sheet count, for the months listed. GRMN: a known limit, since it is under 10% once the thousands are taken out. GME and RGEN: left as they are, a known limit until a later report is on disk.
+> P. Permian's 8 months: the cover stands if the three reports show that it counts both classes. If not, they are blank.
+
 ### The eight names of ruling J
 
 By month and count in `phase_2/market_caps_known_wrong.csv`, which the check beside the quarter's average reads.
@@ -48,11 +53,11 @@ By month and count in `phase_2/market_caps_known_wrong.csv`, which the check bes
 
 If PG&E's filing says otherwise than ruling J expects, that file's rows change by a ruling.
 
-### Ruling L's list: what waits for a ruling before the seventh build
+### Ruling L's list: ruled by O and P, above, on 26 Dec 2026
 
 Of 108,651 member months on a cover count 69,812 can be compared with the same report's balance sheet: 1,720 are over 5% apart, 1,251 over 10% and 576 over 25% (1,372, 1,004 and 491 in the test window). **The whole
 list, 436 reports of 128 names with both counts, is `phase_2/market_caps_cover_list.csv`** (a name in both indexes is counted in each). The cover looks right in 1,153 months, the balance sheet in 93, and 5 cannot be said yet. Of the 93, 60 are ruling J's
-(CPAY, GXO, JBHT, PCG). These are left:
+(CPAY, GXO, JBHT, PCG). These were left, and rulings O and P settle them:
 
 | Name | Months | In the test window | The cover | The balance sheet | What the figures say |
 |---|---|---|---|---|---|
