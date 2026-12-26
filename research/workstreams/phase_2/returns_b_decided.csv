@@ -1,0 +1,29 @@
+key,day,ruling,goes_in,day_from,why
+WYN,2018-06-01,R,yes,,"One Wyndham Hotels share for each, at 11:59 p.m. on 31 May 2018"
+TNL,2018-06-01,R,yes,the same event as WYN's,WYN's under its later key
+HOT,2016-05-13,R,no,,"The terms are whole (0.4309 of an ILG share). The day is not: the report says it was completed on 11 May 2016, which makes the 12th the first day without it, and the close did not fall until the 13th. One report of 12 May 2016 (0001104659-16-120268) may settle it"
+JCI,2016-10-31,R,yes,,"One Adient share for ten, at 12:01 a.m. that day"
+BIIB,2017-02-02,R,yes,,"One Bioverativ share for two; regular way that day"
+KLXI,2018-09-17,R,yes,,"0.4 of a KLX Energy share; it began to trade that day"
+SPWR,2020-08-27,R,yes,,"One Maxeon share for eight, completed on 26 Aug 2020"
+PFE,2020-11-17,R,no,,"The terms are whole (0.124079 of a Viatris share). The day is not: the report says 12:01 a.m. on 16 Nov 2020, and Alpaca's typed list, which rules nothing, says the 17th. The close fell on both days, so the price cannot tell. One report of 16 Nov 2020 (0001193125-20-294847) may settle it"
+MRK,2021-06-03,R,yes,,"One tenth of an Organon share, handed out on 2 Jun 2021"
+IP,2021-10-01,R,yes,,"One Sylvamo share for eleven, at 12:01 a.m. on the day it was completed"
+IBM,2021-11-04,R,yes,,"One Kyndryl share for five, completed on 3 Nov 2021"
+O,2021-11-15,R,yes,,"One Orion share for ten, handed out on 12 Nov 2021, a Friday"
+ZBH,2022-03-01,R,yes,,"One ZimVie share for ten; regular way that day"
+BDX,2022-04-01,R,yes,,"One Embecta share for five, at 12:01 a.m. that day"
+FNF,2022-12-01,R,yes,,"68 F&G shares for 1,000, at 12:01 a.m. that day"
+FBIN,2022-12-15,R,yes,,"One MasterBrand share for each, completed after the close of 14 Dec 2022"
+JEF,2023-01-17,R,yes,,"One Vitesse share for 8.49668; regular way that day"
+GME,2025-10-03,R,no,,"The terms are whole (one warrant for ten). The warrants did not trade until 8 Oct 2025, so there is no close on the day to make a factor from. It crosses holds only from June 2024 on, inside the lockbox"
+CHTR,2016-05-18,AA,yes,,"0.9042 of a new share for each old one, that day"
+MDC,2016-12-02,Q,yes,"record day 6 Dec 2016, less two trading days",5% in shares
+LEN,2017-11-09,R,yes,"record day 10 Nov 2017, less one trading day",One class B share for 50 of either class
+PK,2017-01-17,R,no,,"Its report of 4 Jan 2017 has no such dividend in it and no call was left. It crosses no hold"
+CHRD,2022-07-01,S,yes,Alpaca's cash list,"$15.00 a share, to holders of record of 29 Jun 2022"
+HR,2022-07-21,S,yes,Alpaca's cash list,$4.82 a share
+TT,2020-03-02,T,yes,,".8824 of a share of the merged company for each share, in its own report on the first quarter of 2020, which was on disk already: it is written without the nought, and an earlier search looked for 0.8824. 29 Feb 2020 was a Saturday"
+OXY,2020-08-03,R,no,,"Its reports give 114,734,500 warrants in all, no rate a share, and no day before which a share still had them"
+AIV,2019-02-21,AA,yes,"record day 22 Feb 2019, less one trading day","$2.02 a share, the final amount, on the shares after the reverse split of 1 for 1.03119 the evening before, which the lab carries"
+AIV,2020-11-03,U,yes,Alpaca's cash list,"$8.20 a share. Its reverse split of 1 for 1.23821 came with the payment on 30 Nov 2020, and the lab carries it from 1 Dec 2020"

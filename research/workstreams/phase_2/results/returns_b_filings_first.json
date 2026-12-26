@@ -1,0 +1,154 @@
+{
+  "what_it_is": "\nTHE SEC CALLS OF PART B OF THE RETURNS (rulings R, S, T, Z and AA; the owner, 26 Dec 2026). NOTHING IS DECIDED HERE: it saves, and says what it saved.\n\n  first     27 filings, one for each event: the 25 of report 02d, HR's (ruling S), and Aimco's report for the quarter in which it paid the dividend of February 2019,\n            for the final amount (ruling AA). Each is the whole filing as sent, its exhibits too, in one call: the terms are as often in the press release as in the report\n  second    a second try, for an event whose first filing does not give its terms and its day. The rows are added only once the first are read\n\nNO MORE THAN 30 CALLS IN ALL (ruling Z), counted over both by the files saved. Over it, nothing is asked. Each is run after its own dry run, which counts with the\nfunction that fetches. 0.11 s apart, through the engine's own client. A filing already saved whole is never asked for again. No price is read.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<data> RESEARCH_ENV_FILE=<main .env>\n    python -m research.workstreams.phase_2.returns_b_filings first|second [--dry-run]\n",
+  "run": {
+    "repo_commit": "f7ca77d8b3e57b2f4177407287259df464456c8f",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "asked_for": "first",
+  "calls": 27,
+  "used_in_all": 27,
+  "allowed_in_all": 30,
+  "saved": [
+    {
+      "event": "WYN 2018-06-01",
+      "file": "CIK0001361658_0001104659-18-037818_whole.txt",
+      "bytes": 8297530
+    },
+    {
+      "event": "HOT 2016-05-13",
+      "file": "CIK0000316206_0001104659-16-121436_whole.txt",
+      "bytes": 565955
+    },
+    {
+      "event": "JCI 2016-10-31",
+      "file": "CIK0000833444_0001104659-16-153134_whole.txt",
+      "bytes": 509560
+    },
+    {
+      "event": "BIIB 2017-02-02",
+      "file": "CIK0000875045_0000875045-17-000007_whole.txt",
+      "bytes": 1600259
+    },
+    {
+      "event": "KLXI 2018-09-17",
+      "file": "CIK0001617898_0001104659-18-057602_whole.txt",
+      "bytes": 454552
+    },
+    {
+      "event": "SPWR 2020-08-27",
+      "file": "CIK0000867773_0001193125-20-231907_whole.txt",
+      "bytes": 196675
+    },
+    {
+      "event": "PFE 2020-11-17",
+      "file": "CIK0000078003_0001193125-20-298356_whole.txt",
+      "bytes": 450157
+    },
+    {
+      "event": "MRK 2021-06-03",
+      "file": "CIK0000310158_0001193125-21-180657_whole.txt",
+      "bytes": 210883
+    },
+    {
+      "event": "IP 2021-10-01",
+      "file": "CIK0000051434_0001193125-21-288895_whole.txt",
+      "bytes": 643857
+    },
+    {
+      "event": "IBM 2021-11-04",
+      "file": "CIK0000051143_0001558370-21-014643_whole.txt",
+      "bytes": 1872076
+    },
+    {
+      "event": "O 2021-11-15",
+      "file": "CIK0000726728_0001104659-21-139193_whole.txt",
+      "bytes": 1031507
+    },
+    {
+      "event": "ZBH 2022-03-01",
+      "file": "CIK0001136869_0001193125-22-061356_whole.txt",
+      "bytes": 2556000
+    },
+    {
+      "event": "BDX 2022-04-01",
+      "file": "CIK0000010795_0001193125-22-097657_whole.txt",
+      "bytes": 774562
+    },
+    {
+      "event": "FNF 2022-12-01",
+      "file": "CIK0001331875_0001331875-22-000100_whole.txt",
+      "bytes": 857478
+    },
+    {
+      "event": "FBIN 2022-12-15",
+      "file": "CIK0001519751_0001193125-22-306146_whole.txt",
+      "bytes": 1430923
+    },
+    {
+      "event": "JEF 2023-01-17",
+      "file": "CIK0000096223_0001193125-23-008896_whole.txt",
+      "bytes": 725431
+    },
+    {
+      "event": "GME 2025-10-03",
+      "file": "CIK0001326380_0001326380-25-000091_whole.txt",
+      "bytes": 813423
+    },
+    {
+      "event": "CHTR 2016-05-18",
+      "file": "CIK0001091667_0001193125-16-596195_whole.txt",
+      "bytes": 1488155
+    },
+    {
+      "event": "MDC 2016-12-02",
+      "file": "CIK0000773141_0001437749-17-001467_whole.txt",
+      "bytes": 26153595
+    },
+    {
+      "event": "LEN 2017-11-09",
+      "file": "CIK0000920760_0001193125-17-325037_whole.txt",
+      "bytes": 18698
+    },
+    {
+      "event": "PK 2017-01-17",
+      "file": "CIK0001617406_0001193125-17-001898_whole.txt",
+      "bytes": 2290942
+    },
+    {
+      "event": "CHRD 2022-07-01",
+      "file": "CIK0001486159_0001193125-22-189506_whole.txt",
+      "bytes": 20215447
+    },
+    {
+      "event": "TT 2020-03-02",
+      "file": "CIK0001466258_0001140361-20-003238_whole.txt",
+      "bytes": 347134
+    },
+    {
+      "event": "OXY 2020-08-03",
+      "file": "CIK0000797468_0001140361-20-017320_whole.txt",
+      "bytes": 236133
+    },
+    {
+      "event": "AIV 2019-02-21",
+      "file": "CIK0000922864_0000922864-19-000005_whole.txt",
+      "bytes": 91458
+    },
+    {
+      "event": "HR 2022-07-21",
+      "file": "CIK0001360604_0001193125-22-202185_whole.txt",
+      "bytes": 5026024
+    },
+    {
+      "event": "AIV 2019-02-21, the final amount",
+      "file": "CIK0000922864_0000922864-19-000024_whole.txt",
+      "bytes": 5647526
+    }
+  ]
+}
