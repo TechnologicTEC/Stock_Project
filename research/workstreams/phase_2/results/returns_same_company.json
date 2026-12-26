@@ -1,0 +1,450 @@
+{
+  "what_it_is": "\nOTHER KEYS OF ONE COMPANY, for part A of the returns (26 Dec 2026). The rules are Section 2 of returns_method.md, committed first: every ruling on a price is held\nto every other key of the same company, whether or not the two share 20 days of bars. NOTHING IS CHANGED, no call is made and no return is computed.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_same_company\n",
+  "run": {
+    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "groups": [
+    [
+      "AA",
+      "ARNC",
+      "HWM"
+    ],
+    [
+      "CHK",
+      "EXE"
+    ],
+    [
+      "CHRD",
+      "OAS"
+    ],
+    [
+      "DD",
+      "DWDP"
+    ],
+    [
+      "DISCA",
+      "WBD"
+    ],
+    [
+      "DPS",
+      "KDP"
+    ],
+    [
+      "EHC",
+      "HLS"
+    ],
+    [
+      "FBHS",
+      "FBIN"
+    ],
+    [
+      "FOX",
+      "FOXA"
+    ],
+    [
+      "FTR",
+      "FYBR"
+    ],
+    [
+      "GOOG",
+      "GOOGL"
+    ],
+    [
+      "IQV",
+      "Q"
+    ],
+    [
+      "JCI",
+      "TYC"
+    ],
+    [
+      "NWS",
+      "NWSA"
+    ],
+    [
+      "TFCF",
+      "TFCFA"
+    ],
+    [
+      "TNL",
+      "WYN"
+    ],
+    [
+      "UA",
+      "UA/UAA",
+      "UAA"
+    ]
+  ],
+  "rulings_that_act": 370,
+  "rulings_held_to_another_key": 16,
+  "by_state": {
+    "lacks the row and carries the same": 1,
+    "no bars of its own across the day": 4,
+    "LACKS THE ROW AND CARRIES ANOTHER AMOUNT": 3,
+    "has the row": 8
+  },
+  "held": [
+    {
+      "table": "split_list_fixes.csv",
+      "key": "ARNC",
+      "day": "2020-04-01",
+      "other_key": "AA",
+      "state": "lacks the row and carries the same",
+      "carried": null,
+      "the_other_carries": 1.000119,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2026-11-30"
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "key": "ARNC",
+      "day": "2020-04-01",
+      "other_key": "HWM",
+      "state": "no bars of its own across the day",
+      "carried": null,
+      "the_other_carries": null,
+      "the_other_a_member": [
+        "2020-04-30",
+        "2026-11-30"
+      ]
+    },
+    {
+      "table": "../phase_2/days_as_ruled.csv",
+      "key": "CHRD",
+      "day": "2022-07-01",
+      "other_key": "OAS",
+      "state": "LACKS THE ROW AND CARRIES ANOTHER AMOUNT",
+      "carried": 1.140647,
+      "the_other_carries": 1.0,
+      "the_other_a_member": [
+        "2018-05-31",
+        "2019-11-29"
+      ]
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "key": "CHRD",
+      "day": "2023-11-13",
+      "other_key": "OAS",
+      "state": "no bars of its own across the day",
+      "carried": 1.007759,
+      "the_other_carries": null,
+      "the_other_a_member": [
+        "2018-05-31",
+        "2019-11-29"
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "key": "DD",
+      "day": "2019-04-02",
+      "other_key": "DWDP",
+      "state": "has the row",
+      "carried": 1.513759,
+      "the_other_carries": 1.51405,
+      "the_other_a_member": [
+        "2017-09-29",
+        "2019-05-31"
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "key": "DD",
+      "day": "2019-06-03",
+      "other_key": "DWDP",
+      "state": "has the row",
+      "carried": 0.442021,
+      "the_other_carries": 0.441939,
+      "the_other_a_member": [
+        "2017-09-29",
+        "2019-05-31"
+      ]
+    },
+    {
+      "table": "../phase_2/days_as_ruled.csv",
+      "key": "DPS",
+      "day": "2018-07-10",
+      "other_key": "KDP",
+      "state": "has the row",
+      "carried": 5.67553,
+      "the_other_carries": 5.67553,
+      "the_other_a_member": [
+        "2022-06-30",
+        "2026-11-30"
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "other_key": "DD",
+      "state": "has the row",
+      "carried": 1.51405,
+      "the_other_carries": 1.513759,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2026-11-30"
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "other_key": "DD",
+      "state": "has the row",
+      "carried": 0.441939,
+      "the_other_carries": 0.442021,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2026-11-30"
+      ]
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "key": "EHC",
+      "day": "2022-07-01",
+      "other_key": "HLS",
+      "state": "LACKS THE ROW AND CARRIES ANOTHER AMOUNT",
+      "carried": 1.244306,
+      "the_other_carries": 1.256043,
+      "the_other_a_member": [
+        "2016-11-30",
+        "2017-12-29"
+      ]
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "key": "FBIN",
+      "day": "2022-12-15",
+      "other_key": "FBHS",
+      "state": "LACKS THE ROW AND CARRIES ANOTHER AMOUNT",
+      "carried": 1.133634,
+      "the_other_carries": 1.000082,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2016-05-31"
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "key": "JCI",
+      "day": "2016-09-06",
+      "other_key": "TYC",
+      "state": "no bars of its own across the day",
+      "carried": null,
+      "the_other_carries": null,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2016-08-31"
+      ]
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "key": "JCI",
+      "day": "2016-10-31",
+      "other_key": "TYC",
+      "state": "no bars of its own across the day",
+      "carried": 1.112872,
+      "the_other_carries": null,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2016-08-31"
+      ]
+    },
+    {
+      "table": "../phase_2/days_as_ruled.csv",
+      "key": "KDP",
+      "day": "2018-07-10",
+      "other_key": "DPS",
+      "state": "has the row",
+      "carried": 5.67553,
+      "the_other_carries": 5.67553,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2018-06-29"
+      ]
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "key": "TNL",
+      "day": "2018-06-01",
+      "other_key": "WYN",
+      "state": "has the row",
+      "carried": 2.260521,
+      "the_other_carries": 2.260521,
+      "the_other_a_member": [
+        "2015-12-31",
+        "2018-04-30"
+      ]
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "key": "WYN",
+      "day": "2018-06-01",
+      "other_key": "TNL",
+      "state": "has the row",
+      "carried": 2.260521,
+      "the_other_carries": 2.260521,
+      "the_other_a_member": [
+        "2018-05-31",
+        "2026-11-30"
+      ]
+    }
+  ],
+  "days_apart": [
+    {
+      "keys": [
+        "CHRD",
+        "OAS"
+      ],
+      "day": "2022-03-18",
+      "carried": [
+        1.020546,
+        1.0
+      ],
+      "dividends_listed": [
+        3.0,
+        0.0
+      ],
+      "closes_as_traded": [
+        150.86,
+        148.93
+      ],
+      "members": {
+        "CHRD": [
+          "2023-03-31",
+          "2026-11-30"
+        ],
+        "OAS": [
+          "2018-05-31",
+          "2019-11-29"
+        ]
+      }
+    },
+    {
+      "keys": [
+        "CHRD",
+        "OAS"
+      ],
+      "day": "2022-05-31",
+      "carried": [
+        1.018802,
+        1.0
+      ],
+      "dividends_listed": [
+        2.94,
+        0.0
+      ],
+      "closes_as_traded": [
+        161.79,
+        158.73
+      ],
+      "members": {
+        "CHRD": [
+          "2023-03-31",
+          "2026-11-30"
+        ],
+        "OAS": [
+          "2018-05-31",
+          "2019-11-29"
+        ]
+      }
+    },
+    {
+      "keys": [
+        "CHRD",
+        "OAS"
+      ],
+      "day": "2022-07-01",
+      "carried": [
+        1.140647,
+        1.0
+      ],
+      "dividends_listed": [
+        15.0,
+        0.0
+      ],
+      "closes_as_traded": [
+        121.65,
+        109.3
+      ],
+      "members": {
+        "CHRD": [
+          "2023-03-31",
+          "2026-11-30"
+        ],
+        "OAS": [
+          "2018-05-31",
+          "2019-11-29"
+        ]
+      }
+    },
+    {
+      "keys": [
+        "EHC",
+        "HLS"
+      ],
+      "day": "2022-07-01",
+      "carried": [
+        1.244306,
+        1.256043
+      ],
+      "dividends_listed": [
+        0.0,
+        0.0
+      ],
+      "closes_as_traded": [
+        56.05,
+        46.54
+      ],
+      "members": {
+        "EHC": [
+          "2018-01-31",
+          "2026-11-30"
+        ],
+        "HLS": [
+          "2016-11-30",
+          "2017-12-29"
+        ]
+      }
+    },
+    {
+      "keys": [
+        "FBHS",
+        "FBIN"
+      ],
+      "day": "2022-12-15",
+      "carried": [
+        1.000082,
+        1.133634
+      ],
+      "dividends_listed": [
+        0.0,
+        0.0
+      ],
+      "closes_as_traded": [
+        61.9,
+        57.62
+      ],
+      "members": {
+        "FBHS": [
+          "2015-12-31",
+          "2016-05-31"
+        ],
+        "FBIN": [
+          "2016-06-30",
+          "2026-11-30"
+        ]
+      }
+    }
+  ]
+}

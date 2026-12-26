@@ -1,0 +1,48 @@
+{
+  "what_it_is": "\nWHAT EACH FILING OF PART B SAYS, held to the saved filing word for word, and what follows for the event by ruling R: \"An event goes in only if a filing gives its\nterms and its day. Any other stays out and is named.\" Written and committed before any price is changed. No call, no price, no return.\n\n  returns_b_said.csv      each sentence: the event, what it gives, the filing\n  returns_b_decided.csv   each event asked about: goes in or stays out, and why. The first day without it is\n                            the day named, where it began at 12:01 a.m. that day or the new shares began to trade \"regular way\" that day\n                            the next trading day, where it was completed on a day at no hour, or after the close\n                            by the exchange's own rule from the record day, for a dividend: two trading days before it until 4 Sep 2017, one from then on\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_b_said\n",
+  "run": {
+    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "sentences_held": 51,
+  "filings": 29,
+  "decided": 28,
+  "goes_in": [
+    "WYN 2018-06-01",
+    "TNL 2018-06-01",
+    "JCI 2016-10-31",
+    "BIIB 2017-02-02",
+    "KLXI 2018-09-17",
+    "SPWR 2020-08-27",
+    "MRK 2021-06-03",
+    "IP 2021-10-01",
+    "IBM 2021-11-04",
+    "O 2021-11-15",
+    "ZBH 2022-03-01",
+    "BDX 2022-04-01",
+    "FNF 2022-12-01",
+    "FBIN 2022-12-15",
+    "JEF 2023-01-17",
+    "CHTR 2016-05-18",
+    "MDC 2016-12-02",
+    "LEN 2017-11-09",
+    "CHRD 2022-07-01",
+    "HR 2022-07-21",
+    "TT 2020-03-02",
+    "AIV 2019-02-21",
+    "AIV 2020-11-03"
+  ],
+  "stays_out": {
+    "HOT 2016-05-13": "The terms are whole (0.4309 of an ILG share). The day is not: the report says it was completed on 11 May 2016, which makes the 12th the first day without it, and the close did not fall until the 13th. One report of 12 May 2016 (0001104659-16-120268) may settle it",
+    "PFE 2020-11-17": "The terms are whole (0.124079 of a Viatris share). The day is not: the report says 12:01 a.m. on 16 Nov 2020, and Alpaca's typed list, which rules nothing, says the 17th. The close fell on both days, so the price cannot tell. One report of 16 Nov 2020 (0001193125-20-294847) may settle it",
+    "GME 2025-10-03": "The terms are whole (one warrant for ten). The warrants did not trade until 8 Oct 2025, so there is no close on the day to make a factor from. It crosses holds only from June 2024 on, inside the lockbox",
+    "PK 2017-01-17": "Its report of 4 Jan 2017 has no such dividend in it and no call was left. It crosses no hold",
+    "OXY 2020-08-03": "Its reports give 114,734,500 warrants in all, no rate a share, and no day before which a share still had them"
+  }
+}

@@ -182,6 +182,16 @@ def test_a_plant_takes_out_the_one_row_it_names(tmp_path):
         plants.without(table, "AA", tmp_path / "out")
 
 
+def test_a_spin_off_at_the_vendors_own_amount_is_held_to_a_holder_only_where_a_close_is_on_disk():
+    from research.workstreams.phase_2 import returns_b_own_amount as own
+
+    # 100 before, 80 after, 20 taken out: a quarter of a new share the vendor puts at 80, and which closed at 88
+    got = own.measured(100.0, 80.0, 1.25, 0.25, 88.0)
+    assert got["the_vendors_price_of_one_new_share"] == 80.0 and got["a_holders_day"] == 0.02 and got["gap"] == -0.02 and got["over_one_point"] is True
+    without = own.measured(100.0, 80.0, 1.25, 0.25, None)
+    assert "gap" not in without and without["one_point_is_this_much_of_a_new_share"] == 4.0
+
+
 def test_only_a_filing_as_sent_is_saved():
     assert filings.is_whole(b"<SEC-DOCUMENT>0001-18-1.txt : 20180604\n<DOCUMENT>\n<TYPE>8-K")
     assert not filings.is_whole(b"<!DOCTYPE html><title>Your request</title>")

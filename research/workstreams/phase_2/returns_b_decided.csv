@@ -23,7 +23,7 @@ LEN,2017-11-09,R,yes,"record day 10 Nov 2017, less one trading day",One class B 
 PK,2017-01-17,R,no,,"Its report of 4 Jan 2017 has no such dividend in it and no call was left. It crosses no hold"
 CHRD,2022-07-01,S,yes,Alpaca's cash list,"$15.00 a share, to holders of record of 29 Jun 2022"
 HR,2022-07-21,S,yes,Alpaca's cash list,$4.82 a share
-TT,2020-03-02,T,yes,,".8824 of a share of the merged company for each share, in its own report on the first quarter of 2020, which was on disk already: it is written without the nought, and an earlier search looked for 0.8824. 29 Feb 2020 was a Saturday"
+TT,2020-03-02,T,yes,,".8824 of a share of the merged company for each share, in its own report on the first quarter of 2020, which was on disk already: it is written without the nought, which may be why it was missed. 29 Feb 2020 was a Saturday"
 OXY,2020-08-03,R,no,,"Its reports give 114,734,500 warrants in all, no rate a share, and no day before which a share still had them"
 AIV,2019-02-21,AA,yes,"record day 22 Feb 2019, less one trading day","$2.02 a share, the final amount, on the shares after the reverse split of 1 for 1.03119 the evening before, which the lab carries"
 AIV,2020-11-03,U,yes,Alpaca's cash list,"$8.20 a share. Its reverse split of 1 for 1.23821 came with the payment on 30 Nov 2020, and the lab carries it from 1 Dec 2020"

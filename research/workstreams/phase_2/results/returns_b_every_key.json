@@ -1,0 +1,1062 @@
+{
+  "what_it_is": "\nEVERY KEY AND DAY, BEFORE AND AFTER PART B OF THE RETURNS (rulings Q to BB, 26 Dec 2026). \"No ruled event may be missing, none taken out twice, and no key or day\nchanged that no ruling names. Show that last point over every key.\" No call is made. Each figure is a level on two days that follow each other.\n\n  save <name>   for each key and each of its own traded days: the lab's day in the fully adjusted closes (what a return is read from) and in the split-adjusted closes\n                (what momentum reads), as the close over the day before's; and what the day does to a share count. Kept in the data folder's scratch as\n                returns_part_b_<name>.parquet. `before` was saved with the code and the tables of the commit named in it, before any price was changed\n  compare       every key and day in which one of the three differs between `before` and `after`, held to returns_b_ruled.csv: each ruled row once, and nothing else.\n                For each, the day before and after beside a holder's, worked out here from the terms and the closes as traded, and not by the lab's doors\n\nA HOLDER'S DAY: what one old share became by the close, in new shares, in shares handed out and in cash, over the close before. For ruling S it is the dividend taken\nout once in the vendor's own way (the close before over that close less the dividend), and the holder's figure is shown beside it.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_b_every_key save before|after ; ... compare\n",
+  "run": {
+    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "key_days": [
+    3256220,
+    3256220
+  ],
+  "keys": [
+    1416,
+    1416
+  ],
+  "changed": 54,
+  "ruled": 54,
+  "changed_in": {
+    "returns": 54,
+    "momentum": 43,
+    "count": 17
+  },
+  "wrong": {
+    "changed_and_no_ruling_names_it": [],
+    "ruled_and_not_changed": [],
+    "changed_and_not_as_ruled": [],
+    "ruled_on_a_day_the_lab_does_not_have": []
+  },
+  "each": [
+    {
+      "key": "YUM",
+      "day": "2016-11-01",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        86.28,
+        60.69
+      ],
+      "handed_out_close": 26.19,
+      "the_labs_day_before": 0.7033379694019471,
+      "the_labs_day_after": 1.0069541029207232,
+      "as_ruled": 1.0069541029207232,
+      "a_holders_day": 1.0069541029207232,
+      "momentum_before": 0.7034075104311543,
+      "momentum_after": 1.0069541029207232,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "CTXS",
+      "day": "2017-02-01",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        91.19,
+        71.24
+      ],
+      "handed_out_close": 106.6,
+      "the_labs_day_before": 0.781285746968657,
+      "the_labs_day_after": 0.9821098960478123,
+      "as_ruled": 0.9821098960478123,
+      "a_holders_day": 0.9821098960478123,
+      "momentum_before": 0.7812260116240816,
+      "momentum_after": 0.9821098960478124,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "ASH",
+      "day": "2017-05-15",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        121.75,
+        62.93
+      ],
+      "handed_out_close": 22.96,
+      "the_labs_day_before": 0.5168528411850413,
+      "the_labs_day_after": 1.034603371498973,
+      "as_ruled": 1.0346033714989733,
+      "a_holders_day": 1.0346033714989733,
+      "momentum_before": 0.5168788501026694,
+      "momentum_after": 1.034603371498973,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "PNR",
+      "day": "2018-05-01",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        67.28,
+        44.82
+      ],
+      "handed_out_close": 22.72,
+      "the_labs_day_before": 0.666104837350413,
+      "the_labs_day_after": 1.0038644470868014,
+      "as_ruled": 1.0038644470868012,
+      "a_holders_day": 1.0038644470868012,
+      "momentum_before": 0.6661712247324614,
+      "momentum_after": 1.0038644470868012,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        30.52,
+        76.1
+      ],
+      "handed_out_close": 24.81,
+      "the_labs_day_before": 2.4930681133212778,
+      "the_labs_day_after": 1.1019513942849328,
+      "as_ruled": 1.1021188291830493,
+      "a_holders_day": 1.1021188291830493,
+      "momentum_before": 2.4934469200524245,
+      "momentum_after": 1.1021188291830495,
+      "count_before": 1.0,
+      "count_after": 0.3333333333333333
+    },
+    {
+      "key": "KAR",
+      "day": "2019-06-28",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        62.08,
+        25.0
+      ],
+      "handed_out_close": 38.78,
+      "the_labs_day_before": 0.4026879044300647,
+      "the_labs_day_after": 1.027384020618557,
+      "as_ruled": 1.0273840206185567,
+      "a_holders_day": 1.0273840206185567,
+      "momentum_before": 0.4027061855670103,
+      "momentum_after": 1.0273840206185567,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "SNX",
+      "day": "2020-12-01",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        160.31,
+        76.02
+      ],
+      "handed_out_close": 105.0,
+      "the_labs_day_before": 0.47423440327011995,
+      "the_labs_day_after": 1.1291871998003868,
+      "as_ruled": 1.1291871998003866,
+      "a_holders_day": 1.1291871998003866,
+      "momentum_before": 0.47420622543821345,
+      "momentum_after": 1.1291871998003866,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "XPO",
+      "day": "2021-08-02",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        138.69,
+        83.95
+      ],
+      "handed_out_close": 63.07,
+      "the_labs_day_before": 0.6052600402795878,
+      "the_labs_day_after": 1.0600620087965966,
+      "as_ruled": 1.0600620087965968,
+      "a_holders_day": 1.0600620087965968,
+      "momentum_before": 0.60530679933665,
+      "momentum_after": 1.0600620087965966,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "ZD",
+      "day": "2021-10-08",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        142.84,
+        114.1
+      ],
+      "handed_out_close": 64.88,
+      "the_labs_day_before": 0.7987958555026603,
+      "the_labs_day_after": 0.9502006907495565,
+      "as_ruled": 0.9502006907495565,
+      "a_holders_day": 0.9502006907495565,
+      "momentum_before": 0.7987958555026603,
+      "momentum_after": 0.9502006907495565,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        39.06,
+        70.45
+      ],
+      "handed_out_close": 44.88,
+      "the_labs_day_before": 0.6012118108892303,
+      "the_labs_day_after": 0.9842123229220003,
+      "as_ruled": 0.9842123229220003,
+      "a_holders_day": 0.9842123229220003,
+      "momentum_before": 0.6012118108892303,
+      "momentum_after": 0.9842123229220003,
+      "count_before": 0.3333333333333333,
+      "count_after": 0.3333333333333333
+    },
+    {
+      "key": "VYX",
+      "day": "2023-10-17",
+      "ruling": "Q",
+      "how": "handed out",
+      "closes_as_traded": [
+        27.08,
+        16.18
+      ],
+      "handed_out_close": 21.34,
+      "the_labs_day_before": 0.5974889217134417,
+      "the_labs_day_after": 0.9915066469719351,
+      "as_ruled": 0.9915066469719351,
+      "a_holders_day": 0.9915066469719351,
+      "momentum_before": 0.5974889217134417,
+      "momentum_after": 0.9915066469719351,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "WYN",
+      "day": "2018-06-01",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        108.44,
+        48.71
+      ],
+      "handed_out_close": 61.4,
+      "the_labs_day_before": 0.4491707811115331,
+      "the_labs_day_after": 1.015400221320546,
+      "as_ruled": 1.015400221320546,
+      "a_holders_day": 1.015400221320546,
+      "momentum_before": 0.449188491331612,
+      "momentum_after": 1.015400221320546,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "TNL",
+      "day": "2018-06-01",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        108.44,
+        48.71
+      ],
+      "handed_out_close": 61.4,
+      "the_labs_day_before": 0.4491707811115331,
+      "the_labs_day_after": 1.015400221320546,
+      "as_ruled": 1.015400221320546,
+      "a_holders_day": 1.015400221320546,
+      "momentum_before": 0.449188491331612,
+      "momentum_after": 1.015400221320546,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "JCI",
+      "day": "2016-10-31",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        43.76,
+        40.32
+      ],
+      "handed_out_close": 45.51,
+      "the_labs_day_before": 0.9213419791372991,
+      "the_labs_day_after": 1.0253884826325412,
+      "as_ruled": 1.0253884826325412,
+      "a_holders_day": 1.0253884826325412,
+      "momentum_before": 0.9213893967093236,
+      "momentum_after": 1.0253884826325412,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "BIIB",
+      "day": "2017-02-02",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        281.69,
+        264.23
+      ],
+      "handed_out_close": 44.98,
+      "the_labs_day_before": 0.9380169690084845,
+      "the_labs_day_after": 1.0178565089282545,
+      "as_ruled": 1.0178565089282545,
+      "a_holders_day": 1.0178565089282545,
+      "momentum_before": 0.9380169690084845,
+      "momentum_after": 1.0178565089282545,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "KLXI",
+      "day": "2018-09-17",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        73.6,
+        62.42
+      ],
+      "handed_out_close": 29.99,
+      "the_labs_day_before": 0.8480978260869566,
+      "the_labs_day_after": 1.011086956521739,
+      "as_ruled": 1.011086956521739,
+      "a_holders_day": 1.011086956521739,
+      "momentum_before": 0.8480978260869566,
+      "momentum_after": 1.011086956521739,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "SPWR",
+      "day": "2020-08-27",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        13.62,
+        11.045
+      ],
+      "handed_out_close": 19.0,
+      "the_labs_day_before": 0.8109502831969793,
+      "the_labs_day_after": 0.985315712187959,
+      "as_ruled": 0.9853157121879589,
+      "a_holders_day": 0.9853157121879589,
+      "momentum_before": 0.8109502831969793,
+      "momentum_after": 0.9853284563606574,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "MRK",
+      "day": "2021-06-03",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        75.87,
+        73.91
+      ],
+      "handed_out_close": 37.0,
+      "the_labs_day_before": 0.9742106908408878,
+      "the_labs_day_after": 1.022933965994464,
+      "as_ruled": 1.022933965994464,
+      "a_holders_day": 1.022933965994464,
+      "momentum_before": 0.9741663371556609,
+      "momentum_after": 1.022933965994464,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "IP",
+      "day": "2021-10-01",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        55.92,
+        53.26
+      ],
+      "handed_out_close": 33.0,
+      "the_labs_day_before": 0.9523485364193328,
+      "the_labs_day_after": 1.006080114449213,
+      "as_ruled": 1.006080114449213,
+      "a_holders_day": 1.006080114449213,
+      "momentum_before": 0.9524320457796852,
+      "momentum_after": 1.006080114449213,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "IBM",
+      "day": "2021-11-04",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        127.13,
+        120.85
+      ],
+      "handed_out_close": 26.38,
+      "the_labs_day_before": 0.950608995876091,
+      "the_labs_day_after": 0.9921025721702195,
+      "as_ruled": 0.9921025721702195,
+      "a_holders_day": 0.9921025721702195,
+      "momentum_before": 0.9506017462440022,
+      "momentum_after": 0.9921025721702194,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "ZBH",
+      "day": "2022-03-01",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        127.19,
+        124.14
+      ],
+      "handed_out_close": 25.53,
+      "the_labs_day_before": 0.9760479041916168,
+      "the_labs_day_after": 0.9960924600990645,
+      "as_ruled": 0.9960924600990644,
+      "a_holders_day": 0.9960924600990644,
+      "momentum_before": 0.9760201273685039,
+      "momentum_after": 0.9960924600990644,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "BDX",
+      "day": "2022-04-01",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        266.0,
+        262.5
+      ],
+      "handed_out_close": 30.5,
+      "the_labs_day_before": 0.9868503118503119,
+      "the_labs_day_after": 1.0097744360902254,
+      "as_ruled": 1.0097744360902257,
+      "a_holders_day": 1.0097744360902257,
+      "momentum_before": 0.9868421052631579,
+      "momentum_after": 1.0097744360902257,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "FNF",
+      "day": "2022-12-01",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        40.36,
+        38.54
+      ],
+      "handed_out_close": 19.13,
+      "the_labs_day_before": 0.9549984898822108,
+      "the_labs_day_after": 0.9871367690782955,
+      "as_ruled": 0.9871367690782954,
+      "a_holders_day": 0.9871367690782954,
+      "momentum_before": 0.9549058473736373,
+      "momentum_after": 0.9871367690782954,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "FBIN",
+      "day": "2022-12-15",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        61.9,
+        57.62
+      ],
+      "handed_out_close": 7.7,
+      "the_labs_day_before": 0.9309330102129132,
+      "the_labs_day_after": 1.0552504038772212,
+      "as_ruled": 1.0552504038772212,
+      "a_holders_day": 1.0552504038772212,
+      "momentum_before": 0.9308562197092084,
+      "momentum_after": 1.0552504038772212,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "JEF",
+      "day": "2023-01-17",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        40.47,
+        38.32
+      ],
+      "handed_out_close": 14.4,
+      "the_labs_day_before": 0.9468706536856745,
+      "the_labs_day_after": 0.9887516582168309,
+      "as_ruled": 0.9887516582168308,
+      "a_holders_day": 0.9887516582168308,
+      "momentum_before": 0.9468742278230788,
+      "momentum_after": 0.9887516582168309,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "LEN",
+      "day": "2017-11-09",
+      "ruling": "R",
+      "how": "handed out",
+      "closes_as_traded": [
+        58.56,
+        58.93
+      ],
+      "handed_out_close": 49.88,
+      "the_labs_day_before": 1.0064556434818825,
+      "the_labs_day_after": 1.023353825136612,
+      "as_ruled": 1.0233538251366119,
+      "a_holders_day": 1.0233538251366119,
+      "momentum_before": 1.0063183060109289,
+      "momentum_after": 1.0233538251366119,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "ruling": "T",
+      "how": "handed out",
+      "closes_as_traded": [
+        129.04,
+        100.55
+      ],
+      "handed_out_close": 32.8,
+      "the_labs_day_before": 0.8863484167224721,
+      "the_labs_day_after": 1.0035705249116416,
+      "as_ruled": 1.0035083694978302,
+      "a_holders_day": 1.0035083694978302,
+      "momentum_before": 0.886293521375055,
+      "momentum_after": 1.00350836949783,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "CBSH",
+      "day": "2016-11-30",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        57.5,
+        54.81
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9570193879934594,
+      "the_labs_day_after": 1.0048703573931324,
+      "as_ruled": 1.0048101265822786,
+      "a_holders_day": 1.0047913043478263,
+      "momentum_before": 0.9532173913043479,
+      "momentum_after": 1.0008782608695652,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2017-11-29",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        58.33,
+        57.13
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9832313618853388,
+      "the_labs_day_after": 1.0323929299796057,
+      "as_ruled": 1.0323810343343949,
+      "a_holders_day": 1.0322561289216527,
+      "momentum_before": 0.9794273958511915,
+      "momentum_after": 1.0283987656437512,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2018-11-29",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        66.28,
+        62.09
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.940251572327044,
+      "the_labs_day_after": 0.9872641509433958,
+      "as_ruled": 0.9871224165341813,
+      "a_holders_day": 0.9871680748340375,
+      "momentum_before": 0.9367833433916717,
+      "momentum_after": 0.9836225105612554,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2019-12-02",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        67.03,
+        63.55
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9518440665010511,
+      "the_labs_day_after": 0.9994362698261039,
+      "as_ruled": 0.9993634865957767,
+      "a_holders_day": 0.9993659555422947,
+      "momentum_before": 0.9480829479337609,
+      "momentum_after": 0.995487095330449,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2020-12-01",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        65.96,
+        63.12
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9765132709566546,
+      "the_labs_day_after": 1.0089206880803774,
+      "as_ruled": 1.0089206880803776,
+      "a_holders_day": 1.0088841722255912,
+      "momentum_before": 0.9569436021831413,
+      "momentum_after": 1.0047907822922986,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2021-12-01",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        69.8,
+        65.25
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.952580927384077,
+      "the_labs_day_after": 0.9852597519324107,
+      "as_ruled": 0.9852597519324107,
+      "a_holders_day": 0.9853151862464185,
+      "momentum_before": 0.934813753581662,
+      "momentum_after": 0.9815544412607451,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2022-12-01",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        74.92,
+        70.8
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9618912080961416,
+      "the_labs_day_after": 0.9957805907172994,
+      "as_ruled": 0.9957805907172996,
+      "a_holders_day": 0.9957955152162307,
+      "momentum_before": 0.9450080085424453,
+      "momentum_after": 0.9922584089695674,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2023-12-01",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        50.57,
+        49.53
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.0054409430968034,
+      "the_labs_day_after": 1.033926441351889,
+      "as_ruled": 1.0339264413518887,
+      "a_holders_day": 1.0337453035396482,
+      "momentum_before": 0.9794344473007712,
+      "momentum_after": 1.0284061696658098,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2024-12-03",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        73.15,
+        68.75
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9571041541240217,
+      "the_labs_day_after": 0.9904980790340286,
+      "as_ruled": 0.9904980790340284,
+      "a_holders_day": 0.9905331510594667,
+      "momentum_before": 0.9398496240601503,
+      "momentum_after": 0.9868421052631576,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CBSH",
+      "day": "2025-12-02",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        54.5,
+        50.59
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9514487079091621,
+      "the_labs_day_after": 0.9796127247579531,
+      "as_ruled": 0.9796127247579531,
+      "a_holders_day": 0.9797155963302754,
+      "momentum_before": 0.928256880733945,
+      "momentum_after": 0.9746697247706423,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "TR",
+      "day": "2016-03-04",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        34.0,
+        33.45
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9862313139260425,
+      "the_labs_day_after": 1.015818253343824,
+      "as_ruled": 1.0160277204364496,
+      "a_holders_day": 1.0159852941176473,
+      "momentum_before": 0.9838235294117648,
+      "momentum_after": 1.0133382352941176,
+      "count_before": 1.0,
+      "count_after": 1.03
+    },
+    {
+      "key": "TR",
+      "day": "2017-03-03",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        39.65,
+        38.05
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9619111259605747,
+      "the_labs_day_after": 0.9907684597393919,
+      "as_ruled": 0.9906850353892822,
+      "a_holders_day": 0.9907061790668349,
+      "momentum_before": 0.9596469104665826,
+      "momentum_after": 0.9884363177805798,
+      "count_before": 1.0,
+      "count_after": 1.03
+    },
+    {
+      "key": "TR",
+      "day": "2018-03-05",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        33.85,
+        32.15
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9523255813953488,
+      "the_labs_day_after": 0.9808953488372092,
+      "as_ruled": 0.980879739336493,
+      "a_holders_day": 0.9809305760709011,
+      "momentum_before": 0.949778434268833,
+      "momentum_after": 0.9782717872968981,
+      "count_before": 1.0,
+      "count_after": 1.03
+    },
+    {
+      "key": "TR",
+      "day": "2019-03-04",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        37.09,
+        36.45
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.984965034965035,
+      "the_labs_day_after": 1.014513986013986,
+      "as_ruled": 1.0146891891891892,
+      "a_holders_day": 1.0146535454300352,
+      "momentum_before": 0.9827446751145861,
+      "momentum_after": 1.0122270153680237,
+      "count_before": 1.0,
+      "count_after": 1.03
+    },
+    {
+      "key": "MDC",
+      "day": "2016-12-02",
+      "ruling": "Q",
+      "how": "once",
+      "closes_as_traded": [
+        26.59,
+        25.45
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.9570990806945863,
+      "the_labs_day_after": 1.0049540347293158,
+      "as_ruled": 1.0049830763444905,
+      "a_holders_day": 1.0049830763444905,
+      "momentum_before": 0.9571267393757051,
+      "momentum_after": 1.0049830763444905,
+      "count_before": 1.0,
+      "count_after": 1.05
+    },
+    {
+      "key": "CHTR",
+      "day": "2016-05-18",
+      "ruling": "AA",
+      "how": "once",
+      "closes_as_traded": [
+        203.36,
+        227.41
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.1182631785995278,
+      "the_labs_day_after": 1.011133566089693,
+      "as_ruled": 1.0111335660896932,
+      "a_holders_day": 1.0111335660896932,
+      "momentum_before": 1.1182631785995278,
+      "momentum_after": 1.011133566089693,
+      "count_before": 1.0,
+      "count_after": 0.9042
+    },
+    {
+      "key": "WTW",
+      "day": "2021-12-30",
+      "ruling": "S",
+      "how": "once",
+      "closes_as_traded": [
+        238.43,
+        237.12
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.0380535055350553,
+      "the_labs_day_after": 0.9978538063375836,
+      "as_ruled": 0.9978538063375837,
+      "a_holders_day": 0.9978610074235625,
+      "momentum_before": 0.9945057249507193,
+      "momentum_after": 0.9945057249507193,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "CHRD",
+      "day": "2022-07-01",
+      "ruling": "S",
+      "how": "once",
+      "closes_as_traded": [
+        121.65,
+        109.3
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.0414330977333657,
+      "the_labs_day_after": 1.0248476324425693,
+      "as_ruled": 1.024847632442569,
+      "a_holders_day": 1.021783806000822,
+      "momentum_before": 0.898479243732018,
+      "momentum_after": 0.898479243732018,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "HR",
+      "day": "2022-07-21",
+      "ruling": "S",
+      "how": "once",
+      "closes_as_traded": [
+        29.19,
+        24.51
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.2544217687074832,
+      "the_labs_day_after": 1.0057447681575706,
+      "as_ruled": 1.0057447681575709,
+      "a_holders_day": 1.0047961630695443,
+      "momentum_before": 0.8396711202466598,
+      "momentum_after": 0.8396711202466598,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "VC",
+      "day": "2016-01-25",
+      "ruling": "U",
+      "how": "holder",
+      "closes_as_traded": [
+        103.15,
+        62.12
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.0398018448923811,
+      "the_labs_day_after": 1.0229762481822586,
+      "as_ruled": 1.0229762481822589,
+      "a_holders_day": 1.0229762481822589,
+      "momentum_before": 0.6022297624818226,
+      "momentum_after": 0.6022297624818226,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "MLI",
+      "day": "2017-03-10",
+      "ruling": "U",
+      "how": "holder",
+      "closes_as_traded": [
+        38.93,
+        33.18
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.0726628267611875,
+      "the_labs_day_after": 1.057796044181865,
+      "as_ruled": 1.0577960441818648,
+      "a_holders_day": 1.0577960441818648,
+      "momentum_before": 0.852255214219665,
+      "momentum_after": 0.852255214219665,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "DPS",
+      "day": "2018-07-10",
+      "ruling": "U",
+      "how": "holder",
+      "closes_as_traded": [
+        123.66,
+        22.19
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.1145320197044337,
+      "the_labs_day_after": 1.0184376516254245,
+      "as_ruled": 1.0184376516254245,
+      "a_holders_day": 1.0184376516254245,
+      "momentum_before": 0.17944363577551353,
+      "momentum_after": 0.17944363577551353,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "KDP",
+      "day": "2018-07-10",
+      "ruling": "U",
+      "how": "holder",
+      "closes_as_traded": [
+        123.66,
+        22.19
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.1145320197044337,
+      "the_labs_day_after": 1.0184376516254245,
+      "as_ruled": 1.0184376516254245,
+      "a_holders_day": 1.0184376516254245,
+      "momentum_before": 0.17944363577551353,
+      "momentum_after": 0.17944363577551353,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "GEN",
+      "day": "2020-02-03",
+      "ruling": "U",
+      "how": "holder",
+      "closes_as_traded": [
+        28.42,
+        17.15
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.0444601270289344,
+      "the_labs_day_after": 1.0256861365235748,
+      "as_ruled": 1.0256861365235748,
+      "a_holders_day": 1.0256861365235748,
+      "momentum_before": 0.6034482758620688,
+      "momentum_after": 0.6034482758620688,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "AIV",
+      "day": "2020-11-03",
+      "ruling": "U and BB",
+      "how": "holder",
+      "closes_as_traded": [
+        32.12,
+        26.96
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 1.1267056212888424,
+      "the_labs_day_after": 1.0946450809464507,
+      "as_ruled": 1.0946450809464507,
+      "a_holders_day": 1.0946450809464507,
+      "momentum_before": 0.8392147698060295,
+      "momentum_after": 0.8392147698060295,
+      "count_before": 1.0,
+      "count_after": 1.0
+    },
+    {
+      "key": "AIV",
+      "day": "2019-02-21",
+      "ruling": "AA and BB",
+      "how": "holder",
+      "closes_as_traded": [
+        49.15,
+        49.58
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.978297161936561,
+      "the_labs_day_after": 1.0180930826523775,
+      "as_ruled": 1.0180930826523775,
+      "a_holders_day": 1.0180930826523775,
+      "momentum_before": 0.978228672985782,
+      "momentum_after": 0.978228672985782,
+      "count_before": 0.9696806931024049,
+      "count_after": 0.9696806931024049
+    },
+    {
+      "key": "BRBR",
+      "day": "2022-03-11",
+      "ruling": "AA",
+      "how": "holder",
+      "closes_as_traded": [
+        27.34,
+        24.52
+      ],
+      "handed_out_close": null,
+      "the_labs_day_before": 0.8968544257498171,
+      "the_labs_day_after": 1.0054864667154353,
+      "as_ruled": 1.0054864667154353,
+      "a_holders_day": 1.0054864667154353,
+      "momentum_before": 0.8968544257498171,
+      "momentum_after": 0.8968544257498171,
+      "count_before": 1.0,
+      "count_after": 1.0
+    }
+  ]
+}
