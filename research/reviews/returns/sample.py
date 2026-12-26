@@ -133,7 +133,30 @@ def fetch(argv: list[str]) -> None:
     print(json.dumps({"saved": saved, "failed": failed, "tries_written_down": tries(CALLS), "megabytes": round(sum(job["path"].stat().st_size for job in jobs(folder) if job["path"].is_file()) / 1e6, 1)}))
 
 
+def read(width: int) -> None:
+    """What each drawn report says under item 2.01, shown to the reviewer: the words that follow the item's heading, where it is the body and not the list of items."""
+    import re
+
+    from research.lab import paths
+    from research.reviews.returns.filing_words import text_of
+
+    folder = paths.raw("edgar_phase1", "filings_read") / "returns_review"
+    for one in json.loads(DRAW.read_text(encoding="utf-8"))["each"]:
+        text = text_of(one["accession"], folder)
+        found = [m.group(1).strip() for m in re.finditer(r"Item\s+2\.01\.?\s*(?:Completion of (?:the )?Acquisition or Disposition of Assets\.?)?(.{0,%d})" % width, text, flags=re.IGNORECASE)]
+        body = max(found, key=lambda words: (not re.match(r"(Item|Completion|Regulation|Financial|Other|Entry|Results|\W)", words), len(words)), default="NO ITEM 2.01 FOUND")
+        where = ", ".join(f"{row['key']} {row['day']}" for row in one["rows"])
+        print(f"[{one['group'][:6]}] {where} fall {one['fall'] * 100:.1f}% {one['accession']} | {body}")
+
+
 def main(argv: list[str]) -> None:
+    if argv[0] == "read":
+        from research.lab import paths
+        from research.lab0 import guard
+
+        guard.use_scratch(paths.scratch_db())
+        read(int(argv[1]) if len(argv) > 1 else 380)
+        return
     if argv[0] == "draw":
         from research.lab import paths
         from research.lab0 import guard
