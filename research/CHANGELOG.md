@@ -10756,3 +10756,20 @@ Written from 8:46pm NZ, from the clock. **The ruling** (the owner, 26 Dec 2026):
 > These calls wait until the fixes have been checked by a separate session.
 
 **Not changed**: anything but the records. No call was made.
+
+## 2026-12-26 (night: THE RETURNS, THE FIXES CHECKED by a separate session; nothing fixed)
+
+**What**: a review of report 02d's Part B on branch `lead/returns-review`, from `dff0b92`: `research/reports/02d-returns-review.md`, with its method, scripts and results in
+`research/reviews/returns/` and four test files (`tests/research/test_review_returns_*.py`).
+
+**Why**: ruling CC: "These calls wait until the fixes have been checked by a separate session." Ruling W: "The review of this work reads a sample."
+
+**Found** (each figure in `research/reviews/returns/results/`)
+- The 54 days hold: terms and days (`own_terms.csv`), first closes (`own_closes.json`), the lab's days (`lab_days.json`), every key (`every_key_changed.json`,
+  `every_key_same_again_before.json`, `every_key_same_again_after.json`).
+- 0 missed hand-outs in 40 of the 969 unread reports (`sample_draw.json`, `sample_read.csv`; 40 tries in `sample_calls/`).
+- Fault 1: 6 of 14 planted faults pass every check (`plants.json`). Fault 2: Aimco's dividends are in the returns and not in momentum's closes or the share count.
+  Fault 3: three claims of report 02d. Fault 4: "before" was saved 9 seconds before its script's commit, and is right all the same.
+
+**Not changed**: any price, list, rule, table or check of the lab's, and report 02d. In the data folder, 40 filings were added under
+`raw/edgar_phase1/filings_read/returns_review/` and nothing else was touched.

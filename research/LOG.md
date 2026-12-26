@@ -2661,3 +2661,35 @@ The owner's words, 26 Dec 2026, evening:
 > These calls wait until the fixes have been checked by a separate session.
 
 No call was made and nothing else was changed. Next: a separate session checks the fixes.
+
+## 2026-12-26 · Review · THE RETURNS, THE FIXES CHECKED: the 54 days hold, the checks cannot see a wrong term, and Aimco is put right in the returns only. Stopped, not pushed (first commit 9:45pm, written from 10:48pm NZ, from the clock)
+
+**Done** (branch `lead/returns-review`, from `dff0b92`, which was `lead/returns`' last commit with a clean working copy; that worktree was not touched)
+- `4041ea6` the method, before any result. `cd91d4d` steps 1, 2 and 4, and the plants' script before its run. `a16af2e` the plants' first run kept, two plants added, the draw's
+  script. `d4d2643` the second run kept, one plant added, the draw and its dry run. `76eaa9d` the 40 reports fetched and read, and the plants' third run.
+- The commit that holds this line: report `02d-returns-review.md` and the records.
+
+**Numbers** (`research/reviews/returns/results/`)
+- 54 of 54 ruled terms and days as the filings or the vendor's lists have them; 26 of 26 first closes right; 54 of 54 days within 0.05 points of the reviewer's own.
+- "Before" made again from the tree of `1748656`: 0 of 3,256,220 rows differ. "After" from this tree: 0 differ. Before against after: 54 key days over one part in a billion, all
+  ruled; 20,697 more under 1 part in 10^15, all in the 41 ruled keys.
+- 969 unread reports: 40 drawn (seed 20261226), 40 calls at SEC in 40 tries of the 45 allowed, 0 missed hand-outs of 20 and of 20. 20 clean of 949 leave room for 130.
+- 14 plants: 6 missed by every check.
+
+**Failed, or not as it should be**
+- The method's first line says 9:38pm; the clock read 9:37pm when it was written.
+- The tests of `filing_words.py` were written with the code and not seen to fail first. One failed on its first run
+  (`test_a_snippet_is_the_words_around_each_match_and_the_same_words_are_shown_once`): the test's own expected words were miscounted, and it was corrected.
+- The plants were run three times. The first two results are kept (`plants_run1.json`, `plants_run2.json`), with why in the script: twice a plant was caught for a reason of
+  the plant and not of the fault.
+- **The hook's times**: 452 s (9:37pm to 9:45pm, 3,968 passed), 418 s (10:15pm to 10:21pm, 4,815 passed), 230 s (10:25pm to 10:29pm, 4,820 passed), 238 s (10:31pm to
+  10:35pm, 4,821 passed), 327 s (10:40pm to 10:45pm, 3,987 passed). Three are over the five-minute line with one session working. Nothing of this session's ran beside them.
+- The review's report has no test that holds its tables to the result files.
+
+**Not done**
+- B.5's member holds were not counted again; the lab's four checks were not run again in full; ruling CC's calls are not this session's. No entry, gate, baseline, bound or
+  table. No Alpaca call. Nothing is pushed.
+
+**Waiting on the owner**
+- A ruling on the review's fault 1 (a standing check of terms, days and closes against a second reading) and fault 2 (Aimco's shares: a split in momentum's closes and the
+  share count, or a known limit by name). Both before the seventh build. And the three claims of report 02d to correct.

@@ -12,6 +12,21 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 **In one line**: 54 days of 41 keys now give what a holder had, nothing else moved over 3,256,220 key days, six events stay out by name, and the seventh build, the control table, the bound and the baseline are still to come.
 **The branch is not pushed**: ruling X's second half is not carried out (`RULES.md`, "Who pushes"). It does not merge `main` before both things below are there.
 
+**The fixes are checked** (26 Dec 2026, from 10:48pm NZ, from the clock, by a separate session on branch `lead/returns-review`, started from `dff0b92`; not pushed). The report is
+`research/reports/02d-returns-review.md`; its scripts and results are in `research/reviews/returns/`.
+
+- **The 54 days hold**: every term and day read again from the filings, every first close, the lab's output against the reviewer's own arithmetic, and "before" made again
+  from the tree of `1748656`. None of 40 unread reports read is a missed hand-out. So ruling CC's calls no longer wait for the check.
+- **Two faults want a ruling before the seventh build**, since it reads the share counts' splits and the control table reads momentum:
+  1. The checks hold the lab to its own tables. A wrong day, ratio or close written into them passes all of them (6 of 14 planted faults). `own_terms.csv` and
+     `results/own_closes.json` are a second reading that a standing check could use.
+  2. Aimco (ruling BB): the shares of the two dividends are in the returns and not in momentum's closes or the share count; the reverse splits are in all three. About 11
+     member months of momentum are 3 points low, and 2 member months of share count 3.1% low.
+- **Report 02d has three claims to correct** (the review's fault 3): "the other 11 are cash", Visteon's $43.41 against $43.40, and what the checks cannot see.
+- **In the data folder**: 40 filings in `raw/edgar_phase1/filings_read/returns_review/`, a folder of the review's own, so the count of whole filings beside it is still 30.
+  Nothing else there was changed. The review's 45 SEC tries are spent at 40; the other 5 are not carried over.
+- **The scratch files** `returns_part_b_before.parquet` and `_after.parquet` are proved to be what their names say; they are no longer needed by a review.
+
 - What was put right, day by day, what stays out, the checks and the holds: `research/reports/02d-returns.md`, Part B. Part A of it, and its results (`returns_*_run1.json`), are as they were.
 - **The list of what was ruled in**: `phase_2/returns_b_ruled.csv`, 54 rows. What each filing says: `returns_b_said.csv`; what goes in and why not: `returns_b_decided.csv`; the terms: `returns_b_terms.csv`; the closes: `results/returns_b_first_closes.json`.
 - **Where the fixes live**: 24 rows added to `phase-1/spin_offs_in_no_list.csv`; 18 added to `phase-1/split_list_fixes.csv` and Trane's changed; and a new table, `phase_2/days_as_ruled.csv`, 17 single days, read by `research/lab/days_as_ruled.py` through the price door (`prices.ruled_day_changes`).
