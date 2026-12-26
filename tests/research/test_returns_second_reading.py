@@ -48,11 +48,15 @@ def test_every_ruled_term_day_and_close_and_what_each_does_is_the_second_reading
     with open(where.ruled, encoding="utf-8", newline="") as handle:
         ruled = {(row["key"], date.fromisoformat(row["day"])) for row in csv.DictReader(handle)}
     assert ruled == set(other) and len(ruled) >= 54
-    assert [line for line in reading.differences(where, other) if not line.startswith(FAULT_2)] == []
-    assert len([line for line in reading.differences(where, other) if line.startswith(FAULT_2)]) == 2
+    assert reading.differences(where, other) == []
 
 
-FAULT_2 = "AIV 2019-02-21: "             # the review's fault 2, which this check sees by itself: ruling FF puts it right in the next step
+def test_aimco_in_february_2019_shows_in_no_momentum_and_no_count_by_ruling_ff_and_no_other_day_is_excepted():
+    aimco = "AIV", date(2019, 2, 21)
+    one = _one(new_shares=1 / 1.03119, count=1 / 1.03119, cash=2.02 / 1.03119)
+    assert reading.by_its_kind(one, aimco) == {"returns": pytest.approx((80 + 2.02) / 1.03119 / 100), "momentum": pytest.approx(0.8), "count": 1.0}
+    assert reading.by_its_kind(one, ("AIV", date(2020, 11, 3)))["count"] == pytest.approx(1 / 1.03119)
+    assert set(reading.CANCELLED) == {aimco}
 
 
 def test_the_reviews_own_files_are_read_and_an_event_read_twice_is_an_error(tmp_path):
@@ -95,8 +99,17 @@ def test_each_of_the_six_faults_the_review_planted_unseen_is_seen_and_nothing_el
 
     missed = json.loads((Path(plants.__file__).parent / "results" / "plants.json").read_text(encoding="utf-8"))["missed"]
     assert sorted(missed) == sorted(name for name, _ in SIX)
-    found = [line for line in reading.differences(planted(what), reading.second()) if not line.startswith(FAULT_2)]
+    found = reading.differences(planted(what), reading.second())
     assert found and all(line.startswith(f"{key} ") for line in found), found
+
+
+def test_a_member_month_changes_where_a_figure_differs_or_only_one_side_has_one():
+    from research.workstreams.phase_2 import returns_aimco
+
+    before, after = {"a": 1.0, "b": None, "c": 2.0, "d": None}, {"a": 1.0, "b": 3.0, "c": 2.1, "d": None}
+    assert returns_aimco.changed_months(before, after) == {"b": (None, 3.0), "c": (2.0, 2.1)}
+    with pytest.raises(ValueError):
+        returns_aimco.changed_months(before, {"a": 1.0})
 
 
 # --- the check itself, on tables of its own ---------------------------------------------------------

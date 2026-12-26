@@ -169,7 +169,8 @@ def price_changes(key: str, files: Files) -> list[dict]:
     stretches_for applies it to the fully adjusted closes, for returns. ANYTHING ELSE THAT READS A NAME'S
     ADJUSTED CLOSES (the split-adjusted closes the engine reads for momentum) MUST APPLY THE SAME, from
     here: a spin-off that the price file lists as a one-for-four split shows a fall of three quarters
-    that never happened."""
+    that never happened. The one kind that is for the split-adjusted closes and not for the fully adjusted
+    ones is "remove for momentum alone" (ruling FF, 27 Dec 2026): stretches_for sees to it."""
     from research.lab import split_lists
 
     rows = [row for row in _fixes_for(key, files) if row["price_series"] != "as is"]
@@ -561,6 +562,8 @@ def stretches_for(key: str, files: Files, *, adjusted: str = "all") -> list[dict
                momentum and for the price in its market cap (research.lab.loader). The rulings, the
                pieces, the gap rule and the price-series door are the same for both: a listed factor
                sits in both files."""
+    from research.lab import split_lists
+
     if adjusted not in ADJUSTED:
         raise ValueError(f"the door hands out {' or '.join(ADJUSTED)} closes, not {adjusted!r}")
     folder = {"first": files.first, "earlier": files.earlier}
@@ -593,6 +596,10 @@ def stretches_for(key: str, files: Files, *, adjusted: str = "all") -> list[dict
         if holder is None:
             raise ValueError(f"{key}: a ruling on the split lists is dated {change['day']}, which is not one of the name's own traded days")
         piece = own[holder]["piece"]
+        if kind == "all" and change["kind"] == split_lists.MOMENTUM_ALONE:       # the holder's day in these closes is days_as_ruled.csv's (ruled_day_changes, below)
+            if change["day"] not in {row["day"] for row in ruled_day_changes(key, files)}:
+                raise ValueError(f"{key} {change['day']}: a factor taken out for momentum alone, and days_as_ruled.csv has no row for the day: the fully adjusted closes would keep it")
+            continue
         adjusted[piece] = fixed_closes(adjusted[piece], [change])
         if change["kind"] in CUTS:
             own[holder:holder + 1] = _cut(own[holder], change)

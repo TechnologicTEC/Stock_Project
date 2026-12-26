@@ -57,6 +57,23 @@ def test_new_shares_and_cash_together_whatever_the_file_carried(tmp_path):
     assert _day(files) == pytest.approx((70 + 2.02) / 1.03119 / 100, rel=1e-5)
 
 
+FF = "AA,2020-11-03,0.9697,none,remove for momentum alone,x\n"
+
+
+def test_shares_paid_that_a_reverse_split_cancels_show_in_no_momentum_and_no_count_and_the_returns_stay(tmp_path):
+    """Ruling FF (27 Dec 2026), Aimco in February 2019: the files carry the reverse split and not the shares paid. It comes out of the split-adjusted closes and of a share count;
+    the holder's day in the returns is not touched."""
+    files = _files(tmp_path, ROW.format(kind="holder", shares="1/1.03119", cash="2.02/1.03119", step=0.969754), out=1 / 1.03119, split=1 / 1.03119)
+    returns = _day(files)
+    assert _day(files, "split") == pytest.approx(0.7 / 1.03119) and prices.share_splits("AA", files) == [(date(2020, 11, 3), pytest.approx(1 / 1.03119))]
+    files.fixes.write_text(files.fixes.read_text(encoding="utf-8") + FF, encoding="utf-8")
+    prices._fixes.cache_clear()
+    assert _day(files, "split") == pytest.approx(0.7) and prices.share_splits("AA", files) == []
+    assert _day(files) == returns
+    with pytest.raises(ValueError, match="AA 2020-11-03.*days_as_ruled"):                        # with no holder's day beside it the fully adjusted closes would keep the factor in silence
+        prices.stretches_for("AA", dataclasses.replace(files, days_ruled=None))
+
+
 def test_a_dividend_carried_at_another_amount_is_taken_out_once_and_nothing_else(tmp_path):
     files = _files(tmp_path, ROW.format(kind="once", shares=1, cash=10, step=1.25), out=1.25)
     assert _day(files) == pytest.approx(70 / 90)

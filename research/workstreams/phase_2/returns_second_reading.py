@@ -103,11 +103,17 @@ def second(readings=None) -> dict[tuple[str, date], dict]:
     return out
 
 
+CANCELLED = {("AIV", date(2019, 2, 21)): "ruling FF, 27 Dec 2026: the shares paid and the reverse split cancel, so neither shows in momentum's closes or in the share count"}
+
+
 def by_its_kind(one: dict, at: tuple | None = None) -> dict[str, float]:
-    """What the lab should do on the day, by the event's kind: {"returns", "momentum", "count"}."""
+    """What the lab should do on the day, by the event's kind: {"returns", "momentum", "count"}. `at` is the (key, day): one day is excepted by a ruling (CANCELLED), whose
+    second reading holds the reverse split and not the shares paid beside it."""
     handed = one["rate"] * one["handed_close"] if one["handed"] else 0.0
     no_cash = one["new_shares"] * one["close"] + handed
     returns = no_cash / (one["close_before"] - one["cash"]) if one["form"] == "once" else (no_cash + one["cash"]) / one["close_before"]
+    if at in CANCELLED:
+        return {"returns": returns, "momentum": one["close"] / one["close_before"], "count": 1.0}
     return {"returns": returns, "momentum": no_cash / one["close_before"], "count": one["count"]}
 
 

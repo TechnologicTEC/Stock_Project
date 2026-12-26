@@ -65,3 +65,4 @@ TR,2016-03-04,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv).
 TR,2017-03-03,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
 TR,2018-03-05,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
 TR,2019-03-04,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+AIV,2019-02-21,0.9697,none,remove for momentum alone,a reverse split of 1 for 1.03119 that cancels the shares paid with the dividend of the same day (0000922864-19-000024; 0000922864-19-000003). The owner 27 Dec 2026 ruling FF: neither shows in momentum's closes or in the share count. The day's return is in phase_2/days_as_ruled.csv and does not change

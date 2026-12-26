@@ -344,8 +344,9 @@ def test_the_labs_own_fixes_table_reads_and_names_each_event_once():
 
     rows = [(key, fix["day"]) for key, found in fixes.items() for fix in found]
     # the 45 of the owner's ruling on the lists, three splits of 2015 (below), and 18 of 26 Dec 2026 (rulings Q and AA): 15 stock dividends, Charter's exchange, and the
-    # reverse splits of DWDP and Enovis with a hand-out the same day
-    assert len(rows) == len(set(rows)) == 66
+    # reverse splits of DWDP and Enovis with a hand-out the same day; and Aimco's of 2019, which comes out of momentum and the share count (ruling FF, 27 Dec 2026)
+    assert len(rows) == len(set(rows)) == 67
+    assert [(key, fix["day"], fix["count_scaling"]) for key, found in fixes.items() for fix in found if fix["price_series"] == split_lists.MOMENTUM_ALONE] == [("AIV", date(2019, 2, 21), None)]
     assert fixes["CYH"][0]["count_scaling"] is None and fixes["SLGN"][0]["count_scaling"] == 2.0
 
 
