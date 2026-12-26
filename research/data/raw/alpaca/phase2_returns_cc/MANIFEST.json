@@ -1,0 +1,34 @@
+{
+  "source": "Alpaca daily bars as traded, read only, the last closes of the returns (research/workstreams/phase_2/returns_cc_calls.py)",
+  "pulled_at": "2026-12-26T23:01:15.335086+00:00",
+  "files": [
+    {
+      "file": "KLG.first.json",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 432,
+      "sha256": "9e39146b2a757ce37f965448cec1cab12c5432c15142741f984ea7e76c429f30"
+    },
+    {
+      "file": "NLOP.first.json",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 430,
+      "sha256": "2596100d6984c37b8f4133ddd1f4a77d3e453aff29a165159260f8fe990154b1"
+    },
+    {
+      "file": "ONL.second.json",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 591,
+      "sha256": "20bba5da9d126f269a4efa07679360d5cab13b5d2f8f4741bbe5621f250c6e90"
+    },
+    {
+      "file": "tries.json",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 215,
+      "sha256": "074d7d571fe42b8d179f442820f467617198b8dc317c99d0c4b811fb41b47270"
+    }
+  ]
+}

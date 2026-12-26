@@ -202,6 +202,15 @@ HLS was last a member in December 2017 and OAS in November 2019, so both are kno
 
 # Part B, first half: the prices put right
 
+> **Corrected on 27 Dec 2026** (ruling HH, after the review `02d-returns-review.md`). The words below stay as they were written.
+> - **B.2, "The other 11 are cash"**: not so for three of them. Aimco's two dividends were mostly paid in shares: 4.5 million shares beside $67.1 million in cash in 2019, and $7.38 of the $8.20 in 2020.
+>   Mueller's $8.00 was, from general knowledge and not read in a filing, $3.00 in cash and $5.00 of debentures at face value. Its day stands.
+> - **B.2, Visteon's dividend**: Section 5 has $43.41 and B.2 has $43.40. The vendor's list has $43.40, and that is what is carried.
+> - **B.4, "What they cannot see"**: more than it says. The four checks hold the lab to its own tables, so a wrong day, ratio or close written into those tables passed all of them: 6 of the 14 faults the review
+>   planted. A standing second reading now sees each of the six (C.2).
+> - **Noted** (the review's fault 4): "before" was saved 9 seconds before the commit of its script. The review made it again from that commit's tree, and it is the same in every row.
+> - Two rows of B.3, Pfizer's and Starwood's, are settled since, and Aimco's of 2019 changed in momentum and the share count (Part C).
+
 Written on 26 Dec 2026, from 8:33pm NZ (from the clock), by rulings Q to BB (`research/HANDOFF.md`, word for word). Part A above stays as it was written; its own results are the files `returns_*_run1.json`. No entry, gate, baseline or
 bound was run and no table was made. `tests/research/test_report_02d_b.py` holds the tables below to the result files.
 

@@ -44,7 +44,17 @@ def test_every_event_the_filings_were_read_for_is_decided_and_one_that_goes_in_h
 
     rows, decided = part_b.rows_of(said.SAID), part_b.rows_of(said.DECIDED)
     assert part_b.undecided(rows, decided) == []
-    assert {row["key"] for row in decided if row["goes_in"] == "yes"} >= {"PFE", "HOT"} and "OXY" in {row["key"] for row in decided if row["goes_in"] == "no"}
+    assert {row["key"] for row in decided if row["goes_in"] == "yes"} == {"PFE", "HOT", "O"} and {row["key"] for row in decided if row["goes_in"] == "no"} == {"OXY", "K", "WPC"}
+
+
+def test_what_the_three_answers_decide_is_what_the_judge_found_and_ruling_v_holds():
+    from research.workstreams.phase_2 import returns_cc_said as said
+
+    judged = {one["key"]: one for one in json.loads((said.HERE / "results" / "returns_cc_closes.json").read_text(encoding="utf-8"))["each"]}
+    decided = {row["key"]: row["goes_in"] for row in said.rows_of(said.DECIDED)}
+    assert set(judged) == {"O", "K", "WPC"}
+    for key, one in judged.items():
+        assert decided[key] == ("yes" if one["the_check"]["passes"] and one["measured"]["over_one_point"] else "no"), key
 
 
 def test_the_count_right_for_a_day_is_the_nearest_on_its_own_side_of_the_offer():
@@ -73,8 +83,8 @@ def test_the_days_named_are_aimcos_by_ff_and_the_events_that_went_in_by_cc_and_g
     from research.workstreams.phase_2 import returns_cc_compare as compare
 
     named = compare.named()
-    assert named["AIV", date(2019, 2, 21)] == {"momentum", "count"} and named["PFE", date(2020, 11, 17)] == named["HOT", date(2016, 5, 13)] == {"returns", "momentum"}
-    assert len(named) == 3
+    assert named["AIV", date(2019, 2, 21)] == {"momentum", "count"} and named["PFE", date(2020, 11, 17)] == named["HOT", date(2016, 5, 13)] == named["O", date(2021, 11, 15)] == {"returns", "momentum"}
+    assert len(named) == 4
 
 
 # --- what the answers are judged by ------------------------------------------------------------------
