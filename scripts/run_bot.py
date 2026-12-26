@@ -499,8 +499,9 @@ def run(strategy: str, *, dry_run: bool = False, pre_market: bool = False,
     if committed:
         _log(f"  ${committed:,.2f} already committed to unfilled buys")
     cash_now = account["cash"] - committed
-    # Buys may dip into half the cushion already built, and a run of retry buys
-    # alone, with no sale to come up short, into all of it (executor.cushion_for).
+    # On a run that sells something, buys may dip into half the cushion already
+    # built. With no sale to come up short they may use all of it, but leave 1% of
+    # the account (executor.cushion_for; the owner, 26 Dec 2026).
     # Never below $0: fund() still requires the whole buy to fit in the cash.
     keep = executor.cushion_for(orders, equity=equity, cash=cash_now)
     if keep:

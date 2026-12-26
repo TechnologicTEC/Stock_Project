@@ -1155,7 +1155,9 @@ def test_how_it_works_states_the_cash_cushion_and_counts_trading_strategies():
     assert "equity × 95% × min(1/30, 20%)" in text
     assert "all 1 trading strategies" in text or "all 1 trading" in text
     assert "cash for the whole position" in text
-    assert "dip into up to 50% of that" in text                # the owner, 3 Nov 2026
+    assert "dip into up to 50% of that when the same run sells something" in text
+    assert "all of it when nothing is being sold, leaving at least 1%" in text   # the owner, 26 Dec 2026
+    assert "since 26 Dec 2026" in text
     assert "retries, on later runs that month" in text
 
 

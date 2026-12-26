@@ -218,9 +218,17 @@ def position_notional(equity: float, target_slots: int, max_position_pct: float)
 
 
 # The cash cushion — the owner's rule, 29 Sep 2026, all five strategies. Positions are
-# sized from 95% of the account, so a full book leaves 5% in cash. Since 3 Nov
-# 2026 buys may spend up to half of it (CUSHION_BUYS_MAY_USE, below), and a run
-# of retry buys alone all of it (executor.cushion_for); never below $0.
+# sized from 95% of the account, so a full book leaves 5% in cash. What a run's
+# buys may spend of it (executor.cushion_for), by date, so a bot's results before
+# and after can be told apart:
+#
+#   29 Sep 2026  none of it
+#    3 Nov 2026  half of it (CUSHION_BUYS_MAY_USE); all of it, down to $0, on a
+#                run of monthly retry buys alone
+#   26 Dec 2026  a run with a sale: half of it, as before. A run with no sale:
+#                all of it, but at least 1% of the account stays in cash
+#                (MIN_CASH_LEFT). One rule for every bot, retries included. It
+#                acts from the first run after its pull request was merged.
 #
 # Why it exists: when a sale pays for a buy in the same run, the sale's price
 # isn't known until the next open, and the stock opens lower about half the
@@ -243,7 +251,18 @@ CASH_CUSHION = 0.05
 # SIZED from 95% (position_notional), so the cushion is still built; this only
 # lets a buy that would otherwise miss by a few dollars go through. On 2 Nov
 # composite's ZION was refused $92 short with all $468 of cushion held back.
+# Since 26 Dec 2026 this is the rule for a run that sells something; for one that
+# doesn't, see MIN_CASH_LEFT.
 CUSHION_BUYS_MAY_USE = 0.5
+
+# The least cash, as a share of the account, that buys must leave on a run with no
+# sale. The owner, 26 Dec 2026: with nothing being sold there is no sale to fill
+# below its counted price, so the cushion has nothing to protect against, and a buy
+# may use all of it but this. creator_conviction was refused BE on nine runs in a
+# row (21-25 Dec), $36-$55 short each time with $208-$213 held back; eight of the
+# nine sold nothing. Its older holdings had outgrown their slots by more than half
+# the cushion, and nothing resizes them.
+MIN_CASH_LEFT = 0.01
 
 
 def cushion_to_keep(equity: float, cash: float) -> float:
@@ -255,3 +274,8 @@ def cushion_to_keep(equity: float, cash: float) -> float:
     anything else may happen. See CASH_CUSHION.
     """
     return max(0.0, min(CASH_CUSHION * max(equity, 0.0), cash))
+
+
+def least_cash_to_leave(equity: float) -> float:
+    """The cash a run with no sale must leave after its buys. See MIN_CASH_LEFT."""
+    return MIN_CASH_LEFT * max(equity, 0.0)

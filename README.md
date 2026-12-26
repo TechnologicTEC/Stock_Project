@@ -66,11 +66,18 @@ bot page's runs and journal, headline and order times, and the market-open
 message (`engine/time_utils.nz_time`). Everything is still stored and decided in
 UTC — the display is the only thing converted.
 
-**Bot cash rule**: positions are sized from 95% of each account; buys may dip into
-half of the 5% cash cushion, and never take cash below $0 or buy part of a
-position (`risk.CUSHION_BUYS_MAY_USE`, `executor.fund`). A buy a monthly
-rebalance couldn't pay for is retried on later runs that month
-(`screener_common.refused_this_month`).
+**Bot cash rule**: positions are sized from 95% of each account, and the other 5%
+is a cash cushion. On a run that sells something, buys may dip into half of it.
+On a run with no sale they may use all of it, but must leave at least 1% of the
+account in cash. A buy is for the whole position or not at all, and is never
+planned to take cash below $0 (`executor.cushion_for`, `executor.fund`,
+`risk.MIN_CASH_LEFT`). A buy a monthly rebalance couldn't pay for is retried on
+later runs that month (`screener_common.refused_this_month`), under the same rule.
+
+*Changed 26 Dec 2026, for all five bots.* From 3 Nov 2026 buys could use half the
+cushion whether or not anything was sold, and a monthly retry on its own could
+spend the cash down to $0. When comparing a bot's results before and after, the
+new rule acts from the first run after its pull request was merged.
 
 ## What it found
 
