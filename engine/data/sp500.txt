@@ -45,6 +45,19 @@
 #                        S&P 400 (SEC CIK 1660134)
 # No bot held KVUE.
 #
+# Refreshed 2026-12-26, from S&P's announcements of 23 Nov, 1 Dec and 4 Dec 2026.
+# The names coming in are active and tradable at Alpaca, with bars back to 2023;
+# their CIKs are from a saved copy of SEC's ticker list (SEC refused the live one):
+#   out  AES -> SN       AES bought for cash ($15); SharkNinja took its seat 2 Dec,
+#                        up from the S&P 400 (SEC CIK 1957132)
+#   out  TECH -> RKT     Bio-Techne bought by Merck KGaA ($73 cash); Rocket Companies
+#                        took its seat 4 Dec (SEC CIK 1805284)
+#   out  ARE -> LNG      quarterly rebalance, 21 Dec: Alexandria still trades, now in
+#                        the S&P SmallCap 600; Cheniere Energy in (SEC CIK 3570)
+#   out  MOS -> ROIV     the same day: Mosaic still trades, now in the SmallCap 600;
+#                        Roivant Sciences up from the S&P 400 (SEC CIK 1635088)
+# No bot held any of the eight.
+#
 # This file is the index verbatim, which lists three companies TWICE, once per
 # share class (GOOG/GOOGL, FOX/FOXA, NWS/NWSA). What we screen and trade is 500:
 # engine/universe.SECONDARY_SHARE_CLASSES drops the less liquid class of each
@@ -64,7 +77,6 @@ ADP
 ADSK
 AEE
 AEP
-AES
 AFL
 AIG
 AIZ
@@ -91,7 +103,6 @@ APH
 APO
 APP
 APTV
-ARE
 ARES
 ATO
 AVGO
@@ -333,6 +344,7 @@ LIN
 LITE
 LLY
 LMT
+LNG
 LNT
 LOW
 LRCX
@@ -359,7 +371,6 @@ MLM
 MMM
 MNST
 MO
-MOS
 MPC
 MPWR
 MRK
@@ -440,8 +451,10 @@ REG
 REGN
 RF
 RJF
+RKT
 RL
 RMD
+ROIV
 ROK
 ROL
 ROP
@@ -457,6 +470,7 @@ SJM
 SKYD
 SLB
 SMCI
+SN
 SNA
 SNDK
 SNPS
@@ -479,7 +493,6 @@ SYY
 T
 TDG
 TDY
-TECH
 TEL
 TER
 TFC
