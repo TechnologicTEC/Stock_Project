@@ -1,0 +1,30 @@
+key,day,new_company,symbol,rate_after_the_day,kind,number,on_disk,goes_in,terms_in,note
+YUM,2016-11-01,Yum China,YUMC,1,new,,,yes,returns_said.csv,
+CTXS,2017-02-01,LogMeIn,LOGM,0.171844291,trades,,two answers,yes,returns_said.csv,merged into LogMeIn the same day
+ASH,2017-05-15,Valvoline,VVV,2.745338,trades,,one answer,yes,returns_said.csv,a part of it was sold in September 2016
+PNR,2018-05-01,nVent,NVT,1,new,,one answer,yes,returns_said.csv,
+WYN,2018-06-01,Wyndham Hotels,WH,1,new,,one answer,yes,returns_b_said.csv,
+TNL,2018-06-01,Wyndham Hotels,WH,1,new,,one answer,yes,returns_b_said.csv,WYN's later key
+DWDP,2019-06-03,Corteva,CTVA,1,new,,one answer,yes,returns_said.csv,one for three old shares; a one-for-three reverse split the same day
+KAR,2019-06-28,IAA,IAA,1,new,,one answer,yes,returns_said.csv,
+SNX,2020-12-01,Concentrix,CNXC,1,new,,one answer,yes,returns_said.csv,
+XPO,2021-08-02,GXO Logistics,GXO,1,new,0001852244,one answer,yes,returns_said.csv,
+ZD,2021-10-08,Consensus Cloud Solutions,CCSI,1/3,new,0001866633,,yes,returns_said.csv,
+ENOV,2022-04-05,ESAB,ESAB,1,new,0001877322,one answer,yes,returns_said.csv,one for three old shares; a one-for-three reverse split the same day
+VYX,2023-10-17,NCR Atleos,NATL,1/2,new,0001974138,,yes,returns_said.csv,
+JCI,2016-10-31,Adient,ADNT,1/10,new,,one answer,yes,returns_b_said.csv,
+BIIB,2017-02-02,Bioverativ,BIVV,1/2,new,,two answers,yes,returns_b_said.csv,
+KLXI,2018-09-17,KLX Energy Services,KLXE,0.4,new,,,yes,returns_b_said.csv,
+SPWR,2020-08-27,Maxeon Solar,MAXN,1/8,new,,,yes,returns_b_said.csv,
+PFE,2020-11-17,Viatris,VTRS,0.124079,new,,one answer,no,returns_b_said.csv,the close is checked; the event stays out for its day
+MRK,2021-06-03,Organon,OGN,1/10,new,0001821825,one answer,yes,returns_b_said.csv,
+IP,2021-10-01,Sylvamo,SLVM,1/11,new,0001856485,,yes,returns_b_said.csv,
+IBM,2021-11-04,Kyndryl,KD,1/5,new,0001867072,one answer,yes,returns_b_said.csv,
+O,2021-11-15,Orion Office,ONL,1/10,new,0001873923,,yes,returns_b_said.csv,
+ZBH,2022-03-01,ZimVie,ZIMV,1/10,new,0001876588,,yes,returns_b_said.csv,
+BDX,2022-04-01,Embecta,EMBC,1/5,new,0001872789,,yes,returns_b_said.csv,
+FNF,2022-12-01,F&G Annuities & Life,FG,68/1000,new,0001934850,,yes,returns_b_said.csv,
+FBIN,2022-12-15,MasterBrand,MBC,1,new,0001941365,,yes,returns_b_said.csv,
+JEF,2023-01-17,Vitesse Energy,VTS,1/8.49668,new,0001944558,,yes,returns_b_said.csv,
+LEN,2017-11-09,Lennar class B,LEN.B,1/50,trades,,,yes,returns_b_said.csv,a second class of the same company
+TT,2020-03-02,Ingersoll Rand (Gardner Denver),IR,0.8824,trades,,one answer,yes,returns_b_said.csv,merged into Gardner Denver the same day
