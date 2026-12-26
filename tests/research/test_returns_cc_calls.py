@@ -38,6 +38,23 @@ def test_the_two_records_of_tries_are_not_the_reviews_nor_part_bs():
     assert calls.SEC_FOLDER == "returns_cc" and calls.ALPACA_FOLDER == "phase2_returns_cc"
 
 
+def test_every_event_the_filings_were_read_for_is_decided_and_one_that_goes_in_has_its_terms_and_its_day():
+    from research.workstreams.phase_2 import returns_b_said as part_b
+    from research.workstreams.phase_2 import returns_cc_said as said
+
+    rows, decided = part_b.rows_of(said.SAID), part_b.rows_of(said.DECIDED)
+    assert part_b.undecided(rows, decided) == []
+    assert {row["key"] for row in decided if row["goes_in"] == "yes"} >= {"PFE", "HOT"} and "OXY" in {row["key"] for row in decided if row["goes_in"] == "no"}
+
+
+def test_the_count_right_for_a_day_is_the_nearest_on_its_own_side_of_the_offer():
+    from research.workstreams.phase_2 import returns_dupont as dupont
+
+    counts = [(date(2020, 12, 31), 734.0), (date(2021, 2, 10), 538.0), (date(2021, 4, 30), 532.0)]
+    assert dupont.right_for(date(2021, 1, 29), counts) == counts[0]                                  # 12 days from the later count, and before the offer
+    assert dupont.right_for(date(2021, 2, 26), counts) == counts[1] and dupont.right_for(date(2021, 4, 1), counts) == counts[2]
+
+
 # --- what the answers are judged by ------------------------------------------------------------------
 
 BARS = [["2021-11-15", 21.3, 100.0, 22.0], ["2021-11-16", 21.0, 90.0, 21.0]]
