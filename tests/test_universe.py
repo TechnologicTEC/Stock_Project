@@ -127,3 +127,40 @@ def test_an_unknown_universe_is_refused():
 
     with pytest.raises(ValueError, match="sp400"):
         universe.tickers("ftse100")
+
+
+# --------------------------------------------------------------------------
+# The refresh of 26 Dec 2026. Until it, Bright Horizon Energy (HZN) was missing
+# from the ranking for a month, because the list still had its old ticker, BKH.
+# When a later refresh moves one of these names again, change it here too.
+# --------------------------------------------------------------------------
+
+# (index, out, in), as S&P Dow Jones Indices announced them, 13 Nov to 16 Dec 2026.
+SEATS_CHANGED = [
+    ("sp400", "BKH", "HZN"),        # a rename, not a change of company
+    ("sp400", "NWE", "CHYM"),
+    ("sp400", "VAL", "RIG"),
+    ("sp500", "AES", "SN"),
+    ("sp400", "SN", "PAYC"),
+    ("sp500", "TECH", "RKT"),
+    ("sp500", "ARE", "LNG"),
+    ("sp500", "MOS", "ROIV"),
+    ("sp400", "ROIV", "LTH"),
+    ("sp400", "WHR", "TGTX"),
+    ("sp400", "KBR", "SSNC"),
+]
+
+
+def test_the_seats_that_changed_by_22_dec_2026_are_in_the_lists():
+    wrong = [f"{index}: {gone} should be out" for index, gone, _ in SEATS_CHANGED
+             if gone in universe.constituents(index)]
+    wrong += [f"{index}: {came} should be in" for index, _, came in SEATS_CHANGED
+              if came not in universe.constituents(index)]
+    assert not wrong
+
+
+def test_each_seat_is_filled_once():
+    """One in for each one out: 500 companies on 503 lines, and 400."""
+    assert len(universe.constituents("sp500")) == 503
+    assert len(universe.tickers("sp500")) == 500
+    assert len(universe.constituents("sp400")) == 400
