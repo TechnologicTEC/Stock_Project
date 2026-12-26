@@ -59,19 +59,43 @@ _KINDS = (("add the classes up", "average"), ("by hand: shares in class B terms"
 _NOT_OF_THIS_RULING = "not a class matter"
 
 
-def read_rulings(path) -> dict[str, str]:
+class Rulings(dict):
+    """{key: its ruling from the rows with no day}, and in `dated` the rows with one: {key: [(the day it holds from, the ruling, or None for the
+    ordinary count)]}, oldest first. Ask `ruling_on` what holds on a day: a plain look-up by key does not see a dated row."""
+
+    def __init__(self, undated: dict, dated: dict):
+        super().__init__(undated)
+        self.dated = {key: sorted(rows, key=lambda row: row[0]) for key, rows in dated.items()}
+
+
+def read_rulings(path) -> Rulings:
     """{key: "average" | "berkshire" | "visa" | "none"} from the rulings table. A row ruled "not a class
-    matter" is not of this ruling and is left out. A ruling this reader does not know is an error."""
-    out = {}
+    matter" is not of this ruling and is left out. A ruling this reader does not know is an error.
+
+    A row may carry a day in `from_day` (the owner, 25 Dec 2026, ruling D): it holds from that day, and the key's row
+    without a day before it. A dated row "not a class matter" gives the ordinary count from its day."""
+    out, dated, seen = {}, {}, set()
     with open(path, encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle):
-            if row["ruling"].startswith(_NOT_OF_THIS_RULING):
-                continue
-            kind = next((kind for words, kind in _KINDS if row["ruling"].startswith(words)), None)
-            if kind is None:
-                raise ValueError(f"{row['key']}: the ruling {row['ruling']!r} is not one this reader knows")
-            out[row["key"]] = kind
-    return out
+            day, kind = row.get("from_day"), None
+            if not row["ruling"].startswith(_NOT_OF_THIS_RULING):
+                kind = next((kind for words, kind in _KINDS if row["ruling"].startswith(words)), None)
+                if kind is None:
+                    raise ValueError(f"{row['key']}: the ruling {row['ruling']!r} is not one this reader knows")
+            if (row["key"], day or None) in seen:
+                raise ValueError(f"{row['key']}: two rows for one day ({day or 'no day'}): which one holds is not said")
+            seen.add((row["key"], day or None))
+            if day:
+                dated.setdefault(row["key"], []).append((date.fromisoformat(day), kind))
+            elif kind is not None:
+                out[row["key"]] = kind
+    return Rulings(out, dated)
+
+
+def ruling_on(rulings: dict[str, str], key: str, day: date) -> str | None:
+    """The ruling that holds for a key on a day; None for a key with an ordinary count that day."""
+    held = [kind for since, kind in getattr(rulings, "dated", {}).get(key, ()) if since <= day]
+    return held[-1] if held else rulings.get(key)
 
 
 def read_as_converted(path) -> list[dict]:
@@ -97,10 +121,10 @@ def class_b_terms(cover_counts: list[dict]) -> dict | None:
             "value": a["shares"] * CLASS_B_FOR_ONE_CLASS_A + b["shares"]}
 
 
-def quarters_average(companyfacts: dict) -> list[dict]:
+def quarters_average(companyfacts: dict, *, reading: frozenset = share_counts.RULINGS) -> list[dict]:
     """The company's quarter's averages, oldest first: [{"on", "filed", "value", "days"}]. An average of
     zero is no average and is left out (the owner, 5 Dec 2026: "A zero count is no count")."""
-    series = share_counts.average_series(companyfacts, "us-gaap", "WeightedAverageNumberOfSharesOutstandingBasic")
+    series = share_counts.average_series(companyfacts, "us-gaap", "WeightedAverageNumberOfSharesOutstandingBasic", rulings=reading)
     return [average for average in series if QUARTER_DAYS[0] <= average["days"] <= QUARTER_DAYS[1] and average["value"] > 0]
 
 
@@ -113,19 +137,20 @@ def read_class_b_terms(path) -> list[dict]:
 
 
 def count_on(key: str, as_of: date, *, rulings: dict[str, str], companyfacts: dict | None, from_reports: dict[str, list[dict]],
-             splits: list[tuple[date, float]]) -> dict | None:
+             splits: list[tuple[date, float]], reading: frozenset = share_counts.RULINGS) -> dict | None:
     """The share count this ruling gives a key on a day: {"value", "on", "filed", "age_days", "source",
     "split_since_the_count"}, the value scaled for any split since. None for a key with no ruling, one
     ruled no market cap, or where nothing is public and in age on the day.
 
     companyfacts   the SEC facts of the company the key was that month (for the 73 names' average)
     from_reports   {"visa": read_as_converted's rows, "berkshire": read_class_b_terms's rows}
-    splits         the name's splits, [(first day on the new basis, factor)]"""
-    kind = rulings.get(key)
+    splits         the name's splits, [(first day on the new basis, factor)]
+    reading        the rulings on how a count is read that hold (research.lab.share_counts.RULINGS: all of them)"""
+    kind = ruling_on(rulings, key, as_of)
     if kind in ("visa", "berkshire"):
         series, source, oldest = from_reports.get(kind, []), VISA if kind == "visa" else BERKSHIRE, market_cap.MAX_AGE_DAYS
     elif kind == "average" and companyfacts is not None:
-        series, source, oldest = quarters_average(companyfacts), AVERAGE, AVERAGE_MAX_AGE_DAYS
+        series, source, oldest = quarters_average(companyfacts, reading=reading), AVERAGE, AVERAGE_MAX_AGE_DAYS
     else:
         return None
     count = share_counts.as_of(series, as_of, oldest)

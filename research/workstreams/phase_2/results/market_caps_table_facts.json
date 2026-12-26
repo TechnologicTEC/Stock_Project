@@ -1,0 +1,593 @@
+{
+  "what_it_is": "\nThe figures the README, the skill and the limit a report prints give of the market caps, counted from the universe table in use (issues 13 and 14 of the review; the owner, 25 Dec\n2026: \"correct the README, the skill and the limit that a report prints, from the new table's own figures\"). A count and nothing else: no price is compared, no return is\nread, no call is made. The words are copied from the result, and a test holds them to it (tests/research/test_market_caps_table_facts.py).\n\n  the_table    every member month: how many have a price, how many of those have no market cap, why, and by sector; the counts in use by source, and how old each\n               source's are; how many rest on the last accepted count; the names with 24 months or more and no market cap in any\n  handed       what a feature is handed by the lab's own door (feature_tables.market_caps, with its rulings and its hash): how many member months have none, after the\n               first month, which has no price for any name, and in the test window (as-of days to 30 Apr 2024)\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_table_facts\n",
+  "run": {
+    "repo_commit": "ccdc946d086950566e3089e0a50077312d9b45ae",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "found": {
+    "sp500": {
+      "the_table": {
+        "member_months": 66547,
+        "with_a_price": 65501,
+        "with_a_price_and_no_market_cap": 1675,
+        "names_with_such_a_month": 196,
+        "why_none_where_there_is_a_price": {
+          "more than one class of share and no ruling gives a count": 465,
+          "a deal was completed after the day the count describes, within 24 months of an S-4": 386,
+          "the newest count is over 200 days old": 325,
+          "more than one class of share: its ruling gives no count in age on the day": 215,
+          "no count filed by the day under either source": 114,
+          "no SEC company number or no facts file": 67,
+          "a newer count waits for the next filing to repeat it": 50,
+          "price x count is outside $0.2 billion to $20 trillion": 33,
+          "the newest count is pending and the last accepted count is over 200 days old": 20
+        },
+        "by_sector_with_a_price": {
+          "Banks / Financials": {
+            "none": 153,
+            "of": 8200
+          },
+          "Biotech / Pharma": {
+            "none": 28,
+            "of": 3417
+          },
+          "Energy": {
+            "none": 138,
+            "of": 3283
+          },
+          "General": {
+            "none": 35,
+            "of": 3060
+          },
+          "Healthcare Services": {
+            "none": 33,
+            "of": 4325
+          },
+          "Industrials / Materials": {
+            "none": 146,
+            "of": 13132
+          },
+          "Real Estate / REITs": {
+            "none": 113,
+            "of": 3975
+          },
+          "Retail / Consumer": {
+            "none": 469,
+            "of": 10966
+          },
+          "Sector not known": {
+            "none": 52,
+            "of": 69
+          },
+          "Technology / Software": {
+            "none": 86,
+            "of": 9271
+          },
+          "Telecom / Media": {
+            "none": 381,
+            "of": 1840
+          },
+          "Utilities": {
+            "none": 41,
+            "of": 3963
+          }
+        },
+        "counts_in_use_by_source": {
+          "cover page": 59879,
+          "quarter's average (more than one class of share)": 3309,
+          "engine tag": 378,
+          "its reports' cover counts: class A x 1,500 + class B": 131,
+          "the company's own as-converted total": 129
+        },
+        "how_old": {
+          "cover page": {
+            "months": 59879,
+            "median_days": 59.0,
+            "oldest_days": 198.0,
+            "over_100_days": 3403
+          },
+          "engine tag": {
+            "months": 378,
+            "median_days": 90.0,
+            "oldest_days": 180.0,
+            "over_100_days": 86
+          },
+          "its reports' cover counts: class A x 1,500 + class B": {
+            "months": 131,
+            "median_days": 65.0,
+            "oldest_days": 130.0,
+            "over_100_days": 8
+          },
+          "quarter's average (more than one class of share)": {
+            "months": 3309,
+            "median_days": 91.0,
+            "oldest_days": 274.0,
+            "over_100_days": 1276
+          },
+          "the company's own as-converted total": {
+            "months": 129,
+            "median_days": 62.0,
+            "oldest_days": 184.0,
+            "over_100_days": 18
+          }
+        },
+        "in_use_on_the_last_accepted_count": 0,
+        "names_with_24_months_or_more_and_none_in_any": [
+          "DISCA",
+          "DISCK",
+          "DISH",
+          "ERIE",
+          "FOX",
+          "FRC",
+          "GOOG",
+          "NWS",
+          "SKYD",
+          "SNI",
+          "STZ",
+          "TFCF",
+          "TFCFA",
+          "TSN",
+          "UA"
+        ]
+      },
+      "handed": {
+        "after_the_first_month": {
+          "member_months": 66043,
+          "none": 2225
+        },
+        "in_the_test_window": {
+          "member_months": 50449,
+          "none": 1787
+        },
+        "names": 723,
+        "names_with_none_in_any_month": [
+          "ACE",
+          "AMTM",
+          "ARES",
+          "BRCM",
+          "CVC",
+          "CVNA",
+          "DISCA",
+          "DISCK",
+          "DISH",
+          "ERIE",
+          "FOSL",
+          "FOX",
+          "FRC",
+          "GOOG",
+          "NWS",
+          "RDDT",
+          "SBNY",
+          "SKYD",
+          "SNI",
+          "STZ",
+          "TFCF",
+          "TFCFA",
+          "TKO",
+          "TSN",
+          "UA"
+        ],
+        "by_sector_after_the_first_month": {
+          "Banks / Financials": {
+            "none": 153,
+            "of": 8200
+          },
+          "Biotech / Pharma": {
+            "none": 28,
+            "of": 3417
+          },
+          "Energy": {
+            "none": 138,
+            "of": 3283
+          },
+          "General": {
+            "none": 35,
+            "of": 3060
+          },
+          "Healthcare Services": {
+            "none": 33,
+            "of": 4325
+          },
+          "Industrials / Materials": {
+            "none": 154,
+            "of": 13132
+          },
+          "Real Estate / REITs": {
+            "none": 113,
+            "of": 3975
+          },
+          "Retail / Consumer": {
+            "none": 543,
+            "of": 11040
+          },
+          "Sector not known": {
+            "none": 127,
+            "of": 144
+          },
+          "Technology / Software": {
+            "none": 217,
+            "of": 9402
+          },
+          "Telecom / Media": {
+            "none": 643,
+            "of": 2102
+          },
+          "Utilities": {
+            "none": 41,
+            "of": 3963
+          }
+        }
+      },
+      "the_doors_own_words": {
+        "name": "market_caps",
+        "file": "universe_sp500.parquet",
+        "sha256": "dc8c674437e1bcf93e27d3d84045d232c9ce79a3b74249b35246346c5eea3980",
+        "rows": 63818,
+        "member_months_with_no_market_cap": 2729,
+        "member_months_blank_by_a_ruling": 8
+      }
+    },
+    "sp400": {
+      "the_table": {
+        "member_months": 52800,
+        "with_a_price": 52400,
+        "with_a_price_and_no_market_cap": 1751,
+        "names_with_such_a_month": 170,
+        "why_none_where_there_is_a_price": {
+          "more than one class of share and no ruling gives a count": 595,
+          "no SEC company number or no facts file": 323,
+          "a deal was completed after the day the count describes, within 24 months of an S-4": 248,
+          "no count filed by the day under either source": 239,
+          "the newest count is over 200 days old": 135,
+          "more than one class of share: its ruling gives no count in age on the day": 119,
+          "the newest count is pending and the last accepted count is over 200 days old": 37,
+          "a newer count waits for the next filing to repeat it": 30,
+          "price x count is outside $0.2 billion to $20 trillion": 23,
+          "the price is over 14 days old": 2
+        },
+        "by_sector_with_a_price": {
+          "Banks / Financials": {
+            "none": 365,
+            "of": 7889
+          },
+          "Biotech / Pharma": {
+            "none": 11,
+            "of": 1849
+          },
+          "Energy": {
+            "none": 69,
+            "of": 2353
+          },
+          "General": {
+            "none": 40,
+            "of": 2508
+          },
+          "Healthcare Services": {
+            "none": 37,
+            "of": 2767
+          },
+          "Industrials / Materials": {
+            "none": 363,
+            "of": 12983
+          },
+          "Real Estate / REITs": {
+            "none": 50,
+            "of": 4586
+          },
+          "Retail / Consumer": {
+            "none": 294,
+            "of": 7886
+          },
+          "Sector not known": {
+            "none": 252,
+            "of": 252
+          },
+          "Technology / Software": {
+            "none": 145,
+            "of": 5985
+          },
+          "Telecom / Media": {
+            "none": 106,
+            "of": 1212
+          },
+          "Utilities": {
+            "none": 19,
+            "of": 2130
+          }
+        },
+        "counts_in_use_by_source": {
+          "cover page": 48056,
+          "quarter's average (more than one class of share)": 2336,
+          "engine tag": 257
+        },
+        "how_old": {
+          "cover page": {
+            "months": 48056,
+            "median_days": 58.0,
+            "oldest_days": 199.0,
+            "over_100_days": 1961
+          },
+          "engine tag": {
+            "months": 257,
+            "median_days": 91.0,
+            "oldest_days": 181.0,
+            "over_100_days": 82
+          },
+          "quarter's average (more than one class of share)": {
+            "months": 2336,
+            "median_days": 92.0,
+            "oldest_days": 275.0,
+            "over_100_days": 1008
+          }
+        },
+        "in_use_on_the_last_accepted_count": 0,
+        "names_with_24_months_or_more_and_none_in_any": [
+          "CADE",
+          "COKE",
+          "DDS",
+          "DUOL",
+          "GEF",
+          "HLNE",
+          "OZK",
+          "PLNT",
+          "RYAN",
+          "SBNY",
+          "SF",
+          "TKO",
+          "VNOM",
+          "WMG"
+        ]
+      },
+      "handed": {
+        "after_the_first_month": {
+          "member_months": 52400,
+          "none": 1751
+        },
+        "in_the_test_window": {
+          "member_months": 40000,
+          "none": 1242
+        },
+        "names": 889,
+        "names_with_none_in_any_month": [
+          "ALTR",
+          "ATW",
+          "BMR",
+          "BROS",
+          "CADE",
+          "COKE",
+          "DDS",
+          "DUOL",
+          "DWA",
+          "ECHO",
+          "ERIE",
+          "EXR",
+          "GEF",
+          "HLNE",
+          "LXK",
+          "MOG-A",
+          "NSR",
+          "OZK",
+          "PATH",
+          "PLNT",
+          "PNRA",
+          "RLGY",
+          "RYAN",
+          "SBNY",
+          "SCOR",
+          "SF",
+          "TKO",
+          "TOST",
+          "TW",
+          "VNOM",
+          "VSTS",
+          "WMG"
+        ],
+        "by_sector_after_the_first_month": {
+          "Banks / Financials": {
+            "none": 365,
+            "of": 7889
+          },
+          "Biotech / Pharma": {
+            "none": 11,
+            "of": 1849
+          },
+          "Energy": {
+            "none": 69,
+            "of": 2353
+          },
+          "General": {
+            "none": 40,
+            "of": 2508
+          },
+          "Healthcare Services": {
+            "none": 37,
+            "of": 2767
+          },
+          "Industrials / Materials": {
+            "none": 363,
+            "of": 12983
+          },
+          "Real Estate / REITs": {
+            "none": 50,
+            "of": 4586
+          },
+          "Retail / Consumer": {
+            "none": 294,
+            "of": 7886
+          },
+          "Sector not known": {
+            "none": 252,
+            "of": 252
+          },
+          "Technology / Software": {
+            "none": 145,
+            "of": 5985
+          },
+          "Telecom / Media": {
+            "none": 106,
+            "of": 1212
+          },
+          "Utilities": {
+            "none": 19,
+            "of": 2130
+          }
+        }
+      },
+      "the_doors_own_words": {
+        "name": "market_caps",
+        "file": "universe_sp400.parquet",
+        "sha256": "7612f111958fa9437194f209790bb24de28f2e9fbb6b32ee55596a02f6d1a797",
+        "rows": 50649,
+        "member_months_with_no_market_cap": 2151,
+        "member_months_blank_by_a_ruling": 0
+      }
+    },
+    "both": {
+      "the_table": {
+        "member_months": 119347,
+        "with_a_price": 117901,
+        "with_a_price_and_no_market_cap": 3426,
+        "names_with_such_a_month": 358,
+        "why_none_where_there_is_a_price": {
+          "more than one class of share and no ruling gives a count": 1060,
+          "a deal was completed after the day the count describes, within 24 months of an S-4": 634,
+          "the newest count is over 200 days old": 460,
+          "no SEC company number or no facts file": 390,
+          "no count filed by the day under either source": 353,
+          "more than one class of share: its ruling gives no count in age on the day": 334,
+          "a newer count waits for the next filing to repeat it": 80,
+          "the newest count is pending and the last accepted count is over 200 days old": 57,
+          "price x count is outside $0.2 billion to $20 trillion": 56,
+          "the price is over 14 days old": 2
+        },
+        "by_sector_with_a_price": {
+          "Banks / Financials": {
+            "none": 518,
+            "of": 16089
+          },
+          "Biotech / Pharma": {
+            "none": 39,
+            "of": 5266
+          },
+          "Energy": {
+            "none": 207,
+            "of": 5636
+          },
+          "General": {
+            "none": 75,
+            "of": 5568
+          },
+          "Healthcare Services": {
+            "none": 70,
+            "of": 7092
+          },
+          "Industrials / Materials": {
+            "none": 509,
+            "of": 26115
+          },
+          "Real Estate / REITs": {
+            "none": 163,
+            "of": 8561
+          },
+          "Retail / Consumer": {
+            "none": 763,
+            "of": 18852
+          },
+          "Sector not known": {
+            "none": 304,
+            "of": 321
+          },
+          "Technology / Software": {
+            "none": 231,
+            "of": 15256
+          },
+          "Telecom / Media": {
+            "none": 487,
+            "of": 3052
+          },
+          "Utilities": {
+            "none": 60,
+            "of": 6093
+          }
+        },
+        "counts_in_use_by_source": {
+          "cover page": 107935,
+          "quarter's average (more than one class of share)": 5645,
+          "engine tag": 635,
+          "its reports' cover counts: class A x 1,500 + class B": 131,
+          "the company's own as-converted total": 129
+        },
+        "how_old": {
+          "cover page": {
+            "months": 107935,
+            "median_days": 59.0,
+            "oldest_days": 199.0,
+            "over_100_days": 5364
+          },
+          "engine tag": {
+            "months": 635,
+            "median_days": 90.0,
+            "oldest_days": 181.0,
+            "over_100_days": 168
+          },
+          "its reports' cover counts: class A x 1,500 + class B": {
+            "months": 131,
+            "median_days": 65.0,
+            "oldest_days": 130.0,
+            "over_100_days": 8
+          },
+          "quarter's average (more than one class of share)": {
+            "months": 5645,
+            "median_days": 92.0,
+            "oldest_days": 275.0,
+            "over_100_days": 2284
+          },
+          "the company's own as-converted total": {
+            "months": 129,
+            "median_days": 62.0,
+            "oldest_days": 184.0,
+            "over_100_days": 18
+          }
+        },
+        "in_use_on_the_last_accepted_count": 0,
+        "names_with_24_months_or_more_and_none_in_any": [
+          "CADE",
+          "COKE",
+          "DDS",
+          "DISCA",
+          "DISCK",
+          "DISH",
+          "DUOL",
+          "ERIE",
+          "FOX",
+          "FRC",
+          "GEF",
+          "GOOG",
+          "HLNE",
+          "NWS",
+          "OZK",
+          "PLNT",
+          "RYAN",
+          "SBNY",
+          "SF",
+          "SKYD",
+          "SNI",
+          "STZ",
+          "TFCF",
+          "TFCFA",
+          "TKO",
+          "TSN",
+          "UA",
+          "VNOM",
+          "WMG"
+        ]
+      }
+    }
+  }
+}

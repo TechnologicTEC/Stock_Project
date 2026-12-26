@@ -2127,6 +2127,13 @@ phase_4_list:
     it installed. On 22 Dec a clean install held pandas 3.1.2, SQLAlchemy
     2.1.10 and alpaca-py 0.45.0 where this PC has 3.0.3, 2.0.51 (below what
     requirements.txt asks) and 0.43.4, and four tests failed on the newer set.
+  hand_outs_the_price_series_miss: >
+    ADDED 25 DEC 2026 (the owner, ruling 6 on the market caps). Whether
+    production's prices miss the same events as the lab's do, and what that does
+    to the site's momentum score: some large hand-outs and splits are in neither
+    of Alpaca's adjusted series, so the day shows a fall, or a rise, that no
+    shareholder had (research/reports/02c-market-caps.md, Section 2: DWDP is
+    certain, ten more are candidates). Not looked at yet.
 not_a_result:
   sp400_91_day_total_return_t_2_12: >
     The S&P 400 91-day total-return composite, +0.0400 (t 2.12), is one of

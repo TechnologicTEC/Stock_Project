@@ -347,14 +347,15 @@ def test_the_maker_asks_the_rulings_after_the_lists():
 
 
 def test_jcis_market_cap_is_blank_in_its_months_and_every_other_stays(tmp_path):
-    path, as_of = tmp_path / "universe_sp500.parquet", {"2016-04": D("2016-03-31"), "2016-10": D("2016-09-30")}
-    pd.DataFrame([("2016-04", "JCI", "3585", 7.0), ("2016-04", "TYC", "3585", 6.0), ("2016-10", "JCI", "3585", 8.0), ("2016-10", "CB", "6331", 9.0)],
-                 columns=["month", "ticker", "sic", "market_cap"]).to_parquet(path)
+    path, as_of = tmp_path / "universe_sp500.parquet", {"2016-04": D("2016-03-31"), "2016-12": D("2016-11-30")}        # to 31 Oct since 25 Dec 2026
+    pd.DataFrame([(month, key, sic, cap, "cover page", 30.0) for month, key, sic, cap in (("2016-04", "JCI", "3585", 7.0), ("2016-04", "TYC", "3585", 6.0),
+                                                                                          ("2016-12", "JCI", "3585", 8.0), ("2016-12", "CB", "6331", 9.0))],
+                 columns=["month", "ticker", "sic", "market_cap", "share_count_source", "share_count_age_days"]).to_parquet(path)
     record = tmp_path / "feature_tables.json"
     record.write_text(json.dumps({"sic_codes": {"sp500": {"file": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}}}), encoding="utf-8")
 
     got = feature_tables.market_caps(path, record, "sp500", as_of)
 
-    assert [(row.date, row.key, row.market_cap) for row in got.frame.itertuples()] == [(D("2016-03-31"), "TYC", 6.0), (D("2016-09-30"), "CB", 9.0), (D("2016-09-30"), "JCI", 8.0)]
+    assert [(row.date, row.key, row.market_cap) for row in got.frame.itertuples()] == [(D("2016-03-31"), "TYC", 6.0), (D("2016-11-30"), "CB", 9.0), (D("2016-11-30"), "JCI", 8.0)]
     assert (got.about["member_months_blank_by_a_ruling"], got.about["member_months_with_no_market_cap"]) == (1, 1)
     assert len(feature_tables.sic_codes(path, record, "sp500", as_of).frame) == 4                             # the codes are not touched

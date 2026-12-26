@@ -1,163 +1,86 @@
-# Research hand-over: WS-02 is closed, and what a workstream starts from
+# Research hand-over: the market caps are done and their new table is in use; the returns come next, in a session of their own; and what a workstream starts from
 
-Brought up to date 25 Dec 2026, from 7:32pm NZ (from the clock), by the lead, on branch
-`lead/faster-hook`. **WS-02, quality, is closed and on `main`: all eight entries not shown.** What it leaves for the
-lead is under "The lead's open list". **The commit hook is faster**, the registry check reads an unfinished merge, and
-a red team's result files get the short set: "For the lead", "The hook" and "An unfinished merge". That
-branch waits for its pull request. The next section, on the filed
-figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
-section on WS-02. The standing rules are `research/RULES.md`; the
+**No workstream starts before the returns are put right** (the owner, 25 Dec 2026). WS-01 waits for that, and does not start on the sixth build.
+
+Brought up to date 26 Dec 2026, from 10:15am NZ (from the clock), by the lead, on branch
+`lead/market-caps-review`. The next section is where the work stands. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
-## The filed figures: what was decided and what came out
+## The market caps: done, and what they leave for the returns session
 
-**In one line**: rules 14 to 19 are in the tables of 24 Dec 2026, 7:32pm NZ; every check and the baseline
-pass; no item loses over 5% of its figures or of its years before; the branch is on `main` since 24 Dec 2026.
+**In one line**: the sixth build of the universe table is in use since 26 Dec 2026; it passes its four checks; 76 member months in it are known to be wrong or out of date, and the seventh build puts them right.
+Nothing is pushed until the owner does it. **Until this branch is merged, `main` refuses the new table, by its hash**, and so does any branch that has not merged it.
 
-**The tables and the code go together.** The files in the data folder are the new ones, and a branch
-that has not merged this one holds the old record: the lab refuses it the tables by their hash. The
-old files are beside them as `_run3`.
+- What was measured, ruled, done and found: `research/reports/02c-market-caps.md`. The review: `research/reviews/market_caps_review.md`; its files are not edited.
+- Every ruling, step and result, as this file held them: `research/archive/market-caps-handoff.md`, word for word.
+- The old tables are beside the new one in the data folder, as `_build1` to `_build5`. The record of the hashes is `phase_2/results/feature_tables.json`; the one before is `feature_tables_run1.json`.
+- The 2021-26 baseline after all of it: 2,904 of 2,905 values equal, the other being the commit's name (`market_caps_baseline_compare.json`).
+- In the lab's returns the key UAA reads class A's closes since 25 Dec. Ruling 5 (`RULES.md`, "Added on 25 Dec 2026") holds for that.
 
-Where things are: worktree `.claude/worktrees/filed-figures-review`. The review is
-`research/reviews/filed_figures_review.md`, and its files are not edited. The rules in words are
-`research/plans/filed-figures-design.md`, rules 14 to 19, and `filed-figures-items.md`, Sections 7 and 8.
-The results, by item, are `research/reports/02b-filed-figures.md`, Section 7.
+### Rulings I to L and N, word for word (the owner, 26 Dec 2026), for the returns session
 
-### The decisions, word for word
+> I. The sixth build goes in use as it stands. The 76 months are a known limit, by name and month. The average check lists them under their own heading, "known to be wrong, for the seventh build", and never as read and right. It passes only while nothing else is left, and it must fail if one of them is still wrong after the seventh build.
+> J. The seventh build is made once, in the returns session, after its last fix. For it:
+>    - CPAY, GXO and JBHT: the same report's balance sheet count, for the months listed;
+>    - PCG: the balance sheet's count, for every month whose cover counts the extra shares, once a filing says what they are. The dry run for that filing goes to the returns session;
+>    - RGA, PR and AA: blank in the months listed;
+>    - CZR: left as it is. The count was right for its day.
+> K. The earnings test added to ruling F stands.
+> L. After the table is in use, measure and change nothing: for every member month on a cover count, compare it with the same report's own balance sheet count, on the files on disk. Commit the method first. Give how many months differ by over 5%, 10% and 25%, in all and in the test window. List each name over 10% with its months and both counts, and say which looks right where the filings on disk show it. Under 10% is a known limit. This list goes to the returns session for rulings before the seventh build. It does not stop this branch.
 
-**On the review of the filed figures** (the owner, 24 Dec 2026):
+> N. Permian's 8 months on the cover count stay let through for this branch, marked "not confirmed in a filing". They go on ruling L's list for the returns session, with the filing that would settle them.
 
-> Work in the existing worktree of branch lead/filed-figures-review; its session is finished. Leave
-> WS-02's branch alone. Write neutrally, with no names. No data is pulled, no entry is run and no new
-> return is read. The review's own files are not edited.
->
-> Decisions on the review. Tests first, each seen to fail, with a control beside it. Commit each rule
-> before its data is read.
->
-> 1. Issue 4. may_be_zero is given only for items where a company can truly have none: buybacks,
->    dividends_paid, shares_sold, debt_raised, debt_repaid, the debt items, short_term_investments,
->    minority_interest, preferred_stock, goodwill, inventory and research_and_development. For every other
->    item it is False. And where all the debt items are blank but an interest cost above zero was filed in
->    the same twelve months, none of them may be zero.
-> 2. Issue 3. The figure a year before is blank where that period was filed again, by the view's day, at a
->    value over 10% from the first, measured as rule 10 measures it. It holds for balances and for twelve
->    months. A later filing never blanks an earlier day.
-> 3. Issue 1. SKYD and ARRS get their own company's filings where they are on disk. JCI, CB, KNX and AVGO
->    are blank in the months listed, and JCI's market cap is blank there in market_caps too. The universe
->    table and the controls are not changed: a known limit. No pull is made.
-> 4. Issue 2: right_company becomes one of the tables' standing checks, and the plant of another company
->    must now be caught. Issue 8: check 1 compares the figure a year before. Issue 6: the code stands, and
->    the words are corrected. Issue 10: DISCK is a known limit, since it has no price file. Issues 5, 7, 9,
->    11 and 12: the words, as the review asks. All eight points of Section 5 go in the skill.
-> 5. Before you rename or remake any table, STOP and ask me whether the check of WS-02 has finished. It
->    reads the same files.
-> 6. Then remake the tables, run every check and the baseline, and the review's own reader with these rules
->    added in a new file. Give, by item, how many member months each decision blanks. Bring me any item that
->    loses over 5% of its member months, any check that fails, and nothing smaller.
-> 7. For the records: add to RULES.md the rule WS-02's hand-over gives word for word on yearly definitions,
->    and that NOA and INVCH are WS-02's and not WS-07's.
->
-> Update report 02b, the design, the skill, the hand-over and the log. The hand-over says what WS-02 does
-> next: merge main, run features_match, names_with_four and enough_values again with the earlier files
-> renamed, and change no registered word. Commit, then give me the push command and the pull request's title
-> and description. Stop.
+### The eight names of ruling J
 
-**The four additions, on the check of WS-02** (the owner, later that day):
+By month and count in `phase_2/market_caps_known_wrong.csv`, which the check beside the quarter's average reads.
 
-> Not A yet: there is more to build before the tables are remade. Commit the control's result first.
->
-> The check of WS-02 has finished. Its report is research/reviews/ws_02/pre_run_check.md on branch
-> research/ws-02-quality at 37e7b80, with zero_readings.py beside it. Read them with git show, and leave that
-> branch as it is. No session is reading the tables.
->
-> Your three readings stand. The merger cases the year-before rule can't catch are a known limit: give their
-> count and name the ones known.
->
-> Four additions, on the same terms: tests first, and each rule or list committed before its data is counted.
->
-> 1. Its issue 1, by its second way. A figure other than zero filed under another tag for the same line leaves
->    the mark, so the blank may not be zero. Use the check's lists of tags, totals of debt included. Do the
->    same for every other item on the list of items that may be zero, so that the tables are remade once:
->    search SEC's facts by plain words, settle each tag by its meaning, and commit the lists.
-> 2. AvailableForSaleSecuritiesCurrent may be read as a figure of short_term_investments, as its last tag, if
->    it passes a test: where it and MarketableSecuritiesCurrent are filed for the same day, they differ by over
->    1% in no more than 10% of cases, over at least 30 companies. If it fails, or there are too few, it only
->    leaves the mark.
-> 3. Its issue 2. For a balance, the mark also counts a figure other than zero for a day up to 374 days before,
->    so that last year's balance is seen. A 52-week year and a calendar year are then treated alike.
-> 4. The interest-cost rule already decided stays, since no list of tags is complete.
->
-> The rule that brings me an item losing over 5% of its member months is about figures. For zeros held back,
-> give the count by item and index, and bring me nothing for its size alone. In the hand-over, WS-02's next steps
-> also include running the check's own comparison again on the new tables.
->
-> Once these are built and committed, you have my yes: rename the old files, remake the tables, and finish as you
-> were told. You need not ask again.
+| Name | Months wrong | In the test window | What the table uses | What the filings on disk say | Off by |
+|---|---|---|---|---|---|
+| CPAY (FleetCor) | Nov 2018 to Feb 2019: 4 | 4 | 122,850,784, the cover | That is the shares issued. The same report's balance sheet: 88,648,486 outstanding | +39% |
+| GXO | May to Jul 2023: 3 | 3 | 181,072,412, the cover | The same report's balance sheet: 118,889,000. The covers before and after: 118.8 and 118.9 million | +52% |
+| JBHT | Feb to Apr 2021: 3 | 3 | 83,657,096, the cover | The same report's balance sheet: 105,653,644. The covers before and after: 105.7 million | -21% |
+| RGA | May to Jul 2020: 3 | 3 | 79,137,758, the balance sheet | That is the shares issued, filed with no treasury shares. The report before has 16,481,656 of them, so 62,656,102 | +26% |
+| PCG (PG&E) | Oct 2022 to Nov 2026: 50, of which the check sees 5 | 19 | the cover, 2.47 to 2.68 billion | Each cover since Jul 2021 is 477.7 million over the same report's balance sheet (506 million once). What those shares are is in no filing read here | +22 to +25% |
+| PR (Permian) | Feb to Apr of 2024, 2025 and 2026: 9 | 3 | 540,789,758 in 2024, the balance sheet | The covers before and after give 566.0 and 769.9 million. Likely class A alone against both classes; not read in a filing | -30% in 2024 |
+| AA (Alcoa) | Aug to Oct 2024: 3, of which the check sees 1 | 0 | 179,559,688, of 29 Apr 2024 | From before the deal reported on 1 Aug 2024 (item 2.01). It had no S-4, so ruling 1 does not reach it. 258,360,908 on 31 Dec 2024 | -31% |
+| CZR | 30 Oct 2020: 1 | 1 | 160,833,608, of 31 Jul 2020 | Right for its day. The next cover, of 30 Oct, is 208,277,138: shares were sold in between | -23% |
 
-**The lead's three readings, which stand**:
+If PG&E's filing says otherwise than ruling J expects, that file's rows change by a ruling.
 
-1. **Twelve months added up from three filings.** On each day a piece is filed again, the total is added up again
-   from the newest filing of every piece and held to the total first made. One piece moving over 10% is not
-   enough by itself. A figure made from two others is held in the same way.
-2. **Share counts are left out of the year-before rule.** The decision names balances and twelve months, and a
-   count filed again is most often a split, which the lab puts in itself. How many it would have blanked is counted
-   (check 1, `share count filed again`).
-3. **ARRS is blank for its one month.** Its own company's filing list is on disk and its facts file is not.
+### Ruling L's list: what waits for a ruling before the seventh build
 
-**While the tables were made and checked** (the owner, that evening):
+Of 108,651 member months on a cover count 69,812 can be compared with the same report's balance sheet: 1,720 are over 5% apart, 1,251 over 10% and 576 over 25% (1,372, 1,004 and 491 in the test window). **The whole
+list, 436 reports of 128 names with both counts, is `phase_2/market_caps_cover_list.csv`** (a name in both indexes is counted in each). The cover looks right in 1,153 months, the balance sheet in 93, and 5 cannot be said yet. Of the 93, 60 are ruling J's
+(CPAY, GXO, JBHT, PCG). These are left:
 
-- The tags added to the check's own lists stand. The hook's 311 seconds is noted, and nothing is done about it now.
-- On check 6's one case, ARRS: "Record it as read. I add this one case with its filing, rerun check 6, then carry on in
-  order".
-- On check 1's one figure, Papa John's:
+| Name | Months | In the test window | The cover | The balance sheet | What the figures say |
+|---|---|---|---|---|---|
+| GNW (Genworth) | Aug to Oct 2020: 3 | 3 | 594,010,907 | 506,000,000 | The balance sheet looks right: the cover is the shares issued. +17% |
+| DLTR (Dollar Tree) | Mar to May 2016: 3 | 3 | 205,759,864 | 234,968,078 | The balance sheet looks right: the covers beside it and the next average are 235 to 236 million. -12% |
+| GRMN (Garmin) | Jan 2016 to Jun 2019: 27, of which 23 have a market cap | 27 | 208,077,418, later 198,077,418 | 187.5 to 190.3 million, filed in thousands | The balance sheet looks right: the cover is the shares issued. +4% to +10% with the thousands out. 10 more months to Jan 2020 use the same covers |
+| GME (GameStop) | Sep to Nov 2026: 3 | 0 | 504,500,990 | 449,100,000 | Cannot be said yet: nothing later is on disk |
+| RGEN (Repligen) | Oct and Nov 2026: 2 | 0 | 63,923,738 | 56,692,755 | Cannot be said yet. A completed deal was reported between the two days |
+| PR (Permian), ruling N | Sep and Oct 2023, May to Oct 2024: 8 | 2 | 565,955,410; 769,949,894; 802,536,888 | None in these reports | Not confirmed in a filing |
 
-> A: record the Papa John's figure as read for checks 1 and 7, test first, run check 1 again and carry on. Write the point
-> into rule 15: of two filings on one day, the one SEC accepted later is the newest.
->
-> For the checks still to come, you need not stop for a case like this if all of these hold:
-> - the lab does what the written rule says, or the words leave a gap and the lab's reading is the natural one;
-> - the filing that shows it is on disk and is named;
-> - it is a single figure or a single name, not a kind of case that comes back;
-> - all such cases together touch no more than 10 member months.
->
-> Record each one by itself, never by loosening a check, and list them all in your final message.
->
-> Stop and bring it to me for anything else: a wrong figure in the tables, anything known too early, the same cause in more
-> than one company, or an item that loses over 5%.
+**What would settle Permian**: the text of the three reports whose covers are used, 10-Q of 3 Aug 2023 (0001658566-23-000079), of 8 May 2024 (0001658566-24-000053) and of 7 Aug 2024 (0001658566-24-000080). None is on disk:
+3 calls at SEC, after a dry run. "Looks right" is from the figures filed and not from a filing's text. The reports of the other five are in report 02c, Section B.4.
 
-### What came out
+### If the universe table is made again
 
-All in `research/workstreams/phase_2/results/`. The commits: `4a158e6` to `9bc2092` the rules and their build; `4aa7e50` the
-count and the skill's words; `4df5ab2` the renames; `dfa9591` the tables; `950fd58` and `763f2f4` the two cases read; `cc5144c`
-checks 1 and 5 and the baseline; and the commit that holds this hand-over, with check 7, the count and the words.
+- To a new file, by `phase-1/build_universe.py` (about 8 minutes). Then the row-by-row comparison (`market_caps_table_changes.py`) and the four checks (`market_caps_checks.py rebuild|average|close|filings <ending>`), all passing before it is used.
+- Then the renames, held to their hashes, and `feature_tables_record.py`, its earlier result renamed first. Its rule names the sixth build's counts (720 and 6), so it needs a ruling for the seventh.
+- Then `market_caps_table_facts.py`, its earlier result renamed first: tests hold the README, the skill and the limit a report prints to it.
 
-| Check | Result | File |
-|---|---|---|
-| 1, a second way | Passes: 3,654,120 compared, 3 read one by one, none unexplained | `filed_check_two_ways.json` |
-| 2, `one.pit` | Passes: 224,034 compared, none unexplained | `filed_check_engine.json` |
-| 3, the filings | The same as each time before | `filed_check_filings.json` |
-| 4, no lookahead | Passes: 20,205,293 rows, none different | `filed_check_no_lookahead.json` |
-| 5, the extremes | The same ten as before, each right as filed or a known limit | `filed_check_extremes.json` |
-| 6, whose filings | Passes: 0 unread, 18 of 18 as ruled, the plant seen in 8 of 8 | `filed_check_right_company.json` |
-| 7, the second reader | Passes: 4,773,880 cells, 3 differ, all read one by one | `filed_second_compare.json` |
-| The baseline | Passes its rule: 2,904 of 2,905 equal | `review_24_dec_compare.json` |
-| What each decision takes | The most is 2.24%, income tax's year before in the S&P 500; nothing not put down to a decision | `filed_decisions_count.json` |
+## The filed figures: done
 
-**Read one by one and let through: two cases, 4 member months.** ARRS on 31 Dec 2015 (check 6) and Papa John's operating income a
-year before, May to July 2020 (checks 1 and 7). Report 02b, Section 7, has each with its filing.
+The tables of filed figures were made again on 24 Dec 2026 after their review and are on `main`. Their decisions and checks, as this file held them: `research/archive/filed-figures-handoff.md`, word for word. The
+results: `research/reports/02b-filed-figures.md`. The rules in words: `research/plans/filed-figures-design.md` and `filed-figures-items.md`. Three things from there still hold:
+- A table made again passes its six standing checks first (`RULES.md`), and that file says how to run them on this PC.
+- **The second reader's author must stay blind**: whoever extends it has not opened the lab's code for the rules, and is told which files are barred.
+- **Worktree `.claude/worktrees/filed-figures-review` holds data that git does not.** Do not remove or clean it without the owner's word.
 
-### If the tables are ever made again
-
-- Rename the files first, and commit the renames; every script refuses to write over one. Checks 2, 3 and 4 run side by side
-  (3 min 40 s); 6 takes 1 min 45 s; 1, 5 and 7 each run alone, with nothing beside them (7, 6 and 12 minutes: this PC has 15 GB).
-  The baseline runs from a fresh worktree at the commit, as its own text says.
-- **The second reader's author must stay blind.** Its worth is that whoever writes it has not opened the lab's code for the rules.
-  Extend it with a helper told so, and tell it which files are barred: `filed_figures.py`, `features/filed.py`, `feature_tables.py`,
-  the scripts of `phase_2/`, the lab's tests of them and the skill. `filed_other_tags.py` holds names alone and may be read.
-- **This worktree holds data that git does not.** `research/data/reviews/filed_figures/` and `filed_ruled/` are what the helper handed
-  on the old tables and on the new ones. The count can only be made again with both. Do not remove or clean the worktree without the
-  owner's word.
+## Gate 1, and the workstreams closed so far
 
 **GATE 1 PASSED on 22 Dec 2026.** His words (registry `phase-1.yaml`,
 `gate_1`):
@@ -394,18 +317,28 @@ If your result leans on one of these, say so in your findings report, under
   - a report can give a figure a thousand or a million times too large or too small, and
     nothing blanks it: 0.16% of member months at most in any item, where it can be shown.
     An entry that uses a change in the filed share count says in its registered definition
-    what size of change it treats as blank. The lab's market caps are not touched;
+    what size of change it treats as blank;
   - a new holding company's own small balance sheet is handed over until its first report
     after a merger (WestRock, Amcor, Linde);
   - a wrong sign stays in a line that can be below zero (debt due in a year, depreciation);
   - twelve months put together from pieces are held to a second version of their earlier
     part, and often there is none: for up to 3.5% of member months (debt_raised, S&P 500).
     Nor is the year held to its own parts;
-  - transition reports (10-KT, 10-QT) are not read: 0.1% of member months or less;
+  - transition reports (10-KT, 10-QT) are not read: 0.1% of member months or less (the market caps' share counts do read them);
   - gross profit is thinner in 2016 to 2018. An entry that uses it gives its coverage by
     year;
   - a bank's revenue is before its interest cost. An entry that uses revenue says what it
     does with banks.
+- **The market caps** (the owner, 25 and 26 Dec 2026; the longer list is in `research/lab/README.md`, "Limits of version 1"; report 02c):
+  - 76 member months of CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR are known to be wrong or out of date, 36 in the test window,
+    until the seventh build;
+  - a cover's count under 10% from its own report's balance sheet is not looked at, and 38,839 member months on a cover
+    have no balance sheet count to set beside it;
+  - Pinnacle's January and February 2026 stand on a count from before its deal, whose S-4 was not seen;
+  - issue 9 of the review: a split's factor is not exact (71 member months, by at most 0.017%);
+  - issue 10: a count filed on the as-of day is used even if it came after the close (1,210 member months);
+  - issue 11: a cover's count can be copied from a year before (Cardinal Health, one quarter, 1% to 2%), which one source
+    cannot show.
 
 **What the lab cannot see** (his ruling 1 of 20 Dec: "What takes a deliberate
 trick is a known limit; the red team and the lockbox hold against that")
@@ -460,7 +393,36 @@ trick is a known limit; the red team and the lockbox hold against that")
 
 ### The lead's open list
 
-Left by WS-02's close (25 Dec 2026). None of them holds up its pull request.
+**First, before any workstream: the returns, in a session of their own** (the owner, 25 Dec 2026): DWDP, the ten
+candidates (YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, ENOV, WYN), KAR and TNL. Ruling 5 holds for it (`RULES.md`, "Added on 25 Dec 2026"). Its three points, word for word from ruling 4 on the market caps:
+
+> - DWDP gets DD's two rulings. Check every ruling on prices for other
+>   keys of the same company that lack it;
+> - the 10 SEC calls are approved. First closes at Alpaca wait for a
+>   dry run and a go;
+> - search wider for events the series lacks, down to 1% of the price:
+>   the spin-off tags in SEC's facts on disk, item 2.01 on the full
+>   filing lists, and SEC's quarterly form indexes for Form 10-12B, as a
+>   dry run first.
+
+**The same session then makes the universe table's seventh build** (the owner, 26 Dec 2026), once, after its last fix. "The market caps", at the top, has what it needs:
+- ruling J, month by month, for the eight names;
+- a dry run for PG&E's filing, shown to the owner first: what the 477.7 million extra shares on its covers are;
+- ruling L's list, for rulings before the build: GNW, DLTR, GRMN, GME, RGEN, and Permian's 8 months of ruling N with 3 reports to read, after a dry run.
+
+What that session should know:
+- **DD's row cannot be copied to DWDP as it is.** DD's two events of 3 June 2019 are one row of `split_list_fixes.csv`, made on a listed factor of 0.4725. DWDP's price file lists nothing that day, so the door would refuse it: the
+  row needs an empty `list_factor`. The engine's factor for Corteva is filed under the key DD alone in the result of the first closes.
+- **Other keys of one company**: `market_caps_returns_more.json`, part 6, found three pairs whose adjusted series part on some day: DD and DWDP; EHC and HLS (1 Jul 2022); CHRD and OAS (18 Mar, 31 May and 1 Jul 2022). The last two were not looked at.
+  It compares only keys that share 20 days of bars.
+- **The 10 calls** are the 8-Ks of YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, KAR and TNL. The accession of each is in part 7 of that file. WYN's is TNL's, the same company; ENOV's is on disk (`filings_read`).
+- That file's 43 days hold real moves too, and nobody has read them one by one. IFF, 1 Feb 2021 (x 1.16), is one to read.
+- From general knowledge, in no filing read here: Citrix's was a business handed out and merged the same day into LogMeIn, which is the lab's key LOGM and already traded.
+
+- **The control table is made once by that session, after its last fix, and no entry runs before then** (the owner, 25 Dec 2026, ruling C).
+  `panels/phase1/control_table.parquet` still holds the momentum of UAA made on its old closes.
+
+Then what WS-02's close left (25 Dec 2026). None of them holds up its pull request.
 
 1. **The watchlist's one written rule**, put to every entry of every workstream. It is not
    written. It is due before the end of the program, and nothing is put on the watchlist before it.
@@ -471,8 +433,8 @@ Left by WS-02's close (25 Dec 2026). None of them holds up its pull request.
 3. **The hashes of the lab's tables, written into each result made from them.** The tables are
    not in git, so a result that names only its commit does not say which tables it was made on (the
    review of WS-02, issue 9: `features_match_*.json` and `enough_values_*.json`).
-4. **WS-02 joins `CLOSED` in `research/lab/hook_set.py`** once its findings report is on `main`. Until
-   then its tests run at every commit that changes code.
+4. **WS-02 is in `CLOSED`** (`research/lab/hook_set.py`) since 25 Dec 2026. Its tests import a file of WS-06's and
+   two of `phase_2`'s, so a change there runs them too (`READS_TOO`).
 
 ### Standing notes
 
@@ -586,7 +548,7 @@ after the lead has checked that the branch touches only its own paths (his
 ruling, 23 Dec). Then give him the push command and the pull request's title
 and description.
 
-**The lists**: Phase 4 holds 19 items (`registry/ws-00.yaml`, `phase_4_list`),
+**The lists**: Phase 4 holds 20 items (`registry/ws-00.yaml`, `phase_4_list`),
 Phase 3 holds 4 (`phase_3_list`: the one lockbox run needs a code change
 first).
 
@@ -626,9 +588,9 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The faster hook's pull request**, from branch `lead/faster-hook`. The owner pushes, opens and merges it.
-   WS-02's is merged (25 Dec 2026). Then the four points of "The lead's open list", above; WS-02 in `CLOSED` is one of
-   them, left to a later session on the owner's word.
+1. **The pull request of branch `lead/market-caps-review`**, which the owner pushes, opens and merges.
+   **Then the returns and the seventh build, in a session of their own, before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
+   WS-02's are merged (25 Dec 2026).
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
    2026). **The FDR step waits** until the program's entries are all in (project

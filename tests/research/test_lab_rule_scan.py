@@ -228,7 +228,7 @@ WRITES_INTO_RESULTS_AS_THEY_RAN = _named("phase-1", "ws00_h2016_run") | _named("
 # and off the list (the owner, 14 Dec 2026, his word on C1's reading 4: "yes, bring it in line (with pull.no_network(): around
 # its main), tests first; it comes off the list"; tests/research/test_check_report_numbers_no_network.py).
 WITHOUT_A_START_AS_THEY_RAN = _named("phase-1", """
-    average_fallback_check build_universe corrections_together_effect count_restated_early
+    average_fallback_check corrections_together_effect count_restated_early
     dividend_check_extension earlier_numbers_baseline_effect identity_cuts_effect identity_levels_check identity_rule_count
     jump_splits_effect no_share_count_by_sector_and_size open_items_size plausibility_check share_classes_coverage
     share_count_acceptance share_count_checks share_count_fallback_check share_count_rule_c_change sirius_row_check
@@ -248,7 +248,7 @@ ASKS_FOR_BARS_AS_THEY_RAN = _named("phase-1", """
 
 def test_the_records_lists_hold_what_the_scans_found_on_14_dec():
     assert (len(WRITES_INTO_RESULTS_AS_THEY_RAN), len(WITHOUT_A_START_AS_THEY_RAN), len(DRY_RUNS_AS_THEY_RAN),
-            len(ASKS_FOR_BARS_AS_THEY_RAN)) == (36, 26, 0, 35)
+            len(ASKS_FOR_BARS_AS_THEY_RAN)) == (36, 25, 0, 35)      # 26 until 25 Dec 2026: build_universe was brought in line for its sixth build
 
 
 # --- 3.3: a script that asks the engine for bars runs inside no_network ------------------------------------------------------

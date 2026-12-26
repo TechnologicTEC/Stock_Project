@@ -1,0 +1,85 @@
+{
+  "what_it_is": "\nTHE RED TEAM'S OWN MARKET CAP FOR EVERY MEMBER MONTH OF BOTH INDEXES, from the raw files, by own_caps.py. NO RETURN IS\nREAD, NO ENTRY IS RUN, NO CALL IS MADE.\n\nWRITTEN BLIND, with own_caps.py and before any of the lab's code for its market cap was opened (that file's first\nlines say what had been read). Of the lab's tables it reads the member months (month, as_of, key) and the universe\ntable's `cik` for each, and nothing else: no close, no count and no market cap of the lab's.\n\nIt writes one row a member month to the working copy's own research/data/reviews/market_caps/own_<index>.parquet\n(git-ignored): the close and its day, the count chosen with its day, filing and source, how it was chosen, the split\nfactor, the scaled count, the figure before the plausibility check, the market cap, and the reason where there is\nnone. The counts of each are in results/own_table.json.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.market_caps.own_table\n",
+  "no_return_read": true,
+  "commit": "45ab0ae9f08c1875837f106f5e89954f851dd5c1",
+  "working_copy_clean": false,
+  "indexes": {
+    "sp500": {
+      "member_months": 66547,
+      "with_a_close": 65501,
+      "with_a_market_cap": 64265,
+      "no_market_cap_why": {
+        "no close on the day": 1046,
+        "more than one class: ruled no market cap": 465,
+        "the newest count is over 200 days old": 327,
+        "more than one class: no average in age that day": 213,
+        "no count filed by the day": 114,
+        "no company number, or no facts file": 67,
+        "outside 0.2 billion to 20 trillion dollars": 30,
+        "the newest count is pending and the last accepted one is over 200 days old": 20
+      },
+      "how": {
+        "newest": 61358,
+        "the quarter's average": 3522,
+        "the lab's table of its reports": 261,
+        "last accepted, newest pending": 56
+      },
+      "count_source": {
+        "cover": 60419,
+        "average": 3211,
+        "sheet": 375,
+        "berkshire": 131,
+        "visa": 129
+      },
+      "in_the_test_window": {
+        "member_months": 50953,
+        "with_a_close": 50000,
+        "with_a_market_cap": 49042
+      }
+    },
+    "sp400": {
+      "member_months": 52800,
+      "with_a_close": 52360,
+      "with_a_market_cap": 50863,
+      "no_market_cap_why": {
+        "more than one class: ruled no market cap": 595,
+        "no close on the day": 440,
+        "no company number, or no facts file": 323,
+        "no count filed by the day": 239,
+        "the newest count is over 200 days old": 135,
+        "more than one class: no average in age that day": 118,
+        "the newest count is pending and the last accepted one is over 200 days old": 37,
+        "the price is over 14 days old": 27,
+        "outside 0.2 billion to 20 trillion dollars": 23
+      },
+      "how": {
+        "newest": 48930,
+        "the quarter's average": 2374,
+        "last accepted, newest pending": 35
+      },
+      "count_source": {
+        "cover": 48261,
+        "average": 2345,
+        "sheet": 257
+      },
+      "in_the_test_window": {
+        "member_months": 40400,
+        "with_a_close": 39960,
+        "with_a_market_cap": 38951
+      }
+    }
+  },
+  "prices": {
+    "fixes: 1/10, a step found": 1,
+    "fixes: 1/3, a step found": 3,
+    "fixes: 2, no step found": 4,
+    "fixes: none, a step found": 40,
+    "keys with no price file": 6,
+    "steps found in the price files": 198
+  },
+  "filings": {
+    "  of them, the same counts in both": 11,
+    "company numbers in both folders": 11,
+    "company numbers with no facts file": 4
+  }
+}

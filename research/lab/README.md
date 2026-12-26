@@ -66,14 +66,14 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 `research/data/panels/phase1/universe_sp500.parquet` and
 `universe_sp400.parquet`, built by
 `research/workstreams/phase-1/build_universe.py` from `universe.py`'s rules
-on 7 Dec 2026 at 7:14pm NZ (the FOURTH build; the first three are kept
-beside it as `_build1`, `_build2` and `_build3` and must not be used). One
+on 25 Dec 2026 (the SIXTH build, in use since 26 Dec; the first five are kept
+beside it as `_build1` to `_build5` and must not be used). One
 row for each index member each month from January 2016: 66,547 and 52,800
-rows, rows in equal to rows out. The third build (7 Dec) scaled share counts
-by the rulings on the split lists: 77 name-months changed their market cap
-and one gained one. The fourth added three splits of 2015: one name-month
-changed (Edwards, February 2016, 8.44 to 16.87 billion dollars), exactly as
-counted beforehand.
+rows, rows in equal to rows out. Beside the fifth, of 11 Dec, it has 952
+changed rows, each put down to one ruling of 25 Dec 2026: 720 lost their
+market cap and 6 gained one (`phase_2/results/market_caps_table_changes_run2.json`,
+report 02c). A table made again passes the four checks of
+`phase_2/market_caps_checks.py` before it is used.
 
 | Column | What it is |
 |---|---|
@@ -86,6 +86,7 @@ counted beforehand.
 | `shares` | The share count used, scaled for any split since it was made |
 | `share_count_source` | Where the count came from |
 | `share_count_how` | The newest count; or the last accepted one while the newest is pending; or a class ruling |
+| `share_count_on`, `share_count_age_days` | The day the count describes, and how many days before the as-of day that is |
 | `no_market_cap_why` | The reason, where there is no market cap |
 
 The month of January 2016 has no price for any name: it is dated 31 December
@@ -119,7 +120,11 @@ measured before it was adopted; the measurements are in
    - **Berkshire Hathaway** uses the cover counts read from each of its
      reports: class A x 1,500 + class B, for the class B price.
    - **Visa** uses its own as-converted total, read from each report.
+   - **Carnival** uses the average until 7 May 2026, when its two companies
+     became one, and the ordinary count from that day.
    - 16 names get no market cap (`share_class_rulings.csv`).
+   - 15 more rows of that file say "not a class matter: not settled". Those
+     names get the ordinary count.
 4. **The plausibility check.** A market cap under $0.2 billion or over $20
    trillion is no market cap that month. The unchecked figure stays in
    `market_cap_unchecked` and the row says why. (The upper line was $6
@@ -128,54 +133,61 @@ measured before it was adopted; the measurements are in
    `results/plausibility_upper_line.json`. The tables built on 5 Dec keep
    the old wording of the reason on those rows; no value differs.)
 
+5. **The rulings of 25 Dec 2026** (the owner, on the review of the market
+   caps). No market cap while a newer count waits to be accepted, nor on a
+   count from before a deal completed within 24 months of an S-4 (`deals.py`).
+   An amendment's value replaces the first from the day it is filed.
+   Transition reports (10-KT, 10-QT) are read, for share counts only. A count
+   dated after its own filing day is not read.
+
 There is no general fallback to the average: it was within 2% of a real
 count on 87.51% of name-dates, against the 90% the owner asked for.
 
 ### How much it covers
 
-Of the 117,901 name-months that have a price, **2,965 have no market cap:
-2.5%** (S&P 500 1.9%, S&P 400 3.3%). The first build had none on 8.3% of all
-rows. 169 names have at least one such month. (These figures and the two
-tables below are the SECOND build's. In the fourth build 2,964 have none:
-one name-month, TEGNA's, gained a market cap in the third. No reason or
-sector count moved by more than that one row.)
+Every figure here is the table's in use
+(`phase_2/results/market_caps_table_facts.json`, 26 Dec 2026). Of the 117,901
+name-months that have a price, **3,426 have no market cap: 2.9%** (S&P 500
+2.6%, S&P 400 3.3%). 358 names have at least one such month. The fifth build
+had 2,712: the rulings of 25 Dec 2026 took 720 away and gave 6.
 
 | Why | Name-months |
 |---|---|
 | More than one class of share and no ruling gives a count (the 16 names) | 1,060 |
-| No SEC company number, or no facts file (BKH, NWE; OZK, CADE, SBNY, FRC) | 642 |
-| The newest count is over 200 days old | 462 |
+| A deal was completed since the count, within 24 months of an S-4 | 634 |
+| The newest count is over 200 days old | 460 |
+| No SEC company number, or no facts file | 390 |
 | No count filed by the day under either source | 353 |
-| More than one class: the ruling gives no count in age that day | 335 |
-| The newest count is pending and the last accepted one is over 200 days old | 58 |
-| Outside $0.2 billion to $20 trillion (the same 53 at $6 trillion) | 53 |
+| More than one class: the ruling gives no count in age that day | 334 |
+| A newer count waits for the next filing to repeat it | 80 |
+| The newest count is pending and the last accepted one is over 200 days old | 57 |
+| Outside $0.2 billion to $20 trillion | 56 |
 | The price is over 14 days old | 2 |
 
 By sector, of the name-months with a price:
 
 | Sector | No market cap | Of | Share |
 |---|---|---|---|
-| Telecom / Media | 465 | 3,052 | 15.2% |
-| Retail / Consumer | 704 | 18,852 | 3.7% |
-| Banks / Financials | 395 | 16,089 | 2.5% |
-| Energy | 101 | 5,636 | 1.8% |
-| Industrials / Materials | 376 | 26,115 | 1.4% |
-| Real Estate / REITs | 91 | 8,509 | 1.1% |
-| Technology / Software | 153 | 15,256 | 1.0% |
-| General | 40 | 5,568 | 0.7% |
-| Utilities | 34 | 5,839 | 0.6% |
-| Healthcare Services | 36 | 7,144 | 0.5% |
-| Biotech / Pharma | 12 | 5,266 | 0.2% |
-| Sector not known | 558 | 575 | 97.0% |
+| Telecom / Media | 487 | 3,052 | 16.0% |
+| Retail / Consumer | 763 | 18,852 | 4.0% |
+| Energy | 207 | 5,636 | 3.7% |
+| Banks / Financials | 518 | 16,089 | 3.2% |
+| Industrials / Materials | 509 | 26,115 | 1.9% |
+| Real Estate / REITs | 163 | 8,561 | 1.9% |
+| Technology / Software | 231 | 15,256 | 1.5% |
+| General | 75 | 5,568 | 1.3% |
+| Utilities | 60 | 6,093 | 1.0% |
+| Healthcare Services | 70 | 7,092 | 1.0% |
+| Biotech / Pharma | 39 | 5,266 | 0.7% |
+| Sector not known | 304 | 321 | 94.7% |
 
-25 names with two years or more in an index have no market cap on any month.
+29 names with two years or more in the table have no market cap in any month.
 Among them: Tyson, Constellation Brands, Stifel, Dish, Discovery, Dillard's,
 Erie, Greif, Coca-Cola Consolidated, Warner Music, TKO.
 
-Where each count came from: the cover page on 108,532 name-months, the
-engine's tag on 629, the quarter's average on 5,568, Berkshire's reports on
-131, Visa's on 129. On 96 name-months the count is the last accepted one
-while the newest is pending.
+Where each count in use came from: the cover page on 107,935 name-months, the
+engine's tag on 635, the quarter's average on 5,645, Berkshire's reports on
+131, Visa's on 129. None rests on a last accepted count any more.
 
 ### Limits of version 1. Read these before using it
 
@@ -202,12 +214,33 @@ while the newest is pending.
   one name-month in eleven years (SunEdison, April 2016, 171 million
   dollars). The smallest market cap left in the table is 218 million. A
   member that falls under the line is not a random company.
+- **76 member months of eight names are known to be wrong, or older than a
+  deal or a sale of shares** (CPAY, GXO, JBHT, RGA, PCG, PR, AA, CZR; 36 of them in the test window;
+  `phase_2/market_caps_known_wrong.csv`). The seventh build puts them right,
+  but for Caesars' one month.
+- **A cover page can count other shares than the report's own balance sheet.**
+  Measured on 26 Dec 2026: of 108,651 member months on a cover count 69,812
+  can be compared, and 1,251 differ by over 10%. The cover looks right in
+  1,153 of them (`phase_2/market_caps_cover_list.csv`; report 02c). A
+  difference under 10% is a known limit, and so is a cover with no balance
+  sheet count to set beside it (38,839).
+- **A deal with no S-4 leaves the old count in use** until the next one is
+  filed (Alcoa, 2024), and so does an S-4 the lab's lists do not hold under
+  that company number (Pinnacle, January and February 2026).
+- **A split's factor is not exact** (issue 9 of the review): it is the middle
+  of a ratio of prices kept to the cent, 3.000512 for a three-for-one. It
+  moved 71 member months by at most 0.017%.
+- **A count filed on the as-of day itself is used, whatever the hour** (issue
+  10). 1,210 member months rested on one accepted at or after 4pm New York.
+- **A cover count can be copied from a year before** (issue 11): Cardinal
+  Health's for 31 Oct 2017 is that of 27 Oct 2016, 1% to 2% high for the
+  quarter. One source cannot show it, and it was not searched for. (The
+  figures of issues 9 to 11 are the review's, on the fifth build.)
 - **A real change waits one filing where there is no second source to agree
-  with it.** Until then the count from before the change is used (96
-  name-months are on a last accepted count; some of those are right, because
-  the pending count is the wrong one), or there is no market cap (58).
-  Garmin has none from September 2016 to February 2017 for this reason: its
-  wrong counts are held, and the last accepted one grows too old.
+  with it.** Until then there is no market cap (80 name-months, and 57 more
+  where the last accepted count is too old as well).
+  Garmin has none in 16 months of 2016 to 2019: its covers of a
+  thousand times too many shares wait, or the last accepted count grows too old.
 - **The price files' split lists hold events that are not splits of the
   company's shares, and lack a real split now and then. COUNTED, READ IN THE
   FILINGS, RULED AND FIXED on 7 Dec 2026** (`registry/phase-1.yaml`, `P1-C2`;
@@ -230,9 +263,7 @@ while the newest is pending.
   What is left, each a known limit: SW (16 May 2016) is not settled, so
   nothing is scaled and no return crosses the day; SunPower (November 2026)
   is pending; a count restated before a split takes effect is scaled a
-  second time (3 name-months, all Aimco's in 2019, by 3%); after a merger
-  paid in shares the count in use stays the one from before the deal until
-  the next count is filed; the 23 spin-offs whose listed factor is over 1
+  second time (3 name-months, all Aimco's in 2019, by 3%); the 23 spin-offs whose listed factor is over 1
   keep Alpaca's own adjustment, which has not been compared with the
   engine's; one Silgan dividend, ex on the day of the split the series
   lacks, is understated by about 0.14%. A company number's counts can also
@@ -250,7 +281,7 @@ while the newest is pending.
   months and within 10% on 124. Where one of these names also has an
   ordinary count (177 name-months), the two differ by more than 2% on 118.
   The average is used regardless.
-- **Nothing checks an average except the plausibility range.** EchoStar's
+- **Nothing checks an average in use except the plausibility range.** EchoStar's
   average is filed in thousands in some reports; 14 of its name-months come
   to 5 to 35 million dollars and get no market cap. An average wrong by a
   factor that keeps it inside the range would pass.
@@ -272,6 +303,6 @@ while the newest is pending.
   Westrock, Arris: 33 name-months).
 
 **What a workstream must do about it.** Report coverage by sector with every
-valuation or size result: Telecom / Media is missing 15% of its name-months.
+valuation or size result: Telecom / Media is missing 16% of its name-months.
 Say which rows rest on an average (`share_count_source`). Do not read a
 missing market cap as a small company.

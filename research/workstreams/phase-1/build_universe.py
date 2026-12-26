@@ -55,6 +55,23 @@ IT: the fixes made to the lab's tables since the fourth build (7 Dec,
 evening) are in this build too; if any of them moves a row of this table,
 the count shows it and it is said.
 
+THE SIXTH BUILD (25 Dec 2026, night; written before it is run). It is made to
+a NEW FILE (universe_<index>_build6.parquet) and the fifth is kept. What
+changes, by the owner's rulings of 25 Dec on the review of the market caps
+(research/HANDOFF.md; research/lab/market_cap.py, RULINGS), and nothing else:
+  market cap  none while a count waits; none on a count from before a deal
+              completed within 24 months of an S-4 (research/lab/deals.py); an
+              amendment's value from the day it is filed; 10-KT and 10-QT
+              read; no count dated after its filing day; Carnival by the
+              quarter's average to 7 May 2026
+  UAA         class A's closes from 8 Apr to 6 Dec 2016 (price_pieces.csv): the
+              8 as-of days from 29 Apr to 30 Nov 2016 may move in `close` and
+              `adv_dollar` too, and no other row may
+Whether that is all is held row by row, each to one ruling, by
+research/workstreams/phase_2/market_caps_table_changes.py. The build stops if
+a company's filing list, or a page of it a month needs, is not on disk. One
+index a process, to take about a minute.
+
 INPUTS, each already on disk (no call is made):
   members   the lab's monthly membership tables
   company   research.lab.company_numbers.number_for, with predecessors.csv
@@ -70,8 +87,8 @@ A PRICE LEVEL on a day is read, for every month back to January 2016. No
 price change, no return and no score: the pre-September-2021 lock is about
 returns and is not touched.
 
-WRITES research/data/panels/phase1/universe_<index>.parquet (refused if the
-file is already there) and results/build_universe.json: rows in, rows out,
+WRITES research/data/panels/phase1/universe_<index>_build6.parquet (refused if
+the file is already there) and results/build_universe_6.json: rows in, rows out,
 what is missing by year and by sector (PROGRAM.md principle 7), where each
 share count came from, every name the plausibility check took a market cap
 from, and, for the 73 names, how the average sits against the ordinary count
@@ -90,17 +107,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import share_counts_cover as cover  # noqa: E402  (starts on the scratch database)
 
 from collections import Counter  # noqa: E402
-from datetime import date  # noqa: E402
+from concurrent.futures import ProcessPoolExecutor  # noqa: E402
+from datetime import date, timedelta  # noqa: E402
 
 import pandas as pd  # noqa: E402
 
 from research.lab import company_numbers as numbers  # noqa: E402
-from research.lab import engine_pin, market_cap, paths, prices, results, share_classes, universe  # noqa: E402
+from research.lab import deals, engine_pin, market_cap, paths, prices, results, share_classes, universe  # noqa: E402
 from research.lab import share_count_candidates as rules  # noqa: E402
 from research.lab0 import edgar_raw, guard  # noqa: E402
 
 HERE = cover.HERE
-OUT = HERE / "results" / "build_universe.json"
+OUT = HERE / "results" / "build_universe_6.json"
+DEALS_REACH = timedelta(days=share_classes.AVERAGE_MAX_AGE_DAYS + deals.WITHIN)       # from the oldest count there can be back to its S-4
 NOT_KNOWN = "sector not known"
 BANDS = ("within 2%", "between 2% and 10%", "between 10% and 2x", "beyond 2x")
 
@@ -110,15 +129,21 @@ def band(ratio: float) -> str:
     return BANDS[0] if off <= 0.02 else BANDS[1] if off <= 0.10 else BANDS[3] if ratio > 2 or ratio < 0.5 else BANDS[2]
 
 
-def frames(plausible=market_cap.PLAUSIBLE) -> tuple[dict[str, pd.DataFrame], dict]:
+def frames(plausible=market_cap.PLAUSIBLE, *, holds: frozenset = market_cap.RULINGS, indexes=cover.INDEXES, keys=None, files=None,
+           class_rulings=None) -> tuple[dict[str, pd.DataFrame], dict]:
     """({index: the table}, what was noted on the way). plausible=None leaves the plausibility check off:
-    that is only for measuring what the check would flag (plausibility_check.py)."""
-    rulings = share_classes.read_rulings(HERE / "share_class_rulings.csv")
+    that is only for measuring what the check would flag (plausibility_check.py).
+
+    holds, indexes, keys, files, class_rulings   the rulings of 25 Dec 2026 that hold, the indexes and the keys to make rows for (None: every
+    member), the price files and the table of class rulings: only for putting a changed row down to one ruling, and for the two processes"""
+    rulings = share_classes.read_rulings(class_rulings or HERE / "share_class_rulings.csv")
     from_reports = {"visa": share_classes.read_as_converted(HERE / "visa_as_converted.csv"),
                     "berkshire": share_classes.read_class_b_terms(HERE / "berkshire_class_b_terms.csv")}
     today, _ = cover.company_numbers()
     earlier = numbers.read_earlier([HERE / "predecessors.csv", HERE / "earlier_numbers.csv"])
-    files = prices.default_files()
+    files = files or prices.default_files()
+    deals_of: dict[str, dict | None] = {}
+    page_missing: list[str] = []
     bars_of: dict[str, list] = {}
     splits_of: dict[str, list] = {}
     facts_of: dict[str, dict | None] = {}
@@ -139,8 +164,10 @@ def frames(plausible=market_cap.PLAUSIBLE) -> tuple[dict[str, pd.DataFrame], dic
         return index_of[cik]
 
     tables, rows_in = {}, {}
-    for index in cover.INDEXES:
+    for index in indexes:
         members = pd.read_parquet(paths.must_exist(paths.panels("phase1", f"membership_monthly_{index}.parquet")))
+        if keys is not None:
+            members = members[members["key"].isin(keys)]
         rows = []
         for item in members.itertuples():
             key = item.key
@@ -157,18 +184,23 @@ def frames(plausible=market_cap.PLAUSIBLE) -> tuple[dict[str, pd.DataFrame], dic
                 facts_of[cik] = cover.facts_file(cik)
             facts = facts_of.get(cik) if cik else None
             if cik and (cik, key) not in counts_of:
-                counts_of[(cik, key)] = market_cap.accepted_counts(market_cap.counts_from(facts), splits_of[key]) if facts is not None else None
+                counts_of[(cik, key)] = market_cap.accepted_counts(market_cap.counts_from(facts, rulings=holds), splits_of[key]) if facts is not None else None
             counts = counts_of.get((cik, key)) if cik else None
-            ruling = rulings.get(key)
+            if cik and market_cap.DEAL in holds:
+                if cik not in deals_of:
+                    deals_of[cik] = deals.on_disk(cik)
+                if deals_of[cik] is None or any(first <= as_of and last > as_of - DEALS_REACH for first, last in deals_of[cik]["pages_not_on_disk"]):
+                    page_missing.append(f"{index} {as_of} {key} {cik}")
+            ruling = share_classes.ruling_on(rulings, key, as_of)
             class_count = None
             if ruling is not None and ruling != "none":
                 class_count = share_classes.count_on(key, as_of, rulings=rulings, companyfacts=facts, from_reports=from_reports,
-                                                     splits=splits_of[key])
+                                                     splits=splits_of[key], reading=holds)
             filing_index = company(cik) if cik else {}
             row = universe.row(key=key, universe=index, month=item.month, as_of=as_of, cik=cik,
                                sic=filing_index.get("sic") or None, industry=filing_index.get("sicDescription") or None,
                                counts=counts, bars=bars_of[key], splits=splits_of[key], class_ruling=ruling, class_count=class_count,
-                               plausible=plausible)
+                               plausible=plausible, deals=deals_of.get(cik), rulings=holds)
             rows.append(row)
             if ruling is not None:
                 mine = by_ruling.setdefault(ruling, Counter())
@@ -183,18 +215,49 @@ def frames(plausible=market_cap.PLAUSIBLE) -> tuple[dict[str, pd.DataFrame], dic
                         average_against_ordinary[f"ordinary over average {band(ordinary['value'] * since / class_count['value'])}"] += 1
         tables[index] = pd.DataFrame(rows, columns=list(universe.COLUMNS))
         rows_in[index] = len(members)
-    return tables, {"no_split_file": sorted(no_split_file), "splits_of": splits_of, "rows_in": rows_in,
+    return tables, {"no_split_file": sorted(no_split_file), "splits_of": splits_of, "rows_in": rows_in, "page_missing": page_missing,
                     "average_against_ordinary": dict(average_against_ordinary),
                     "by_ruling": {kind: dict(counter) for kind, counter in by_ruling.items()}}
 
 
+def _of_one(index: str) -> tuple[dict[str, pd.DataFrame], dict]:
+    return frames(indexes=(index,))
+
+
+def _offline() -> None:
+    """A worker refuses the network for as long as it lives: the block is lifted when its holder is thrown away, so the holder is kept."""
+    from research.lab import pull
+
+    _HELD.append(pull.no_network())
+    _HELD[-1].__enter__()
+
+
+_HELD: list = []
+
+
+def together(noted: list[dict]) -> dict:
+    """What the two processes noted, as one: lists joined, counts added up."""
+    by_ruling: dict[str, Counter] = {}
+    for one in noted:
+        for kind, counted in one["by_ruling"].items():
+            by_ruling.setdefault(kind, Counter()).update(counted)
+    return {"no_split_file": sorted({name for one in noted for name in one["no_split_file"]}), "rows_in": {index: n for one in noted for index, n in one["rows_in"].items()},
+            "page_missing": [line for one in noted for line in one["page_missing"]],
+            "average_against_ordinary": dict(sum((Counter(one["average_against_ordinary"]) for one in noted), Counter())),
+            "by_ruling": {kind: dict(counted) for kind, counted in by_ruling.items()}}
+
+
 def main() -> int:
-    paths_of = {index: paths.panels("phase1", f"universe_{index}.parquet") for index in cover.INDEXES}
+    paths_of = {index: paths.panels("phase1", f"universe_{index}_build6.parquet") for index in cover.INDEXES}
     for path in (OUT, *paths_of.values()):
         if path.is_file():
             raise results.ResultExistsError(f"{path} is already there. Nothing is written over: move it aside first.")
 
-    tables, noted = frames()
+    with ProcessPoolExecutor(len(cover.INDEXES), initializer=_offline) as pool:
+        got_of = list(pool.map(_of_one, cover.INDEXES))
+    tables, noted = {index: frame for one, _ in got_of for index, frame in one.items()}, together([one for _, one in got_of])
+    if noted["page_missing"]:
+        raise SystemExit(f"{len(noted['page_missing'])} member months need a filing list, or a page of one, that is not on disk. Nothing is written. First: {noted['page_missing'][:5]}")
     report = {"run": engine_pin.stamp(), "market_cap_version": market_cap.VERSION, "acceptance_rule": market_cap.ACCEPTANCE_RULE,
               "shell_under_shares": market_cap.SHELL_UNDER, "plausible_dollars": list(market_cap.PLAUSIBLE),
               "average_max_age_days": share_classes.AVERAGE_MAX_AGE_DAYS,
@@ -262,4 +325,7 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    from research.lab import pull
+
+    with pull.no_network():
+        raise SystemExit(main())

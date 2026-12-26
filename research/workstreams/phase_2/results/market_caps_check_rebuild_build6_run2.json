@@ -1,0 +1,28 @@
+{
+  "what_it_is": "\nTHE FOUR STANDING CHECKS OF THE LAB'S MARKET CAPS (the owner, 25 Dec 2026, on issue 8 of the review: \"They run when the table is made, not in the hook\"). The rules are\nthis text, committed before the first run. A table made again passes all four before it is used. NO RETURN IS READ, NO CALL IS MADE. Each is a run of its\nown with a result of its own, so the four can run beside each other.\n\n  rebuild    the table is what today's code and files give: the build's own function makes every row again, and no row differs in any column\n  average    an ordinary count beside the quarter's average the same company filed (at most 280 days old, on one share basis). REWRITTEN ON 26 DEC 2026 to the owner's\n             ruling F. EVERY MEMBER MONTH whose count is outside 0.8 to 1.25 times the average is flagged, however few its name has, and no name passes whole.\n             A flagged month passes as ANOTHER SCALE only where all of this holds:\n               the two differ by about a thousand or a million times, within the same 0.8 to 1.25 once that is taken out;\n               the lab's count is in line with the company's OTHER FILED COUNTS (cover page and balance sheet, days within 400 days of this one's, on one share basis, three\n               or more): within 0.8 to 1.25 of the middle one. So the average is the one at fault;\n               and, stricter than the ruling, net income over earnings per share for the average's own quarter, where both are filed, is nearer to the lab's\n               count than to the average. A company whose every count is a thousand times off agrees with itself, and this alone tells it. Where neither is filed\n               the first two decide, and such months are counted\n             Every other flagged month is read, and let through by market_caps_average_read.csv: its name, company number, months, the lowest and highest ratio, the cause and the\n             filing that shows the lab's figure is right. A row opens exactly the months it says. PASSES where no flagged month is left, every row fits, and the plants are seen\n  close      the close beside another pull of the same day (raw/alpaca/raw_and_split, Phase 0's, from 10 Nov 2020). PASSES where no close is more than 0.1%\n             off. A name or a day with nothing beside it is counted, not passed\n  filings    whose company number each row has, held to what the lab's lists were not made from, by the sixth check of the filed figures\n             (filed_check_right_company, its screen and its record of what was read) put to this table's numbers. The member months a ruling already\n             gives another company in the filed figures (filed_for_rulings.csv) are left out and counted. Of what was not read before, the cases that say who a company IS\n             (the ticker lists, the names, the press releases, today's numbers) are ALL written out (the owner's ruling G, 26 Dec 2026: the first 200 were, before), and\n             each is read once and let through by market_caps_filings_read.csv: its name, company number and months, with the filing. A new month or another\n             number is flagged again. The other lists speak of gaps between reports, which this table does not carry filings across, and are counted alone.\n             PASSES where no such case is left, every row fits, and the plants are seen\n\nTHE PLANTS, made again at every run, in memory and never in a file.\n  average    in every member month with an average beside it, one at a time: the count in use a thousand times too large, and a thousand times too small. Each must be flagged\n             and not let through, unless the average is itself about a thousand times off the same way and hides it: those are named. Counted and deciding nothing: every\n             count the company filed a thousand times too large (told by its earnings alone), and the count of the next name in the alphabet, another company's filings: this\n             check sees that one only where the two are not of a size\n  filings    another company's filings: (1) each of the red team's eight names is handed the number its ticker has today, in every month; (2) each of the eight, and each name\n             market_caps_filings_read.csv lets through, is handed the next name's number. Every name must be told. A count at another scale is not this check's to see: it reads\n             no count\nA failure is brought to the owner, but for a case where the lab's figure is right and the filing that shows it is named (ruling H): that one is read and recorded.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_checks rebuild|average|close|filings [<ending>] [as=<name>]\nwhere the ending names a table not in use yet (build6); with none, the table in use. as= gives the result a name of its own\n",
+  "run": {
+    "repo_commit": "f9779195e22a2753a6db524b3990773e7869e83a",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "check": "rebuild",
+  "table": "universe_<index>_build6.parquet",
+  "passes": true,
+  "found": {
+    "sp500": {
+      "rows": 66547,
+      "rows_on_one_side_alone": 0,
+      "columns_that_differ": {}
+    },
+    "sp400": {
+      "rows": 52800,
+      "rows_on_one_side_alone": 0,
+      "columns_that_differ": {}
+    }
+  }
+}

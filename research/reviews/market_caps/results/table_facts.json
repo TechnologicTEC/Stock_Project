@@ -1,0 +1,1114 @@
+{
+  "what_it_is": "\nTHREE FACTS OF THE LAB'S TABLE THAT THE REVIEW CITES AND NO OTHER RESULT HOLDS. NO RETURN IS READ, NO ENTRY IS RUN, NO\nCALL IS MADE.\n\nWritten last, after everything else was read: these are counts for the review's words, not checks with a rule to pass.\n\n  1 where each count comes from   the member months by `share_count_source` and by `share_count_how`, in every month\n                                  and in the test window (as-of days to 30 April 2024), and how old the count in use is\n                                  (the share over 100 days and over 200 days old, by source)\n  2 a count at another scale      a screen written after the tables were seen: the member months whose market cap is\n                                  over 8 times, or under an eighth of, the same name's own median market cap. A count\n                                  a thousand times too large that got through would stand out here whatever its price\n                                  did. For each name found: how many months, and the count in use over the name's\n                                  median count in the same months put on today's share basis by the lab's split list\n                                  (near 1 means the price moved, not the count). With the five largest market caps\n  3 a count that waits for years  for every name with six member months or more of \"the newest count is pending and\n                                  the last accepted count is over 200 days old\": the entries of the lab's own walk of\n                                  rule C from the day the count began to wait (the day, accepted or pending, and why)\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.market_caps.table_facts\n",
+  "no_return_read": true,
+  "commit": "09e2099853a1e2fe15e37da0f86c9808a7c09cc2",
+  "working_copy_clean": false,
+  "indexes": {
+    "sp500": {
+      "1_where_each_count_comes_from": {
+        "every month": {
+          "member_months": 66547,
+          "with_a_market_cap": 64268,
+          "by_source": {
+            "cover page": 60419,
+            "quarter's average (more than one class of share)": 3211,
+            "engine tag": 378,
+            "its reports' cover counts: class A x 1,500 + class B": 131,
+            "the company's own as-converted total": 129
+          },
+          "by_how": {
+            "the newest count, accepted": 60739,
+            "the ruling for names with more than one class of share": 3471,
+            "the last accepted count: the newest is pending": 58
+          },
+          "age_of_the_count_by_source": {
+            "cover page": {
+              "member_months": 60419,
+              "median_days": 59.0,
+              "over_100_days_pct": 5.8,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 198.0
+            },
+            "engine tag": {
+              "member_months": 378,
+              "median_days": 90.0,
+              "over_100_days_pct": 22.8,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 180.0
+            },
+            "its reports' cover counts: class A x 1,500 + class B": {
+              "member_months": 131,
+              "median_days": 65.0,
+              "over_100_days_pct": 6.1,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 130.0
+            },
+            "quarter's average (more than one class of share)": {
+              "member_months": 3211,
+              "median_days": 91.0,
+              "over_100_days_pct": 39.0,
+              "over_200_days_pct": 5.2,
+              "oldest_days": 274.0
+            },
+            "the company's own as-converted total": {
+              "member_months": 129,
+              "median_days": 62.0,
+              "over_100_days_pct": 14.0,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 184.0
+            }
+          }
+        },
+        "in the test window": {
+          "member_months": 50953,
+          "with_a_market_cap": 49045,
+          "by_source": {
+            "cover page": 46278,
+            "quarter's average (more than one class of share)": 2334,
+            "engine tag": 235,
+            "its reports' cover counts: class A x 1,500 + class B": 100,
+            "the company's own as-converted total": 98
+          },
+          "by_how": {
+            "the newest count, accepted": 46462,
+            "the ruling for names with more than one class of share": 2532,
+            "the last accepted count: the newest is pending": 51
+          },
+          "age_of_the_count_by_source": {
+            "cover page": {
+              "member_months": 46278,
+              "median_days": 60.0,
+              "over_100_days_pct": 6.1,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 193.0
+            },
+            "engine tag": {
+              "member_months": 235,
+              "median_days": 89.0,
+              "over_100_days_pct": 21.7,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 180.0
+            },
+            "its reports' cover counts: class A x 1,500 + class B": {
+              "member_months": 100,
+              "median_days": 64.0,
+              "over_100_days_pct": 1.0,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 123.0
+            },
+            "quarter's average (more than one class of share)": {
+              "member_months": 2334,
+              "median_days": 91.0,
+              "over_100_days_pct": 40.2,
+              "over_200_days_pct": 5.6,
+              "oldest_days": 274.0
+            },
+            "the company's own as-converted total": {
+              "member_months": 98,
+              "median_days": 62.0,
+              "over_100_days_pct": 15.3,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 184.0
+            }
+          }
+        }
+      },
+      "2_a_count_at_another_scale": {
+        "names": 10,
+        "member_months": 94,
+        "by_name": {
+          "AMD": {
+            "member_months": 17,
+            "in_the_test_window": 16,
+            "market_cap_over_its_median": [
+              0.078,
+              8.001
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.776,
+              1.346
+            ]
+          },
+          "AVGO": {
+            "member_months": 13,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.027,
+              10.968
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.152,
+              1.164
+            ]
+          },
+          "DVN": {
+            "member_months": 1,
+            "in_the_test_window": 1,
+            "market_cap_over_its_median": [
+              0.121,
+              0.121
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.616,
+              0.616
+            ]
+          },
+          "FCX": {
+            "member_months": 1,
+            "in_the_test_window": 1,
+            "market_cap_over_its_median": [
+              0.116,
+              0.116
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.8,
+              0.8
+            ]
+          },
+          "KLAC": {
+            "member_months": 1,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.219,
+              8.219
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.862,
+              0.862
+            ]
+          },
+          "LRCX": {
+            "member_months": 1,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.313,
+              8.313
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.877,
+              0.877
+            ]
+          },
+          "MU": {
+            "member_months": 8,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.832,
+              19.742
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.013,
+              1.016
+            ]
+          },
+          "NVDA": {
+            "member_months": 38,
+            "in_the_test_window": 10,
+            "market_cap_over_its_median": [
+              0.044,
+              15.31
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.875,
+              1.008
+            ]
+          },
+          "STX": {
+            "member_months": 8,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.429,
+              14.098
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.98,
+              1.003
+            ]
+          },
+          "WDC": {
+            "member_months": 6,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.191,
+              12.241
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.106,
+              1.176
+            ]
+          }
+        },
+        "the_five_largest_market_caps": [
+          {
+            "date": "2026-09-30",
+            "key": "NVDA",
+            "market_cap": 5503958000000.0
+          },
+          {
+            "date": "2026-08-31",
+            "key": "NVDA",
+            "market_cap": 5320798000000.0
+          },
+          {
+            "date": "2026-11-30",
+            "key": "AAPL",
+            "market_cap": 5144392428000.0
+          },
+          {
+            "date": "2026-05-29",
+            "key": "NVDA",
+            "market_cap": 5109588000000.0
+          },
+          {
+            "date": "2026-10-30",
+            "key": "AAPL",
+            "market_cap": 5029592253400.0
+          }
+        ]
+      },
+      "3_a_count_that_waits_for_years": {
+        "GRMN": {
+          "member_months": 9,
+          "in_the_test_window": 9,
+          "first": "2016-08-31",
+          "last": "2019-01-31",
+          "the_walk_from_the_last_count_accepted": [
+            {
+              "day": "2016-02-17",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2016-02-12",
+              "value": 208077418.0
+            },
+            {
+              "day": "2016-04-27",
+              "what": "pending",
+              "why": "far from the last accepted count",
+              "source": "cover page",
+              "describes": "2016-04-25",
+              "value": 208077418000.0
+            },
+            {
+              "day": "2016-07-27",
+              "what": "pending",
+              "why": "the next filing repeats it, but the other source contradicts it",
+              "source": "cover page",
+              "describes": "2016-07-25",
+              "value": 208077418000.0
+            },
+            {
+              "day": "2016-10-26",
+              "what": "pending",
+              "why": "the next filing repeats it, but the other source contradicts it",
+              "source": "cover page",
+              "describes": "2016-10-24",
+              "value": 198077418000.0
+            },
+            {
+              "day": "2017-02-22",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2017-02-17",
+              "value": 198077418.0
+            },
+            {
+              "day": "2017-05-03",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2017-05-01",
+              "value": 198077418.0
+            },
+            {
+              "day": "2017-08-02",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2017-07-31",
+              "value": 198077418.0
+            },
+            {
+              "day": "2017-11-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2017-10-30",
+              "value": 198077418.0
+            },
+            {
+              "day": "2018-02-21",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2018-02-16",
+              "value": 198077418.0
+            },
+            {
+              "day": "2018-05-02",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2018-04-30",
+              "value": 198077418.0
+            },
+            {
+              "day": "2018-08-01",
+              "what": "pending",
+              "why": "far from the last accepted count",
+              "source": "cover page",
+              "describes": "2018-07-30",
+              "value": 198077418000.0
+            },
+            {
+              "day": "2018-10-31",
+              "what": "pending",
+              "why": "the next filing repeats it, but the other source contradicts it",
+              "source": "cover page",
+              "describes": "2018-10-29",
+              "value": 198077418000.0
+            },
+            {
+              "day": "2019-02-20",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2019-02-15",
+              "value": 198077418.0
+            },
+            {
+              "day": "2019-05-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2019-04-29",
+              "value": 198077418.0
+            },
+            {
+              "day": "2019-07-31",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2019-07-29",
+              "value": 198077418.0
+            },
+            {
+              "day": "2019-10-30",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2019-10-28",
+              "value": 198077418.0
+            },
+            {
+              "day": "2020-02-19",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2020-02-14",
+              "value": 190687357.0
+            },
+            {
+              "day": "2020-04-29",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2020-04-24",
+              "value": 191017846.0
+            },
+            {
+              "day": "2020-07-29",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2020-07-24",
+              "value": 191237445.0
+            },
+            {
+              "day": "2020-10-28",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2020-10-23",
+              "value": 191237445.0
+            },
+            {
+              "day": "2021-02-17",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-02-12",
+              "value": 191571374.0
+            },
+            {
+              "day": "2021-04-28",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-04-23",
+              "value": 192144655.0
+            },
+            {
+              "day": "2021-07-28",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-07-23",
+              "value": 192321863.0
+            },
+            {
+              "day": "2021-10-27",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-10-22",
+              "value": 192322049.0
+            },
+            {
+              "day": "2022-02-16",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-02-11",
+              "value": 192787080.0
+            },
+            {
+              "day": "2022-04-27",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-04-22",
+              "value": 193125036.0
+            },
+            {
+              "day": "2022-07-27",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-07-22",
+              "value": 192855133.0
+            },
+            {
+              "day": "2022-10-26",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-10-21",
+              "value": 191663933.0
+            },
+            {
+              "day": "2023-02-22",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-02-17",
+              "value": 191359482.0
+            },
+            {
+              "day": "2023-05-03",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-04-28",
+              "value": 191290486.0
+            },
+            {
+              "day": "2023-08-02",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-07-28",
+              "value": 191451558.0
+            },
+            {
+              "day": "2023-11-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-10-27",
+              "value": 191331077.0
+            },
+            {
+              "day": "2024-02-21",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-02-16",
+              "value": 191777417.0
+            },
+            {
+              "day": "2024-05-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-04-26",
+              "value": 192077718.0
+            },
+            {
+              "day": "2024-07-31",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-07-26",
+              "value": 192213829.0
+            },
+            {
+              "day": "2024-10-30",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-10-25",
+              "value": 192024969.0
+            },
+            {
+              "day": "2025-02-19",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-02-14",
+              "value": 192403775.0
+            },
+            {
+              "day": "2025-04-30",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-04-25",
+              "value": 192541456.0
+            },
+            {
+              "day": "2025-07-30",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-07-25",
+              "value": 192493945.0
+            },
+            {
+              "day": "2025-10-29",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-10-24",
+              "value": 192334806.0
+            },
+            {
+              "day": "2026-02-18",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2026-02-13",
+              "value": 192480830.0
+            },
+            {
+              "day": "2026-04-29",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2026-04-24",
+              "value": 192856206.0
+            },
+            {
+              "day": "2026-07-29",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2026-07-24",
+              "value": 192852536.0
+            },
+            {
+              "day": "2026-10-28",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2026-10-23",
+              "value": 192695298.0
+            }
+          ]
+        }
+      }
+    },
+    "sp400": {
+      "1_where_each_count_comes_from": {
+        "every month": {
+          "member_months": 52800,
+          "with_a_market_cap": 50921,
+          "by_source": {
+            "cover page": 48333,
+            "quarter's average (more than one class of share)": 2343,
+            "engine tag": 245
+          },
+          "by_how": {
+            "the newest count, accepted": 48548,
+            "the ruling for names with more than one class of share": 2343,
+            "the last accepted count: the newest is pending": 30
+          },
+          "age_of_the_count_by_source": {
+            "cover page": {
+              "member_months": 48333,
+              "median_days": 59.0,
+              "over_100_days_pct": 4.2,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 199.0
+            },
+            "engine tag": {
+              "member_months": 245,
+              "median_days": 91.0,
+              "over_100_days_pct": 32.2,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 181.0
+            },
+            "quarter's average (more than one class of share)": {
+              "member_months": 2343,
+              "median_days": 92.0,
+              "over_100_days_pct": 43.2,
+              "over_200_days_pct": 6.9,
+              "oldest_days": 275.0
+            }
+          }
+        },
+        "in the test window": {
+          "member_months": 40400,
+          "with_a_market_cap": 39009,
+          "by_source": {
+            "cover page": 37180,
+            "quarter's average (more than one class of share)": 1654,
+            "engine tag": 175
+          },
+          "by_how": {
+            "the newest count, accepted": 37328,
+            "the ruling for names with more than one class of share": 1654,
+            "the last accepted count: the newest is pending": 27
+          },
+          "age_of_the_count_by_source": {
+            "cover page": {
+              "member_months": 37180,
+              "median_days": 59.0,
+              "over_100_days_pct": 4.5,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 189.0
+            },
+            "engine tag": {
+              "member_months": 175,
+              "median_days": 91.0,
+              "over_100_days_pct": 30.9,
+              "over_200_days_pct": 0.0,
+              "oldest_days": 151.0
+            },
+            "quarter's average (more than one class of share)": {
+              "member_months": 1654,
+              "median_days": 92.0,
+              "over_100_days_pct": 45.5,
+              "over_200_days_pct": 7.6,
+              "oldest_days": 275.0
+            }
+          }
+        }
+      },
+      "2_a_count_at_another_scale": {
+        "names": 8,
+        "member_months": 32,
+        "by_name": {
+          "ATI": {
+            "member_months": 8,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.164,
+              10.134
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.081,
+              1.09
+            ]
+          },
+          "CHX": {
+            "member_months": 1,
+            "in_the_test_window": 1,
+            "market_cap_over_its_median": [
+              0.101,
+              0.101
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.405,
+              0.405
+            ]
+          },
+          "CRS": {
+            "member_months": 8,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              8.312,
+              13.22
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.046,
+              1.051
+            ]
+          },
+          "LITE": {
+            "member_months": 1,
+            "in_the_test_window": 0,
+            "market_cap_over_its_median": [
+              9.977,
+              9.977
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.029,
+              1.029
+            ]
+          },
+          "MNK": {
+            "member_months": 1,
+            "in_the_test_window": 1,
+            "market_cap_over_its_median": [
+              0.12,
+              0.12
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.002,
+              1.002
+            ]
+          },
+          "MTDR": {
+            "member_months": 1,
+            "in_the_test_window": 1,
+            "market_cap_over_its_median": [
+              0.051,
+              0.051
+            ],
+            "count_on_todays_basis_over_its_median": [
+              0.987,
+              0.987
+            ]
+          },
+          "RRC": {
+            "member_months": 1,
+            "in_the_test_window": 1,
+            "market_cap_over_its_median": [
+              0.114,
+              0.114
+            ],
+            "count_on_todays_basis_over_its_median": [
+              1.042,
+              1.042
+            ]
+          },
+          "TLN": {
+            "member_months": 11,
+            "in_the_test_window": 11,
+            "market_cap_over_its_median": [
+              0.055,
+              0.12
+            ],
+            "count_on_todays_basis_over_its_median": [
+              2.682,
+              2.683
+            ]
+          }
+        },
+        "the_five_largest_market_caps": [
+          {
+            "date": "2026-05-29",
+            "key": "FLEX",
+            "market_cap": 55242463229.94
+          },
+          {
+            "date": "2026-02-27",
+            "key": "LITE",
+            "market_cap": 50044974000.0
+          },
+          {
+            "date": "2026-02-27",
+            "key": "COHR",
+            "market_cap": 48544675938.36
+          },
+          {
+            "date": "2024-02-29",
+            "key": "SMCI",
+            "market_cap": 48444975779.6
+          },
+          {
+            "date": "2026-09-30",
+            "key": "TWLO",
+            "market_cap": 44914608841.2
+          }
+        ]
+      },
+      "3_a_count_that_waits_for_years": {
+        "NXT": {
+          "member_months": 29,
+          "in_the_test_window": 0,
+          "first": "2024-06-28",
+          "last": "2026-10-30",
+          "the_walk_from_the_last_count_accepted": [
+            {
+              "day": "2023-11-07",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-10-31",
+              "value": 62096475.0
+            },
+            {
+              "day": "2024-02-07",
+              "what": "pending",
+              "why": "far from the last accepted count",
+              "source": "cover page",
+              "describes": "2024-01-31",
+              "value": 136542423.0
+            },
+            {
+              "day": "2026-11-02",
+              "what": "accepted",
+              "why": "the other source agrees on that date",
+              "source": "cover page",
+              "describes": "2026-10-26",
+              "value": 150575535.0
+            }
+          ]
+        },
+        "TXNM": {
+          "member_months": 6,
+          "in_the_test_window": 6,
+          "first": "2019-11-29",
+          "last": "2020-04-30",
+          "the_walk_from_the_last_count_accepted": [
+            {
+              "day": "2019-05-07",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2019-05-03",
+              "value": 79653624.0
+            },
+            {
+              "day": "2019-08-02",
+              "what": "pending",
+              "why": "far from the last accepted count",
+              "source": "cover page",
+              "describes": "2019-07-26",
+              "value": 79653624000.0
+            },
+            {
+              "day": "2019-11-01",
+              "what": "pending",
+              "why": "the next filing repeats it, but the other source contradicts it",
+              "source": "cover page",
+              "describes": "2019-10-25",
+              "value": 79653624000.0
+            },
+            {
+              "day": "2020-03-02",
+              "what": "pending",
+              "why": "the next filing repeats it, but the other source contradicts it",
+              "source": "cover page",
+              "describes": "2020-02-21",
+              "value": 79653624000.0
+            },
+            {
+              "day": "2020-05-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2020-05-01",
+              "value": 79653624.0
+            },
+            {
+              "day": "2020-07-31",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2020-07-24",
+              "value": 79653624.0
+            },
+            {
+              "day": "2020-10-30",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2020-10-27",
+              "value": 79653624.0
+            },
+            {
+              "day": "2021-03-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-02-19",
+              "value": 85834874.0
+            },
+            {
+              "day": "2021-04-30",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-04-23",
+              "value": 85834874.0
+            },
+            {
+              "day": "2021-07-30",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-07-23",
+              "value": 85834874.0
+            },
+            {
+              "day": "2021-10-29",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2021-10-22",
+              "value": 85834874.0
+            },
+            {
+              "day": "2022-03-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-02-18",
+              "value": 85834874.0
+            },
+            {
+              "day": "2022-04-28",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-04-21",
+              "value": 85834874.0
+            },
+            {
+              "day": "2022-08-04",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-07-29",
+              "value": 85834874.0
+            },
+            {
+              "day": "2022-11-04",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2022-10-21",
+              "value": 85834874.0
+            },
+            {
+              "day": "2023-02-28",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-02-17",
+              "value": 85834874.0
+            },
+            {
+              "day": "2023-05-05",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-04-28",
+              "value": 85834874.0
+            },
+            {
+              "day": "2023-08-04",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-07-28",
+              "value": 85834874.0
+            },
+            {
+              "day": "2023-10-27",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2023-10-20",
+              "value": 85834874.0
+            },
+            {
+              "day": "2024-02-29",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-02-16",
+              "value": 90200384.0
+            },
+            {
+              "day": "2024-05-03",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-04-26",
+              "value": 90200384.0
+            },
+            {
+              "day": "2024-08-02",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-07-26",
+              "value": 90200384.0
+            },
+            {
+              "day": "2024-11-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2024-10-25",
+              "value": 90200384.0
+            },
+            {
+              "day": "2025-02-28",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-02-14",
+              "value": 92659335.0
+            },
+            {
+              "day": "2025-05-09",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-04-25",
+              "value": 92659335.0
+            },
+            {
+              "day": "2025-08-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-07-25",
+              "value": 105378979.0
+            },
+            {
+              "day": "2025-10-31",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2025-10-24",
+              "value": 108921356.0
+            },
+            {
+              "day": "2026-02-27",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2026-02-13",
+              "value": 108921356.0
+            },
+            {
+              "day": "2026-05-01",
+              "what": "accepted",
+              "why": "near the last accepted count",
+              "source": "cover page",
+              "describes": "2026-04-24",
+              "value": 110707257.0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

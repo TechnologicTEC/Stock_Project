@@ -1,0 +1,1023 @@
+[
+ {
+  "id": "J01",
+  "index": "sp400",
+  "key": "VAL",
+  "as_of_before": "2019-03-29",
+  "as_of_now": "2019-04-30",
+  "lab_cap_before": 1717689831.72,
+  "lab_cap_now": 1526471179.97,
+  "count_before": {
+   "value": 437071204,
+   "end": "2019-02-22",
+   "filed": "2019-02-28",
+   "accession": "0000314808-19-000021",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 1717689831.72
+  },
+  "count_now": {
+   "value": 437071204,
+   "end": "2019-02-22",
+   "filed": "2019-02-28",
+   "accession": "0000314808-19-000021",
+   "form": "10-K",
+   "scaled_for_splits_by": 0.25,
+   "hand_cap": 1526471179.97
+  },
+  "what_moved_the_count": "the same filed count in both months, divided by four for the reverse split of 11 April 2019; the shares issued in the merger of the same day are not in it",
+  "event_day": "2019-04-11",
+  "evidence": [
+   "Both months use one count, 437,071,204. The 8-K filed 2019-04-11 (0001104659-19-020867, items 2.01 and 3.02, on disk at raw/edgar_phase1/filings_read) says every four shares became one, and that about 131.8 million Rowan shares had just become about 362.4 million of this company's old shares.",
+   "Alpaca's typed list has the same split (ESV, 1 for 4, ex 2019-04-11). The close steps with it (raw/alpaca/phase1_2016_earlier: raw 3.93 against split-adjusted 15.72 on 2019-03-29; both 13.97 on 2019-04-30). So the split is handled rightly.",
+   "The merger is not: (437.1 + 362.4) / 4 = 199.9 million by the 8-K, and the 10-Q filed 2019-05-02 has 197,536,254 at 2019-04-26. The lab has 109,267,801 on 2019-04-30.",
+   "The sample file gives 1.0 as the split factor between the two months, so this jump is in the 20 partly because the sample read a price file without the split (raw/alpaca/phase1_2016/raw/VAL.json is a flat 112.99 at zero volume on these days, the bars of another company). The lab did not use that file."
+  ],
+  "wrong_side": "now",
+  "wrong_by_factor": 1.81,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 197536254,
+   "end": "2019-04-26",
+   "accession": "0000314808-19-000085"
+  },
+  "member_months_at_the_wrong_level": 1,
+  "as_of_days_at_the_wrong_level": [
+   "2019-04-30"
+  ],
+  "of_them_in_the_window": 1,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J02",
+  "index": "sp500",
+  "key": "ARNC",
+  "as_of_before": "2017-01-31",
+  "as_of_now": "2017-02-28",
+  "lab_cap_before": 29977385105.69,
+  "lab_cap_now": 12683021565.029999,
+  "count_before": {
+   "value": 1315374511,
+   "end": "2016-07-22",
+   "filed": "2016-07-29",
+   "accession": "0001193125-16-664835",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 29977385105.69
+  },
+  "count_now": {
+   "value": 440535657,
+   "end": "2017-02-23",
+   "filed": "2017-02-28",
+   "accession": "0001193125-17-062657",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 12683021565.03
+  },
+  "what_moved_the_count": "a 1-for-3 reverse split that the lab applies under the key AA and loses when the key becomes ARNC",
+  "event_day": "2016-10-06",
+  "evidence": [
+   "The count in use to 2017-01-31 is 1,315,374,511 at 2016-07-22, from before the split. The 8-K filed 2016-10-07 (0001193125-16-733851) has shareholders approving 1 for 3; the 10-K filed 2017-02-28 (first pages on disk) says it took effect on 6 October 2016. The typed list has it under AA only (ex 2016-10-06, 1 for 3).",
+   "Under AA the lab scales it: 438,458,170 shares and $12.59bn on 2016-10-31. The same company number then goes by ARNC, whose price file starts on 2016-11-01, after the split; nothing scales the count and it returns to 1,315,374,511.",
+   "The 10-Q filed 2016-11-09 (0001193125-16-763784) already had 438,478,283 at 2016-11-07. The lab held it pending, because it is under half the last accepted count. So the right figure was on file for all three months.",
+   "By hand on 2017-01-31: 438,478,283 x 22.79 = $9.99bn, against the lab's $29.98bn. The shares did not change; the figure is three times the company.",
+   "The lab's README says a company number's counts can run across Alcoa, Arconic and Howmet, \"each key with its own list\". It does not say the result is three times too large."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 3.0,
+  "wrong_way": "too big",
+  "right_count": {
+   "value": 438478283,
+   "end": "2016-11-07",
+   "accession": "0001193125-16-763784"
+  },
+  "member_months_at_the_wrong_level": 3,
+  "as_of_days_at_the_wrong_level": [
+   "2016-11-30",
+   "2016-12-30",
+   "2017-01-31"
+  ],
+  "of_them_in_the_window": 3,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 3,
+  "verdict": "a split not handled",
+  "also_seen": null
+ },
+ {
+  "id": "J03",
+  "index": "sp400",
+  "key": "SBRA",
+  "as_of_before": "2017-10-31",
+  "as_of_now": "2017-11-30",
+  "lab_cap_before": 1303518545.7600002,
+  "lab_cap_now": 3429187778.12,
+  "count_before": {
+   "value": 65437678,
+   "end": "2017-07-26",
+   "filed": "2017-08-02",
+   "accession": "0001492298-17-000026",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 1303518545.76
+  },
+  "count_now": {
+   "value": 178232213,
+   "end": "2017-10-30",
+   "filed": "2017-11-01",
+   "accession": "0001492298-17-000043",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 3429187778.12
+  },
+  "what_moved_the_count": "a merger paid in shares, then a share sale in late September 2017; both reach the count with the 10-Q of 2017-11-01",
+  "event_day": "2017-08-17",
+  "evidence": [
+   "Count before: 65,437,678 at 2017-07-26. Count after: 178,232,213 at 2017-10-30 (balance sheet 175,832,213 at 2017-09-30).",
+   "8-K filed 2017-08-17 (0001193125-17-261061, report day 2017-08-17) has item 2.01; the last bar of CCP on disk is 2017-08-16. An S-4 was filed 2017-06-12. That CCP is the company bought is likely, but no text on disk says so.",
+   "Two prospectus supplements (424B5) were filed on 2017-09-25 and 2017-09-26, so part of the rise is a share sale. Their text is not on disk.",
+   "The factor is therefore smaller at first. Worked back from the third quarter's average (112,149,638), about 160 million shares were out on 2017-08-31: the lab is about 2.4 times too small then, and 2.7 times by 2017-09-29. The 2.4 is derived, not filed.",
+   "The name joined the S&P 400 table on 2017-08-31, so every one of its first three months is wrong."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.72,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 178232213,
+   "end": "2017-10-30",
+   "accession": "0001492298-17-000043"
+  },
+  "member_months_at_the_wrong_level": 3,
+  "as_of_days_at_the_wrong_level": [
+   "2017-08-31",
+   "2017-09-29",
+   "2017-10-31"
+  ],
+  "of_them_in_the_window": 3,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J04",
+  "index": "sp400",
+  "key": "COLB",
+  "as_of_before": "2023-04-28",
+  "as_of_now": "2023-05-31",
+  "lab_cap_before": 1680551485.44,
+  "lab_cap_now": 4175415242.25,
+  "count_before": {
+   "value": 78677504,
+   "end": "2023-01-31",
+   "filed": "2023-02-24",
+   "accession": "0000887343-23-000072",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 1680551485.44
+  },
+  "count_now": {
+   "value": 208458075,
+   "end": "2023-05-01",
+   "filed": "2023-05-09",
+   "accession": "0000887343-23-000220",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 4175415242.25
+  },
+  "what_moved_the_count": "a merger paid in shares",
+  "event_day": "2023-02-28",
+  "evidence": [
+   "Count before: 78,677,504 at 2023-01-31 (10-K filed 2023-02-24, days before the deal closed). Count after: 208,458,075 at 2023-05-01.",
+   "8-K filed 2023-03-01 (0001193125-23-056342, report day 2023-02-28) has item 2.01. The typed list has UMPQ into COLB at 0.5958, effective 2023-03-01; the last UMPQ bar on disk is 2023-02-28.",
+   "The 10-Q's balance sheet has 208,429,244 at 2023-03-31, so the first wrong month is wrong by the whole 2.65 times.",
+   "The name joined the S&P 400 table on 2023-03-31: its first two months are wrong."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.65,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 208458075,
+   "end": "2023-05-01",
+   "accession": "0000887343-23-000220"
+  },
+  "member_months_at_the_wrong_level": 2,
+  "as_of_days_at_the_wrong_level": [
+   "2023-03-31",
+   "2023-04-28"
+  ],
+  "of_them_in_the_window": 2,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J05",
+  "index": "sp400",
+  "key": "KRG",
+  "as_of_before": "2022-01-31",
+  "as_of_now": "2022-02-28",
+  "lab_cap_before": 1765334031.12,
+  "lab_cap_now": 4801482358.92,
+  "count_before": {
+   "value": 84546649,
+   "end": "2021-08-03",
+   "filed": "2021-08-06",
+   "accession": "0001286043-21-000109",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 1765334031.12
+  },
+  "count_now": {
+   "value": 218945844,
+   "end": "2022-02-24",
+   "filed": "2022-02-28",
+   "accession": "0001286043-22-000024",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 4801482358.92
+  },
+  "what_moved_the_count": "a merger paid in shares; the next count was filed in a fortnight and then held pending until the filing after it",
+  "event_day": "2021-10-22",
+  "evidence": [
+   "Count before: 84,546,649 at 2021-08-03. 8-K filed 2021-10-22 (0001104659-21-129010) has item 2.01; the typed list has RPAI into KRG at 0.623, effective 2021-10-22.",
+   "The 10-Q filed 2021-11-05 (0001286043-21-000126) has 219,017,936 on its cover at 2021-11-03. Its balance sheet, at 2021-09-30, still has 84,575,441. The new level is over 2 times the old, the other source disagrees, and the lab holds it.",
+   "So three of the four wrong months (November to January) come after the right count was filed. It is accepted with the 10-K of 2022-02-28.",
+   "The name joined the S&P 400 table on 2021-10-29: its first four months are wrong."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.59,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 219017936,
+   "end": "2021-11-03",
+   "accession": "0001286043-21-000126"
+  },
+  "member_months_at_the_wrong_level": 4,
+  "as_of_days_at_the_wrong_level": [
+   "2021-10-29",
+   "2021-11-30",
+   "2021-12-31",
+   "2022-01-31"
+  ],
+  "of_them_in_the_window": 4,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 3,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J06",
+  "index": "sp400",
+  "key": "CHX",
+  "as_of_before": "2020-07-31",
+  "as_of_now": "2020-08-31",
+  "lab_cap_before": 737075574.18,
+  "lab_cap_now": 2046043146.24,
+  "count_before": {
+   "value": 77505318,
+   "end": "2020-05-07",
+   "filed": "2020-05-11",
+   "accession": "0001723089-20-000066",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 737075574.18
+  },
+  "count_now": {
+   "value": 199808901,
+   "end": "2020-08-03",
+   "filed": "2020-08-07",
+   "accession": "0001723089-20-000138",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 2046043146.24
+  },
+  "what_moved_the_count": "a merger paid in shares",
+  "event_day": "2020-06-03",
+  "evidence": [
+   "Count before: 77,505,318 at 2020-05-07. Count after: 199,808,901 at 2020-08-03; the same 10-Q's balance sheet has 199,800,000 at 2020-06-30.",
+   "8-K filed 2020-06-04 (0001193125-20-159803, report day 2020-06-03) has item 2.01. SEC's former name for the number is Apergy Corp to 2020-06-03. S-4/As were filed in April 2020.",
+   "The balance sheet shows the new shares were out on the first wrong day, 2020-06-30."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.58,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 199808901,
+   "end": "2020-08-03",
+   "accession": "0001723089-20-000138"
+  },
+  "member_months_at_the_wrong_level": 2,
+  "as_of_days_at_the_wrong_level": [
+   "2020-06-30",
+   "2020-07-31"
+  ],
+  "of_them_in_the_window": 2,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J07",
+  "index": "sp500",
+  "key": "IFF",
+  "as_of_before": "2021-04-30",
+  "as_of_now": "2021-05-28",
+  "lab_cap_before": 15202715506.859999,
+  "lab_cap_now": 35264479116.259995,
+  "count_before": {
+   "value": 106933358,
+   "end": "2020-10-30",
+   "filed": "2020-11-09",
+   "accession": "0000051253-20-000055",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 15202715506.86
+  },
+  "count_now": {
+   "value": 248919878,
+   "end": "2021-05-03",
+   "filed": "2021-05-10",
+   "accession": "0000051253-21-000025",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 35264479116.26
+  },
+  "what_moved_the_count": "a merger paid in shares; the 10-K gave the new count three weeks later and it was held pending",
+  "event_day": "2021-02-01",
+  "evidence": [
+   "Count before: 106,933,358 at 2020-10-30. 8-K filed 2021-02-04 (0001193125-21-027533, report day 2021-02-01) has item 2.01. The facts file has 141,740,461 shares issued for acquisitions in the first quarter of 2021 (10-Q 0000051253-21-000025).",
+   "The 10-K filed 2021-02-22 (0000051253-21-000011) has 248,726,256 on its cover at 2021-02-15. Its balance sheet is of 2020-12-31 (106,937,990), so the other source disagrees and the lab holds the new count.",
+   "So in all three wrong months the right count was already filed: $14.5bn, $14.9bn and $15.2bn where the filed count gives $33.7bn, $34.7bn and $35.4bn."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.33,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 248726256,
+   "end": "2021-02-15",
+   "accession": "0000051253-21-000011"
+  },
+  "member_months_at_the_wrong_level": 3,
+  "as_of_days_at_the_wrong_level": [
+   "2021-02-26",
+   "2021-03-31",
+   "2021-04-30"
+  ],
+  "of_them_in_the_window": 3,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 3,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J08",
+  "index": "sp400",
+  "key": "CAA",
+  "as_of_before": "2016-01-29",
+  "as_of_now": "2016-02-29",
+  "lab_cap_before": 8977390233.390001,
+  "lab_cap_now": 3680023339.62,
+  "count_before": {
+   "value": 276312411,
+   "end": "2015-07-30",
+   "filed": "2015-07-31",
+   "accession": "0000878560-15-000109",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 8977390233.39
+  },
+  "count_now": {
+   "value": 121292793,
+   "end": "2016-02-26",
+   "filed": "2016-02-29",
+   "accession": "0000878560-16-000190",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 3680023339.62
+  },
+  "what_moved_the_count": "a 1-for-5 reverse split and a merger paid in shares, both on 1 October 2015; neither is in the count until the 10-K of 2016-02-29",
+  "event_day": "2015-10-01",
+  "evidence": [
+   "Count before: 276,312,411 at 2015-07-30. Count after: 121,292,793 at 2016-02-26. 8-K filed 2015-10-05 (0001193125-15-337611, report day 2015-10-01) has items 2.01, 3.03 and 5.03. The annual report filed in 2017 (first pages on disk) dates the Ryland merger to 1 October 2015.",
+   "The split's ratio, from the facts file: the average for the first quarter of 2015 is 273,635,605 as first filed and 54,727,121 when filed again in May 2016, exactly 5 to 1.",
+   "The price files start in January 2016, so this split is in no price file's list, and it is not in split_list_fixes.csv. (The README says three two-for-one splits of 2015 were added by hand; this one was not.)",
+   "The 10-Q filed 2015-11-05 (0000878560-15-000156) already had 121,017,696 at 2015-11-04. The lab held it pending: its balance sheet, at 2015-09-30, has 55,444,065, after the split and before the merger.",
+   "By hand on 2016-01-29: 121,017,696 x 32.49 = $3.93bn, against the lab's $8.98bn. 2015-12-31 was also a member month but has no close and no market cap."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.28,
+  "wrong_way": "too big",
+  "right_count": {
+   "value": 121017696,
+   "end": "2015-11-04",
+   "accession": "0000878560-15-000156"
+  },
+  "member_months_at_the_wrong_level": 1,
+  "as_of_days_at_the_wrong_level": [
+   "2016-01-29"
+  ],
+  "of_them_in_the_window": 1,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 1,
+  "verdict": "a split not handled",
+  "also_seen": null
+ },
+ {
+  "id": "J09",
+  "index": "sp500",
+  "key": "JCI",
+  "as_of_before": "2016-10-31",
+  "as_of_now": "2016-11-30",
+  "lab_cap_before": 17185366477.44,
+  "lab_cap_now": 42133580362.899994,
+  "count_before": {
+   "value": 426224367,
+   "end": "2016-07-22",
+   "filed": "2016-07-29",
+   "accession": "0000833444-16-000197",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 17185366477.44
+  },
+  "count_now": {
+   "value": 936718105,
+   "end": "2016-10-31",
+   "filed": "2016-11-23",
+   "accession": "0000833444-16-000216",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 42133580362.9
+  },
+  "what_moved_the_count": "a merger paid in shares, with a 0.955-for-1 consolidation of Tyco's own shares",
+  "event_day": "2016-09-02",
+  "evidence": [
+   "Count before: 426,224,367 at 2016-07-22, filed by the number when it was Tyco International plc (SEC's former name, to 2016-09-07). Count after: 936,718,105 at 2016-10-31.",
+   "8-K filed 2016-09-06 (0001104659-16-143068, on disk): the merger was consummated on 2 September 2016, after a 0.955-for-one consolidation of Tyco's shares. The 10-K filed 2016-11-23 has 935,500,000 shares outstanding at 2016-09-02.",
+   "The count in use misses the new shares. It is also not scaled by 0.955 (split_list_fixes.csv: scaling \"none\"), which alone would make it 4.7% too large.",
+   "By hand on 2016-10-31: 935,500,000 x 40.32 = $37.7bn, against the lab's $17.2bn."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.19,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 935500000,
+   "end": "2016-09-02",
+   "accession": "0000833444-16-000216"
+  },
+  "member_months_at_the_wrong_level": 2,
+  "as_of_days_at_the_wrong_level": [
+   "2016-09-30",
+   "2016-10-31"
+  ],
+  "of_them_in_the_window": 2,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": "Apart from this jump: on the as-of days 2016-01-29 to 2016-08-31 (8 member months, all in the window) the table multiplies Tyco's count by the close of the old Johnson Controls, another company (0000053669, whose facts are not on disk). research/workstreams/phase_2/filed_for_rulings.csv says so and rules its market cap \"blank\", but the universe table read here still shows a figure ($18.70bn on 2016-08-31). These 8 are not in the counts below."
+ },
+ {
+  "id": "J10",
+  "index": "sp400",
+  "key": "CHFC",
+  "as_of_before": "2019-10-31",
+  "as_of_now": "2019-11-29",
+  "lab_cap_before": 2833011110.4500003,
+  "lab_cap_now": 6518254592.08,
+  "count_before": {
+   "value": 71558755,
+   "end": "2019-07-26",
+   "filed": "2019-07-31",
+   "accession": "0000019612-19-000170",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 2833011110.45
+  },
+  "count_now": {
+   "value": 153406792,
+   "end": "2019-11-08",
+   "filed": "2019-11-12",
+   "accession": "0000019612-19-000218",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 6518254592.08
+  },
+  "what_moved_the_count": "a merger paid in shares",
+  "event_day": "2019-08-01",
+  "evidence": [
+   "Count before: 71,558,755 at 2019-07-26. Count after: 153,406,792 at 2019-11-08.",
+   "8-K filed 2019-08-01 (0000019612-19-000187) has items 2.01, 3.03 and 5.03. SEC's former name for the number is Chemical Financial Corp to 2019-08-01. The last bar of the old TCF on disk is 2019-07-31.",
+   "The 10-Q's facts have 153,500,000 shares at 2019-08-01, so all three months are wrong by the whole 2.1 times. The month before, 2019-07-31, is right."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.14,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 153406792,
+   "end": "2019-11-08",
+   "accession": "0000019612-19-000218"
+  },
+  "member_months_at_the_wrong_level": 3,
+  "as_of_days_at_the_wrong_level": [
+   "2019-08-30",
+   "2019-09-30",
+   "2019-10-31"
+  ],
+  "of_them_in_the_window": 3,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J11",
+  "index": "sp400",
+  "key": "CZR",
+  "as_of_before": "2020-07-31",
+  "as_of_now": "2020-08-31",
+  "lab_cap_before": 2416217011.65,
+  "lab_cap_now": 7366179246.4,
+  "count_before": {
+   "value": 77816973,
+   "end": "2020-05-06",
+   "filed": "2020-05-11",
+   "accession": "0001564590-20-024352",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 2416217011.65
+  },
+  "count_now": {
+   "value": 160833608,
+   "end": "2020-07-31",
+   "filed": "2020-08-06",
+   "accession": "0001590895-20-000007",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 7366179246.4
+  },
+  "what_moved_the_count": "a merger paid partly in shares, and a share sale in June 2020",
+  "event_day": "2020-07-20",
+  "evidence": [
+   "Count before: 77,816,973 at 2020-05-06. Count after: 160,833,608 at 2020-07-31, the very day of the wrong month, filed 2020-08-06.",
+   "8-K filed 2020-07-21 (0001193125-20-196232) has item 2.01; the typed list has the old CZR taken at 0.30846 of a share plus cash, effective 2020-07-20. SEC's former name for the number is Eldorado Resorts, Inc. to 2020-07-17.",
+   "By hand on 2020-07-31: 160,833,608 x 31.05 = $4.99bn, against $2.42bn."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.07,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 160833608,
+   "end": "2020-07-31",
+   "accession": "0001590895-20-000007"
+  },
+  "member_months_at_the_wrong_level": 1,
+  "as_of_days_at_the_wrong_level": [
+   "2020-07-31"
+  ],
+  "of_them_in_the_window": 1,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": "Two smaller gaps of the same kind, not counted below: on 2020-06-30 the balance sheet has 98,565,678 against the 77,816,973 in use (1.27 times too small, after the share sale of June 2020), and on 2020-10-30 the next cover count, dated that day, is 208,277,138 against 160,833,608 (1.30 times too small, after the sale of 30 September 2020)."
+ },
+ {
+  "id": "J12",
+  "index": "sp400",
+  "key": "LDOS",
+  "as_of_before": "2016-10-31",
+  "as_of_now": "2016-11-30",
+  "lab_cap_before": 3026320318.45,
+  "lab_cap_now": 7698624307.200001,
+  "count_before": {
+   "value": 72800585,
+   "end": "2016-07-19",
+   "filed": "2016-07-29",
+   "accession": "0001336920-16-000108",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 3026320318.45
+  },
+  "count_now": {
+   "value": 150363756,
+   "end": "2016-10-25",
+   "filed": "2016-11-04",
+   "accession": "0001336920-16-000126",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 7698624307.2
+  },
+  "what_moved_the_count": "about 77 million new shares in mid-August 2016, first counted in the 10-Q of 2016-11-04",
+  "event_day": "2016-08-16",
+  "evidence": [
+   "Count before: 72,800,585 at 2016-07-19. Count after: 150,363,756 at 2016-10-25; balance sheet 150 million at 2016-09-30.",
+   "The day: the third quarter's average is 112 million, which puts the new shares out for about half of a 91-day quarter, so from about 16 August. The same 10-Q cuts its option figures at 2016-08-15 / 2016-08-16 and states a share price for 2016-08-16.",
+   "The filing list on disk for this number starts on 2020-03-04 (its older page is not on disk) and no 8-K of 2016 is on disk. So the deal itself cannot be named from disk. Likely the merger with a Lockheed Martin business paid in shares (NOT on disk, unverified)."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.07,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 150363756,
+   "end": "2016-10-25",
+   "accession": "0001336920-16-000126"
+  },
+  "member_months_at_the_wrong_level": 3,
+  "as_of_days_at_the_wrong_level": [
+   "2016-08-31",
+   "2016-09-30",
+   "2016-10-31"
+  ],
+  "of_them_in_the_window": 3,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J13",
+  "index": "sp400",
+  "key": "LOGM",
+  "as_of_before": "2017-04-28",
+  "as_of_now": "2017-05-31",
+  "lab_cap_before": 2880018796.0,
+  "lab_cap_now": 5841398643.0,
+  "count_before": {
+   "value": 25486892,
+   "end": "2016-10-24",
+   "filed": "2016-10-28",
+   "accession": "0001193125-16-750730",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 2880018796.0
+  },
+  "count_now": {
+   "value": 52625213,
+   "end": "2017-04-28",
+   "filed": "2017-05-05",
+   "accession": "0001193125-17-159878",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 5841398643.0
+  },
+  "what_moved_the_count": "a merger paid in shares; the 10-K gave the new count and it was held pending",
+  "event_day": null,
+  "evidence": [
+   "Count before: 25,486,892 at 2016-10-24. 8-K filed 2017-02-01 (0001193125-17-027557) has item 2.01, after S-4 filings from September 2016. Its text is not on disk, and its report day (2017-01-26) is that of its first event, so the closing day is known only as on or before 2017-02-01.",
+   "The 10-K filed 2017-03-01 (0001193125-17-063977) has 52,572,017 on its cover at 2017-02-24. Its balance sheet is of 2016-12-31 (25,552,000), so the lab holds the new count. It is accepted with the 10-Q of 2017-05-05.",
+   "So two of the three wrong months come after the right count was filed.",
+   "The name joined the S&P 400 table on 2017-02-28: its first three months are wrong."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.06,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 52572017,
+   "end": "2017-02-24",
+   "accession": "0001193125-17-063977"
+  },
+  "member_months_at_the_wrong_level": 3,
+  "as_of_days_at_the_wrong_level": [
+   "2017-02-28",
+   "2017-03-31",
+   "2017-04-28"
+  ],
+  "of_them_in_the_window": 3,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 2,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J14",
+  "index": "sp500",
+  "key": "IR",
+  "as_of_before": "2020-07-31",
+  "as_of_now": "2020-08-31",
+  "lab_cap_before": 6482639529.99,
+  "lab_cap_now": 14622091379.86,
+  "count_before": {
+   "value": 205211761,
+   "end": "2020-02-19",
+   "filed": "2020-02-26",
+   "accession": "0001140361-20-004146",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 6482639529.99
+  },
+  "count_now": {
+   "value": 417059081,
+   "end": "2020-07-31",
+   "filed": "2020-08-04",
+   "accession": "0001140361-20-017479",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 14622091379.86
+  },
+  "what_moved_the_count": "a merger paid in shares; the next 10-Q gave the new count and it was held pending",
+  "event_day": "2020-02-29",
+  "evidence": [
+   "Count before: 205,211,761 at 2020-02-19, from the 10-K filed 2020-02-26, days before the deal.",
+   "8-K filed 2020-03-04 (0001140361-20-004816, on disk): each SpinCo share became 0.8824 of a share of this company, and afterwards about 50.1% of the shares were held by the other side's holders. SEC's former name for the number is Gardner Denver Holdings, Inc. to 2020-02-26.",
+   "The 8-K dates the deal's completion to 29 February 2020, and the typed list changes the symbol from GDI to IR on 2020-03-02, both before the first wrong month.",
+   "The 10-Q filed 2020-05-15 (0001140361-20-011736) has 416,592,698 at 2020-05-13. That is 2.03 times the last count, just over the line of 2, and no balance-sheet count exists to agree, so the lab holds it until the 10-Q of 2020-08-04.",
+   "So three of the five wrong months come after the right count was filed. The name joined the S&P 500 table on 2020-03-31: its first five months are wrong ($5.1bn to $6.5bn where the filed count gives $10.3bn to $13.2bn)."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.03,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 416592698,
+   "end": "2020-05-13",
+   "accession": "0001140361-20-011736"
+  },
+  "member_months_at_the_wrong_level": 5,
+  "as_of_days_at_the_wrong_level": [
+   "2020-03-31",
+   "2020-04-30",
+   "2020-05-29",
+   "2020-06-30",
+   "2020-07-31"
+  ],
+  "of_them_in_the_window": 5,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 3,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J15",
+  "index": "sp500",
+  "key": "UAA",
+  "as_of_before": "2016-03-31",
+  "as_of_now": "2016-04-29",
+  "lab_cap_before": 18301478690.0,
+  "lab_cap_now": 17691940800.0,
+  "count_before": {
+   "value": 215743000,
+   "end": "2015-09-30",
+   "filed": "2015-11-04",
+   "accession": "0001336917-15-000050",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 18301478690.0
+  },
+  "count_now": {
+   "value": 433626000,
+   "end": "2016-03-31",
+   "filed": "2016-04-29",
+   "accession": "0001336917-16-000077",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 17691940800.0
+  },
+  "what_moved_the_count": "one new class C share handed out for each class A and class B share on 7 April 2016, which doubles the count and roughly halves the close",
+  "event_day": "2016-04-07",
+  "evidence": [
+   "Counts: the average for the third quarter of 2015, 215,743,000, and for the first quarter of 2016, 433,626,000 (restated for the class C shares). The 10-Q filed 2016-04-29 (its data file is on disk) says class C \"was issued through a stock dividend on a one-for-one basis\" and distributed on 7 April 2016.",
+   "The count is on the right side of the hand-out in both months. It was close: the 10-Q was accepted at 20:16 UTC (4:16pm New York) on the as-of day itself.",
+   "The close is in doubt. For 2016-04-29 the file UAA has 40.80 and the file UA (raw/alpaca/phase1_2016_earlier/raw/UAA.json, asked as UA) has 43.94. On 2016-12-06 / 2016-12-07 the two files cross: UAA goes 25.41 to 32.27, UA goes 30.94 to 27.03. Read crosswise (30.94 to 32.27, and 25.41 to 27.03) both are smooth. The UA file is the dearer on 166 of 169 days from 2016-04-08 to 2016-12-06, and the UAA file on 268 of 268 days from 2016-12-07 to the end of 2017.",
+   "So up to 2016-12-06 the UAA file looks like the class C share, and the class A share is in the UA file. research/workstreams/phase-1/aliases_2016_2021.csv agrees: the index log adds class C as UA.C on 2016-04-08, so class A was still UA. price_pieces.csv calls the UAA file \"class A under UAA\" from 2016-04-08. No filing on disk states the day the symbols changed, so this rests on the prices.",
+   "Size of it: half the shares at each close gives $18.37bn on 2016-04-29 against the lab's $17.69bn, 3.7% low. The count is not wrong, so no month is counted below. The as-of days with this close and a market cap are 2016-04-29 to 2016-11-30, 8 member months, all in the window."
+  ],
+  "wrong_side": "now",
+  "wrong_by_factor": null,
+  "wrong_way": null,
+  "right_count": null,
+  "member_months_at_the_wrong_level": 0,
+  "as_of_days_at_the_wrong_level": [],
+  "of_them_in_the_window": 0,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "other: the change of count is real and both counts are right, but the close of the later month appears to be the class C share's",
+  "also_seen": "The step in the UAA file on 2016-12-07 is not a move of either class. Anything that reads that file across the day takes it as one.",
+  "wrong_part": "the close, not the count; about 3.7% low on 2016-04-29"
+ },
+ {
+  "id": "J16",
+  "index": "sp400",
+  "key": "NEOG",
+  "as_of_before": "2022-12-30",
+  "as_of_now": "2023-01-31",
+  "lab_cap_before": 1642368627.9,
+  "lab_cap_now": 4627863199.03,
+  "count_before": {
+   "value": 107837730,
+   "end": "2022-08-31",
+   "filed": "2022-09-30",
+   "accession": "0001193125-22-255421",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 1642368627.9
+  },
+  "count_now": {
+   "value": 216154283,
+   "end": "2022-11-30",
+   "filed": "2023-01-09",
+   "accession": "0001193125-23-004875",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 4627863199.03
+  },
+  "what_moved_the_count": "a merger paid in shares, one day after the day the 10-Q's cover count describes",
+  "event_day": "2022-09-01",
+  "evidence": [
+   "Count before: 107,837,730 at 2022-08-31, on the 10-Q filed 2022-09-30. Count after: 216,154,283 at 2022-11-30, filed 2023-01-09.",
+   "8-K filed 2022-09-01 (0001140361-22-032001, report day 2022-09-01) has item 2.01. The average for the company's second fiscal quarter (from 2022-09-01) is 216,134,000, so the new shares were out from the first day.",
+   "A cover page filed a month after the deal still gave the count from the day before it. Here \"until the next count is filed\" is not enough: a count was filed after the deal and was still the old one, so the error lasts four months. The new level is 2.004 times the old and was accepted at once because the balance sheet agrees."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 2.0,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 216154283,
+   "end": "2022-11-30",
+   "accession": "0001193125-23-004875"
+  },
+  "member_months_at_the_wrong_level": 4,
+  "as_of_days_at_the_wrong_level": [
+   "2022-09-30",
+   "2022-10-31",
+   "2022-11-30",
+   "2022-12-30"
+  ],
+  "of_them_in_the_window": 4,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J17",
+  "index": "sp400",
+  "key": "WBS",
+  "as_of_before": "2022-01-31",
+  "as_of_now": "2022-02-28",
+  "lab_cap_before": 5146342342.7,
+  "lab_cap_now": 10813128591.24,
+  "count_before": {
+   "value": 90588670,
+   "end": "2021-10-29",
+   "filed": "2021-11-03",
+   "accession": "0000801337-21-000035",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 5146342342.7
+  },
+  "count_now": {
+   "value": 179590244,
+   "end": "2022-02-18",
+   "filed": "2022-02-25",
+   "accession": "0000801337-22-000011",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 10813128591.24
+  },
+  "what_moved_the_count": "a merger paid in shares, dated the as-of day itself",
+  "event_day": "2022-01-31",
+  "evidence": [
+   "Count before: 90,588,670 at 2021-10-29. Count after: 179,590,244 at 2022-02-18 (10-K filed 2022-02-25).",
+   "8-K filed 2022-02-01 (0001567619-22-002141, report day 2022-01-31) has item 2.01; the typed list has STL into WBS at 0.463, effective 2022-01-31.",
+   "STL still has a bar on 2022-01-31 (26.29, 24.7 million shares), so at that day's close the two companies still traded apart. The figure for 2022-01-31 is right at the close. The hour of the deal is not on disk; if the day is counted as after the deal, this is one more wrong month (1.98 times too small)."
+  ],
+  "wrong_side": "neither",
+  "wrong_by_factor": null,
+  "wrong_way": null,
+  "right_count": null,
+  "member_months_at_the_wrong_level": 0,
+  "as_of_days_at_the_wrong_level": [],
+  "of_them_in_the_window": 0,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "a real change, both right",
+  "also_seen": null
+ },
+ {
+  "id": "J18",
+  "index": "sp400",
+  "key": "RYN",
+  "as_of_before": "2026-01-30",
+  "as_of_now": "2026-02-27",
+  "lab_cap_before": 3499682156.9399996,
+  "lab_cap_now": 6496391068.719999,
+  "count_before": {
+   "value": 153899831,
+   "end": "2025-10-31",
+   "filed": "2025-11-07",
+   "accession": "0000052827-25-000187",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 3499682156.94
+  },
+  "count_now": {
+   "value": 302298328,
+   "end": "2026-02-13",
+   "filed": "2026-02-23",
+   "accession": "0000052827-26-000036",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 6496391068.72
+  },
+  "what_moved_the_count": "a merger paid in shares, reported for the evening of the as-of day",
+  "event_day": "2026-01-30",
+  "evidence": [
+   "Count before: 153,899,831 at 2025-10-31. Count after: 302,298,328 at 2026-02-13 (10-K filed 2026-02-23).",
+   "8-K 0001193125-26-032194 (report day 2026-01-30, accepted 23:29 UTC that day, 6:29pm New York, dated 2026-02-02) has item 2.01; the typed list has PCH into RYN at 1.8185 plus cash, effective 2026-02-02. PCH still has a bar on 2026-01-30 (41.73).",
+   "So at the close of 2026-01-30 the old count was the right one. The new count was in use by the next as-of day."
+  ],
+  "wrong_side": "neither",
+  "wrong_by_factor": null,
+  "wrong_way": null,
+  "right_count": null,
+  "member_months_at_the_wrong_level": 0,
+  "as_of_days_at_the_wrong_level": [],
+  "of_them_in_the_window": 0,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "a real change, both right",
+  "also_seen": null
+ },
+ {
+  "id": "J19",
+  "index": "sp400",
+  "key": "PNFP",
+  "as_of_before": "2026-04-30",
+  "as_of_now": "2026-05-29",
+  "lab_cap_before": 7683841276.44,
+  "lab_cap_now": 14769179804.88,
+  "count_before": {
+   "value": 77661626,
+   "end": "2025-12-31",
+   "filed": "2026-03-02",
+   "accession": "0002082866-26-000018",
+   "form": "10-K",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 7683841276.44
+  },
+  "count_now": {
+   "value": 151106812,
+   "end": "2026-04-30",
+   "filed": "2026-05-06",
+   "accession": "0002082866-26-000043",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 14769179804.88
+  },
+  "what_moved_the_count": "a merger paid in shares into a new company number; the new number's first cover count is still that of the old company",
+  "event_day": "2026-01-01",
+  "evidence": [
+   "Two companies merged into a new one on 1 January 2026: 8-K12B filed 2026-01-02 (0001140361-26-000050, on disk), 0.5237 of a new share for each Synovus share and one for one for the old Pinnacle.",
+   "January and February use 77,575,457 at 2025-10-31, filed by the old number (0001115055). March and April use 77,661,626 at 2025-12-31, from the first 10-K under the new number, filed 2026-03-02. That report says its figures are of \"Legacy Pinnacle ... as of December 31, 2025\", the day before the merger.",
+   "The first quarter's average is 150,998,000 (10-Q filed 2026-05-06), so the new shares were out for the whole quarter.",
+   "As in J16, a count filed after the deal was still the one from before it. All four months are after the test window."
+  ],
+  "wrong_side": "before",
+  "wrong_by_factor": 1.95,
+  "wrong_way": "too small",
+  "right_count": {
+   "value": 151106812,
+   "end": "2026-04-30",
+   "accession": "0002082866-26-000043"
+  },
+  "member_months_at_the_wrong_level": 4,
+  "as_of_days_at_the_wrong_level": [
+   "2026-01-30",
+   "2026-02-27",
+   "2026-03-31",
+   "2026-04-30"
+  ],
+  "of_them_in_the_window": 0,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "known limit: the count from before a deal",
+  "also_seen": null
+ },
+ {
+  "id": "J20",
+  "index": "sp500",
+  "key": "LUMN",
+  "as_of_before": "2017-10-31",
+  "as_of_now": "2017-11-30",
+  "lab_cap_before": 10437080132.25,
+  "lab_cap_now": 15596758628.47,
+  "count_before": {
+   "value": 549609275,
+   "end": "2017-07-27",
+   "filed": "2017-08-07",
+   "accession": "0000018926-17-000055",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 10437080132.25
+  },
+  "count_now": {
+   "value": 1069003333,
+   "end": "2017-11-02",
+   "filed": "2017-11-09",
+   "accession": "0000018926-17-000074",
+   "form": "10-Q",
+   "scaled_for_splits_by": 1,
+   "hand_cap": 15596758628.47
+  },
+  "what_moved_the_count": "a merger paid in shares on the day after the as-of day",
+  "event_day": "2017-11-01",
+  "evidence": [
+   "Count before: 549,609,275 at 2017-07-27 (the balance sheet at 2017-09-30 has 549,654,000). Count after: 1,069,003,333 at 2017-11-02, filed 2017-11-09.",
+   "8-K filed 2017-11-01 (0001193125-17-329388, report day 2017-11-01) has item 2.01. The as-of day before it is 2017-10-31.",
+   "Both months are right: the old count was true on 2017-10-31 and the new one was on file by 2017-11-30."
+  ],
+  "wrong_side": "neither",
+  "wrong_by_factor": null,
+  "wrong_way": null,
+  "right_count": null,
+  "member_months_at_the_wrong_level": 0,
+  "as_of_days_at_the_wrong_level": [],
+  "of_them_in_the_window": 0,
+  "of_them_with_the_right_count_already_filed_and_held_pending": 0,
+  "verdict": "a real change, both right",
+  "also_seen": null
+ }
+]

@@ -1,0 +1,854 @@
+{
+  "what_it_is": "\nWHAT A FEATURE IS HANDED AS `market_caps`, HELD TO THE UNIVERSE TABLE, AND THE MEMBER MONTHS THAT HAVE NONE, WITH THE\nREASON OF EACH. NO RETURN IS READ, NO ENTRY IS RUN, NO CALL IS MADE.\n\nThe table `market_caps` is made by the lab's own function (research.lab.feature_tables.market_caps) from the universe\ntable on disk, held to the hash its record names. Here it is made that way for each index and held to the universe\ntable row by row:\n  - every row handed must be a member month whose `market_cap` in the universe table is the same number;\n  - every member month with a market cap in the universe table and no row handed must be one ruled blank\n    (research/workstreams/phase_2/filed_for_rulings.csv);\n  - a member month with none in the universe table must have no row.\n\nThen the member months with no market cap are counted, by index, in every month and in the test window (as-of days to\n30 April 2024): by the reason the table gives, by year, by sector, and by name (the names with none in any month, and\nthe names with none in some). The first month, scored on 31 December 2015, has no close for any name and is counted\napart.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.market_caps.handed\n",
+  "no_return_read": true,
+  "commit": "6c80c60f04f68a9afb17d0d21ff494b53c99a6ba",
+  "working_copy_clean": false,
+  "indexes": {
+    "sp500": {
+      "the_table_handed_over": {
+        "name": "market_caps",
+        "file": "universe_sp500.parquet",
+        "sha256": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+        "rows": 64260,
+        "member_months_with_no_market_cap": 2287,
+        "member_months_blank_by_a_ruling": 8,
+        "limit": "it needs a close on the day, so January 2016, scored before the first bar, has none. Its share count is the newer of two filed ones, at most 200 days old. JCI's is blank to August 2016, where the universe table has another company's share count"
+      },
+      "held_to_the_universe_table": {
+        "member_months": 66547,
+        "with_one_in_the_universe_table": 64268,
+        "handed": 64260,
+        "handed_and_the_same_number": 64260,
+        "handed_at_another_number": 0,
+        "handed_for_no_member_month": 0,
+        "handed_where_the_universe_table_has_none": 0,
+        "in_the_universe_table_and_not_handed": [
+          {
+            "date": "2016-01-29",
+            "key": "JCI",
+            "market_cap": 15231065523.259998
+          },
+          {
+            "date": "2016-02-29",
+            "key": "JCI",
+            "market_cap": 15481590437.08
+          },
+          {
+            "date": "2016-03-31",
+            "key": "JCI",
+            "market_cap": 16547382867.06
+          },
+          {
+            "date": "2016-04-29",
+            "key": "JCI",
+            "market_cap": 17615608299.0
+          },
+          {
+            "date": "2016-05-31",
+            "key": "JCI",
+            "market_cap": 18785727207.75
+          },
+          {
+            "date": "2016-06-30",
+            "key": "JCI",
+            "market_cap": 18832531964.1
+          },
+          {
+            "date": "2016-07-29",
+            "key": "JCI",
+            "market_cap": 19572222932.64
+          },
+          {
+            "date": "2016-08-31",
+            "key": "JCI",
+            "market_cap": 18702725223.960003
+          }
+        ]
+      },
+      "no_market_cap": {
+        "every month": {
+          "member_months": 66043,
+          "with_none": 1783,
+          "share_with_none_pct": 2.7,
+          "why": {
+            "no close on the day": 542,
+            "more than one class of share and no ruling gives a count": 465,
+            "the newest count is over 200 days old": 325,
+            "more than one class of share: its ruling gives no count in age on the day": 215,
+            "no count filed by the day under either source": 114,
+            "no SEC company number or no facts file": 67,
+            "price x count is outside $0.2 billion to $20 trillion": 27,
+            "the newest count is pending and the last accepted count is over 200 days old": 20,
+            "ruled blank for the table handed over (the universe table has one)": 8
+          },
+          "by_year": {
+            "2016": {
+              "member_months": 5552,
+              "with_none": 172
+            },
+            "2017": {
+              "member_months": 6060,
+              "with_none": 191
+            },
+            "2018": {
+              "member_months": 6060,
+              "with_none": 184
+            },
+            "2019": {
+              "member_months": 6060,
+              "with_none": 189
+            },
+            "2020": {
+              "member_months": 6060,
+              "with_none": 176
+            },
+            "2021": {
+              "member_months": 6060,
+              "with_none": 180
+            },
+            "2022": {
+              "member_months": 6046,
+              "with_none": 165
+            },
+            "2023": {
+              "member_months": 6036,
+              "with_none": 114
+            },
+            "2024": {
+              "member_months": 6037,
+              "with_none": 114
+            },
+            "2025": {
+              "member_months": 6036,
+              "with_none": 124
+            },
+            "2026": {
+              "member_months": 6036,
+              "with_none": 174
+            }
+          },
+          "by_sector": {
+            "Banks / Financials": {
+              "member_months": 8200,
+              "with_none": 113,
+              "share_pct": 1.4
+            },
+            "Biotech / Pharma": {
+              "member_months": 3417,
+              "with_none": 5,
+              "share_pct": 0.1
+            },
+            "Energy": {
+              "member_months": 3283,
+              "with_none": 72,
+              "share_pct": 2.2
+            },
+            "General": {
+              "member_months": 3060,
+              "with_none": 5,
+              "share_pct": 0.2
+            },
+            "Healthcare Services": {
+              "member_months": 4325,
+              "with_none": 8,
+              "share_pct": 0.2
+            },
+            "Industrials / Materials": {
+              "member_months": 13132,
+              "with_none": 52,
+              "share_pct": 0.4
+            },
+            "Real Estate / REITs": {
+              "member_months": 3975,
+              "with_none": 75,
+              "share_pct": 1.9
+            },
+            "Retail / Consumer": {
+              "member_months": 11040,
+              "with_none": 513,
+              "share_pct": 4.6
+            },
+            "Technology / Software": {
+              "member_months": 9402,
+              "with_none": 169,
+              "share_pct": 1.8
+            },
+            "Telecom / Media": {
+              "member_months": 2102,
+              "with_none": 621,
+              "share_pct": 29.5
+            },
+            "Utilities": {
+              "member_months": 3963,
+              "with_none": 23,
+              "share_pct": 0.6
+            },
+            "sector not known": {
+              "member_months": 144,
+              "with_none": 127,
+              "share_pct": 88.2
+            }
+          },
+          "names_in_the_index": 721,
+          "names_with_none_in_every_month": 23,
+          "names_with_none_in_some_months": 72,
+          "the_names_with_none_in_every_month": {
+            "STZ": 131,
+            "GOOG": 131,
+            "TSN": 131,
+            "SKYD": 131,
+            "NWS": 131,
+            "FOX": 93,
+            "DISCK": 75,
+            "DISH": 75,
+            "DISCA": 75,
+            "UA": 74,
+            "FRC": 52,
+            "TFCF": 38,
+            "TFCFA": 38,
+            "ERIE": 27,
+            "SNI": 26,
+            "TKO": 21,
+            "SBNY": 15,
+            "ARES": 12,
+            "CVNA": 12,
+            "CVC": 5,
+            "RDDT": 4,
+            "AMTM": 3,
+            "BRCM": 1
+          },
+          "the_names_with_the_most_months_of_none_among_the_rest": {
+            "HSY": 125,
+            "SPG": 70,
+            "BKR": 67,
+            "SCHW": 48,
+            "CRWD": 14,
+            "PWR": 10,
+            "GRMN": 9,
+            "JCI": 8,
+            "UAA": 8,
+            "MOS": 7,
+            "LEN": 6,
+            "COIN": 5,
+            "DXC": 4,
+            "FTI": 4,
+            "C": 4,
+            "TRMB": 4,
+            "WBD": 4,
+            "VTRS": 4,
+            "EVHC": 3,
+            "SMCI": 3,
+            "EVRG": 3,
+            "AMCR": 3,
+            "AJG": 2,
+            "AVGO": 2,
+            "V": 2,
+            "LNT": 2,
+            "NEE": 2,
+            "GEN": 2,
+            "SO": 2,
+            "FOXA": 2,
+            "HONA": 2,
+            "EXC": 2,
+            "ETR": 2,
+            "FDXF": 2,
+            "FE": 2,
+            "COTY": 2,
+            "ECHO": 2,
+            "DWDP": 2,
+            "DTE": 2,
+            "CTVA": 2
+          }
+        },
+        "in the test window": {
+          "member_months": 50449,
+          "with_none": 1412,
+          "share_with_none_pct": 2.8,
+          "why": {
+            "no close on the day": 449,
+            "more than one class of share and no ruling gives a count": 300,
+            "the newest count is over 200 days old": 267,
+            "more than one class of share: its ruling gives no count in age on the day": 183,
+            "no count filed by the day under either source": 96,
+            "no SEC company number or no facts file": 67,
+            "price x count is outside $0.2 billion to $20 trillion": 24,
+            "the newest count is pending and the last accepted count is over 200 days old": 18,
+            "ruled blank for the table handed over (the universe table has one)": 8
+          },
+          "by_year": {
+            "2016": {
+              "member_months": 5552,
+              "with_none": 172
+            },
+            "2017": {
+              "member_months": 6060,
+              "with_none": 191
+            },
+            "2018": {
+              "member_months": 6060,
+              "with_none": 184
+            },
+            "2019": {
+              "member_months": 6060,
+              "with_none": 189
+            },
+            "2020": {
+              "member_months": 6060,
+              "with_none": 176
+            },
+            "2021": {
+              "member_months": 6060,
+              "with_none": 180
+            },
+            "2022": {
+              "member_months": 6046,
+              "with_none": 165
+            },
+            "2023": {
+              "member_months": 6036,
+              "with_none": 114
+            },
+            "2024": {
+              "member_months": 2515,
+              "with_none": 41
+            }
+          },
+          "by_sector": {
+            "Banks / Financials": {
+              "member_months": 6267,
+              "with_none": 56,
+              "share_pct": 0.9
+            },
+            "Biotech / Pharma": {
+              "member_months": 2658,
+              "with_none": 5,
+              "share_pct": 0.2
+            },
+            "Energy": {
+              "member_months": 2660,
+              "with_none": 72,
+              "share_pct": 2.7
+            },
+            "General": {
+              "member_months": 2287,
+              "with_none": 2,
+              "share_pct": 0.1
+            },
+            "Healthcare Services": {
+              "member_months": 3278,
+              "with_none": 8,
+              "share_pct": 0.2
+            },
+            "Industrials / Materials": {
+              "member_months": 10007,
+              "with_none": 46,
+              "share_pct": 0.5
+            },
+            "Real Estate / REITs": {
+              "member_months": 3049,
+              "with_none": 70,
+              "share_pct": 2.3
+            },
+            "Retail / Consumer": {
+              "member_months": 8591,
+              "with_none": 385,
+              "share_pct": 4.5
+            },
+            "Technology / Software": {
+              "member_months": 6863,
+              "with_none": 113,
+              "share_pct": 1.6
+            },
+            "Telecom / Media": {
+              "member_months": 1674,
+              "with_none": 526,
+              "share_pct": 31.4
+            },
+            "Utilities": {
+              "member_months": 2971,
+              "with_none": 2,
+              "share_pct": 0.1
+            },
+            "sector not known": {
+              "member_months": 144,
+              "with_none": 127,
+              "share_pct": 88.2
+            }
+          },
+          "names_in_the_index": 673,
+          "names_with_none_in_every_month": 18,
+          "names_with_none_in_some_months": 41,
+          "the_names_with_none_in_every_month": {
+            "GOOG": 100,
+            "NWS": 100,
+            "TSN": 100,
+            "SKYD": 100,
+            "STZ": 100,
+            "DISH": 75,
+            "DISCA": 75,
+            "DISCK": 75,
+            "UA": 74,
+            "FOX": 62,
+            "FRC": 52,
+            "TFCFA": 38,
+            "TFCF": 38,
+            "SNI": 26,
+            "SBNY": 15,
+            "CVC": 5,
+            "BRCM": 1,
+            "SOLV": 1
+          },
+          "the_names_with_the_most_months_of_none_among_the_rest": {
+            "HSY": 94,
+            "SPG": 70,
+            "BKR": 67,
+            "SCHW": 39,
+            "PWR": 10,
+            "GRMN": 9,
+            "UAA": 8,
+            "JCI": 8,
+            "MOS": 7,
+            "LEN": 6,
+            "VTRS": 4,
+            "WBD": 4,
+            "DXC": 4,
+            "FTI": 4,
+            "EVHC": 3,
+            "AMCR": 3,
+            "AJG": 2,
+            "XRAY": 2,
+            "V": 2,
+            "FOXA": 2,
+            "DWDP": 2,
+            "COTY": 2,
+            "AVGO": 2,
+            "EVRG": 2,
+            "CTVA": 2,
+            "GEN": 2,
+            "CTLT": 1,
+            "CARR": 1,
+            "BAX": 1,
+            "CTRA": 1,
+            "DOW": 1,
+            "GEHC": 1,
+            "GOOGL": 1,
+            "HPQ": 1,
+            "FTV": 1,
+            "ROP": 1,
+            "LIN": 1,
+            "KHC": 1,
+            "OTIS": 1,
+            "NWSA": 1
+          }
+        },
+        "the first month, scored on 31 December 2015": {
+          "member_months": 504,
+          "with_none": 504
+        }
+      }
+    },
+    "sp400": {
+      "the_table_handed_over": {
+        "name": "market_caps",
+        "file": "universe_sp400.parquet",
+        "sha256": "7b325239236baf2b846866965ba8a4c188e8641016ac762832440342f0853b34",
+        "rows": 50921,
+        "member_months_with_no_market_cap": 1879,
+        "member_months_blank_by_a_ruling": 0,
+        "limit": "it needs a close on the day, so January 2016, scored before the first bar, has none. Its share count is the newer of two filed ones, at most 200 days old. JCI's is blank to August 2016, where the universe table has another company's share count"
+      },
+      "held_to_the_universe_table": {
+        "member_months": 52800,
+        "with_one_in_the_universe_table": 50921,
+        "handed": 50921,
+        "handed_and_the_same_number": 50921,
+        "handed_at_another_number": 0,
+        "handed_for_no_member_month": 0,
+        "handed_where_the_universe_table_has_none": 0,
+        "in_the_universe_table_and_not_handed": []
+      },
+      "no_market_cap": {
+        "every month": {
+          "member_months": 52400,
+          "with_none": 1479,
+          "share_with_none_pct": 2.82,
+          "why": {
+            "more than one class of share and no ruling gives a count": 595,
+            "no SEC company number or no facts file": 323,
+            "no count filed by the day under either source": 239,
+            "the newest count is over 200 days old": 137,
+            "more than one class of share: its ruling gives no count in age on the day": 120,
+            "the newest count is pending and the last accepted count is over 200 days old": 37,
+            "price x count is outside $0.2 billion to $20 trillion": 26,
+            "the price is over 14 days old": 2
+          },
+          "by_year": {
+            "2016": {
+              "member_months": 4400,
+              "with_none": 140
+            },
+            "2017": {
+              "member_months": 4800,
+              "with_none": 141
+            },
+            "2018": {
+              "member_months": 4800,
+              "with_none": 126
+            },
+            "2019": {
+              "member_months": 4800,
+              "with_none": 116
+            },
+            "2020": {
+              "member_months": 4800,
+              "with_none": 102
+            },
+            "2021": {
+              "member_months": 4800,
+              "with_none": 107
+            },
+            "2022": {
+              "member_months": 4800,
+              "with_none": 95
+            },
+            "2023": {
+              "member_months": 4800,
+              "with_none": 112
+            },
+            "2024": {
+              "member_months": 4800,
+              "with_none": 153
+            },
+            "2025": {
+              "member_months": 4800,
+              "with_none": 191
+            },
+            "2026": {
+              "member_months": 4800,
+              "with_none": 196
+            }
+          },
+          "by_sector": {
+            "Banks / Financials": {
+              "member_months": 7889,
+              "with_none": 282,
+              "share_pct": 3.6
+            },
+            "Biotech / Pharma": {
+              "member_months": 1849,
+              "with_none": 7,
+              "share_pct": 0.4
+            },
+            "Energy": {
+              "member_months": 2353,
+              "with_none": 29,
+              "share_pct": 1.2
+            },
+            "General": {
+              "member_months": 2508,
+              "with_none": 35,
+              "share_pct": 1.4
+            },
+            "Healthcare Services": {
+              "member_months": 2767,
+              "with_none": 28,
+              "share_pct": 1.0
+            },
+            "Industrials / Materials": {
+              "member_months": 12983,
+              "with_none": 332,
+              "share_pct": 2.6
+            },
+            "Real Estate / REITs": {
+              "member_months": 4586,
+              "with_none": 16,
+              "share_pct": 0.3
+            },
+            "Retail / Consumer": {
+              "member_months": 7886,
+              "with_none": 265,
+              "share_pct": 3.4
+            },
+            "Technology / Software": {
+              "member_months": 5985,
+              "with_none": 115,
+              "share_pct": 1.9
+            },
+            "Telecom / Media": {
+              "member_months": 1212,
+              "with_none": 105,
+              "share_pct": 8.7
+            },
+            "Utilities": {
+              "member_months": 2130,
+              "with_none": 13,
+              "share_pct": 0.6
+            },
+            "sector not known": {
+              "member_months": 252,
+              "with_none": 252,
+              "share_pct": 100.0
+            }
+          },
+          "names_in_the_index": 885,
+          "names_with_none_in_every_month": 27,
+          "names_with_none_in_some_months": 57,
+          "the_names_with_none_in_every_month": {
+            "GEF": 131,
+            "SF": 131,
+            "OZK": 131,
+            "CADE": 121,
+            "TKO": 79,
+            "SBNY": 71,
+            "COKE": 53,
+            "PLNT": 42,
+            "DDS": 40,
+            "DUOL": 32,
+            "RYAN": 30,
+            "WMG": 30,
+            "HLNE": 27,
+            "VNOM": 27,
+            "NSR": 19,
+            "PNRA": 18,
+            "ERIE": 13,
+            "ECHO": 12,
+            "PATH": 11,
+            "BROS": 10,
+            "LXK": 10,
+            "RLGY": 9,
+            "ALTR": 9,
+            "MOG-A": 9,
+            "DWA": 7,
+            "TOST": 5,
+            "VSTS": 2
+          },
+          "the_names_with_the_most_months_of_none_among_the_rest": {
+            "MSM": 93,
+            "WSO": 45,
+            "NXT": 29,
+            "NUS": 27,
+            "SAM": 27,
+            "FOUR": 15,
+            "KNX": 13,
+            "AA": 10,
+            "LAD": 10,
+            "SCOR": 9,
+            "GDDY": 8,
+            "FHI": 7,
+            "HAIN": 7,
+            "ULS": 7,
+            "TXNM": 7,
+            "AZPN": 6,
+            "OA": 5,
+            "FLR": 4,
+            "AKRX": 4,
+            "CVET": 4,
+            "HXL": 4,
+            "ROKU": 4,
+            "CNXC": 4,
+            "AIRC": 3,
+            "BIVV": 3,
+            "JHG": 3,
+            "VMI": 3,
+            "VSM": 2,
+            "PRSP": 2,
+            "KNF": 2,
+            "OLN": 2,
+            "LW": 2,
+            "OGE": 2,
+            "ASH": 2,
+            "BRBR": 2,
+            "DLPH": 2,
+            "ALTM": 1,
+            "ARRS": 1,
+            "CHX": 1,
+            "CUBE": 1
+          }
+        },
+        "in the test window": {
+          "member_months": 40000,
+          "with_none": 991,
+          "share_with_none_pct": 2.48,
+          "why": {
+            "more than one class of share and no ruling gives a count": 312,
+            "no SEC company number or no facts file": 271,
+            "no count filed by the day under either source": 210,
+            "more than one class of share: its ruling gives no count in age on the day": 102,
+            "the newest count is over 200 days old": 78,
+            "price x count is outside $0.2 billion to $20 trillion": 10,
+            "the newest count is pending and the last accepted count is over 200 days old": 8
+          },
+          "by_year": {
+            "2016": {
+              "member_months": 4400,
+              "with_none": 140
+            },
+            "2017": {
+              "member_months": 4800,
+              "with_none": 141
+            },
+            "2018": {
+              "member_months": 4800,
+              "with_none": 126
+            },
+            "2019": {
+              "member_months": 4800,
+              "with_none": 116
+            },
+            "2020": {
+              "member_months": 4800,
+              "with_none": 102
+            },
+            "2021": {
+              "member_months": 4800,
+              "with_none": 107
+            },
+            "2022": {
+              "member_months": 4800,
+              "with_none": 95
+            },
+            "2023": {
+              "member_months": 4800,
+              "with_none": 112
+            },
+            "2024": {
+              "member_months": 2000,
+              "with_none": 52
+            }
+          },
+          "by_sector": {
+            "Banks / Financials": {
+              "member_months": 5946,
+              "with_none": 190,
+              "share_pct": 3.2
+            },
+            "Biotech / Pharma": {
+              "member_months": 1308,
+              "with_none": 7,
+              "share_pct": 0.5
+            },
+            "Energy": {
+              "member_months": 1778,
+              "with_none": 2,
+              "share_pct": 0.1
+            },
+            "General": {
+              "member_months": 1864,
+              "with_none": 13,
+              "share_pct": 0.7
+            },
+            "Healthcare Services": {
+              "member_months": 2267,
+              "with_none": 28,
+              "share_pct": 1.2
+            },
+            "Industrials / Materials": {
+              "member_months": 9711,
+              "with_none": 260,
+              "share_pct": 2.7
+            },
+            "Real Estate / REITs": {
+              "member_months": 3656,
+              "with_none": 13,
+              "share_pct": 0.4
+            },
+            "Retail / Consumer": {
+              "member_months": 5958,
+              "with_none": 153,
+              "share_pct": 2.6
+            },
+            "Technology / Software": {
+              "member_months": 4576,
+              "with_none": 30,
+              "share_pct": 0.7
+            },
+            "Telecom / Media": {
+              "member_months": 1080,
+              "with_none": 89,
+              "share_pct": 8.2
+            },
+            "Utilities": {
+              "member_months": 1656,
+              "with_none": 6,
+              "share_pct": 0.4
+            },
+            "sector not known": {
+              "member_months": 200,
+              "with_none": 200,
+              "share_pct": 100.0
+            }
+          },
+          "names_in_the_index": 802,
+          "names_with_none_in_every_month": 18,
+          "names_with_none_in_some_months": 42,
+          "the_names_with_none_in_every_month": {
+            "CADE": 100,
+            "GEF": 100,
+            "SF": 100,
+            "OZK": 100,
+            "SBNY": 71,
+            "TKO": 69,
+            "DDS": 40,
+            "COKE": 22,
+            "NSR": 19,
+            "PNRA": 18,
+            "PLNT": 11,
+            "LXK": 10,
+            "RLGY": 9,
+            "ERIE": 9,
+            "GDDY": 8,
+            "DWA": 7,
+            "VSTS": 2,
+            "DUOL": 1
+          },
+          "the_names_with_the_most_months_of_none_among_the_rest": {
+            "MSM": 93,
+            "WSO": 27,
+            "SAM": 27,
+            "NUS": 27,
+            "KNX": 13,
+            "LAD": 10,
+            "SCOR": 9,
+            "FHI": 7,
+            "HAIN": 7,
+            "AZPN": 6,
+            "TXNM": 6,
+            "OA": 5,
+            "AKRX": 4,
+            "FLR": 4,
+            "CVET": 4,
+            "CNXC": 4,
+            "AIRC": 3,
+            "BIVV": 3,
+            "JHG": 3,
+            "VMI": 3,
+            "OLN": 2,
+            "BRBR": 2,
+            "ASH": 2,
+            "PRSP": 2,
+            "VSM": 2,
+            "DLPH": 2,
+            "LW": 2,
+            "KNF": 2,
+            "ARRS": 1,
+            "ALTM": 1,
+            "CHX": 1,
+            "CR": 1,
+            "DTM": 1,
+            "ESAB": 1,
+            "HUBB": 1,
+            "JBGS": 1,
+            "ETRN": 1,
+            "REZI": 1,
+            "UA/UAA": 1,
+            "SUNE": 1
+          }
+        },
+        "the first month, scored on 31 December 2015": {
+          "member_months": 400,
+          "with_none": 400
+        }
+      }
+    }
+  }
+}

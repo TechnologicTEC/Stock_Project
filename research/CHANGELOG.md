@@ -10587,3 +10587,91 @@ the check read the merge the same wrong way for both.
 
 **What shows that no check was loosened**: 79 planted faults, by a rule committed before the first round was run
 (`phase_2/hook_faults.py`). The baseline gives the same figures (`faster_hook_compare.json`).
+
+## 2026-12-25 (THE MARKET CAPS, PART A: measured, nothing changed)
+
+**What was added**: three scripts and a second search in `research/workstreams/phase_2/` (`market_caps_deals.py`, `market_caps_returns.py`,
+`market_caps_returns_more.py`, `market_caps_ic_bound.py`), their five results, and report 02c. No code of the lab, table, price or list is changed.
+
+**Readings settled by the lead, for the owner to strike**
+- A completed deal is an 8-K, or an 8-K12B or 8-K12G3, with item 2.01; an amendment is not one. It counts from its filing day. Report 02c gives what each
+  choice moves.
+- An S-4 counts with its amendments. "12 months" is 365 days before the deal's filing day.
+- A blanked month's figure is "right" within 5% of the first count after the deal, and "wrong" beyond the review's 1.25 times.
+- The bound takes every candidate day of 15% or more as wrong, real moves among them, so that no name is judged by eye.
+
+**Found and not ruled**: DWDP on 3 June 2019 and ten candidates (report 02c, Section 2).
+
+## 2026-12-25 (THE MARKET CAPS, PART B: the rules in the lab, one price put right, a new table not yet in use)
+
+**The rulings** are word for word in `HANDOFF.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| No market cap while a newer count waits | `research/lab/market_cap.py` | Issue 2 |
+| None on a count from before a deal completed within 24 months of an S-4 | `research/lab/deals.py`, `market_cap.py` | Ruling 1 |
+| An amendment's value from the day it is filed; 10-KT and 10-QT read; no count dated after its filing day | `research/lab/share_counts.py` | Issues 3, 4 and 5 |
+| A class ruling may carry a day (`from_day`); Carnival by the average to 7 May 2026 | `research/lab/share_classes.py`, `phase-1/share_class_rulings.csv` | Rulings D and 3 |
+| UAA: class A's closes from 8 Apr to 6 Dec 2016. The only price changed | `phase-1/price_pieces.csv` | Ruling 2 |
+| Johnson Controls has no market cap through 31 Oct 2016; a feature is handed a count's source and age | `research/lab/feature_tables.py`, `phase_2/market_cap_blank.csv`, `features/filed.py` | Issue 12 and part B |
+| Four standing checks, run when the table is made | `phase_2/market_caps_checks.py` | Issue 8 |
+| WS-02 is closed for the hook; what else its tests import runs them too | `research/lab/hook_set.py` | Part B |
+
+**Readings settled by the lead, for the owner to strike**
+- The three rules on how a count is read hold for a quarter's average as well as for an ordinary count.
+- The engine is not changed: its own function is handed the share counts with the three rules already put to them.
+- A blanked row keeps its count, its source and the unchecked figure; `market_cap` alone is empty, with the reason beside it.
+- A row is put down to the last ruling that changed it. None was changed by two.
+
+## 2026-12-26 (THE MARKET CAPS: two of the four standing checks rewritten to rulings F and G)
+
+**The rulings** are word for word in `HANDOFF.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| Beside the average: every member month outside the band is flagged, where a name needed six; the review's names no longer pass whole | `phase_2/market_caps_checks.py` | Ruling F |
+| A month passes as another scale only where the lab's count is in line with the company's other filed counts, and the average is not | the same | Ruling F |
+| Every other flagged month is let through by name, number, months and ratio, with its filing | `phase_2/market_caps_average_read.csv`, written by `market_caps_average_rows.py` | Ruling F |
+| Whose filings: every case written out, and let through by name, number and months | `phase_2/market_caps_filings_read.csv` | Ruling G |
+| Both plant a wrong count, or another company's filings, at every run | `phase_2/market_caps_checks.py` | The owner's prompt of 26 Dec 2026 |
+
+**Readings settled by the lead, for the owner to strike**
+- "Every other flagged month" is read as every month outside the band, however few its name has.
+- "In line" is within 0.8 to 1.25 of the middle one of three or more other counts, of days within 400 days of this one's.
+- Added, stricter than the ruling: net income over earnings per share must not side with the average.
+- A row holds its ratio too, so another count in the same month is flagged again.
+
+**Not changed**: any table, price, list or rule of the lab.
+
+**Later that morning, by rulings E, I, J, K and M** (`5cd34e5`):
+
+| What changed | Where | Why |
+|---|---|---|
+| 76 months of eight names are listed as known to be wrong on the sixth build alone; on any later table each must be what ruling J names, or the check fails | `phase_2/market_caps_known_wrong.csv`, `market_caps_checks.py` | Rulings I and J |
+| Under Armour's `adv_dollar` may move on 30 Dec 2016 | `phase_2/market_caps_table_changes.py` | Ruling E |
+| The record of the tables lets the market cap counts move by exactly 720 blanks and 6 new figures; not run yet | `phase_2/feature_tables_record.py` | Ruling M |
+| The earnings test stands | `market_caps_checks.py` | Ruling K |
+
+## 2026-12-26 (THE MARKET CAPS: the sixth build in use, ruling L measured, the words put right)
+
+**The ruling** (N, the owner, 26 Dec 2026): "Permian's 8 months on the cover count stay let through for this branch, marked "not confirmed in a filing". They go on ruling L's list for the returns session, with the
+filing that would settle them." Rulings I to L are in `HANDOFF.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| The sixth build is `universe_<index>.parquet`; the fifth is beside it as `_build5` | the data folder; `phase_2/results/feature_tables.json` (the earlier one: `feature_tables_run1.json`) | Rulings I and M |
+| Permian's three rows are marked | `phase_2/market_caps_average_read.csv` | Ruling N |
+| Each cover count beside its report's own balance sheet: 1,251 of 69,812 months over 10% apart | `phase_2/market_caps_cover_beside.py`, `results/market_caps_cover_beside.json` | Ruling L |
+| The list for the returns session, 436 reports of 128 names, each reading held to its figures | `phase_2/market_caps_cover_list.py` and `.csv`, `market_caps_cover_read.csv` | Ruling L |
+| The README, the skill and its approved copy, and `MARKET_CAP_LIMIT` give the figures of the table in use, held to `results/market_caps_table_facts.json` | `lab/README.md`, the skill, `lab/feature_tables.py` | Issues 13 and 14 |
+| Known limits written down: a split's factor, a count filed on the day, a cover copied from a year before | `lab/README.md`, `HANDOFF.md` | Issues 9 to 11 |
+| Taken out, no longer true: that the count from before a deal is always used until the next one, and that a last accepted count is used while a new one waits | `lab/README.md` | Rulings of 25 Dec 2026 |
+| Report 02c has a part B | `reports/02c-market-caps.md` | The hand-over's list |
+| The hand-over is shorter: two sections moved word for word | `archive/market-caps-handoff.md`, `archive/filed-figures-handoff.md` | The same |
+
+**Readings settled by the lead, for the owner to strike**
+- A report whose latest count is of a day before its balance sheet's is not compared (314 months).
+- "Which looks right" is told by the report's issued and treasury shares, the next whole quarter's average and the next balance sheet; what those left open was read by hand, line by line.
+- Garmin is on the list though it is under 10% once the thousands are out: its cover is the shares issued in every report.
+
+**Not changed**: any price, count, list or rule the table is made with.

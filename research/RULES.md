@@ -493,3 +493,16 @@ Zimmermann's Open Source Asset Pricing: `SignalDoc.csv` in their repository.
 - **A feature built from counts takes the difference of the counts first and
   divides after.** Two names with the same count must get the same number: divided
   first, WS06-STEADY's did not (its review, issue 2).
+
+## Added on 25 Dec 2026: entries recorded before a return is put right
+
+- **"Recorded entries stand, and nothing is run again now."** (The owner, 25 Dec
+  2026, ruling 5 on the market caps; in force before any price is changed.) What
+  follows is his too: "after the last fix, the bound is made again with the
+  confirmed events only. If a verdict could still change, it comes to me. If
+  anything is then run again for this reason, all 21 entries of WS-06 and WS-02
+  are, once each in both indexes, whatever they showed, with the old reports kept.
+  It is a correction of data and not a new test."
+- The bound is `research/workstreams/phase_2/market_caps_ic_bound.py`.
+- **No entry runs before the returns are put right and the control table is made
+  again** (the owner, 25 Dec 2026).

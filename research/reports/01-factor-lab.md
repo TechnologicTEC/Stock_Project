@@ -512,6 +512,12 @@ Phase 4. Two more items, so the list holds 19:
 18. Remove the fallback for an exchange alpaca-py does not know.
 19. One locked set of package versions for this PC, GitHub and the Space.
 
+*Added 25 Dec 2026, on the owner's ruling 6 on the market caps:* one more item,
+so the list holds 20:
+
+20. Whether production's prices miss the same hand-outs and splits as the lab's
+    do, and what that does to the site's momentum score.
+
 **What waits for the owner**
 
 1. **The three drafts** in `research/plans/`: Section 6 as it would be

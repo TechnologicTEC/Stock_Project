@@ -209,7 +209,7 @@ cut off at the as-of day, the day before the month is entered.
 | The newest close as traded | yes | `one.raw_close` |
 | Splits | yes | `one.splits`: (first day on the new basis, factor) |
 | Company numbers, by the day each became public | if asked for (step 6) | `filed.figures(view, "net_income")`, from `research.lab.features import filed`: a row a name, with value, before (a year earlier, under the same tag), tag, period_end, stands_in and may_be_zero. 40 items, below. It reads `view.table("filed_figures")` and `view.table("filed_for")`; do not read them yourself. **Use this for a new entry** |
-| Market caps | if asked for (step 6) | `filed.market_caps(view)`, from `view.table("market_caps")`: the lab's own. January 2016 has none |
+| Market caps | if asked for (step 6) | `filed.market_caps(view)`, from `view.table("market_caps")`: the lab's own. January 2016 has none. `filed.market_cap_counts(view)` says where each share count came from and how old it is. Read "The market caps", below, first |
 | The engine's filed figures | yes | `one.pit`, as first filed, by the day filed: revenue, gross_profit, net_income, eps_diluted, equity, assets, liabilities, long_term_debt, shares. `{}` where the lab has no filings. Single quarters, most often with no fourth: four of them added up are not a year |
 | Which company it is | yes | `one.cik`, `one.key`, `one.ticker`, `one.as_of`, `one.notes` |
 | An earlier scoring day | yes | `view.at(day)`, or `view.name(key, on=day)`. A later one raises Lookahead |
@@ -279,32 +279,33 @@ period_end are the same day. gross_profit and assets differ in 3.4% and 2.3% of 
 **A figure blanked by a ruling** (two bases, below zero) comes with no tag and no period_end, like a line that was
 never filed. For the 16 items, may_be_zero is False for the first; for the others nothing in the row tells them apart.
 
-**Two bases.** Twelve months are the year, plus the year to date, less the same
-part of the year before. Where that earlier part had been filed again, by the
-figure's day, at a value over 10% from the first, the figure is blank: no later tag
-and no older period fills it. Revenue alone may then use its last full year, from
-the same tag. Where the earlier part was not filed again there is nothing to
-compare, and a wrong figure can stand: a known limit.
+**Two bases.** Twelve months are the year, plus the year to date, less the same part of the year before. Where that
+earlier part had been filed again, by the figure's day, at a value over 10% from the first, the figure is blank: no
+later tag and no older period fills it. Revenue alone may then use its last full year, from the same tag. Where the
+earlier part was not filed again there is nothing to compare, and a wrong figure can stand: a known limit.
 
-**Below zero.** A figure below zero is blank, in the same way, in the 23 lines that can
-never be: money paid out or received, things owned, most amounts owed, and share counts
-(research.lab.filed_figures.NEVER_BELOW_ZERO). Not in revenue, income, tax, cash flow,
-equity, retained earnings, a cost, depreciation or debt due in a year.
+**Below zero.** A figure below zero is blank, in the same way, in the 23 lines that can never be: money paid out or
+received, things owned, most amounts owed, and share counts (research.lab.filed_figures.NEVER_BELOW_ZERO). Not in
+revenue, income, tax, cash flow, equity, retained earnings, a cost, depreciation or debt due in a year.
 
-**Another scale.** Some reports give a figure a thousand or a million times too large or
-too small, and nothing blanks it: a known limit. An entry that uses a change in the
-filed share count says in its registered definition what size of change it treats as
-blank. For a company's size use filed.market_caps, which these slips do not reach.
+**Another scale.** Some reports give a figure a thousand or a million times too large or too small, and nothing blanks
+it: a known limit. An entry that uses a change in the filed share count says in its registered definition what size of
+change it treats as blank. For a company's size use filed.market_caps, which these slips do not reach.
 
-**A bank's revenue is before its interest cost.** Most come from the tag
-`Revenues`, which is larger than the "total revenue" the bank prints and moves
-with interest rates. An entry that uses revenue says what it does with banks.
+**The market caps.** The newer of two filed share counts, at most 200 days old, at the as-of day's close. 73 names with
+more than one class of share, and Carnival to 7 May 2026, use a quarter's AVERAGE, at most 280 days old: it can be 5%
+to 10% under all the classes together. GOOGL's is every class at GOOGL's price; GOOG has none. A blank is not a small
+company: after the first month 3.37% of member months have none in the S&P 500 (30.6% of Telecom / Media) and 3.34% in
+the S&P 400, so give the coverage by sector. Blank too: while a new count waits for a second filing; a count from before
+a deal completed within 24 months of an S-4; JCI through 31 Oct 2016. A deal with no S-4 can leave an old count standing.
+76 member months of CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR are known to be wrong or out of date, 36 in the test window.
+A count filed on the as-of day is used even if it came after 4pm New York. More: research/lab/README.md.
 
-An entry that uses gross_profit gives its coverage by year: it is thinner in 2016
-to 2018.
+**A bank's revenue is before its interest cost.** Most come from the tag `Revenues`, which is larger than the "total
+revenue" the bank prints and moves with interest rates. An entry that uses revenue says what it does with banks.
+An entry that uses gross_profit gives its coverage by year: it is thinner in 2016 to 2018.
 
-Ten items come from tags that do not all mean the same. The first with a figure
-in date is used, and the row's tag says which:
+Ten items come from tags that do not all mean the same. The first with a figure in date is used, and the row's tag says which:
 
 | Item | Its tags in order, and what each means |
 |---|---|

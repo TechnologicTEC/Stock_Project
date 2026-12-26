@@ -2433,3 +2433,138 @@ own choice of tests.
 
 **Blockers**
 - None.
+
+## 2026-12-25 · Lead · THE MARKET CAPS, PART A: the rules for a count from before a deal are measured; the lab's returns miss large hand-outs and splits. STOPPED for the owner's rulings (first commit 8:39pm, written from 9:17pm NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`; the answers are in `research/reports/02c-market-caps.md`)
+- `12d5163` GitHub's `main` merged in. No conflict, so git ran no test on it here; the next commit ran them all.
+- `5b0d8b4` the methods of the three measurements, before any was run; 51 of the 56 tests seen to fail, the other 5 controls.
+- `d4c4a68` the two deal rules measured. `21c31bd` the returns. `a449a44` a second search, for what the first one turned up.
+- The commit that holds this line: the bound on the recorded mean ICs, report 02c with its test, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/market_caps_*.json`)
+- Rule (a) blanks 2,068 of 115,181 member months and catches 41 of the 44 wrong ones and 110 of the 170 jumps; 1,506 of the blanked were right.
+  Rule (b) blanks 443 and catches 33 and 83; 137 were right.
+- Under Armour: 32 member holds differ from the right return, by up to 20.5 points. Arconic and CalAtlantic: none.
+- DWDP lacks the reverse split and the hand-out of 3 June 2019 that DD has: 20 member holds, none at 21 days. Nine more keys look the same on
+  another day, and WYN on TNL's; none is ruled.
+- Under Armour alone can change no headline verdict. With every candidate day taken as wrong, a change is not excluded for five in the S&P 500 and for
+  `WS00-H2016` in the S&P 400.
+
+**Failed, or not as it should be**
+- The returns script was started once and stopped after ten minutes, with nothing written: it read a split list from disk for every member month.
+- Its workers would have been able to reach the network: the block was lifted as soon as it was made. Caught before a run, with a test seen to fail.
+- The bound was first written for Under Armour alone and was rewritten before it was run, once the searches had found more names.
+- Phase 1 never looked for an event the adjusted series does not carry. That is how these stayed unseen.
+- The list of "shown old" counts in the deal script cannot be relied on: one tag counts treasury shares for some companies.
+
+**Not done**
+- Part B: nothing of it is begun. WS-02 is not in `CLOSED`. No table, price or list is changed. No entry and no gate was run, and no call was made.
+- Hand-outs worth under 10%, and whether production's prices miss any, were not looked for.
+
+**Waiting on the owner**
+- The six rulings at the end of report 02c.
+
+**Blockers**
+- Part B's rule for issue 1 waits for its ruling.
+
+## 2026-12-25 · Lead · THE MARKET CAPS, PART B: the rulings are in the lab and the new table is made, and it is NOT IN USE. STOPPED: two of its four checks do not pass, and one cell moved outside ruling B (first commit 9:45pm, written from 11:02pm NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `a9a705e` the four rulings A to D, and ruling 5 in `RULES.md` before any price was changed. `ad60717` the SEC calls as a script, counted by the function that fetches.
+- `63a22db` ruling 7's second run, the 775 calls, and the deal rule on the full lists.
+- `16bd64e` part B's rules in the lab, with Carnival's and Under Armour's rows, each citing its filing.
+- `3717279` the sixth build, the row-by-row comparison and the four checks. `5436987` WS-02 in `CLOSED`.
+- The commit that holds this line: their results, ruling 6 on the Phase 4 list, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- The bound for Under Armour alone: no figure moved.
+- The deal rule on the full lists: 575 of 88,046 member months of the test window (0.65%), 42 of the 44 caught. Pinnacle's two are the known limit.
+- The sixth build: 952 of 119,347 rows changed, each put down to one ruling: a deal 634, Carnival 124, a count that waits 80, transition reports 49, dated ahead 34, amendments 22, Under Armour 9.
+  720 months lose their market cap and 6 gain one.
+- Under Armour's 32 holds all match the right returns; the 12 across 8 Apr 2016 have none.
+
+**Failed, or not as it should be**
+- The check beside the quarter's average: 23 names not read before. The check of whose filings: 329 member months not read before. Neither is this table's doing.
+- Under Armour's `adv_dollar` on 30 Dec 2016 moved, outside the 8 days of ruling B: it averages 21 days and reaches back before 7 Dec.
+- The table was made before its script was committed: the hook had refused the commit and the build was already queued. It was not made again; the rebuild from the
+  commit gives every row. The hook refused three commits in all, each over a test that held an older rule or list.
+- The build took 8 minutes. The rebuild, in small groups of names, takes 69 seconds.
+- One new script was first put together with a shell command and not the file tools.
+
+**Not done**
+- The table in use and its hash; issues 9 to 11, 13 and 14; report 02c; the baseline; the pull request. No entry and no gate was run.
+
+**Waiting on the owner**
+- The three rulings at the top of `HANDOFF.md`.
+
+## 2026-12-26 · Lead · THE MARKET CAPS: rulings F and G carried out, three of the four checks pass, and the fourth found wrong market caps. STOPPED by ruling H, the new table still NOT IN USE (first commit 8:02am, written from 8:19am NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `f9ba3dd` the two checks in line with rulings F and G, their rules committed before their data was read; the new tests seen to fail first.
+- `f977919` what they asked to have read, read: a row for each count, with its filing.
+- The commit that holds this line: the four checks run again from `f977919`, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/market_caps_check_*_build6_run2.json`)
+- Beside the average: 106,234 member months, 568 pass as another scale, 460 flagged, 429 let through, 31 left.
+- Whose filings: 329 cases, six names, all under their own new holding company. Passes. The rebuild and the closes pass.
+- Planted: a count a thousand times off is caught in 212,049 of 212,468 and the other 419 are named; another company's filings are told in 21 of 21.
+- Wrong or in doubt: CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR, 76 member months, 36 in the test window (counted by hand). The table in use today has the same counts.
+
+**Failed, or not as it should be**
+- The old line of six months hid six of the eight names, and the list of names read then hid the other two. Six were in the list of 170 jumps since 25 Dec, of which only the 20 largest were read.
+- One test's expectation was wrong and was put right; another test found that earnings exactly halfway let a month through, which the rule did not mean.
+
+**Not done**
+- Ruling E in the code, the table in use, issues 9 to 11, 13 and 14, report 02c, the baseline, the shorter hand-over, the pull request. No call was made, and no entry, gate or price was touched.
+
+**Waiting on the owner**
+- What to do with the eight names: the top of `HANDOFF.md`, ways A and B.
+
+## 2026-12-26 · Lead · THE MARKET CAPS: rulings E, I, K and M carried out, the sixth build passes its four checks and every changed row is allowed. Stopped near 400,000 tokens, the table NOT YET IN USE (first commit 9:00am, written from 9:10am NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `8c000ac` rulings I to M, word for word in the hand-over. `5cd34e5` their code and ruling E's, tests first, before any was run.
+- The commit that holds this line: the comparison and the four checks run again, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`, `market_caps_check_*_build6_run3.json` and `market_caps_table_changes_run2.json`)
+- 952 changed rows, none that no ruling allows. But for Under Armour's cell of 30 Dec 2016 the comparison is the first run's.
+- Beside the average: 460 flagged, 437 read and right, 23 known to be wrong, none left. The 76 known months are listed by themselves, 36 of them in the test window.
+
+**Failed, or not as it should be**
+- Nothing failed. Permian's 8 months on the cover are let through on the run of its counts, not on a filing's text.
+
+**Not done**
+- The table in use, ruling L, the known limits and the words, report 02c, the baseline, the shorter hand-over, the pull request. No file in the data folder, price, entry or gate was touched, and no call was made.
+
+**Waiting on the owner**
+- Nothing. A fresh session goes on from the list at the top of `HANDOFF.md`.
+
+## 2026-12-26 · Lead · THE MARKET CAPS: DONE. The sixth build is in use, ruling L is measured, and five more names wait for a ruling in the returns session (first commit 9:21am, written from 10:16am NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `1710cc1` ruling N, and its mark on Permian's three rows. `ee00fd7` the table in use, its files held to their hashes before and after.
+- `069a383` ruling L's method, before its run; `02117a2` the run; `6369697` the list, with what was read by hand.
+- `ccdc946` and `bc370e0` issues 9 to 11, 13 and 14: the table counted, and the README, the skill and the limit a report prints held to the count.
+- `cf3932d` report 02c, part B. `197e9c9` the baseline's rule, `9ca0c30` its one run.
+- The commit that holds this line: the shorter hand-over, two of its sections moved word for word to `archive/`, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- The table: 720 market caps blank and 6 new, the rows, sectors and SIC codes the same (`feature_tables.json`).
+- Ruling L: 108,651 member months on a cover count, 69,812 of them comparable. Over 5% apart 1,720, over 10% 1,251, over 25% 576; in the test window 1,372, 1,004 and 491 (`market_caps_cover_beside.json`).
+- Over 10%: the cover looks right in 1,153 months, the balance sheet in 93, and 5 cannot be said yet. Of the 93, 60 are ruling J's; Genworth's 3, Dollar Tree's 3 and Garmin's 27 are new (`market_caps_cover_list.csv`).
+- No market cap in 3,426 of 117,901 months with a price, 2.9% (`market_caps_table_facts.json`).
+- The baseline: 2,904 of 2,905 values equal, the other the commit's name.
+
+**Failed, or not as it should be**
+- The hook refused one commit: the list's script did not start on the scratch database (`test_lab_rule_scan.py`, `without_a_start`). The command that made the commit showed the last line alone, so the failed test's name was lost
+  and the scans were run again to find it. Every commit since has shown its FAILED lines.
+- The commit helper was once run by mistake with nothing staged. It committed nothing. Its tests were stopped and may have run on beside the next commit, which took 243 seconds.
+- The skill and its approved copy were first changed by a script and not the file tools. It checked that no word outside the market caps moved. The two sections for the archive were moved by a script too, as on 11 Dec.
+- The method of ruling L left 507 months unsettled or for the balance sheet that the report's own figures settle otherwise in most cases. It was not changed: the readings stand beside it.
+
+**Not done**
+- The seventh build, and every return. No call was made, no price changed, no entry and no gate run, and the table was not made again.
+
+**Waiting on the owner**
+- The push and the pull request. Then ruling L's list, in the returns session.

@@ -1,0 +1,26 @@
+{
+  "what_it_is": "\nTHE SEC CALLS THE RULINGS ON THE MARKET CAPS NAME (the owner, 25 Dec 2026, rulings 1 to 3). NOTHING IS DECIDED HERE: it saves, and says what it saved.\n\n  under_armour   2 filings: the 8-K of 28 Nov 2016 and the 10-K of 23 Feb 2017\n  carnival       3 filings: the 10-Q of 27 Mar 2026, the 8-K of 7 May 2026 and the 10-Q of 26 Jun 2026\n  lists          the older pages of SEC's filing lists that are not on disk, for the company number the table on disk has in each member month: every\n                 page that reaches into the days from 730 before the count's day up to the as-of day (rule b with 24 months reads no others).\n                 \"wide\" takes each month's count at the oldest a count can be, 280 days, and takes the months with no market cap too: a table made\n                 again can rest on another count, and no page is then missing for it. NO MORE THAN 900 CALLS, or it stops\n\nThe dry run and the run work out the same list of jobs with the same function (`jobs_of`), and the run fetches that list and no other. 0.11 s apart,\nthrough the engine's own client. A file already saved is never asked for again. No price, score or return is read.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<data> RESEARCH_ENV_FILE=<main .env>\n    python -m research.workstreams.phase_2.market_caps_filings under_armour|carnival|lists|lists_wide [--dry-run]\n",
+  "run": {
+    "repo_commit": "ad607170c54dbd13b9a98002294d167a180436fe",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "asked_for": "under_armour",
+  "calls": 2,
+  "allowed": 2,
+  "saved": [
+    {
+      "file": "CIK0001336917_0001336917-16-000116_november282016form8-k.htm",
+      "bytes": 24198
+    },
+    {
+      "file": "CIK0001336917_0001336917-17-000017_ua-20161231x10k.htm",
+      "bytes": 2400023
+    }
+  ]
+}

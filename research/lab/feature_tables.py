@@ -39,11 +39,13 @@ three together:
                member month, dated the day the month is scored on: a ticker
                can change company. A name the lab has no company number for
                has no row. Held to FILED_RESULT.
-  market_caps  date, key, market_cap. The lab's own, a row a member month,
-               from the universe table, held to the hash that holds the SIC
-               codes. A name without one has no row, and nor has a month ruled
-               blank in FILED_FOR_RULINGS (JCI, to August 2016): the file is
-               not changed, and the row is not handed over.
+  market_caps  date, key, market_cap, share_count_source,
+               share_count_age_days (the last two since 25 Dec 2026). The
+               lab's own, a row a member month, from the universe table, held
+               to the hash that holds the SIC codes. A name without one has no
+               row, and nor has a month ruled blank in FILED_FOR_RULINGS or in
+               MARKET_CAP_BLANK (JCI, to October 2016): the file is not
+               changed, and the row is not handed over.
 
 WHAT IS NOT PLAIN ABOUT EACH, and is printed in the report of a run that was
 handed it (SIC_LIMIT, SPY_LIMIT):
@@ -60,6 +62,7 @@ nothing computes a return.
 """
 from __future__ import annotations
 
+import csv
 import hashlib
 import io
 import json
@@ -77,12 +80,17 @@ NAMES = (SIC_CODES, SPY_CLOSES, FILED_FIGURES, FILED_FOR, MARKET_CAPS)
 RESULT = Path(__file__).resolve().parents[1] / "workstreams" / "phase_2" / "results" / "feature_tables.json"
 FILED_RESULT = RESULT.with_name("filed_figures.json")
 FILED_FOR_RULINGS = RESULT.parents[1] / "filed_for_rulings.csv"          # the owner, 24 Dec 2026: filed_for is made by it, and market_caps read by it
+MARKET_CAP_BLANK = FILED_FOR_RULINGS.with_name("market_cap_blank.csv")    # months ruled to have no market cap though their filings stand
+COUNT_COLUMNS = ("share_count_source", "share_count_age_days")
 FILED_LIMIT = ("the score's four controls still skip the fourth quarter on about 84% of name-dates, and these figures do not. So a value or "
                "quality entry can look new only because it repairs that flaw, and its findings report says so beside the incremental row")
 FILED_FOR_LIMIT = ("a name with no company number that month has no row, and nor has one ruled blank there because the lab's lists gave it another "
                    "company (JCI, CB, KNX and AVGO: filed_for_rulings.csv)")
 MARKET_CAP_LIMIT = ("it needs a close on the day, so January 2016, scored before the first bar, has none. Its share count is the newer of two "
-                    "filed ones, at most 200 days old. JCI's is blank to August 2016, where the universe table has another company's share count")
+                    "filed ones, at most 200 days old; for names with more than one class of share it is a quarter's average, at most 280 days old. It is "
+                    "blank while a new count waits for a second filing, and on a count from before a deal completed within 24 months of an S-4. JCI's is "
+                    "blank through 31 Oct 2016. The share count is known to be wrong, or older than a deal or a sale of shares, in 76 member months of CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR, 36 "
+                    "of them in the test window (market_caps_known_wrong.csv)")
 SIC_LIMIT = ("the SIC code is today's, applied to the past (registry WS00-L1): no free dated source of codes was found, so how many names "
              "changed industry in the window is not known")
 SPY_LIMIT = ("SPY's closes are total-return closes: its dividends are in it, and a feature's own closes (split-adjusted) have none in them. An "
@@ -113,9 +121,9 @@ def _held(path: Path, result, name: str, index: str, called: str | None = None) 
     return body, found
 
 
-def _member_months(path: Path, body: bytes, column: str, index: str, as_of_days: dict) -> pd.DataFrame:
-    """One column of the universe table, a row a member month, only if its months are the index's."""
-    facts = pd.read_parquet(io.BytesIO(body), columns=["month", "ticker", column])
+def _member_months(path: Path, body: bytes, columns: tuple, index: str, as_of_days: dict) -> pd.DataFrame:
+    """Columns of the universe table, a row a member month, only if its months are the index's."""
+    facts = pd.read_parquet(io.BytesIO(body), columns=["month", "ticker", *columns])
     strangers = sorted(set(facts["month"]) - set(as_of_days))
     if strangers:
         raise NotTheLabsTable(f"{path.name} holds months the {index} does not have: {', '.join(map(str, strangers[:5]))}. Nothing was handed over.")
@@ -140,17 +148,27 @@ def filed_for(path, result, index: str, as_of_days: dict) -> LabTable:
 
 
 def market_caps(universe, result, index: str, as_of_days: dict) -> LabTable:
-    """The lab's market caps of one index's members, from the universe table, held to the record that holds the SIC codes."""
+    """The lab's market caps of one index's members, from the universe table, held to the record that holds the SIC codes, each with where its share count
+    came from and how old it is (the owner, 25 Dec 2026)."""
     path = Path(universe)
     body, found = _held(path, result, SIC_CODES, index, "SIC codes")
-    facts = _member_months(path, body, "market_cap", index, as_of_days)
+    facts = _member_months(path, body, ("market_cap", *COUNT_COLUMNS), index, as_of_days)
     rulings = company_numbers.read_filed_for_rulings(paths.must_exist(FILED_FOR_RULINGS))
-    ruled = [(company_numbers.ruling_on(str(key), as_of_days[month], rulings) or {}).get("market_cap") == "blank" for month, key in zip(facts["month"], facts["ticker"])]
+    with open(paths.must_exist(MARKET_CAP_BLANK), encoding="utf-8", newline="") as handle:
+        blank = list(csv.DictReader(handle))
+
+    def is_ruled(key: str, day: date) -> bool:
+        return ((company_numbers.ruling_on(key, day, rulings) or {}).get("market_cap") == "blank"
+                or any(row["key"] == key and row["first_as_of"] <= day.isoformat() <= row["last_as_of"] for row in blank))
+
+    ruled = [is_ruled(str(key), as_of_days[month]) for month, key in zip(facts["month"], facts["ticker"])]
     there = facts["market_cap"].notna()
     has = facts[there & ~pd.Series(ruled, index=facts.index, dtype=bool)].sort_values(["month", "ticker"], kind="mergesort")
     frame = pd.DataFrame({"date": pd.Series([as_of_days[month] for month in has["month"]], dtype="object"),
                           "key": pd.Series([str(key) for key in has["ticker"]], dtype="object"),
-                          "market_cap": has["market_cap"].to_numpy(dtype="float64")})
+                          "market_cap": has["market_cap"].to_numpy(dtype="float64"),
+                          "share_count_source": pd.Series([str(source) for source in has["share_count_source"]], dtype="object"),
+                          "share_count_age_days": has["share_count_age_days"].to_numpy(dtype="float64")})
     return LabTable(frame, {"name": MARKET_CAPS, "file": path.name, "sha256": found, "rows": len(frame),
                             "member_months_with_no_market_cap": len(facts) - len(frame), "member_months_blank_by_a_ruling": int(there.sum()) - len(frame),
                             "limit": MARKET_CAP_LIMIT})
@@ -163,7 +181,7 @@ def sic_codes(universe, result, index: str, as_of_days: dict) -> LabTable:
     as_of_days   {month label: the day the month is scored on}: the date each row carries"""
     path = Path(universe)
     body, found = _held(path, result, SIC_CODES, index, "SIC codes")
-    facts = _member_months(path, body, "sic", index, as_of_days)
+    facts = _member_months(path, body, ("sic",), index, as_of_days)
     has = facts[[isinstance(code, str) and bool(code.strip()) for code in facts["sic"]]].sort_values(["month", "ticker"], kind="mergesort")
     frame = pd.DataFrame({"date": pd.Series([as_of_days[month] for month in has["month"]], dtype="object"),
                           "key": pd.Series([str(key) for key in has["ticker"]], dtype="object"),

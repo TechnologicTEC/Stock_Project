@@ -1,0 +1,84 @@
+{
+  "what_it_is": "\nIS THE UNIVERSE TABLE ON DISK WHAT TODAY'S CODE AND TODAY'S FILES GIVE? The lab's own function that makes the table's\nrows (research/workstreams/phase-1/build_universe.py, `frames`) is called once, in memory, and its rows are held to the\ntable on disk, column by column. NOTHING IS WRITTEN TO THE DATA FOLDER, NO RETURN IS READ, NO ENTRY IS RUN, NO CALL IS MADE.\n\nWhy. The table was built on 11 December 2026 (its fifth build) and every market cap a feature is handed comes from it.\nThe lab's code, its lists of company numbers and its rulings have changed since. If the table could not be made again\nas it stands, a figure in it would rest on a state of the lab that no commit holds.\n\n`frames` gathers the inputs and calls research.lab.universe.row for every member month; its `main`, which writes the\ntable, is not called. The script's own folder is put on the path the way the script does it, because it imports a\nneighbour by name.\n\nCOUNTED, by index: rows on each side; for each column, the rows that differ (a number within 1e-12 of the other, as a\nshare of it, is the same; two blanks are the same); and, for the market cap, the rows that differ in every month and in\nthe test window (as-of days to 30 April 2024), with the first rows to read.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.market_caps.rebuild\n",
+  "no_return_read": true,
+  "commit": "689cd6c87671fc59e3dd6806b460172bdba73b0b",
+  "working_copy_clean": false,
+  "indexes": {
+    "sp500": {
+      "rows_made_again": 66547,
+      "rows_on_disk": 66547,
+      "the_same_member_months": true,
+      "columns_on_disk_not_made": [],
+      "columns_made_not_on_disk": [],
+      "rows_that_differ_by_column": {
+        "date": 0,
+        "month": 0,
+        "cik": 0,
+        "ticker": 0,
+        "universe": 0,
+        "in_universe": 0,
+        "sector": 0,
+        "sic": 0,
+        "industry": 0,
+        "price_day": 0,
+        "close": 0,
+        "price_stale": 0,
+        "adv_dollar": 0,
+        "adv_days": 0,
+        "market_cap": 0,
+        "market_cap_unchecked": 0,
+        "shares": 0,
+        "share_count_source": 0,
+        "share_count_how": 0,
+        "share_count_on": 0,
+        "share_count_age_days": 0,
+        "no_market_cap_why": 0
+      },
+      "market_cap": {
+        "rows_that_differ": 0,
+        "in_the_test_window": 0,
+        "names": [],
+        "rows_to_read": []
+      },
+      "rows_that_differ_in_any_column": 0
+    },
+    "sp400": {
+      "rows_made_again": 52800,
+      "rows_on_disk": 52800,
+      "the_same_member_months": true,
+      "columns_on_disk_not_made": [],
+      "columns_made_not_on_disk": [],
+      "rows_that_differ_by_column": {
+        "date": 0,
+        "month": 0,
+        "cik": 0,
+        "ticker": 0,
+        "universe": 0,
+        "in_universe": 0,
+        "sector": 0,
+        "sic": 0,
+        "industry": 0,
+        "price_day": 0,
+        "close": 0,
+        "price_stale": 0,
+        "adv_dollar": 0,
+        "adv_days": 0,
+        "market_cap": 0,
+        "market_cap_unchecked": 0,
+        "shares": 0,
+        "share_count_source": 0,
+        "share_count_how": 0,
+        "share_count_on": 0,
+        "share_count_age_days": 0,
+        "no_market_cap_why": 0
+      },
+      "market_cap": {
+        "rows_that_differ": 0,
+        "in_the_test_window": 0,
+        "names": [],
+        "rows_to_read": []
+      },
+      "rows_that_differ_in_any_column": 0
+    }
+  }
+}

@@ -177,15 +177,27 @@ def test_the_findings_tests_of_two_workstreams_are_each_named_once():
 
 
 WITHOUT_06 = "tests/research --ignore=tests/research/ws_06"
+WITHOUT_BOTH = f"{WITHOUT_06} --ignore=tests/research/ws_02"
 
 
 @pytest.mark.parametrize("path", [
     "research/lab/features/ws_02/accruals.py", "research/workstreams/ws_02/run_entry.py", "tests/research/ws_02/test_accruals.py",
-    "research/registry/ws_02.yaml", "research/workstreams/ws_02/HANDOFF.md",
-    "research/RULES.md", "research/HANDOFF.md", ".claude/skills/evaluate-factor/SKILL.md", "research/workstreams/phase_2/a_script.py",
+    "research/registry/ws_02.yaml", "research/workstreams/ws_02/HANDOFF.md"])
+def test_ws_02s_own_files_run_its_tests_and_not_ws_06s(path):
+    assert _picked([("M", path)]) == WITHOUT_06
+
+
+def test_ws_02s_tests_run_for_ws_06s_files_too_since_they_read_one_of_them():
+    assert hook_set.can_be_read_by("ws_02", "research/workstreams/ws_06/findings.py") and not hook_set.can_be_read_by("ws_06", "research/workstreams/ws_02/findings.py")
+    assert not hook_set.can_be_read_by("ws_02", "research/workstreams/ws_01/findings.py")
+
+
+@pytest.mark.parametrize("path", [
+    "research/lab/features/ws_01/value.py", "research/registry/ws_01.yaml",
+    "research/RULES.md","research/HANDOFF.md", ".claude/skills/evaluate-factor/SKILL.md", "research/workstreams/phase_2/a_script.py",
     "app/main.py", "tests/test_screener.py", "README.md", "research/registry/phase-1.yaml"])
 def test_a_closed_workstreams_tests_are_left_out_where_the_commit_touches_nothing_they_read(path):
-    assert _picked([("M", path)]) == WITHOUT_06
+    assert _picked([("M", path)]) == WITHOUT_BOTH
 
 
 @pytest.mark.parametrize("path", [
@@ -243,7 +255,7 @@ def test_no_import_of_a_closed_workstreams_tests_reaches_a_file_the_hook_would_n
 def test_a_closed_workstream_has_its_findings_report_and_no_entry_left_to_run():
     from research.lab import registry
 
-    assert hook_set.CLOSED == ("ws_06",)
+    assert hook_set.CLOSED == ("ws_06", "ws_02")
     for folder in hook_set.CLOSED:
         assert (REPO / "research" / "findings" / f"{folder}.md").is_file() and (REPO / "tests" / "research" / folder).is_dir()
         data, _ = registry._read(REPO / "research" / "registry" / f"{folder}.yaml")

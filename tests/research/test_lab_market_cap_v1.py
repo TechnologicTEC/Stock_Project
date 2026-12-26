@@ -49,10 +49,12 @@ def test_an_accepted_count_gives_the_market_cap_with_where_it_came_from():
                    "filed": date(2019, 4, 27), "age_days": 36, "split_since_the_count": 1.0, "why": None}
 
 
-def test_while_a_jump_is_pending_the_last_accepted_count_is_used_and_the_row_says_so():
+def test_while_a_jump_is_pending_there_is_no_market_cap_and_the_row_still_shows_the_last_accepted_count():
+    """The owner, 25 Dec 2026: "no market cap while a count waits". Until then the last accepted count was used."""
     got = _on("2019-05-31", _counts(cover=[JAN, APR_WRONG, JUL]))
 
-    assert got["market_cap"] == 50.0 * 100_000_000 and got["counted_on"] == date(2019, 1, 25)
+    assert got["market_cap"] is None and got["why"] == market_cap.A_COUNT_WAITS
+    assert got["market_cap_unchecked"] == 50.0 * 100_000_000 and got["counted_on"] == date(2019, 1, 25)
     assert got["how"] == "the last accepted count: the newest is pending" and got["age_days"] == 126
 
 

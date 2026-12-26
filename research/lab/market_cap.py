@@ -29,23 +29,29 @@ from research.lab0 import splits as split_events
 SOURCES = ("cover page", "engine tag")        # the newer of the two; the cover page where they describe one day
 MAX_AGE_DAYS = 200
 
+# The rulings of 25 Dec 2026 (the owner). Each is on unless it is left out by name: that is for putting a changed row down to one ruling, and for reading a
+# table made before them. The first three are how a count is read (research.lab.share_counts).
+WAITING = "issue 2: no market cap while a count waits"
+DEAL = "ruling 1: no market cap on a count from before a deal"
+RULINGS = share_counts.RULINGS | {WAITING, DEAL}
+A_COUNT_WAITS = "a newer count waits for the next filing to repeat it"
+A_DEAL_SINCE = "a deal was completed after the day the count describes, within 24 months of an S-4"
 
-def counts_from(companyfacts: dict) -> dict[str, list[dict]]:
+
+def counts_from(companyfacts: dict, *, rulings: frozenset = RULINGS) -> dict[str, list[dict]]:
     """The two sources' counts from one company's SEC facts: {"cover page", "engine tag"}, each
-    [{"on", "filed", "value"}]. The engine's tag is read by the engine's own function, so it is
-    exactly what the engine reads (CommonStockSharesOutstanding, and two IFRS tags for foreign filers)."""
-    from engine.data_sources import edgar_fundamentals
-
-    engine = edgar_fundamentals.pit_series_from_facts(companyfacts).get("shares", [])
-    return {"cover page": share_counts.point_series(companyfacts, "dei", "EntityCommonStockSharesOutstanding"),
-            "engine tag": [{"on": date.fromisoformat(fact["end"]), "filed": date.fromisoformat(fact["filed"]),
-                            "value": float(fact["value"])} for fact in engine]}
+    [{"on", "filed", "value"}]. The engine's tag is read by the engine's own function
+    (CommonStockSharesOutstanding, and two IFRS tags for foreign filers), with the rulings of 25 Dec 2026
+    put to what it is handed (share_counts.engine_series)."""
+    return {"cover page": share_counts.point_series(companyfacts, "dei", "EntityCommonStockSharesOutstanding", rulings=rulings),
+            "engine tag": share_counts.engine_series(companyfacts, rulings=rulings)}
 
 
 def count_before(count: dict, series: list[dict]) -> dict | None:
-    """The count in the same series that describes the latest day before this one's; None for the first."""
+    """The count in the same series that describes the latest day before this one's; None for the first. Of a day
+    whose count was amended, the value that stood when this one was filed."""
     earlier = [other for other in series if other["on"] < count["on"]]
-    return max(earlier, key=lambda other: other["on"]) if earlier else None
+    return max(earlier, key=lambda other: (other["on"], other["filed"] if other["filed"] <= count["filed"] else date.min)) if earlier else None
 
 
 def split_scaling(count: dict, previous: dict | None, splits: list[tuple[date, float]], as_of: date) -> dict:
@@ -134,7 +140,7 @@ def accepted_counts(sources: dict, splits: list[tuple[date, float]]) -> dict:
 
 def v1_on_day(*, counts: dict | None, as_of: date, raw_close: float | None, splits: list[tuple[date, float]],
               class_ruling: str | None = None, class_count: dict | None = None,
-              plausible: tuple[float, float] | None = PLAUSIBLE) -> dict:
+              plausible: tuple[float, float] | None = PLAUSIBLE, deals: dict | None = None, rulings: frozenset = RULINGS) -> dict:
     """The lab's market cap, version 1, on `as_of`, with where its share count came from.
 
     counts         accepted_counts of the month's company; None where it has no number or no facts file
@@ -145,11 +151,15 @@ def v1_on_day(*, counts: dict | None, as_of: date, raw_close: float | None, spli
     class_count    research.lab.share_classes.count_on's answer for the month (already scaled for
                    splits); used only with a class_ruling, and then the ordinary count never is
     plausible      the plausibility check's range in dollars; None leaves the check off (for measuring it)
+    deals          the month's company's deals and S-4s (research.lab.deals.on_disk); None where the filing
+                   list is not handed over, and then nothing is said of a deal
+    rulings        the rulings of 25 Dec 2026 that hold (RULINGS: all of them)
 
     With a market cap: {"market_cap", "market_cap_unchecked", "shares", "source", "how", "counted_on",
-    "filed", "age_days", "split_since_the_count", "why": None}. Where the figure is outside the range
-    the same, with "market_cap" None and the reason in "why". Where there is no count: {"market_cap":
-    None, "why"}."""
+    "filed", "age_days", "split_since_the_count", "why": None}. Where the figure is outside the range, a newer
+    count waits, or a deal was completed since the count (the owner, 25 Dec 2026), the same, with "market_cap"
+    None and the reason in "why". Where there is no count: {"market_cap": None, "why"}."""
+    from research.lab import deals as filed_deals
     from research.lab import share_classes
     from research.lab import share_count_candidates as rules
 
@@ -174,9 +184,14 @@ def v1_on_day(*, counts: dict | None, as_of: date, raw_close: float | None, spli
         found = {"shares": count["value"] * since, "source": count["source"], "how": gives["how"], "counted_on": count["on"],
                  "filed": count["filed"], "age_days": count["age_days"], "split_since_the_count": since}
     unchecked = raw_close * found["shares"]
-    inside = plausible is None or plausible[0] <= unchecked <= plausible[1]
-    return {"market_cap": unchecked if inside else None, "market_cap_unchecked": unchecked, **found,
-            "why": None if inside else IMPLAUSIBLE}
+    why = None
+    if plausible is not None and not plausible[0] <= unchecked <= plausible[1]:
+        why = IMPLAUSIBLE
+    elif WAITING in rulings and found["how"] == rules.THE_LAST_ACCEPTED:
+        why = A_COUNT_WAITS
+    elif DEAL in rulings and deals is not None and filed_deals.since(deals, found["counted_on"], as_of) is not None:
+        why = A_DEAL_SINCE
+    return {"market_cap": unchecked if why is None else None, "market_cap_unchecked": unchecked, **found, "why": why}
 
 
 def on_day(*, cover_page: list[dict], engine_tag: list[dict], as_of: date, raw_close: float | None,

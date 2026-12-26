@@ -1,0 +1,3101 @@
+{
+  "what_it_is": "\nTHE SEC CALLS THE RULINGS ON THE MARKET CAPS NAME (the owner, 25 Dec 2026, rulings 1 to 3). NOTHING IS DECIDED HERE: it saves, and says what it saved.\n\n  under_armour   2 filings: the 8-K of 28 Nov 2016 and the 10-K of 23 Feb 2017\n  carnival       3 filings: the 10-Q of 27 Mar 2026, the 8-K of 7 May 2026 and the 10-Q of 26 Jun 2026\n  lists          the older pages of SEC's filing lists that are not on disk, for the company number the table on disk has in each member month: every\n                 page that reaches into the days from 730 before the count's day up to the as-of day (rule b with 24 months reads no others).\n                 \"wide\" takes each month's count at the oldest a count can be, 280 days, and takes the months with no market cap too: a table made\n                 again can rest on another count, and no page is then missing for it. NO MORE THAN 900 CALLS, or it stops\n\nThe dry run and the run work out the same list of jobs with the same function (`jobs_of`), and the run fetches that list and no other. 0.11 s apart,\nthrough the engine's own client. A file already saved is never asked for again. No price, score or return is read.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<data> RESEARCH_ENV_FILE=<main .env>\n    python -m research.workstreams.phase_2.market_caps_filings under_armour|carnival|lists|lists_wide [--dry-run]\n",
+  "run": {
+    "repo_commit": "ad607170c54dbd13b9a98002294d167a180436fe",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "asked_for": "lists_wide",
+  "calls": 770,
+  "allowed": 900,
+  "companies": 1435,
+  "companies_with_no_filing_list_on_disk": [],
+  "companies_with_a_page_to_fetch": 560,
+  "saved": [
+    {
+      "file": "CIK0000001800-submissions-001.json",
+      "bytes": 292383
+    },
+    {
+      "file": "CIK0000002488-submissions-001.json",
+      "bytes": 316113
+    },
+    {
+      "file": "CIK0000004127-submissions-001.json",
+      "bytes": 172845
+    },
+    {
+      "file": "CIK0000004447-submissions-001.json",
+      "bytes": 311955
+    },
+    {
+      "file": "CIK0000004904-submissions-001.json",
+      "bytes": 327458
+    },
+    {
+      "file": "CIK0000004962-submissions-001.json",
+      "bytes": 326910
+    },
+    {
+      "file": "CIK0000004977-submissions-001.json",
+      "bytes": 287623
+    },
+    {
+      "file": "CIK0000005272-submissions-001.json",
+      "bytes": 286508
+    },
+    {
+      "file": "CIK0000005272-submissions-002.json",
+      "bytes": 282695
+    },
+    {
+      "file": "CIK0000005513-submissions-001.json",
+      "bytes": 198802
+    },
+    {
+      "file": "CIK0000006201-submissions-001.json",
+      "bytes": 295884
+    },
+    {
+      "file": "CIK0000006281-submissions-001.json",
+      "bytes": 274886
+    },
+    {
+      "file": "CIK0000007084-submissions-001.json",
+      "bytes": 281488
+    },
+    {
+      "file": "CIK0000007536-submissions-001.json",
+      "bytes": 312705
+    },
+    {
+      "file": "CIK0000007789-submissions-001.json",
+      "bytes": 310286
+    },
+    {
+      "file": "CIK0000007789-submissions-002.json",
+      "bytes": 309128
+    },
+    {
+      "file": "CIK0000008670-submissions-001.json",
+      "bytes": 288960
+    },
+    {
+      "file": "CIK0000008818-submissions-001.json",
+      "bytes": 191638
+    },
+    {
+      "file": "CIK0000008858-submissions-001.json",
+      "bytes": 211217
+    },
+    {
+      "file": "CIK0000009389-submissions-001.json",
+      "bytes": 309536
+    },
+    {
+      "file": "CIK0000010456-submissions-001.json",
+      "bytes": 234302
+    },
+    {
+      "file": "CIK0000011544-submissions-001.json",
+      "bytes": 132014
+    },
+    {
+      "file": "CIK0000012927-submissions-001.json",
+      "bytes": 288957
+    },
+    {
+      "file": "CIK0000014272-submissions-001.json",
+      "bytes": 304051
+    },
+    {
+      "file": "CIK0000014930-submissions-001.json",
+      "bytes": 243662
+    },
+    {
+      "file": "CIK0000016040-submissions-001.json",
+      "bytes": 235431
+    },
+    {
+      "file": "CIK0000016058-submissions-001.json",
+      "bytes": 242937
+    },
+    {
+      "file": "CIK0000016732-submissions-001.json",
+      "bytes": 239606
+    },
+    {
+      "file": "CIK0000016918-submissions-001.json",
+      "bytes": 228128
+    },
+    {
+      "file": "CIK0000017843-submissions-001.json",
+      "bytes": 220388
+    },
+    {
+      "file": "CIK0000018230-submissions-001.json",
+      "bytes": 318861
+    },
+    {
+      "file": "CIK0000018349-submissions-001.json",
+      "bytes": 311019
+    },
+    {
+      "file": "CIK0000018926-submissions-001.json",
+      "bytes": 250996
+    },
+    {
+      "file": "CIK0000019617-submissions-001.json",
+      "bytes": 367400
+    },
+    {
+      "file": "CIK0000019617-submissions-002.json",
+      "bytes": 369137
+    },
+    {
+      "file": "CIK0000019617-submissions-003.json",
+      "bytes": 379907
+    },
+    {
+      "file": "CIK0000019617-submissions-004.json",
+      "bytes": 368283
+    },
+    {
+      "file": "CIK0000019617-submissions-005.json",
+      "bytes": 363920
+    },
+    {
+      "file": "CIK0000019617-submissions-006.json",
+      "bytes": 373136
+    },
+    {
+      "file": "CIK0000019617-submissions-007.json",
+      "bytes": 382589
+    },
+    {
+      "file": "CIK0000019617-submissions-008.json",
+      "bytes": 363454
+    },
+    {
+      "file": "CIK0000019617-submissions-009.json",
+      "bytes": 360406
+    },
+    {
+      "file": "CIK0000019617-submissions-010.json",
+      "bytes": 368788
+    },
+    {
+      "file": "CIK0000019617-submissions-011.json",
+      "bytes": 368656
+    },
+    {
+      "file": "CIK0000019617-submissions-012.json",
+      "bytes": 366515
+    },
+    {
+      "file": "CIK0000019617-submissions-013.json",
+      "bytes": 377522
+    },
+    {
+      "file": "CIK0000019617-submissions-014.json",
+      "bytes": 371246
+    },
+    {
+      "file": "CIK0000019617-submissions-015.json",
+      "bytes": 368145
+    },
+    {
+      "file": "CIK0000019617-submissions-016.json",
+      "bytes": 363101
+    },
+    {
+      "file": "CIK0000019617-submissions-017.json",
+      "bytes": 357361
+    },
+    {
+      "file": "CIK0000019617-submissions-018.json",
+      "bytes": 364490
+    },
+    {
+      "file": "CIK0000019617-submissions-019.json",
+      "bytes": 360930
+    },
+    {
+      "file": "CIK0000019617-submissions-020.json",
+      "bytes": 351806
+    },
+    {
+      "file": "CIK0000019617-submissions-021.json",
+      "bytes": 363509
+    },
+    {
+      "file": "CIK0000019617-submissions-022.json",
+      "bytes": 363098
+    },
+    {
+      "file": "CIK0000019617-submissions-023.json",
+      "bytes": 364551
+    },
+    {
+      "file": "CIK0000019617-submissions-024.json",
+      "bytes": 355981
+    },
+    {
+      "file": "CIK0000019617-submissions-025.json",
+      "bytes": 364287
+    },
+    {
+      "file": "CIK0000019617-submissions-026.json",
+      "bytes": 372591
+    },
+    {
+      "file": "CIK0000019617-submissions-027.json",
+      "bytes": 352029
+    },
+    {
+      "file": "CIK0000019617-submissions-028.json",
+      "bytes": 357319
+    },
+    {
+      "file": "CIK0000019617-submissions-029.json",
+      "bytes": 355250
+    },
+    {
+      "file": "CIK0000019617-submissions-030.json",
+      "bytes": 359738
+    },
+    {
+      "file": "CIK0000019617-submissions-031.json",
+      "bytes": 364821
+    },
+    {
+      "file": "CIK0000019617-submissions-032.json",
+      "bytes": 355954
+    },
+    {
+      "file": "CIK0000019617-submissions-033.json",
+      "bytes": 363932
+    },
+    {
+      "file": "CIK0000019617-submissions-034.json",
+      "bytes": 360656
+    },
+    {
+      "file": "CIK0000019617-submissions-035.json",
+      "bytes": 355843
+    },
+    {
+      "file": "CIK0000019617-submissions-036.json",
+      "bytes": 378309
+    },
+    {
+      "file": "CIK0000019617-submissions-037.json",
+      "bytes": 347650
+    },
+    {
+      "file": "CIK0000019617-submissions-038.json",
+      "bytes": 346183
+    },
+    {
+      "file": "CIK0000019617-submissions-039.json",
+      "bytes": 352071
+    },
+    {
+      "file": "CIK0000019617-submissions-040.json",
+      "bytes": 355515
+    },
+    {
+      "file": "CIK0000019617-submissions-041.json",
+      "bytes": 354638
+    },
+    {
+      "file": "CIK0000019617-submissions-042.json",
+      "bytes": 354645
+    },
+    {
+      "file": "CIK0000019617-submissions-043.json",
+      "bytes": 346084
+    },
+    {
+      "file": "CIK0000019617-submissions-044.json",
+      "bytes": 355873
+    },
+    {
+      "file": "CIK0000019617-submissions-045.json",
+      "bytes": 360951
+    },
+    {
+      "file": "CIK0000019617-submissions-046.json",
+      "bytes": 354709
+    },
+    {
+      "file": "CIK0000019617-submissions-047.json",
+      "bytes": 349790
+    },
+    {
+      "file": "CIK0000019617-submissions-048.json",
+      "bytes": 349476
+    },
+    {
+      "file": "CIK0000019617-submissions-049.json",
+      "bytes": 350610
+    },
+    {
+      "file": "CIK0000019617-submissions-050.json",
+      "bytes": 352248
+    },
+    {
+      "file": "CIK0000019617-submissions-051.json",
+      "bytes": 353793
+    },
+    {
+      "file": "CIK0000019617-submissions-052.json",
+      "bytes": 349736
+    },
+    {
+      "file": "CIK0000019617-submissions-053.json",
+      "bytes": 354641
+    },
+    {
+      "file": "CIK0000019617-submissions-054.json",
+      "bytes": 348234
+    },
+    {
+      "file": "CIK0000019617-submissions-055.json",
+      "bytes": 347934
+    },
+    {
+      "file": "CIK0000019617-submissions-056.json",
+      "bytes": 353647
+    },
+    {
+      "file": "CIK0000019617-submissions-057.json",
+      "bytes": 350005
+    },
+    {
+      "file": "CIK0000019617-submissions-058.json",
+      "bytes": 348736
+    },
+    {
+      "file": "CIK0000019617-submissions-059.json",
+      "bytes": 356019
+    },
+    {
+      "file": "CIK0000019617-submissions-060.json",
+      "bytes": 336600
+    },
+    {
+      "file": "CIK0000019617-submissions-061.json",
+      "bytes": 336528
+    },
+    {
+      "file": "CIK0000019617-submissions-062.json",
+      "bytes": 336665
+    },
+    {
+      "file": "CIK0000019617-submissions-063.json",
+      "bytes": 340624
+    },
+    {
+      "file": "CIK0000019617-submissions-064.json",
+      "bytes": 336123
+    },
+    {
+      "file": "CIK0000020212-submissions-001.json",
+      "bytes": 163860
+    },
+    {
+      "file": "CIK0000020286-submissions-001.json",
+      "bytes": 316900
+    },
+    {
+      "file": "CIK0000021076-submissions-001.json",
+      "bytes": 246372
+    },
+    {
+      "file": "CIK0000021344-submissions-001.json",
+      "bytes": 311071
+    },
+    {
+      "file": "CIK0000021665-submissions-001.json",
+      "bytes": 306272
+    },
+    {
+      "file": "CIK0000022356-submissions-001.json",
+      "bytes": 311032
+    },
+    {
+      "file": "CIK0000022444-submissions-001.json",
+      "bytes": 242459
+    },
+    {
+      "file": "CIK0000024741-submissions-001.json",
+      "bytes": 313777
+    },
+    {
+      "file": "CIK0000026172-submissions-001.json",
+      "bytes": 228008
+    },
+    {
+      "file": "CIK0000026324-submissions-001.json",
+      "bytes": 155151
+    },
+    {
+      "file": "CIK0000026780-submissions-001.json",
+      "bytes": 299625
+    },
+    {
+      "file": "CIK0000027419-submissions-001.json",
+      "bytes": 248481
+    },
+    {
+      "file": "CIK0000027904-submissions-001.json",
+      "bytes": 300140
+    },
+    {
+      "file": "CIK0000027996-submissions-001.json",
+      "bytes": 183152
+    },
+    {
+      "file": "CIK0000028412-submissions-001.json",
+      "bytes": 322171
+    },
+    {
+      "file": "CIK0000028823-submissions-001.json",
+      "bytes": 179138
+    },
+    {
+      "file": "CIK0000029534-submissions-001.json",
+      "bytes": 257114
+    },
+    {
+      "file": "CIK0000029644-submissions-001.json",
+      "bytes": 316576
+    },
+    {
+      "file": "CIK0000029989-submissions-001.json",
+      "bytes": 237048
+    },
+    {
+      "file": "CIK0000030625-submissions-001.json",
+      "bytes": 228229
+    },
+    {
+      "file": "CIK0000030697-submissions-001.json",
+      "bytes": 306055
+    },
+    {
+      "file": "CIK0000031462-submissions-001.json",
+      "bytes": 297472
+    },
+    {
+      "file": "CIK0000032604-submissions-001.json",
+      "bytes": 170937
+    },
+    {
+      "file": "CIK0000033185-submissions-001.json",
+      "bytes": 235254
+    },
+    {
+      "file": "CIK0000035527-submissions-001.json",
+      "bytes": 314328
+    },
+    {
+      "file": "CIK0000036104-submissions-001.json",
+      "bytes": 292466
+    },
+    {
+      "file": "CIK0000036146-submissions-001.json",
+      "bytes": 231731
+    },
+    {
+      "file": "CIK0000036270-submissions-001.json",
+      "bytes": 309825
+    },
+    {
+      "file": "CIK0000036966-submissions-001.json",
+      "bytes": 305125
+    },
+    {
+      "file": "CIK0000037808-submissions-001.json",
+      "bytes": 321553
+    },
+    {
+      "file": "CIK0000038777-submissions-001.json",
+      "bytes": 291108
+    },
+    {
+      "file": "CIK0000038777-submissions-002.json",
+      "bytes": 280952
+    },
+    {
+      "file": "CIK0000039263-submissions-001.json",
+      "bytes": 158363
+    },
+    {
+      "file": "CIK0000039911-submissions-001.json",
+      "bytes": 315255
+    },
+    {
+      "file": "CIK0000040211-submissions-001.json",
+      "bytes": 301021
+    },
+    {
+      "file": "CIK0000040533-submissions-001.json",
+      "bytes": 311540
+    },
+    {
+      "file": "CIK0000040704-submissions-001.json",
+      "bytes": 322145
+    },
+    {
+      "file": "CIK0000040987-submissions-001.json",
+      "bytes": 279585
+    },
+    {
+      "file": "CIK0000042582-submissions-001.json",
+      "bytes": 316643
+    },
+    {
+      "file": "CIK0000042888-submissions-001.json",
+      "bytes": 222631
+    },
+    {
+      "file": "CIK0000043920-submissions-001.json",
+      "bytes": 182982
+    },
+    {
+      "file": "CIK0000045012-submissions-001.json",
+      "bytes": 317155
+    },
+    {
+      "file": "CIK0000046080-submissions-001.json",
+      "bytes": 291120
+    },
+    {
+      "file": "CIK0000046195-submissions-001.json",
+      "bytes": 244931
+    },
+    {
+      "file": "CIK0000046765-submissions-001.json",
+      "bytes": 222650
+    },
+    {
+      "file": "CIK0000047217-submissions-001.json",
+      "bytes": 315758
+    },
+    {
+      "file": "CIK0000048287-submissions-001.json",
+      "bytes": 289398
+    },
+    {
+      "file": "CIK0000048898-submissions-001.json",
+      "bytes": 309138
+    },
+    {
+      "file": "CIK0000049071-submissions-001.json",
+      "bytes": 324616
+    },
+    {
+      "file": "CIK0000049196-submissions-001.json",
+      "bytes": 289639
+    },
+    {
+      "file": "CIK0000049826-submissions-001.json",
+      "bytes": 247700
+    },
+    {
+      "file": "CIK0000050863-submissions-001.json",
+      "bytes": 313519
+    },
+    {
+      "file": "CIK0000051143-submissions-001.json",
+      "bytes": 310993
+    },
+    {
+      "file": "CIK0000051253-submissions-001.json",
+      "bytes": 284983
+    },
+    {
+      "file": "CIK0000051434-submissions-001.json",
+      "bytes": 312146
+    },
+    {
+      "file": "CIK0000054480-submissions-001.json",
+      "bytes": 231869
+    },
+    {
+      "file": "CIK0000055067-submissions-001.json",
+      "bytes": 288090
+    },
+    {
+      "file": "CIK0000055242-submissions-001.json",
+      "bytes": 264195
+    },
+    {
+      "file": "CIK0000055785-submissions-001.json",
+      "bytes": 293437
+    },
+    {
+      "file": "CIK0000056047-submissions-001.json",
+      "bytes": 222014
+    },
+    {
+      "file": "CIK0000056873-submissions-001.json",
+      "bytes": 310022
+    },
+    {
+      "file": "CIK0000058492-submissions-001.json",
+      "bytes": 308727
+    },
+    {
+      "file": "CIK0000058492-submissions-002.json",
+      "bytes": 308157
+    },
+    {
+      "file": "CIK0000058492-submissions-003.json",
+      "bytes": 306208
+    },
+    {
+      "file": "CIK0000059478-submissions-001.json",
+      "bytes": 319150
+    },
+    {
+      "file": "CIK0000059527-submissions-001.json",
+      "bytes": 120324
+    },
+    {
+      "file": "CIK0000059558-submissions-001.json",
+      "bytes": 323293
+    },
+    {
+      "file": "CIK0000060086-submissions-001.json",
+      "bytes": 302522
+    },
+    {
+      "file": "CIK0000060667-submissions-001.json",
+      "bytes": 264723
+    },
+    {
+      "file": "CIK0000062709-submissions-001.json",
+      "bytes": 316727
+    },
+    {
+      "file": "CIK0000063908-submissions-001.json",
+      "bytes": 308933
+    },
+    {
+      "file": "CIK0000064040-submissions-001.json",
+      "bytes": 185189
+    },
+    {
+      "file": "CIK0000064803-submissions-001.json",
+      "bytes": 311264
+    },
+    {
+      "file": "CIK0000065984-submissions-001.json",
+      "bytes": 310104
+    },
+    {
+      "file": "CIK0000066382-submissions-001.json",
+      "bytes": 152561
+    },
+    {
+      "file": "CIK0000066570-submissions-001.json",
+      "bytes": 168455
+    },
+    {
+      "file": "CIK0000067215-submissions-001.json",
+      "bytes": 141106
+    },
+    {
+      "file": "CIK0000068505-submissions-001.json",
+      "bytes": 313124
+    },
+    {
+      "file": "CIK0000070145-submissions-001.json",
+      "bytes": 321080
+    },
+    {
+      "file": "CIK0000070318-submissions-001.json",
+      "bytes": 232825
+    },
+    {
+      "file": "CIK0000070858-submissions-001.json",
+      "bytes": 315014
+    },
+    {
+      "file": "CIK0000070858-submissions-002.json",
+      "bytes": 317883
+    },
+    {
+      "file": "CIK0000070858-submissions-003.json",
+      "bytes": 315355
+    },
+    {
+      "file": "CIK0000070858-submissions-004.json",
+      "bytes": 312620
+    },
+    {
+      "file": "CIK0000070858-submissions-005.json",
+      "bytes": 320482
+    },
+    {
+      "file": "CIK0000070858-submissions-006.json",
+      "bytes": 315108
+    },
+    {
+      "file": "CIK0000070858-submissions-007.json",
+      "bytes": 319452
+    },
+    {
+      "file": "CIK0000070858-submissions-008.json",
+      "bytes": 311932
+    },
+    {
+      "file": "CIK0000070858-submissions-009.json",
+      "bytes": 309983
+    },
+    {
+      "file": "CIK0000070858-submissions-010.json",
+      "bytes": 313033
+    },
+    {
+      "file": "CIK0000070858-submissions-011.json",
+      "bytes": 315418
+    },
+    {
+      "file": "CIK0000070858-submissions-012.json",
+      "bytes": 314465
+    },
+    {
+      "file": "CIK0000070858-submissions-013.json",
+      "bytes": 315007
+    },
+    {
+      "file": "CIK0000070858-submissions-014.json",
+      "bytes": 321285
+    },
+    {
+      "file": "CIK0000070858-submissions-015.json",
+      "bytes": 344240
+    },
+    {
+      "file": "CIK0000070858-submissions-016.json",
+      "bytes": 332503
+    },
+    {
+      "file": "CIK0000070858-submissions-017.json",
+      "bytes": 317323
+    },
+    {
+      "file": "CIK0000070866-submissions-001.json",
+      "bytes": 225251
+    },
+    {
+      "file": "CIK0000072331-submissions-001.json",
+      "bytes": 320588
+    },
+    {
+      "file": "CIK0000072333-submissions-001.json",
+      "bytes": 315109
+    },
+    {
+      "file": "CIK0000072741-submissions-001.json",
+      "bytes": 302531
+    },
+    {
+      "file": "CIK0000072903-submissions-001.json",
+      "bytes": 310703
+    },
+    {
+      "file": "CIK0000072971-submissions-001.json",
+      "bytes": 343648
+    },
+    {
+      "file": "CIK0000072971-submissions-002.json",
+      "bytes": 372209
+    },
+    {
+      "file": "CIK0000072971-submissions-003.json",
+      "bytes": 366044
+    },
+    {
+      "file": "CIK0000072971-submissions-004.json",
+      "bytes": 342603
+    },
+    {
+      "file": "CIK0000072971-submissions-005.json",
+      "bytes": 331139
+    },
+    {
+      "file": "CIK0000073124-submissions-001.json",
+      "bytes": 317345
+    },
+    {
+      "file": "CIK0000073309-submissions-001.json",
+      "bytes": 140689
+    },
+    {
+      "file": "CIK0000074208-submissions-001.json",
+      "bytes": 272825
+    },
+    {
+      "file": "CIK0000074303-submissions-001.json",
+      "bytes": 258858
+    },
+    {
+      "file": "CIK0000075252-submissions-001.json",
+      "bytes": 308764
+    },
+    {
+      "file": "CIK0000075362-submissions-001.json",
+      "bytes": 306923
+    },
+    {
+      "file": "CIK0000076334-submissions-001.json",
+      "bytes": 311996
+    },
+    {
+      "file": "CIK0000077360-submissions-001.json",
+      "bytes": 316912
+    },
+    {
+      "file": "CIK0000077476-submissions-001.json",
+      "bytes": 323664
+    },
+    {
+      "file": "CIK0000078003-submissions-001.json",
+      "bytes": 286285
+    },
+    {
+      "file": "CIK0000078003-submissions-002.json",
+      "bytes": 284568
+    },
+    {
+      "file": "CIK0000078128-submissions-001.json",
+      "bytes": 130827
+    },
+    {
+      "file": "CIK0000078239-submissions-001.json",
+      "bytes": 225220
+    },
+    {
+      "file": "CIK0000078814-submissions-001.json",
+      "bytes": 152140
+    },
+    {
+      "file": "CIK0000078890-submissions-001.json",
+      "bytes": 314206
+    },
+    {
+      "file": "CIK0000079879-submissions-001.json",
+      "bytes": 310772
+    },
+    {
+      "file": "CIK0000079879-submissions-002.json",
+      "bytes": 309568
+    },
+    {
+      "file": "CIK0000080424-submissions-001.json",
+      "bytes": 323835
+    },
+    {
+      "file": "CIK0000080424-submissions-002.json",
+      "bytes": 321864
+    },
+    {
+      "file": "CIK0000080661-submissions-001.json",
+      "bytes": 315706
+    },
+    {
+      "file": "CIK0000082811-submissions-001.json",
+      "bytes": 153329
+    },
+    {
+      "file": "CIK0000084246-submissions-001.json",
+      "bytes": 303416
+    },
+    {
+      "file": "CIK0000085961-submissions-001.json",
+      "bytes": 265224
+    },
+    {
+      "file": "CIK0000086312-submissions-001.json",
+      "bytes": 314125
+    },
+    {
+      "file": "CIK0000087347-submissions-001.json",
+      "bytes": 257801
+    },
+    {
+      "file": "CIK0000088941-submissions-001.json",
+      "bytes": 312606
+    },
+    {
+      "file": "CIK0000089089-submissions-001.json",
+      "bytes": 246363
+    },
+    {
+      "file": "CIK0000089800-submissions-001.json",
+      "bytes": 315160
+    },
+    {
+      "file": "CIK0000091419-submissions-001.json",
+      "bytes": 240320
+    },
+    {
+      "file": "CIK0000091440-submissions-001.json",
+      "bytes": 199065
+    },
+    {
+      "file": "CIK0000091576-submissions-001.json",
+      "bytes": 312518
+    },
+    {
+      "file": "CIK0000091767-submissions-001.json",
+      "bytes": 281275
+    },
+    {
+      "file": "CIK0000091767-submissions-002.json",
+      "bytes": 293055
+    },
+    {
+      "file": "CIK0000092122-submissions-001.json",
+      "bytes": 312582
+    },
+    {
+      "file": "CIK0000092230-submissions-001.json",
+      "bytes": 295460
+    },
+    {
+      "file": "CIK0000092380-submissions-001.json",
+      "bytes": 174820
+    },
+    {
+      "file": "CIK0000093410-submissions-001.json",
+      "bytes": 297814
+    },
+    {
+      "file": "CIK0000093556-submissions-001.json",
+      "bytes": 310818
+    },
+    {
+      "file": "CIK0000093751-submissions-001.json",
+      "bytes": 297545
+    },
+    {
+      "file": "CIK0000093751-submissions-002.json",
+      "bytes": 315597
+    },
+    {
+      "file": "CIK0000093751-submissions-003.json",
+      "bytes": 295483
+    },
+    {
+      "file": "CIK0000096021-submissions-001.json",
+      "bytes": 313319
+    },
+    {
+      "file": "CIK0000097216-submissions-001.json",
+      "bytes": 316867
+    },
+    {
+      "file": "CIK0000097476-submissions-001.json",
+      "bytes": 316647
+    },
+    {
+      "file": "CIK0000097745-submissions-001.json",
+      "bytes": 313440
+    },
+    {
+      "file": "CIK0000098362-submissions-001.json",
+      "bytes": 221793
+    },
+    {
+      "file": "CIK0000100493-submissions-001.json",
+      "bytes": 184652
+    },
+    {
+      "file": "CIK0000100517-submissions-001.json",
+      "bytes": 312732
+    },
+    {
+      "file": "CIK0000100885-submissions-001.json",
+      "bytes": 318103
+    },
+    {
+      "file": "CIK0000101382-submissions-001.json",
+      "bytes": 309841
+    },
+    {
+      "file": "CIK0000104169-submissions-001.json",
+      "bytes": 312860
+    },
+    {
+      "file": "CIK0000105319-submissions-001.json",
+      "bytes": 191774
+    },
+    {
+      "file": "CIK0000105634-submissions-001.json",
+      "bytes": 233439
+    },
+    {
+      "file": "CIK0000105770-submissions-001.json",
+      "bytes": 288118
+    },
+    {
+      "file": "CIK0000106535-submissions-001.json",
+      "bytes": 249803
+    },
+    {
+      "file": "CIK0000106640-submissions-001.json",
+      "bytes": 214432
+    },
+    {
+      "file": "CIK0000107263-submissions-001.json",
+      "bytes": 318072
+    },
+    {
+      "file": "CIK0000108312-submissions-001.json",
+      "bytes": 170178
+    },
+    {
+      "file": "CIK0000109198-submissions-001.json",
+      "bytes": 150514
+    },
+    {
+      "file": "CIK0000109380-submissions-001.json",
+      "bytes": 324391
+    },
+    {
+      "file": "CIK0000110621-submissions-001.json",
+      "bytes": 154446
+    },
+    {
+      "file": "CIK0000200406-submissions-001.json",
+      "bytes": 313806
+    },
+    {
+      "file": "CIK0000202058-submissions-001.json",
+      "bytes": 316485
+    },
+    {
+      "file": "CIK0000277135-submissions-001.json",
+      "bytes": 270720
+    },
+    {
+      "file": "CIK0000277948-submissions-001.json",
+      "bytes": 239038
+    },
+    {
+      "file": "CIK0000310142-submissions-001.json",
+      "bytes": 153408
+    },
+    {
+      "file": "CIK0000310158-submissions-001.json",
+      "bytes": 296936
+    },
+    {
+      "file": "CIK0000310764-submissions-001.json",
+      "bytes": 296002
+    },
+    {
+      "file": "CIK0000313927-submissions-001.json",
+      "bytes": 309197
+    },
+    {
+      "file": "CIK0000313927-submissions-002.json",
+      "bytes": 308989
+    },
+    {
+      "file": "CIK0000315189-submissions-001.json",
+      "bytes": 234205
+    },
+    {
+      "file": "CIK0000315293-submissions-001.json",
+      "bytes": 280142
+    },
+    {
+      "file": "CIK0000315852-submissions-001.json",
+      "bytes": 230101
+    },
+    {
+      "file": "CIK0000316709-submissions-001.json",
+      "bytes": 290569
+    },
+    {
+      "file": "CIK0000318154-submissions-001.json",
+      "bytes": 314256
+    },
+    {
+      "file": "CIK0000319201-submissions-001.json",
+      "bytes": 260574
+    },
+    {
+      "file": "CIK0000320193-submissions-001.json",
+      "bytes": 209387
+    },
+    {
+      "file": "CIK0000320335-submissions-001.json",
+      "bytes": 314497
+    },
+    {
+      "file": "CIK0000350698-submissions-001.json",
+      "bytes": 244124
+    },
+    {
+      "file": "CIK0000350894-submissions-001.json",
+      "bytes": 161723
+    },
+    {
+      "file": "CIK0000352541-submissions-001.json",
+      "bytes": 329431
+    },
+    {
+      "file": "CIK0000354190-submissions-001.json",
+      "bytes": 253024
+    },
+    {
+      "file": "CIK0000354950-submissions-001.json",
+      "bytes": 314113
+    },
+    {
+      "file": "CIK0000356309-submissions-001.json",
+      "bytes": 227333
+    },
+    {
+      "file": "CIK0000700564-submissions-001.json",
+      "bytes": 303927
+    },
+    {
+      "file": "CIK0000702165-submissions-001.json",
+      "bytes": 299391
+    },
+    {
+      "file": "CIK0000703351-submissions-001.json",
+      "bytes": 226618
+    },
+    {
+      "file": "CIK0000707179-submissions-001.json",
+      "bytes": 309887
+    },
+    {
+      "file": "CIK0000707549-submissions-001.json",
+      "bytes": 172892
+    },
+    {
+      "file": "CIK0000712515-submissions-001.json",
+      "bytes": 317777
+    },
+    {
+      "file": "CIK0000713676-submissions-001.json",
+      "bytes": 316073
+    },
+    {
+      "file": "CIK0000714310-submissions-001.json",
+      "bytes": 221282
+    },
+    {
+      "file": "CIK0000715957-submissions-001.json",
+      "bytes": 299236
+    },
+    {
+      "file": "CIK0000717423-submissions-001.json",
+      "bytes": 222261
+    },
+    {
+      "file": "CIK0000719739-submissions-001.json",
+      "bytes": 263517
+    },
+    {
+      "file": "CIK0000719955-submissions-001.json",
+      "bytes": 136844
+    },
+    {
+      "file": "CIK0000720005-submissions-001.json",
+      "bytes": 299054
+    },
+    {
+      "file": "CIK0000721371-submissions-001.json",
+      "bytes": 264219
+    },
+    {
+      "file": "CIK0000723125-submissions-001.json",
+      "bytes": 287901
+    },
+    {
+      "file": "CIK0000723531-submissions-001.json",
+      "bytes": 109006
+    },
+    {
+      "file": "CIK0000723612-submissions-001.json",
+      "bytes": 316071
+    },
+    {
+      "file": "CIK0000726728-submissions-001.json",
+      "bytes": 149097
+    },
+    {
+      "file": "CIK0000728535-submissions-001.json",
+      "bytes": 259520
+    },
+    {
+      "file": "CIK0000729986-submissions-001.json",
+      "bytes": 171661
+    },
+    {
+      "file": "CIK0000730464-submissions-001.json",
+      "bytes": 280011
+    },
+    {
+      "file": "CIK0000731766-submissions-001.json",
+      "bytes": 311140
+    },
+    {
+      "file": "CIK0000731802-submissions-001.json",
+      "bytes": 184718
+    },
+    {
+      "file": "CIK0000732712-submissions-001.json",
+      "bytes": 353067
+    },
+    {
+      "file": "CIK0000732712-submissions-002.json",
+      "bytes": 312682
+    },
+    {
+      "file": "CIK0000732712-submissions-003.json",
+      "bytes": 313005
+    },
+    {
+      "file": "CIK0000733269-submissions-001.json",
+      "bytes": 320512
+    },
+    {
+      "file": "CIK0000737758-submissions-001.json",
+      "bytes": 220474
+    },
+    {
+      "file": "CIK0000740260-submissions-001.json",
+      "bytes": 316812
+    },
+    {
+      "file": "CIK0000746515-submissions-001.json",
+      "bytes": 154533
+    },
+    {
+      "file": "CIK0000749251-submissions-001.json",
+      "bytes": 307786
+    },
+    {
+      "file": "CIK0000750004-submissions-001.json",
+      "bytes": 242301
+    },
+    {
+      "file": "CIK0000750556-submissions-001.json",
+      "bytes": 316390
+    },
+    {
+      "file": "CIK0000750577-submissions-001.json",
+      "bytes": 300928
+    },
+    {
+      "file": "CIK0000751364-submissions-001.json",
+      "bytes": 160498
+    },
+    {
+      "file": "CIK0000753308-submissions-001.json",
+      "bytes": 325297
+    },
+    {
+      "file": "CIK0000754737-submissions-001.json",
+      "bytes": 282608
+    },
+    {
+      "file": "CIK0000759944-submissions-001.json",
+      "bytes": 108371
+    },
+    {
+      "file": "CIK0000764180-submissions-001.json",
+      "bytes": 239195
+    },
+    {
+      "file": "CIK0000764478-submissions-001.json",
+      "bytes": 287877
+    },
+    {
+      "file": "CIK0000764622-submissions-001.json",
+      "bytes": 256769
+    },
+    {
+      "file": "CIK0000766421-submissions-001.json",
+      "bytes": 284542
+    },
+    {
+      "file": "CIK0000766704-submissions-001.json",
+      "bytes": 260229
+    },
+    {
+      "file": "CIK0000769397-submissions-001.json",
+      "bytes": 239107
+    },
+    {
+      "file": "CIK0000775158-submissions-001.json",
+      "bytes": 310298
+    },
+    {
+      "file": "CIK0000783325-submissions-001.json",
+      "bytes": 248261
+    },
+    {
+      "file": "CIK0000788784-submissions-001.json",
+      "bytes": 296779
+    },
+    {
+      "file": "CIK0000789019-submissions-001.json",
+      "bytes": 307457
+    },
+    {
+      "file": "CIK0000789570-submissions-001.json",
+      "bytes": 322965
+    },
+    {
+      "file": "CIK0000790051-submissions-001.json",
+      "bytes": 158773
+    },
+    {
+      "file": "CIK0000793952-submissions-001.json",
+      "bytes": 148647
+    },
+    {
+      "file": "CIK0000794170-submissions-001.json",
+      "bytes": 170875
+    },
+    {
+      "file": "CIK0000796343-submissions-001.json",
+      "bytes": 260126
+    },
+    {
+      "file": "CIK0000797468-submissions-001.json",
+      "bytes": 275133
+    },
+    {
+      "file": "CIK0000797721-submissions-001.json",
+      "bytes": 245060
+    },
+    {
+      "file": "CIK0000798354-submissions-001.json",
+      "bytes": 262085
+    },
+    {
+      "file": "CIK0000801337-submissions-001.json",
+      "bytes": 312878
+    },
+    {
+      "file": "CIK0000804328-submissions-001.json",
+      "bytes": 314347
+    },
+    {
+      "file": "CIK0000807882-submissions-001.json",
+      "bytes": 191121
+    },
+    {
+      "file": "CIK0000808362-submissions-001.json",
+      "bytes": 306472
+    },
+    {
+      "file": "CIK0000811156-submissions-001.json",
+      "bytes": 329858
+    },
+    {
+      "file": "CIK0000813672-submissions-001.json",
+      "bytes": 278273
+    },
+    {
+      "file": "CIK0000814453-submissions-001.json",
+      "bytes": 213984
+    },
+    {
+      "file": "CIK0000814547-submissions-001.json",
+      "bytes": 190613
+    },
+    {
+      "file": "CIK0000816284-submissions-001.json",
+      "bytes": 160095
+    },
+    {
+      "file": "CIK0000816761-submissions-001.json",
+      "bytes": 99363
+    },
+    {
+      "file": "CIK0000817720-submissions-001.json",
+      "bytes": 212868
+    },
+    {
+      "file": "CIK0000818479-submissions-001.json",
+      "bytes": 310571
+    },
+    {
+      "file": "CIK0000820027-submissions-001.json",
+      "bytes": 299983
+    },
+    {
+      "file": "CIK0000820313-submissions-001.json",
+      "bytes": 160659
+    },
+    {
+      "file": "CIK0000820318-submissions-001.json",
+      "bytes": 184422
+    },
+    {
+      "file": "CIK0000821189-submissions-001.json",
+      "bytes": 312534
+    },
+    {
+      "file": "CIK0000822818-submissions-001.json",
+      "bytes": 254066
+    },
+    {
+      "file": "CIK0000823768-submissions-001.json",
+      "bytes": 302452
+    },
+    {
+      "file": "CIK0000825542-submissions-001.json",
+      "bytes": 307249
+    },
+    {
+      "file": "CIK0000827052-submissions-001.json",
+      "bytes": 184453
+    },
+    {
+      "file": "CIK0000827054-submissions-001.json",
+      "bytes": 309830
+    },
+    {
+      "file": "CIK0000829224-submissions-001.json",
+      "bytes": 188416
+    },
+    {
+      "file": "CIK0000831001-submissions-001.json",
+      "bytes": 368354
+    },
+    {
+      "file": "CIK0000831001-submissions-002.json",
+      "bytes": 358291
+    },
+    {
+      "file": "CIK0000831001-submissions-003.json",
+      "bytes": 364154
+    },
+    {
+      "file": "CIK0000831001-submissions-004.json",
+      "bytes": 354455
+    },
+    {
+      "file": "CIK0000831001-submissions-005.json",
+      "bytes": 357051
+    },
+    {
+      "file": "CIK0000831001-submissions-006.json",
+      "bytes": 362299
+    },
+    {
+      "file": "CIK0000831001-submissions-007.json",
+      "bytes": 373493
+    },
+    {
+      "file": "CIK0000831001-submissions-008.json",
+      "bytes": 363947
+    },
+    {
+      "file": "CIK0000831001-submissions-009.json",
+      "bytes": 374709
+    },
+    {
+      "file": "CIK0000831001-submissions-010.json",
+      "bytes": 368336
+    },
+    {
+      "file": "CIK0000831001-submissions-011.json",
+      "bytes": 373631
+    },
+    {
+      "file": "CIK0000831001-submissions-012.json",
+      "bytes": 375536
+    },
+    {
+      "file": "CIK0000831001-submissions-013.json",
+      "bytes": 382293
+    },
+    {
+      "file": "CIK0000831001-submissions-014.json",
+      "bytes": 376054
+    },
+    {
+      "file": "CIK0000831001-submissions-015.json",
+      "bytes": 377079
+    },
+    {
+      "file": "CIK0000831001-submissions-016.json",
+      "bytes": 374171
+    },
+    {
+      "file": "CIK0000831001-submissions-017.json",
+      "bytes": 377301
+    },
+    {
+      "file": "CIK0000831001-submissions-018.json",
+      "bytes": 374787
+    },
+    {
+      "file": "CIK0000831001-submissions-019.json",
+      "bytes": 376700
+    },
+    {
+      "file": "CIK0000831001-submissions-020.json",
+      "bytes": 373635
+    },
+    {
+      "file": "CIK0000831001-submissions-021.json",
+      "bytes": 379631
+    },
+    {
+      "file": "CIK0000831001-submissions-022.json",
+      "bytes": 375188
+    },
+    {
+      "file": "CIK0000831001-submissions-023.json",
+      "bytes": 373389
+    },
+    {
+      "file": "CIK0000831001-submissions-024.json",
+      "bytes": 377170
+    },
+    {
+      "file": "CIK0000831001-submissions-025.json",
+      "bytes": 375118
+    },
+    {
+      "file": "CIK0000831001-submissions-026.json",
+      "bytes": 376582
+    },
+    {
+      "file": "CIK0000831001-submissions-027.json",
+      "bytes": 376557
+    },
+    {
+      "file": "CIK0000831001-submissions-028.json",
+      "bytes": 374218
+    },
+    {
+      "file": "CIK0000831001-submissions-029.json",
+      "bytes": 376575
+    },
+    {
+      "file": "CIK0000831001-submissions-030.json",
+      "bytes": 375269
+    },
+    {
+      "file": "CIK0000831001-submissions-031.json",
+      "bytes": 371890
+    },
+    {
+      "file": "CIK0000831001-submissions-032.json",
+      "bytes": 372547
+    },
+    {
+      "file": "CIK0000831001-submissions-033.json",
+      "bytes": 368762
+    },
+    {
+      "file": "CIK0000831001-submissions-034.json",
+      "bytes": 360574
+    },
+    {
+      "file": "CIK0000831001-submissions-035.json",
+      "bytes": 356133
+    },
+    {
+      "file": "CIK0000831001-submissions-036.json",
+      "bytes": 349651
+    },
+    {
+      "file": "CIK0000831259-submissions-001.json",
+      "bytes": 236272
+    },
+    {
+      "file": "CIK0000832988-submissions-001.json",
+      "bytes": 246517
+    },
+    {
+      "file": "CIK0000850209-submissions-001.json",
+      "bytes": 228665
+    },
+    {
+      "file": "CIK0000851968-submissions-001.json",
+      "bytes": 158285
+    },
+    {
+      "file": "CIK0000855658-submissions-001.json",
+      "bytes": 248116
+    },
+    {
+      "file": "CIK0000857005-submissions-001.json",
+      "bytes": 183160
+    },
+    {
+      "file": "CIK0000858470-submissions-001.json",
+      "bytes": 149450
+    },
+    {
+      "file": "CIK0000858877-submissions-001.json",
+      "bytes": 305627
+    },
+    {
+      "file": "CIK0000859737-submissions-001.json",
+      "bytes": 192131
+    },
+    {
+      "file": "CIK0000860730-submissions-001.json",
+      "bytes": 307656
+    },
+    {
+      "file": "CIK0000860731-submissions-001.json",
+      "bytes": 171451
+    },
+    {
+      "file": "CIK0000860748-submissions-001.json",
+      "bytes": 208288
+    },
+    {
+      "file": "CIK0000861842-submissions-001.json",
+      "bytes": 117083
+    },
+    {
+      "file": "CIK0000861878-submissions-001.json",
+      "bytes": 120700
+    },
+    {
+      "file": "CIK0000864749-submissions-001.json",
+      "bytes": 250835
+    },
+    {
+      "file": "CIK0000865752-submissions-001.json",
+      "bytes": 102503
+    },
+    {
+      "file": "CIK0000866787-submissions-001.json",
+      "bytes": 295617
+    },
+    {
+      "file": "CIK0000868857-submissions-001.json",
+      "bytes": 135207
+    },
+    {
+      "file": "CIK0000874716-submissions-001.json",
+      "bytes": 182986
+    },
+    {
+      "file": "CIK0000874766-submissions-001.json",
+      "bytes": 225271
+    },
+    {
+      "file": "CIK0000875045-submissions-001.json",
+      "bytes": 273445
+    },
+    {
+      "file": "CIK0000875320-submissions-001.json",
+      "bytes": 310728
+    },
+    {
+      "file": "CIK0000876437-submissions-001.json",
+      "bytes": 290392
+    },
+    {
+      "file": "CIK0000877212-submissions-001.json",
+      "bytes": 151685
+    },
+    {
+      "file": "CIK0000877890-submissions-001.json",
+      "bytes": 220165
+    },
+    {
+      "file": "CIK0000879169-submissions-001.json",
+      "bytes": 254248
+    },
+    {
+      "file": "CIK0000880266-submissions-001.json",
+      "bytes": 163098
+    },
+    {
+      "file": "CIK0000880631-submissions-001.json",
+      "bytes": 50728
+    },
+    {
+      "file": "CIK0000882095-submissions-001.json",
+      "bytes": 303596
+    },
+    {
+      "file": "CIK0000882184-submissions-001.json",
+      "bytes": 157542
+    },
+    {
+      "file": "CIK0000883241-submissions-001.json",
+      "bytes": 230083
+    },
+    {
+      "file": "CIK0000884614-submissions-001.json",
+      "bytes": 132562
+    },
+    {
+      "file": "CIK0000884887-submissions-001.json",
+      "bytes": 197507
+    },
+    {
+      "file": "CIK0000885639-submissions-001.json",
+      "bytes": 307265
+    },
+    {
+      "file": "CIK0000885725-submissions-001.json",
+      "bytes": 285789
+    },
+    {
+      "file": "CIK0000886982-submissions-001.json",
+      "bytes": 325277
+    },
+    {
+      "file": "CIK0000886982-submissions-002.json",
+      "bytes": 324420
+    },
+    {
+      "file": "CIK0000886982-submissions-003.json",
+      "bytes": 319718
+    },
+    {
+      "file": "CIK0000886982-submissions-004.json",
+      "bytes": 328987
+    },
+    {
+      "file": "CIK0000886982-submissions-005.json",
+      "bytes": 322231
+    },
+    {
+      "file": "CIK0000886982-submissions-006.json",
+      "bytes": 325482
+    },
+    {
+      "file": "CIK0000886982-submissions-007.json",
+      "bytes": 324844
+    },
+    {
+      "file": "CIK0000886982-submissions-008.json",
+      "bytes": 321491
+    },
+    {
+      "file": "CIK0000886982-submissions-009.json",
+      "bytes": 326501
+    },
+    {
+      "file": "CIK0000886982-submissions-010.json",
+      "bytes": 319560
+    },
+    {
+      "file": "CIK0000886982-submissions-011.json",
+      "bytes": 324060
+    },
+    {
+      "file": "CIK0000886982-submissions-012.json",
+      "bytes": 326828
+    },
+    {
+      "file": "CIK0000886982-submissions-013.json",
+      "bytes": 323960
+    },
+    {
+      "file": "CIK0000886982-submissions-014.json",
+      "bytes": 308588
+    },
+    {
+      "file": "CIK0000886982-submissions-015.json",
+      "bytes": 308358
+    },
+    {
+      "file": "CIK0000886982-submissions-016.json",
+      "bytes": 309074
+    },
+    {
+      "file": "CIK0000886982-submissions-017.json",
+      "bytes": 313685
+    },
+    {
+      "file": "CIK0000886982-submissions-018.json",
+      "bytes": 317200
+    },
+    {
+      "file": "CIK0000886982-submissions-019.json",
+      "bytes": 314079
+    },
+    {
+      "file": "CIK0000886982-submissions-020.json",
+      "bytes": 310600
+    },
+    {
+      "file": "CIK0000886982-submissions-021.json",
+      "bytes": 307480
+    },
+    {
+      "file": "CIK0000886982-submissions-022.json",
+      "bytes": 308360
+    },
+    {
+      "file": "CIK0000886982-submissions-023.json",
+      "bytes": 307525
+    },
+    {
+      "file": "CIK0000886982-submissions-024.json",
+      "bytes": 312219
+    },
+    {
+      "file": "CIK0000886982-submissions-025.json",
+      "bytes": 309287
+    },
+    {
+      "file": "CIK0000886982-submissions-026.json",
+      "bytes": 308464
+    },
+    {
+      "file": "CIK0000886982-submissions-027.json",
+      "bytes": 314236
+    },
+    {
+      "file": "CIK0000886982-submissions-028.json",
+      "bytes": 391936
+    },
+    {
+      "file": "CIK0000886982-submissions-029.json",
+      "bytes": 408380
+    },
+    {
+      "file": "CIK0000886982-submissions-030.json",
+      "bytes": 404542
+    },
+    {
+      "file": "CIK0000886982-submissions-031.json",
+      "bytes": 408016
+    },
+    {
+      "file": "CIK0000886982-submissions-032.json",
+      "bytes": 406898
+    },
+    {
+      "file": "CIK0000886982-submissions-033.json",
+      "bytes": 404035
+    },
+    {
+      "file": "CIK0000886982-submissions-034.json",
+      "bytes": 405867
+    },
+    {
+      "file": "CIK0000886982-submissions-035.json",
+      "bytes": 404933
+    },
+    {
+      "file": "CIK0000887936-submissions-001.json",
+      "bytes": 161156
+    },
+    {
+      "file": "CIK0000888491-submissions-001.json",
+      "bytes": 223727
+    },
+    {
+      "file": "CIK0000889331-submissions-001.json",
+      "bytes": 267493
+    },
+    {
+      "file": "CIK0000891014-submissions-001.json",
+      "bytes": 308690
+    },
+    {
+      "file": "CIK0000893538-submissions-001.json",
+      "bytes": 209735
+    },
+    {
+      "file": "CIK0000895421-submissions-001.json",
+      "bytes": 397128
+    },
+    {
+      "file": "CIK0000895421-submissions-002.json",
+      "bytes": 400165
+    },
+    {
+      "file": "CIK0000895421-submissions-003.json",
+      "bytes": 434566
+    },
+    {
+      "file": "CIK0000895421-submissions-004.json",
+      "bytes": 402664
+    },
+    {
+      "file": "CIK0000895421-submissions-005.json",
+      "bytes": 399236
+    },
+    {
+      "file": "CIK0000895421-submissions-006.json",
+      "bytes": 400441
+    },
+    {
+      "file": "CIK0000895421-submissions-007.json",
+      "bytes": 411367
+    },
+    {
+      "file": "CIK0000895421-submissions-008.json",
+      "bytes": 395797
+    },
+    {
+      "file": "CIK0000895421-submissions-009.json",
+      "bytes": 395546
+    },
+    {
+      "file": "CIK0000895421-submissions-010.json",
+      "bytes": 392132
+    },
+    {
+      "file": "CIK0000895421-submissions-011.json",
+      "bytes": 392015
+    },
+    {
+      "file": "CIK0000895421-submissions-012.json",
+      "bytes": 390752
+    },
+    {
+      "file": "CIK0000895421-submissions-013.json",
+      "bytes": 389778
+    },
+    {
+      "file": "CIK0000895421-submissions-014.json",
+      "bytes": 386511
+    },
+    {
+      "file": "CIK0000895421-submissions-015.json",
+      "bytes": 375099
+    },
+    {
+      "file": "CIK0000895421-submissions-016.json",
+      "bytes": 382371
+    },
+    {
+      "file": "CIK0000895421-submissions-017.json",
+      "bytes": 377270
+    },
+    {
+      "file": "CIK0000895421-submissions-018.json",
+      "bytes": 379797
+    },
+    {
+      "file": "CIK0000895421-submissions-019.json",
+      "bytes": 366700
+    },
+    {
+      "file": "CIK0000895421-submissions-020.json",
+      "bytes": 383527
+    },
+    {
+      "file": "CIK0000895421-submissions-021.json",
+      "bytes": 374478
+    },
+    {
+      "file": "CIK0000895421-submissions-022.json",
+      "bytes": 375241
+    },
+    {
+      "file": "CIK0000895421-submissions-023.json",
+      "bytes": 372243
+    },
+    {
+      "file": "CIK0000895421-submissions-024.json",
+      "bytes": 368447
+    },
+    {
+      "file": "CIK0000895421-submissions-025.json",
+      "bytes": 386004
+    },
+    {
+      "file": "CIK0000895421-submissions-026.json",
+      "bytes": 378392
+    },
+    {
+      "file": "CIK0000895421-submissions-027.json",
+      "bytes": 372558
+    },
+    {
+      "file": "CIK0000895421-submissions-028.json",
+      "bytes": 363716
+    },
+    {
+      "file": "CIK0000895421-submissions-029.json",
+      "bytes": 336375
+    },
+    {
+      "file": "CIK0000895421-submissions-030.json",
+      "bytes": 337686
+    },
+    {
+      "file": "CIK0000895421-submissions-031.json",
+      "bytes": 332941
+    },
+    {
+      "file": "CIK0000895421-submissions-032.json",
+      "bytes": 334699
+    },
+    {
+      "file": "CIK0000895421-submissions-033.json",
+      "bytes": 333841
+    },
+    {
+      "file": "CIK0000895421-submissions-034.json",
+      "bytes": 331025
+    },
+    {
+      "file": "CIK0000895421-submissions-035.json",
+      "bytes": 326487
+    },
+    {
+      "file": "CIK0000895421-submissions-036.json",
+      "bytes": 331357
+    },
+    {
+      "file": "CIK0000895421-submissions-037.json",
+      "bytes": 328544
+    },
+    {
+      "file": "CIK0000895421-submissions-038.json",
+      "bytes": 329094
+    },
+    {
+      "file": "CIK0000895421-submissions-039.json",
+      "bytes": 329570
+    },
+    {
+      "file": "CIK0000895421-submissions-040.json",
+      "bytes": 329613
+    },
+    {
+      "file": "CIK0000896159-submissions-001.json",
+      "bytes": 292116
+    },
+    {
+      "file": "CIK0000896622-submissions-001.json",
+      "bytes": 152969
+    },
+    {
+      "file": "CIK0000896878-submissions-001.json",
+      "bytes": 312414
+    },
+    {
+      "file": "CIK0000898173-submissions-001.json",
+      "bytes": 283777
+    },
+    {
+      "file": "CIK0000898174-submissions-001.json",
+      "bytes": 151906
+    },
+    {
+      "file": "CIK0000898293-submissions-001.json",
+      "bytes": 301980
+    },
+    {
+      "file": "CIK0000899051-submissions-001.json",
+      "bytes": 294676
+    },
+    {
+      "file": "CIK0000901491-submissions-001.json",
+      "bytes": 258955
+    },
+    {
+      "file": "CIK0000906553-submissions-001.json",
+      "bytes": 179529
+    },
+    {
+      "file": "CIK0000909832-submissions-001.json",
+      "bytes": 280259
+    },
+    {
+      "file": "CIK0000910521-submissions-001.json",
+      "bytes": 220295
+    },
+    {
+      "file": "CIK0000910606-submissions-001.json",
+      "bytes": 259957
+    },
+    {
+      "file": "CIK0000910638-submissions-001.json",
+      "bytes": 171933
+    },
+    {
+      "file": "CIK0000912595-submissions-001.json",
+      "bytes": 243256
+    },
+    {
+      "file": "CIK0000912767-submissions-001.json",
+      "bytes": 331109
+    },
+    {
+      "file": "CIK0000913142-submissions-001.json",
+      "bytes": 164164
+    },
+    {
+      "file": "CIK0000913144-submissions-001.json",
+      "bytes": 199650
+    },
+    {
+      "file": "CIK0000914208-submissions-001.json",
+      "bytes": 315968
+    },
+    {
+      "file": "CIK0000914208-submissions-002.json",
+      "bytes": 333725
+    },
+    {
+      "file": "CIK0000915389-submissions-001.json",
+      "bytes": 233683
+    },
+    {
+      "file": "CIK0000915912-submissions-001.json",
+      "bytes": 236187
+    },
+    {
+      "file": "CIK0000915913-submissions-001.json",
+      "bytes": 160003
+    },
+    {
+      "file": "CIK0000916076-submissions-001.json",
+      "bytes": 318644
+    },
+    {
+      "file": "CIK0000916365-submissions-001.json",
+      "bytes": 135024
+    },
+    {
+      "file": "CIK0000918646-submissions-001.json",
+      "bytes": 234317
+    },
+    {
+      "file": "CIK0000919012-submissions-001.json",
+      "bytes": 291102
+    },
+    {
+      "file": "CIK0000922224-submissions-001.json",
+      "bytes": 315056
+    },
+    {
+      "file": "CIK0000922621-submissions-001.json",
+      "bytes": 309413
+    },
+    {
+      "file": "CIK0000927066-submissions-001.json",
+      "bytes": 322475
+    },
+    {
+      "file": "CIK0000927628-submissions-001.json",
+      "bytes": 312531
+    },
+    {
+      "file": "CIK0000927653-submissions-001.json",
+      "bytes": 238934
+    },
+    {
+      "file": "CIK0000931015-submissions-001.json",
+      "bytes": 246119
+    },
+    {
+      "file": "CIK0000933036-submissions-001.json",
+      "bytes": 122743
+    },
+    {
+      "file": "CIK0000935494-submissions-001.json",
+      "bytes": 237227
+    },
+    {
+      "file": "CIK0000935703-submissions-001.json",
+      "bytes": 316984
+    },
+    {
+      "file": "CIK0000936395-submissions-001.json",
+      "bytes": 315980
+    },
+    {
+      "file": "CIK0000936468-submissions-001.json",
+      "bytes": 254588
+    },
+    {
+      "file": "CIK0000937556-submissions-001.json",
+      "bytes": 86116
+    },
+    {
+      "file": "CIK0000939767-submissions-001.json",
+      "bytes": 237453
+    },
+    {
+      "file": "CIK0000940944-submissions-001.json",
+      "bytes": 307667
+    },
+    {
+      "file": "CIK0000943452-submissions-001.json",
+      "bytes": 229825
+    },
+    {
+      "file": "CIK0000943819-submissions-001.json",
+      "bytes": 233365
+    },
+    {
+      "file": "CIK0000944695-submissions-001.json",
+      "bytes": 231236
+    },
+    {
+      "file": "CIK0000946581-submissions-001.json",
+      "bytes": 171787
+    },
+    {
+      "file": "CIK0001002047-submissions-001.json",
+      "bytes": 224738
+    },
+    {
+      "file": "CIK0001002910-submissions-001.json",
+      "bytes": 255573
+    },
+    {
+      "file": "CIK0001003078-submissions-001.json",
+      "bytes": 279640
+    },
+    {
+      "file": "CIK0001004434-submissions-001.json",
+      "bytes": 126812
+    },
+    {
+      "file": "CIK0001004980-submissions-001.json",
+      "bytes": 329714
+    },
+    {
+      "file": "CIK0001008654-submissions-001.json",
+      "bytes": 305290
+    },
+    {
+      "file": "CIK0001013237-submissions-001.json",
+      "bytes": 143218
+    },
+    {
+      "file": "CIK0001013462-submissions-001.json",
+      "bytes": 217634
+    },
+    {
+      "file": "CIK0001013871-submissions-001.json",
+      "bytes": 314417
+    },
+    {
+      "file": "CIK0001014473-submissions-001.json",
+      "bytes": 270463
+    },
+    {
+      "file": "CIK0001015328-submissions-001.json",
+      "bytes": 296252
+    },
+    {
+      "file": "CIK0001018724-submissions-001.json",
+      "bytes": 316232
+    },
+    {
+      "file": "CIK0001018840-submissions-001.json",
+      "bytes": 249513
+    },
+    {
+      "file": "CIK0001020569-submissions-001.json",
+      "bytes": 268913
+    },
+    {
+      "file": "CIK0001020859-submissions-001.json",
+      "bytes": 171469
+    },
+    {
+      "file": "CIK0001021635-submissions-001.json",
+      "bytes": 298723
+    },
+    {
+      "file": "CIK0001022079-submissions-001.json",
+      "bytes": 230484
+    },
+    {
+      "file": "CIK0001022671-submissions-001.json",
+      "bytes": 283323
+    },
+    {
+      "file": "CIK0001024478-submissions-001.json",
+      "bytes": 311511
+    },
+    {
+      "file": "CIK0001025996-submissions-001.json",
+      "bytes": 271841
+    },
+    {
+      "file": "CIK0001031296-submissions-001.json",
+      "bytes": 321376
+    },
+    {
+      "file": "CIK0001032033-submissions-001.json",
+      "bytes": 315370
+    },
+    {
+      "file": "CIK0001032208-submissions-001.json",
+      "bytes": 311861
+    },
+    {
+      "file": "CIK0001032220-submissions-001.json",
+      "bytes": 320059
+    },
+    {
+      "file": "CIK0001035267-submissions-001.json",
+      "bytes": 222542
+    },
+    {
+      "file": "CIK0001035443-submissions-001.json",
+      "bytes": 276372
+    },
+    {
+      "file": "CIK0001037540-submissions-001.json",
+      "bytes": 310630
+    },
+    {
+      "file": "CIK0001037646-submissions-001.json",
+      "bytes": 115727
+    },
+    {
+      "file": "CIK0001037868-submissions-001.json",
+      "bytes": 216347
+    },
+    {
+      "file": "CIK0001037976-submissions-001.json",
+      "bytes": 253738
+    },
+    {
+      "file": "CIK0001038074-submissions-001.json",
+      "bytes": 242949
+    },
+    {
+      "file": "CIK0001038357-submissions-001.json",
+      "bytes": 319175
+    },
+    {
+      "file": "CIK0001039684-submissions-001.json",
+      "bytes": 340192
+    },
+    {
+      "file": "CIK0001041061-submissions-001.json",
+      "bytes": 314628
+    },
+    {
+      "file": "CIK0001042046-submissions-001.json",
+      "bytes": 221586
+    },
+    {
+      "file": "CIK0001043277-submissions-001.json",
+      "bytes": 204788
+    },
+    {
+      "file": "CIK0001043604-submissions-001.json",
+      "bytes": 190170
+    },
+    {
+      "file": "CIK0001045609-submissions-001.json",
+      "bytes": 313339
+    },
+    {
+      "file": "CIK0001045810-submissions-001.json",
+      "bytes": 242974
+    },
+    {
+      "file": "CIK0001046257-submissions-001.json",
+      "bytes": 285679
+    },
+    {
+      "file": "CIK0001046311-submissions-001.json",
+      "bytes": 317154
+    },
+    {
+      "file": "CIK0001047127-submissions-001.json",
+      "bytes": 212734
+    },
+    {
+      "file": "CIK0001047862-submissions-001.json",
+      "bytes": 309283
+    },
+    {
+      "file": "CIK0001048286-submissions-001.json",
+      "bytes": 284607
+    },
+    {
+      "file": "CIK0001048695-submissions-001.json",
+      "bytes": 296035
+    },
+    {
+      "file": "CIK0001050915-submissions-001.json",
+      "bytes": 195243
+    },
+    {
+      "file": "CIK0001051470-submissions-001.json",
+      "bytes": 262896
+    },
+    {
+      "file": "CIK0001051512-submissions-001.json",
+      "bytes": 287017
+    },
+    {
+      "file": "CIK0001053507-submissions-001.json",
+      "bytes": 254606
+    },
+    {
+      "file": "CIK0001058090-submissions-001.json",
+      "bytes": 112060
+    },
+    {
+      "file": "CIK0001058290-submissions-001.json",
+      "bytes": 310765
+    },
+    {
+      "file": "CIK0001058290-submissions-002.json",
+      "bytes": 168121
+    },
+    {
+      "file": "CIK0001059556-submissions-001.json",
+      "bytes": 246467
+    },
+    {
+      "file": "CIK0001060391-submissions-001.json",
+      "bytes": 312067
+    },
+    {
+      "file": "CIK0001060822-submissions-001.json",
+      "bytes": 135982
+    },
+    {
+      "file": "CIK0001065088-submissions-001.json",
+      "bytes": 318789
+    },
+    {
+      "file": "CIK0001065280-submissions-001.json",
+      "bytes": 315923
+    },
+    {
+      "file": "CIK0001065280-submissions-002.json",
+      "bytes": 312688
+    },
+    {
+      "file": "CIK0001065696-submissions-001.json",
+      "bytes": 153070
+    },
+    {
+      "file": "CIK0001067701-submissions-001.json",
+      "bytes": 229014
+    },
+    {
+      "file": "CIK0001069202-submissions-001.json",
+      "bytes": 313316
+    },
+    {
+      "file": "CIK0001070750-submissions-001.json",
+      "bytes": 244418
+    },
+    {
+      "file": "CIK0001070985-submissions-001.json",
+      "bytes": 220911
+    },
+    {
+      "file": "CIK0001071739-submissions-001.json",
+      "bytes": 307289
+    },
+    {
+      "file": "CIK0001075531-submissions-001.json",
+      "bytes": 171147
+    },
+    {
+      "file": "CIK0001077771-submissions-001.json",
+      "bytes": 165578
+    },
+    {
+      "file": "CIK0001078075-submissions-001.json",
+      "bytes": 110033
+    },
+    {
+      "file": "CIK0001082554-submissions-001.json",
+      "bytes": 311041
+    },
+    {
+      "file": "CIK0001084048-submissions-001.json",
+      "bytes": 149242
+    },
+    {
+      "file": "CIK0001086222-submissions-001.json",
+      "bytes": 271867
+    },
+    {
+      "file": "CIK0001090012-submissions-001.json",
+      "bytes": 190702
+    },
+    {
+      "file": "CIK0001090872-submissions-001.json",
+      "bytes": 222173
+    },
+    {
+      "file": "CIK0001093557-submissions-001.json",
+      "bytes": 262930
+    },
+    {
+      "file": "CIK0001094285-submissions-001.json",
+      "bytes": 203482
+    },
+    {
+      "file": "CIK0001096752-submissions-001.json",
+      "bytes": 231519
+    },
+    {
+      "file": "CIK0001097149-submissions-001.json",
+      "bytes": 182562
+    },
+    {
+      "file": "CIK0001100682-submissions-001.json",
+      "bytes": 232175
+    },
+    {
+      "file": "CIK0001101239-submissions-001.json",
+      "bytes": 316724
+    },
+    {
+      "file": "CIK0001102112-submissions-001.json",
+      "bytes": 180889
+    },
+    {
+      "file": "CIK0001103982-submissions-001.json",
+      "bytes": 258370
+    },
+    {
+      "file": "CIK0001108524-submissions-001.json",
+      "bytes": 307886
+    },
+    {
+      "file": "CIK0001108524-submissions-002.json",
+      "bytes": 306996
+    },
+    {
+      "file": "CIK0001108524-submissions-003.json",
+      "bytes": 307324
+    },
+    {
+      "file": "CIK0001110803-submissions-001.json",
+      "bytes": 316783
+    },
+    {
+      "file": "CIK0001111711-submissions-001.json",
+      "bytes": 248704
+    },
+    {
+      "file": "CIK0001111928-submissions-001.json",
+      "bytes": 148179
+    },
+    {
+      "file": "CIK0001113169-submissions-001.json",
+      "bytes": 250617
+    },
+    {
+      "file": "CIK0001116132-submissions-001.json",
+      "bytes": 194121
+    },
+    {
+      "file": "CIK0001120193-submissions-001.json",
+      "bytes": 232214
+    },
+    {
+      "file": "CIK0001121788-submissions-001.json",
+      "bytes": 162881
+    },
+    {
+      "file": "CIK0001122976-submissions-001.json",
+      "bytes": 219204
+    },
+    {
+      "file": "CIK0001126328-submissions-001.json",
+      "bytes": 316766
+    },
+    {
+      "file": "CIK0001128928-submissions-001.json",
+      "bytes": 138115
+    },
+    {
+      "file": "CIK0001130310-submissions-001.json",
+      "bytes": 175859
+    },
+    {
+      "file": "CIK0001133421-submissions-001.json",
+      "bytes": 323287
+    },
+    {
+      "file": "CIK0001136869-submissions-001.json",
+      "bytes": 261155
+    },
+    {
+      "file": "CIK0001136893-submissions-001.json",
+      "bytes": 289893
+    },
+    {
+      "file": "CIK0001137774-submissions-001.json",
+      "bytes": 300715
+    },
+    {
+      "file": "CIK0001137789-submissions-001.json",
+      "bytes": 328880
+    },
+    {
+      "file": "CIK0001138118-submissions-001.json",
+      "bytes": 216865
+    },
+    {
+      "file": "CIK0001140536-submissions-001.json",
+      "bytes": 311220
+    },
+    {
+      "file": "CIK0001140859-submissions-001.json",
+      "bytes": 254868
+    },
+    {
+      "file": "CIK0001142417-submissions-001.json",
+      "bytes": 221580
+    },
+    {
+      "file": "CIK0001156039-submissions-001.json",
+      "bytes": 253901
+    },
+    {
+      "file": "CIK0001158172-submissions-001.json",
+      "bytes": 166910
+    },
+    {
+      "file": "CIK0001158449-submissions-001.json",
+      "bytes": 318508
+    },
+    {
+      "file": "CIK0001158463-submissions-001.json",
+      "bytes": 279522
+    },
+    {
+      "file": "CIK0001163165-submissions-001.json",
+      "bytes": 320098
+    },
+    {
+      "file": "CIK0001163302-submissions-001.json",
+      "bytes": 214273
+    },
+    {
+      "file": "CIK0001164727-submissions-001.json",
+      "bytes": 312903
+    },
+    {
+      "file": "CIK0001169561-submissions-001.json",
+      "bytes": 162233
+    },
+    {
+      "file": "CIK0001170010-submissions-001.json",
+      "bytes": 125269
+    },
+    {
+      "file": "CIK0001174922-submissions-001.json",
+      "bytes": 123876
+    },
+    {
+      "file": "CIK0001177394-submissions-001.json",
+      "bytes": 308303
+    },
+    {
+      "file": "CIK0001179929-submissions-001.json",
+      "bytes": 275497
+    },
+    {
+      "file": "CIK0001206264-submissions-001.json",
+      "bytes": 163395
+    },
+    {
+      "file": "CIK0001224608-submissions-001.json",
+      "bytes": 196197
+    },
+    {
+      "file": "CIK0001227654-submissions-001.json",
+      "bytes": 230833
+    },
+    {
+      "file": "CIK0001260221-submissions-001.json",
+      "bytes": 239320
+    },
+    {
+      "file": "CIK0001262039-submissions-001.json",
+      "bytes": 122328
+    },
+    {
+      "file": "CIK0001267238-submissions-001.json",
+      "bytes": 196001
+    },
+    {
+      "file": "CIK0001274494-submissions-001.json",
+      "bytes": 272207
+    },
+    {
+      "file": "CIK0001276520-submissions-001.json",
+      "bytes": 241596
+    },
+    {
+      "file": "CIK0001280058-submissions-001.json",
+      "bytes": 165284
+    },
+    {
+      "file": "CIK0001280452-submissions-001.json",
+      "bytes": 315304
+    },
+    {
+      "file": "CIK0001281761-submissions-001.json",
+      "bytes": 287663
+    },
+    {
+      "file": "CIK0001283699-submissions-001.json",
+      "bytes": 309248
+    },
+    {
+      "file": "CIK0001285785-submissions-001.json",
+      "bytes": 168103
+    },
+    {
+      "file": "CIK0001286681-submissions-001.json",
+      "bytes": 124222
+    },
+    {
+      "file": "CIK0001289308-submissions-001.json",
+      "bytes": 271577
+    },
+    {
+      "file": "CIK0001289490-submissions-001.json",
+      "bytes": 110554
+    },
+    {
+      "file": "CIK0001297996-submissions-001.json",
+      "bytes": 238952
+    },
+    {
+      "file": "CIK0001306830-submissions-001.json",
+      "bytes": 211349
+    },
+    {
+      "file": "CIK0001309108-submissions-001.json",
+      "bytes": 225613
+    },
+    {
+      "file": "CIK0001318605-submissions-001.json",
+      "bytes": 126389
+    },
+    {
+      "file": "CIK0001320695-submissions-001.json",
+      "bytes": 75112
+    },
+    {
+      "file": "CIK0001324404-submissions-001.json",
+      "bytes": 182845
+    },
+    {
+      "file": "CIK0001326160-submissions-001.json",
+      "bytes": 314008
+    },
+    {
+      "file": "CIK0001326380-submissions-001.json",
+      "bytes": 90440
+    },
+    {
+      "file": "CIK0001336920-submissions-001.json",
+      "bytes": 286088
+    },
+    {
+      "file": "CIK0001341439-submissions-001.json",
+      "bytes": 212777
+    },
+    {
+      "file": "CIK0001345016-submissions-001.json",
+      "bytes": 157136
+    },
+    {
+      "file": "CIK0001357615-submissions-001.json",
+      "bytes": 141890
+    },
+    {
+      "file": "CIK0001359841-submissions-001.json",
+      "bytes": 168972
+    },
+    {
+      "file": "CIK0001365135-submissions-001.json",
+      "bytes": 81831
+    },
+    {
+      "file": "CIK0001370946-submissions-001.json",
+      "bytes": 311328
+    },
+    {
+      "file": "CIK0001373715-submissions-001.json",
+      "bytes": 249619
+    },
+    {
+      "file": "CIK0001374310-submissions-001.json",
+      "bytes": 81176
+    },
+    {
+      "file": "CIK0001381531-submissions-001.json",
+      "bytes": 191099
+    },
+    {
+      "file": "CIK0001383312-submissions-001.json",
+      "bytes": 287379
+    },
+    {
+      "file": "CIK0001385157-submissions-001.json",
+      "bytes": 282559
+    },
+    {
+      "file": "CIK0001390777-submissions-001.json",
+      "bytes": 310527
+    },
+    {
+      "file": "CIK0001393311-submissions-001.json",
+      "bytes": 153355
+    },
+    {
+      "file": "CIK0001393612-submissions-001.json",
+      "bytes": 202121
+    },
+    {
+      "file": "CIK0001396009-submissions-001.json",
+      "bytes": 164391
+    },
+    {
+      "file": "CIK0001402057-submissions-001.json",
+      "bytes": 108845
+    },
+    {
+      "file": "CIK0001403161-submissions-001.json",
+      "bytes": 117878
+    },
+    {
+      "file": "CIK0001405495-submissions-001.json",
+      "bytes": 201216
+    },
+    {
+      "file": "CIK0001408198-submissions-001.json",
+      "bytes": 83482
+    },
+    {
+      "file": "CIK0001410636-submissions-001.json",
+      "bytes": 95014
+    },
+    {
+      "file": "CIK0001413329-submissions-001.json",
+      "bytes": 170044
+    },
+    {
+      "file": "CIK0001418091-submissions-001.json",
+      "bytes": 56719
+    },
+    {
+      "file": "CIK0001418135-submissions-001.json",
+      "bytes": 166001
+    },
+    {
+      "file": "CIK0001428336-submissions-001.json",
+      "bytes": 33328
+    },
+    {
+      "file": "CIK0001430602-submissions-001.json",
+      "bytes": 136256
+    },
+    {
+      "file": "CIK0001442145-submissions-001.json",
+      "bytes": 105312
+    },
+    {
+      "file": "CIK0001451809-submissions-001.json",
+      "bytes": 11032
+    },
+    {
+      "file": "CIK0001467858-submissions-001.json",
+      "bytes": 187123
+    },
+    {
+      "file": "CIK0001469367-submissions-001.json",
+      "bytes": 75189
+    },
+    {
+      "file": "CIK0001475922-submissions-001.json",
+      "bytes": 115248
+    },
+    {
+      "file": "CIK0001489393-submissions-001.json",
+      "bytes": 132241
+    },
+    {
+      "file": "CIK0001492298-submissions-001.json",
+      "bytes": 96456
+    },
+    {
+      "file": "CIK0001492633-submissions-001.json",
+      "bytes": 178160
+    },
+    {
+      "file": "CIK0001492691-submissions-001.json",
+      "bytes": 78452
+    },
+    {
+      "file": "CIK0001506307-submissions-001.json",
+      "bytes": 91290
+    },
+    {
+      "file": "CIK0001510295-submissions-001.json",
+      "bytes": 140488
+    },
+    {
+      "file": "CIK0001519751-submissions-001.json",
+      "bytes": 60726
+    },
+    {
+      "file": "CIK0001520006-submissions-001.json",
+      "bytes": 100543
+    },
+    {
+      "file": "CIK0001524358-submissions-001.json",
+      "bytes": 125089
+    },
+    {
+      "file": "CIK0001524472-submissions-001.json",
+      "bytes": 49637
+    },
+    {
+      "file": "CIK0001534701-submissions-001.json",
+      "bytes": 46841
+    },
+    {
+      "file": "CIK0001539838-submissions-001.json",
+      "bytes": 78470
+    },
+    {
+      "file": "CIK0001551152-submissions-001.json",
+      "bytes": 77335
+    },
+    {
+      "file": "CIK0001551182-submissions-001.json",
+      "bytes": 67439
+    },
+    {
+      "file": "CIK0001555280-submissions-001.json",
+      "bytes": 174629
+    },
+    {
+      "file": "CIK0001567892-submissions-001.json",
+      "bytes": 71258
+    },
+    {
+      "file": "CIK0001571123-submissions-001.json",
+      "bytes": 53724
+    },
+    {
+      "file": "CIK0001571949-submissions-001.json",
+      "bytes": 129518
+    },
+    {
+      "file": "CIK0001573516-submissions-001.json",
+      "bytes": 53644
+    },
+    {
+      "file": "CIK0001575515-submissions-001.json",
+      "bytes": 38013
+    },
+    {
+      "file": "CIK0001579241-submissions-001.json",
+      "bytes": 63819
+    },
+    {
+      "file": "CIK0001585364-submissions-001.json",
+      "bytes": 65382
+    },
+    {
+      "file": "CIK0001591698-submissions-001.json",
+      "bytes": 68397
+    },
+    {
+      "file": "CIK0001596532-submissions-001.json",
+      "bytes": 186226
+    },
+    {
+      "file": "CIK0001597033-submissions-001.json",
+      "bytes": 27556
+    },
+    {
+      "file": "CIK0001601046-submissions-001.json",
+      "bytes": 35467
+    },
+    {
+      "file": "CIK0001601712-submissions-001.json",
+      "bytes": 205572
+    },
+    {
+      "file": "CIK0001604778-submissions-001.json",
+      "bytes": 64450
+    },
+    {
+      "file": "CIK0001613103-submissions-001.json",
+      "bytes": 45416
+    },
+    {
+      "file": "CIK0001618921-submissions-001.json",
+      "bytes": 15696
+    },
+    {
+      "file": "CIK0001627223-submissions-001.json",
+      "bytes": 862
+    },
+    {
+      "file": "CIK0001633917-submissions-001.json",
+      "bytes": 39405
+    },
+    {
+      "file": "CIK0001633978-submissions-001.json",
+      "bytes": 55081
+    },
+    {
+      "file": "CIK0001652044-submissions-001.json",
+      "bytes": 276200
+    },
+    {
+      "file": "CIK0001674910-submissions-001.json",
+      "bytes": 4278
+    },
+    {
+      "file": "CIK0001682852-submissions-001.json",
+      "bytes": 80781
+    },
+    {
+      "file": "CIK0001722684-submissions-001.json",
+      "bytes": 18116
+    },
+    {
+      "file": "CIK0001794515-submissions-001.json",
+      "bytes": 58916
+    },
+    {
+      "file": "CIK0001811074-submissions-001.json",
+      "bytes": 113618
+    }
+  ]
+}

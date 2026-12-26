@@ -68,6 +68,15 @@ def market_caps(view) -> pd.Series:
     return today.set_index("key")["market_cap"].astype(float).reindex(view.keys())
 
 
+def market_cap_counts(view) -> pd.DataFrame:
+    """Where the share count under each name's market cap came from, and how many days before the view's day it describes: `share_count_source` and
+    `share_count_age_days`; blank where the name has no market cap. A quarter's average (share_classes.AVERAGE) is not a count on a day, and can be up to
+    280 days old where another is at most 200."""
+    table = view.table("market_caps")
+    today = table[(table["date"] == view.as_of).to_numpy()]
+    return today.set_index("key")[["share_count_source", "share_count_age_days"]].reindex(view.keys())
+
+
 def share_by_tag(tags) -> dict:
     """{tag: the share (%) of values that came from it}, from the `tag` columns of the months a feature was made on. A findings
     report on the level of an item in filed_figures.SAY_THE_TAGS gives it."""
@@ -250,4 +259,4 @@ def _on_the_days_basis(view, chosen: pd.DataFrame, rows: pd.DataFrame, whose: di
     return out
 
 
-__all__ = ["figures", "market_caps", "share_by_tag", "filed_figures"]
+__all__ = ["figures", "market_caps", "market_cap_counts", "share_by_tag","filed_figures"]

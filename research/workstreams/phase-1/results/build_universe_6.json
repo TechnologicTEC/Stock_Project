@@ -1,0 +1,728 @@
+{
+  "run": {
+    "repo_commit": "16bd64e91b852463f3f76cee200d8cb68306e224",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "market_cap_version": "v1",
+  "acceptance_rule": "C",
+  "shell_under_shares": 100000,
+  "plausible_dollars": [
+    200000000.0,
+    20000000000000.0
+  ],
+  "average_max_age_days": 280,
+  "adv_days": 21,
+  "max_price_age_days": 14,
+  "indexes": {
+    "sp500": {
+      "rows_in": 66547,
+      "rows_out": 66547,
+      "months": 132,
+      "members_a_month": [
+        503,
+        505
+      ],
+      "companies": 726,
+      "names": 723,
+      "all": {
+        "rows": 66547,
+        "no_company_number_pct": 0.1,
+        "no_price_pct": 1.6,
+        "stale_price_pct": 0.0,
+        "no_market_cap_pct": 4.1,
+        "no_dollar_volume_pct": 1.6
+      },
+      "no_market_cap_why": {
+        "no close on the day": 1046,
+        "more than one class of share and no ruling gives a count": 465,
+        "a deal was completed after the day the count describes, within 24 months of an S-4": 386,
+        "the newest count is over 200 days old": 325,
+        "more than one class of share: its ruling gives no count in age on the day": 215,
+        "no count filed by the day under either source": 114,
+        "no SEC company number or no facts file": 67,
+        "a newer count waits for the next filing to repeat it": 50,
+        "price x count is outside $0.2 billion to $20 trillion": 33,
+        "the newest count is pending and the last accepted count is over 200 days old": 20
+      },
+      "share_count_source": {
+        "cover page": 60314,
+        "quarter's average (more than one class of share)": 3337,
+        "engine tag": 384,
+        "its reports' cover counts: class A x 1,500 + class B": 131,
+        "the company's own as-converted total": 129
+      },
+      "share_count_how": {
+        "the newest count, accepted": 60648,
+        "the ruling for names with more than one class of share": 3597,
+        "the last accepted count: the newest is pending": 50
+      },
+      "the_plausibility_check_took_the_market_cap_from": {
+        "name_months": 33,
+        "names": 10,
+        "under_the_range": 33,
+        "over_the_range": 0,
+        "by_name": [
+          [
+            "BKR",
+            6
+          ],
+          [
+            "CCL",
+            6
+          ],
+          [
+            "FTI",
+            4
+          ],
+          [
+            "DXC",
+            4
+          ],
+          [
+            "VTRS",
+            4
+          ],
+          [
+            "AMCR",
+            3
+          ],
+          [
+            "CTVA",
+            2
+          ],
+          [
+            "ECHO",
+            2
+          ],
+          [
+            "DOW",
+            1
+          ],
+          [
+            "SW",
+            1
+          ]
+        ]
+      },
+      "by_year": {
+        "2016": {
+          "rows": 6056,
+          "no_company_number_pct": 0.2,
+          "no_price_pct": 9.2,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 12.2,
+          "no_dollar_volume_pct": 9.2
+        },
+        "2017": {
+          "rows": 6060,
+          "no_company_number_pct": 0.2,
+          "no_price_pct": 1.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 4.0,
+          "no_dollar_volume_pct": 1.0
+        },
+        "2018": {
+          "rows": 6060,
+          "no_company_number_pct": 0.2,
+          "no_price_pct": 1.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 4.0,
+          "no_dollar_volume_pct": 1.0
+        },
+        "2019": {
+          "rows": 6060,
+          "no_company_number_pct": 0.2,
+          "no_price_pct": 1.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 4.1,
+          "no_dollar_volume_pct": 1.0
+        },
+        "2020": {
+          "rows": 6060,
+          "no_company_number_pct": 0.2,
+          "no_price_pct": 1.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.4,
+          "no_dollar_volume_pct": 1.0
+        },
+        "2021": {
+          "rows": 6060,
+          "no_company_number_pct": 0.2,
+          "no_price_pct": 1.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.7,
+          "no_dollar_volume_pct": 1.0
+        },
+        "2022": {
+          "rows": 6046,
+          "no_company_number_pct": 0.1,
+          "no_price_pct": 0.8,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.4,
+          "no_dollar_volume_pct": 0.8
+        },
+        "2023": {
+          "rows": 6036,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.6,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.2,
+          "no_dollar_volume_pct": 0.6
+        },
+        "2024": {
+          "rows": 6037,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.6,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.2,
+          "no_dollar_volume_pct": 0.6
+        },
+        "2025": {
+          "rows": 6036,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.6,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.4,
+          "no_dollar_volume_pct": 0.6
+        },
+        "2026": {
+          "rows": 6036,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.6,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.5,
+          "no_dollar_volume_pct": 0.6
+        }
+      },
+      "by_sector": {
+        "Banks / Financials": {
+          "rows": 8260,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.6,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Biotech / Pharma": {
+          "rows": 3442,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 1.5,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Energy": {
+          "rows": 3321,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 1.1,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 5.3,
+          "no_dollar_volume_pct": 1.1
+        },
+        "General": {
+          "rows": 3082,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 1.8,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Healthcare Services": {
+          "rows": 4354,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 1.4,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Industrials / Materials": {
+          "rows": 13227,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 1.8,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Real Estate / REITs": {
+          "rows": 4000,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.6,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.5,
+          "no_dollar_volume_pct": 0.6
+        },
+        "Retail / Consumer": {
+          "rows": 11133,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 1.5,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 5.7,
+          "no_dollar_volume_pct": 1.5
+        },
+        "Technology / Software": {
+          "rows": 9464,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 2.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.9,
+          "no_dollar_volume_pct": 2.0
+        },
+        "Telecom / Media": {
+          "rows": 2123,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 13.3,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 31.3,
+          "no_dollar_volume_pct": 13.3
+        },
+        "Utilities": {
+          "rows": 3994,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.8,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 1.8,
+          "no_dollar_volume_pct": 0.8
+        },
+        "sector not known": {
+          "rows": 147,
+          "no_company_number_pct": 52.4,
+          "no_price_pct": 53.1,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 88.4,
+          "no_dollar_volume_pct": 53.1
+        }
+      },
+      "the_names_with_no_price_most": [
+        [
+          "GOOG",
+          132
+        ],
+        [
+          "NWS",
+          132
+        ],
+        [
+          "FOX",
+          93
+        ],
+        [
+          "DISCK",
+          76
+        ],
+        [
+          "UA",
+          74
+        ],
+        [
+          "TFCF",
+          39
+        ],
+        [
+          "A",
+          1
+        ],
+        [
+          "AA",
+          1
+        ],
+        [
+          "AAL",
+          1
+        ],
+        [
+          "AAP",
+          1
+        ],
+        [
+          "AAPL",
+          1
+        ],
+        [
+          "ABBV",
+          1
+        ],
+        [
+          "ABT",
+          1
+        ],
+        [
+          "ACE",
+          1
+        ],
+        [
+          "ACN",
+          1
+        ]
+      ],
+      "the_names_with_a_stale_price_most": []
+    },
+    "sp400": {
+      "rows_in": 52800,
+      "rows_out": 52800,
+      "months": 132,
+      "members_a_month": [
+        400,
+        400
+      ],
+      "companies": 898,
+      "names": 889,
+      "all": {
+        "rows": 52800,
+        "no_company_number_pct": 0.0,
+        "no_price_pct": 0.8,
+        "stale_price_pct": 0.0,
+        "no_market_cap_pct": 4.1,
+        "no_dollar_volume_pct": 0.8
+      },
+      "no_market_cap_why": {
+        "more than one class of share and no ruling gives a count": 595,
+        "no close on the day": 400,
+        "no SEC company number or no facts file": 323,
+        "a deal was completed after the day the count describes, within 24 months of an S-4": 248,
+        "no count filed by the day under either source": 239,
+        "the newest count is over 200 days old": 135,
+        "more than one class of share: its ruling gives no count in age on the day": 119,
+        "the newest count is pending and the last accepted count is over 200 days old": 37,
+        "a newer count waits for the next filing to repeat it": 30,
+        "price x count is outside $0.2 billion to $20 trillion": 23,
+        "the price is over 14 days old": 2
+      },
+      "share_count_source": {
+        "cover page": 48337,
+        "quarter's average (more than one class of share)": 2356,
+        "engine tag": 257
+      },
+      "share_count_how": {
+        "the newest count, accepted": 48564,
+        "the ruling for names with more than one class of share": 2356,
+        "the last accepted count: the newest is pending": 30
+      },
+      "the_plausibility_check_took_the_market_cap_from": {
+        "name_months": 23,
+        "names": 6,
+        "under_the_range": 19,
+        "over_the_range": 4,
+        "by_name": [
+          [
+            "ECHO",
+            12
+          ],
+          [
+            "HXL",
+            4
+          ],
+          [
+            "AZPN",
+            3
+          ],
+          [
+            "KNF",
+            2
+          ],
+          [
+            "ARRS",
+            1
+          ],
+          [
+            "SUNE",
+            1
+          ]
+        ]
+      },
+      "by_year": {
+        "2016": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 8.3,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 12.1,
+          "no_dollar_volume_pct": 8.3
+        },
+        "2017": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.8,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2018": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.5,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2019": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.2,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2020": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.8,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2021": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.6,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2022": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.2,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2023": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.7,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2024": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.3,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2025": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 4.2,
+          "no_dollar_volume_pct": 0.0
+        },
+        "2026": {
+          "rows": 4800,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.0,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 4.3,
+          "no_dollar_volume_pct": 0.0
+        }
+      },
+      "by_sector": {
+        "Banks / Financials": {
+          "rows": 7945,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 5.3,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Biotech / Pharma": {
+          "rows": 1859,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.5,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 1.1,
+          "no_dollar_volume_pct": 0.5
+        },
+        "Energy": {
+          "rows": 2373,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.8,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.8,
+          "no_dollar_volume_pct": 0.8
+        },
+        "General": {
+          "rows": 2527,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.8,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.3,
+          "no_dollar_volume_pct": 0.8
+        },
+        "Healthcare Services": {
+          "rows": 2788,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.8,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 2.1,
+          "no_dollar_volume_pct": 0.8
+        },
+        "Industrials / Materials": {
+          "rows": 13078,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.5,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Real Estate / REITs": {
+          "rows": 4623,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.8,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 1.9,
+          "no_dollar_volume_pct": 0.8
+        },
+        "Retail / Consumer": {
+          "rows": 7940,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.7,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 4.4,
+          "no_dollar_volume_pct": 0.7
+        },
+        "Technology / Software": {
+          "rows": 6039,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.9,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 3.3,
+          "no_dollar_volume_pct": 0.9
+        },
+        "Telecom / Media": {
+          "rows": 1225,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 1.1,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 9.7,
+          "no_dollar_volume_pct": 1.1
+        },
+        "Utilities": {
+          "rows": 2149,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.9,
+          "stale_price_pct": 0.1,
+          "no_market_cap_pct": 1.8,
+          "no_dollar_volume_pct": 1.0
+        },
+        "sector not known": {
+          "rows": 254,
+          "no_company_number_pct": 0.0,
+          "no_price_pct": 0.8,
+          "stale_price_pct": 0.0,
+          "no_market_cap_pct": 100.0,
+          "no_dollar_volume_pct": 0.8
+        }
+      },
+      "the_names_with_no_price_most": [
+        [
+          "ACC",
+          1
+        ],
+        [
+          "ACIW",
+          1
+        ],
+        [
+          "ACM",
+          1
+        ],
+        [
+          "AEO",
+          1
+        ],
+        [
+          "AFG",
+          1
+        ],
+        [
+          "AGCO",
+          1
+        ],
+        [
+          "AHL",
+          1
+        ],
+        [
+          "AJG",
+          1
+        ],
+        [
+          "AKRX",
+          1
+        ],
+        [
+          "ALB",
+          1
+        ],
+        [
+          "ALEX",
+          1
+        ],
+        [
+          "ALGN",
+          1
+        ],
+        [
+          "ALK",
+          1
+        ],
+        [
+          "AMCX",
+          1
+        ],
+        [
+          "AMD",
+          1
+        ]
+      ],
+      "the_names_with_a_stale_price_most": [
+        [
+          "BKH",
+          1
+        ],
+        [
+          "NWE",
+          1
+        ]
+      ]
+    }
+  },
+  "names_with_more_than_one_class_by_ruling": {
+    "average": {
+      "name_months": 6366,
+      "with a count from its ruling": 6020,
+      "no count from its ruling": 346
+    },
+    "berkshire": {
+      "name_months": 132,
+      "with a count from its ruling": 132
+    },
+    "none": {
+      "name_months": 1065,
+      "no count from its ruling": 1065
+    },
+    "visa": {
+      "name_months": 132,
+      "no count from its ruling": 3,
+      "with a count from its ruling": 129
+    }
+  },
+  "the_73_names_average_against_the_ordinary_count_it_replaces": {
+    "name_months_with_both": 302,
+    "ordinary over average between 10% and 2x": 109,
+    "ordinary over average within 2%": 59,
+    "ordinary over average beyond 2x": 16,
+    "ordinary over average between 2% and 10%": 118
+  },
+  "names_with_a_piece_that_has_no_split_adjusted_file": []
+}
