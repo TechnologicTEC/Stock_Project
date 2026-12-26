@@ -2618,3 +2618,33 @@ On arrival: the working copy clean at `4ceca9d`, rulings Q to Y in the hand-over
 > BB. For Aimco in February 2019 and November 2020, check whether a reverse split came with the dividend, and whether the lab carries it. The two are put right together, or not at all.
 
 And: "The pull's own check of a first close is run on the 14 closes already on disk too. One that fails is read, never let through."
+
+## 2026-12-26 · Lead · THE RETURNS, PART B, FIRST HALF: 54 days of 41 keys put right, nothing else moved, six events stay out by name. Stopped, not pushed (first commit 7:59pm, written from 8:35pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `ad8f0b1` ruling Y, `CLAUDE.md`. `f7ca77d` the rulings, in the log and the changelog.
+- `7a36d54` 30 calls at SEC (27, then 3, each after its dry run) and what each filing says, before any price was changed.
+- `1748656` the first closes' script and the comparison of every key, before their runs. Then 26 calls at Alpaca (8:18pm NZ).
+- `12613bc` the fixes, tests first; the four checks taught the new rulings; their earlier results renamed `_run1`, since prices changed. The recorded runs were made from it.
+- `88aed3c` the results of the checks, the planted faults and the holds, and the Phase 3 list.
+- The commit that holds this line: report 02d's Part B, the measure of ruling V, the known limits and the hand-over.
+
+**Numbers** (`phase_2/results/returns_b_*.json`, `returns_events.json`, `returns_opposite.json`)
+- 3,256,220 key days compared: 54 changed, 54 ruled, each within 0.05 points of what was ruled. For momentum 43 of them, for a share count 17.
+- Holds changed to May 2024: 18, 56, 116 and 233 in the S&P 500, 23, 63, 113 and 241 in the S&P 400. The middle change is 4% to 7%, the largest 138%.
+- 28 of 29 first closes pass the pull's check. Three planted faults, each seen by at least two of the checks.
+- Stay out: Pfizer, Starwood, Realty Income, Occidental, GameStop, Park.
+
+**Failed, or not as it should be**
+- A commit of the records was refused by the hook: the new test for ruling Y was in the working copy and `CLAUDE.md` not yet changed (`test_a_session_pushes_its_own_finished_branch_and_never_merges`). It was committed after ruling Y.
+- The message of the fixes' commit said "48 keys" before anyone had counted. The commit was stopped while the hook ran, before it was made, and sent again with 41, counted.
+- `returns_b_filings.py` and the SEC calls were run before that script was committed. The calls are in its result files.
+- `returns_b_holds.py`, `returns_b_plants.py` and `returns_b_own_amount.py` were written before their tests, which were not seen to fail first.
+- FBHS lacks the MasterBrand row of FBIN: the same-company check found it once the later key had one. It touches nothing.
+- Kellogg and W. P. Carey cannot be measured on the files on disk, as ruling V asks: their new companies' closes are not there.
+
+**Not done**
+- No entry, gate, baseline, bound or table. The control table still holds the old momentum. Nothing is pushed.
+
+**Waiting on the owner**
+- Pfizer's, Starwood's and Occidental's days, one SEC report each, and whether an out-of-date copy of SEC's list counts against Realty Income's. The second half waits for the lab's own stock lists and the engine pin, on `main`.

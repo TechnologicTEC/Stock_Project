@@ -10719,3 +10719,27 @@ filing that would settle them." Rulings I to L are in `HANDOFF.md`.
 > BB. For Aimco in February 2019 and November 2020, check whether a reverse split came with the dividend, and whether the lab carries it. The two are put right together, or not at all.
 
 And: "The pull's own check of a first close is run on the 14 closes already on disk too. One that fails is read, never let through."
+
+**What was done by them** (written from 8:36pm NZ, from the clock; figures and reasons in report 02d, Part B)
+
+| What changed | Where | Why |
+|---|---|---|
+| `CLAUDE.md` says a research session may push its own finished branch | `CLAUDE.md`, `test_the_words.py` | Y |
+| 30 filings saved whole, their sentences quoted, each event decided | `phase_2/returns_b_said.csv`, `returns_b_decided.csv` | R, S, T, Z |
+| 26 answers at Alpaca, and the pull's check on 29 closes | `results/returns_b_first_closes.json` | R |
+| 24 hand-outs take the engine's factor, in both kinds of closes | `phase-1/spin_offs_in_no_list.csv` | Q, R |
+| 15 stock dividends, Charter's exchange, DWDP and Enovis; Trane from "as is" to the engine's factor | `phase-1/split_list_fixes.csv` | Q, T, AA |
+| 17 single days: a dividend once, or a holder's day | `phase_2/days_as_ruled.csv`, `lab/days_as_ruled.py`, `lab/prices.py` | Q, S, U, AA, BB |
+| The 13 spin-offs from June 2024 on, by name | `registry/ws-00.yaml`, `phase_3_list` | V |
+| The four checks know the new table; `returns_events` names a ruled day that is still wrong | `phase_2/returns_*.py`; earlier results `_run1` | The session's prompt |
+
+**Readings settled by the lead, for the owner to strike**
+- An event's day is the day named where it began at 12:01 a.m. or the new shares traded "regular way"; the next trading day where it was completed on a day; and by the exchange's rule from the record day for a dividend.
+- Where the filing's day and the close do not agree (Starwood), or the filing's day and the vendor's do not (Pfizer), the filing does not give the day, and the event stays out.
+- Lennar's is a stock dividend of another class. It adds no share of the class held, so it goes in as a hand-out and scales no count.
+- Aimco's 2.02 a share is on the shares after its reverse split, by the cash and shares its report gives.
+- Rulings S and Q take a dividend out once in the vendor's own way, so Chord's day stays 0.3 points over a holder's.
+- The later ruling on Aimco's day of 2020 takes the place of the older one in the code. The older table is not touched.
+- FBHS is left, as HLS and OAS are: nothing of its reads across the day.
+
+**Not changed**: any price file as pulled, any other row of an older table, any recorded entry, the universe table, the control table.

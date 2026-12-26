@@ -199,3 +199,138 @@ HLS was last a member in December 2017 and OAS in November 2019, so both are kno
 6. **Large cash dividends** (Section 5): put right DPS, GEN, AIV, MLI and VC, or a known limit?
 7. **The 16 spin-offs carried at Alpaca's own amount**, 3 of them before June 2024 (Kellogg, MDU and W. P. Carey). The rule of 8 Dec would give them the engine's factor once terms and a close are cited. MDU's, by the typed rate, is 0.9 points off. A known limit?
 8. **The 969 unread reports**: a known limit?
+
+# Part B, first half: the prices put right
+
+Written on 26 Dec 2026, from 8:33pm NZ (from the clock), by rulings Q to BB (`research/HANDOFF.md`, word for word). Part A above stays as it was written; its own results are the files `returns_*_run1.json`. No entry, gate, baseline or
+bound was run and no table was made. `tests/research/test_report_02d_b.py` holds the tables below to the result files.
+
+## B.1 Bottom line
+
+- **54 days of 41 keys are put right, and nothing else moved.** Over all 3,256,220 key days of 1,416 keys, 54 changed: exactly the 54 that a ruling names (`returns_b_every_key.json`).
+- **Each now gives what a holder had.** The largest gap left is Chord's, 0.3 points, since ruling S takes its dividend out once and nothing else.
+- **Six events stay out and are named** (B.3). Three of them are real money on days that cross holds: Pfizer (5.4%), Starwood (about 7.6%) and Realty Income (about 2.3%). One report each may settle Pfizer and Starwood; Realty Income needs a word on a ticker list.
+- **Of the member holds of 252 trading days entered to May 2024, 233 changed in the S&P 500 and 241 in the S&P 400**, by 5.6% and 5.0% in the middle case (B.5).
+- **Calls**: 30 at SEC (27, then 3) and 26 at Alpaca, each after its dry run.
+
+## B.2 Every day put right
+
+The closes are as traded, the day before and the day. "Handed out" is what one share, as it was after the day, came with. The last column is worked out from the terms and the closes alone, and not by the lab's code.
+
+| Key | Day | Ruling | Closes | What one old share became or came with | The lab's day before | The lab's day now | A holder's day |
+|---|---|---|---|---|---|---|---|
+| YUM | 1 Nov 2016 | Q | 86.28, 60.69 | 1 YUMC at 26.19 | -29.7% | +0.7% | +0.7% |
+| CTXS | 1 Feb 2017 | Q | 91.19, 71.24 | 0.171844291 LOGM at 106.60 | -21.9% | -1.8% | -1.8% |
+| ASH | 15 May 2017 | Q | 121.75, 62.93 | 2.745338 VVV at 22.96 | -48.3% | +3.5% | +3.5% |
+| PNR | 1 May 2018 | Q | 67.28, 44.82 | 1 NVT at 22.72 | -33.4% | +0.4% | +0.4% |
+| DWDP | 3 Jun 2019 | Q | 30.52, 76.10 | 1 CTVA at 24.81, 1/3 share | +149.3% | +10.2% | +10.2% |
+| KAR | 28 Jun 2019 | Q | 62.08, 25.00 | 1 IAA at 38.78 | -59.7% | +2.7% | +2.7% |
+| SNX | 1 Dec 2020 | Q | 160.31, 76.02 | 1 CNXC at 105.00 | -52.6% | +12.9% | +12.9% |
+| XPO | 2 Aug 2021 | Q | 138.69, 83.95 | 1 GXO at 63.07 | -39.5% | +6.0% | +6.0% |
+| ZD | 8 Oct 2021 | Q | 142.84, 114.10 | 1/3 CCSI at 64.88 | -20.1% | -5.0% | -5.0% |
+| ENOV | 5 Apr 2022 | Q | 39.06, 70.45 | 1 ESAB at 44.88, 1/3 share | -39.9% | -1.6% | -1.6% |
+| VYX | 17 Oct 2023 | Q | 27.08, 16.18 | 1/2 NATL at 21.34 | -40.3% | -0.8% | -0.8% |
+| WYN | 1 Jun 2018 | R | 108.44, 48.71 | 1 WH at 61.40 | -55.1% | +1.5% | +1.5% |
+| TNL | 1 Jun 2018 | R | 108.44, 48.71 | 1 WH at 61.40 | -55.1% | +1.5% | +1.5% |
+| JCI | 31 Oct 2016 | R | 43.76, 40.32 | 1/10 ADNT at 45.51 | -7.9% | +2.5% | +2.5% |
+| BIIB | 2 Feb 2017 | R | 281.69, 264.23 | 1/2 BIVV at 44.98 | -6.2% | +1.8% | +1.8% |
+| KLXI | 17 Sep 2018 | R | 73.60, 62.42 | 0.4 KLXE at 29.99 | -15.2% | +1.1% | +1.1% |
+| SPWR | 27 Aug 2020 | R | 13.62, 11.04 | 1/8 MAXN at 19.00 | -18.9% | -1.5% | -1.5% |
+| MRK | 3 Jun 2021 | R | 75.87, 73.91 | 1/10 OGN at 37.00 | -2.6% | +2.3% | +2.3% |
+| IP | 1 Oct 2021 | R | 55.92, 53.26 | 1/11 SLVM at 33.00 | -4.8% | +0.6% | +0.6% |
+| IBM | 4 Nov 2021 | R | 127.13, 120.85 | 1/5 KD at 26.38 | -4.9% | -0.8% | -0.8% |
+| ZBH | 1 Mar 2022 | R | 127.19, 124.14 | 1/10 ZIMV at 25.53 | -2.4% | -0.4% | -0.4% |
+| BDX | 1 Apr 2022 | R | 266.00, 262.50 | 1/5 EMBC at 30.50 | -1.3% | +1.0% | +1.0% |
+| FNF | 1 Dec 2022 | R | 40.36, 38.54 | 68/1000 FG at 19.13 | -4.5% | -1.3% | -1.3% |
+| FBIN | 15 Dec 2022 | R | 61.90, 57.62 | 1 MBC at 7.70 | -6.9% | +5.5% | +5.5% |
+| JEF | 17 Jan 2023 | R | 40.47, 38.32 | 1/8.49668 VTS at 14.40 | -5.3% | -1.1% | -1.1% |
+| LEN | 9 Nov 2017 | R | 58.56, 58.93 | 1/50 LEN.B at 49.88 | +0.6% | +2.3% | +2.3% |
+| TT | 2 Mar 2020 | T | 129.04, 100.55 | 0.8824 IR at 32.80 | -11.4% | +0.4% | +0.4% |
+| CBSH | 30 Nov 2016 | Q | 57.50, 54.81 | 1.05 share, $0.225 | -4.3% | +0.5% | +0.5% |
+| CBSH | 29 Nov 2017 | Q | 58.33, 57.13 | 1.05 share, $0.225 | -1.7% | +3.2% | +3.2% |
+| CBSH | 29 Nov 2018 | Q | 66.28, 62.09 | 1.05 share, $0.235 | -6.0% | -1.3% | -1.3% |
+| CBSH | 2 Dec 2019 | Q | 67.03, 63.55 | 1.05 share, $0.26 | -4.8% | -0.1% | -0.1% |
+| CBSH | 1 Dec 2020 | Q | 65.96, 63.12 | 1.05 share, $0.27 | -2.3% | +0.9% | +0.9% |
+| CBSH | 1 Dec 2021 | Q | 69.80, 65.25 | 1.05 share, $0.2625 | -4.7% | -1.5% | -1.5% |
+| CBSH | 1 Dec 2022 | Q | 74.92, 70.80 | 1.05 share, $0.265 | -3.8% | -0.4% | -0.4% |
+| CBSH | 1 Dec 2023 | Q | 50.57, 49.53 | 1.05 share, $0.27 | +0.5% | +3.4% | +3.4% |
+| CBSH | 3 Dec 2024 | Q | 73.15, 68.75 | 1.05 share, $0.27 | -4.3% | -1.0% | -0.9% |
+| CBSH | 2 Dec 2025 | Q | 54.50, 50.59 | 1.05 share, $0.275 | -4.9% | -2.0% | -2.0% |
+| TR | 4 Mar 2016 | Q | 34.00, 33.45 | 1.03 share, $0.09 | -1.4% | +1.6% | +1.6% |
+| TR | 3 Mar 2017 | Q | 39.65, 38.05 | 1.03 share, $0.09 | -3.8% | -0.9% | -0.9% |
+| TR | 5 Mar 2018 | Q | 33.85, 32.15 | 1.03 share, $0.09 | -4.8% | -1.9% | -1.9% |
+| TR | 4 Mar 2019 | Q | 37.09, 36.45 | 1.03 share, $0.09 | -1.5% | +1.5% | +1.5% |
+| MDC | 2 Dec 2016 | Q | 26.59, 25.45 | 1.05 share | -4.3% | +0.5% | +0.5% |
+| CHTR | 18 May 2016 | AA | 203.36, 227.41 | 0.9042 share | +11.8% | +1.1% | +1.1% |
+| WTW | 30 Dec 2021 | S | 238.43, 237.12 | $0.80 | +3.8% | -0.2% | -0.2% |
+| CHRD | 1 Jul 2022 | S | 121.65, 109.30 | $15 | +4.1% | +2.5% | +2.2% |
+| HR | 21 Jul 2022 | S | 29.19, 24.51 | $4.82 | +25.4% | +0.6% | +0.5% |
+| VC | 25 Jan 2016 | U | 103.15, 62.12 | $43.40 | +4.0% | +2.3% | +2.3% |
+| MLI | 10 Mar 2017 | U | 38.93, 33.18 | $8 | +7.3% | +5.8% | +5.8% |
+| DPS | 10 Jul 2018 | U | 123.66, 22.19 | $103.75 | +11.5% | +1.8% | +1.8% |
+| KDP | 10 Jul 2018 | U | 123.66, 22.19 | $103.75 | +11.5% | +1.8% | +1.8% |
+| GEN | 3 Feb 2020 | U | 28.42, 17.15 | $12 | +4.4% | +2.6% | +2.6% |
+| AIV | 3 Nov 2020 | U and BB | 32.12, 26.96 | $8.20 | +12.7% | +9.5% | +9.5% |
+| AIV | 21 Feb 2019 | AA and BB | 49.15, 49.58 | 1/1.03119 share, $2.02/1.03119 | -2.2% | +1.8% | +1.8% |
+| BRBR | 11 Mar 2022 | AA | 27.34, 24.52 | $2.97 | -10.3% | +0.5% | +0.5% |
+
+- **The days changed in 43 of the 54 for momentum too**, which reads closes with no dividend in them. The other 11 are cash: the closes momentum reads still show those falls (DPS and KDP -82%, VC and GEN -40%). That is how the lab, and the site's own score, read
+  momentum: a known limit, not touched.
+- **Share counts** change on 17 days: the 15 stock dividends, Charter's exchange (0.9042), and DWDP's reverse split. Enovis's was carried already.
+- **HR does not reach ruling U**: with its dividend taken out once, its day is 0.1 points over a holder's.
+- **Trane's whole rate was on disk already**, in its own report on the first quarter of 2020, written ".8824" without the nought. That may be why it was missed on 8 Dec; how that search was made was not looked up.
+- **Aimco (ruling BB)**: a reverse split came with each dividend, 1 for 1.03119 on 21 Feb 2019 and 1 for 1.23821 on 1 Dec 2020, and the lab carries both. The 2.02 a share is the final amount in its report on the first quarter of 2019. It is on the shares
+  after the reverse split: $67.5 million in cash and 4.49 million shares at about $50 make 2.02 on those, not on the older ones.
+- **Commerce's quarterly dividend falls on the same day as its shares.** From 2020 only the 1.05 comes out; the 27 cents stay in.
+- **Aimco's day of 2020 had an older ruling** (its dividend is listed twice). The new one takes its place, in the code; the older table is not touched.
+
+## B.3 What stays out, by name
+
+| Key | Day | Size | Holds | Why |
+|---|---|---|---|---|
+| HOT | 13 May 2016 | ~7.6% | 1, 3, 5, 5 | Its report says it was completed on 11 May, and the close fell on the 13th, not the 12th. The terms are whole: 0.4309 of an ILG share |
+| PFE | 17 Nov 2020 | 5.4% | 1, 3, 6, 12 | Its report says 16 Nov; only Alpaca says the 17th, and the close fell on both. The terms are whole: 0.124079 of a Viatris share |
+| O | 15 Nov 2021 | ~2.3% | 1, 3, 6, 12 | Terms and day are cited. Orion's close (21.30) fails the pull's check: one of the three copies of SEC's ticker list around the day still gives ONL to Oxford Northeast, and the check wants none |
+| OXY | 3 Aug 2020 | ~3.8% | 0, 2, 6, 11 | No filing read gives a rate a share, or the first day without the warrants |
+| GME | 3 Oct 2025 | ~7.2% | None to May 2024 | The warrants did not trade until 8 Oct, so there is no close on the day |
+| PK | 17 Jan 2017 | 9.6% | None | Its report of 4 Jan 2017 has no such dividend in it, and no call was left |
+
+- **What would settle them**: Pfizer's report of 16 Nov 2020 (0001193125-20-294847) and Starwood's of 12 May 2016 (0001104659-16-120268), one call each; Occidental's of 27 Jul 2020 (0001140361-20-016673) and Park's annual report for 2016, one each. For Realty Income, a word that a
+  copy of the list which is out of date does not count, or a second answer from Alpaca (one call).
+- **Ruling V**: MDU's day is 0.9 points over a holder's, under the line, so it stays. **Kellogg and W. P. Carey cannot be measured on the files on disk**: no close of WK Kellogg or of Net Lease Office is there. For their days to be a point off, those closes would have to be
+  $2.38 from $15.87 and $8.14 from $17.12. They stay, as a known limit. The 13 from June 2024 on are on the Phase 3 list by name.
+- **New: FBHS**, Fortune Brands' key until 14 Dec 2022, lacks the MasterBrand row its later key has. It was last a member in June 2016 and nothing of its reads across the day: a known limit, as HLS and OAS are.
+
+## B.4 The checks
+
+- **The first closes**: 28 of 29 pass the pull's own check, the 14 on disk among them. Realty Income's fails, was read, and is out.
+- **The four checks were run again** from the commit of the fixes. `returns_events`: all 54 ruled days are right, none missing. `returns_opposite`: no event is taken out twice, and no day is left with nothing to explain it that was not there before. `returns_same_company`: DWDP is
+  gone from the list; FBHS is new to it.
+- **Three planted faults, each in a copy of the tables** (`returns_b_plants.json`). With nothing planted, all three keys pass all the checks.
+
+| Planted | Key | The lab's day would be | Seen by |
+|---|---|---|---|
+| A hand-out missed | YUM | -29.7% | `returns_events`, the comparison of every key |
+| An event taken out twice | PNR | +51.3% | Both, and `returns_opposite` |
+| A stock dividend read as cash | CBSH, 2016 | -2.5% | `returns_events`, the comparison of every key |
+
+- **What they cannot see**: `returns_opposite` alone misses the first and the third. An event nobody has listed is still seen by none of these: report 02d's Section 3 says how many of those there may be.
+
+## B.5 How many member holds changed, and by how much
+
+A hold's size is how much more, or less, it is worth at its end than the lab said, read from the closes. No return of a hold was worked out, and none is joined to a signal. Entries to May 2024.
+
+| Index | Trading days | Holds changed | Worth more, less | The middle change | The largest | Over 5% | Over 25% |
+|---|---|---|---|---|---|---|---|
+| S&P 500 | 21 | 18 | 14, 4 | 7.1% | 51% | 11 | 3 |
+| S&P 500 | 63 | 56 | 42, 14 | 5.6% | 126% | 32 | 12 |
+| S&P 500 | 126 | 116 | 87, 29 | 5.6% | 126% | 69 | 28 |
+| S&P 500 | 252 | 233 | 173, 60 | 5.6% | 126% | 139 | 57 |
+| S&P 400 | 21 | 23 | 23, 0 | 4.4% | 138% | 10 | 5 |
+| S&P 400 | 63 | 63 | 63, 0 | 5.0% | 138% | 30 | 15 |
+| S&P 400 | 126 | 113 | 113, 0 | 5.0% | 138% | 57 | 29 |
+| S&P 400 | 252 | 241 | 241, 0 | 5.0% | 138% | 125 | 60 |
+
+- They are 19 names in the S&P 500 and 11 in the S&P 400, of about 51,000 and 40,000 member holds. **The errors nearly all ran one way: the lab said the holder lost what was handed to him in shares.**
+- Entered from June 2024 on, inside the lockbox: 4, 6, 12 and 18 holds of the S&P 400, all Commerce's. They are counted and given no size.
+- Momentum changes in 143 member months of the S&P 500 and 231 of the S&P 400. The control table still holds the old figures until the second half makes it again.
