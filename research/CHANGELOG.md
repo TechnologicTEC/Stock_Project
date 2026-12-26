@@ -10700,3 +10700,22 @@ filing that would settle them." Rulings I to L are in `HANDOFF.md`.
 **Added to the method after it was committed**: the search for small stock dividends and exchanges, its two later readings, and the look at large cash dividends. Each is said where it is.
 
 **Not changed**: any price, list of prices, share count, table or result. `CLAUDE.md` still says a session never pushes: in a research session `RULES.md` wins, and it was not named in the ruling.
+
+## 2026-12-26 (night: THE RETURNS, PART B, FIRST HALF: rulings Q to BB, recorded before any is carried out)
+
+**The rulings** (the owner, 26 Dec 2026, on report 02d; Z, AA and BB came with the session that carries them out):
+
+> Q. The confirmed events go in: hand-outs with the engine's factor as ruled on 8 Dec, and stock dividends as splits, in the prices and in the share counts. Where Alpaca lists a stock dividend's multiplier as dollars, that row comes out. Tootsie Roll's $1.03 of 2020 to 2025, and the ten that touch nothing, are known limits.
+> R. The likely ones: go for the SEC filings after a dry run, up to 25 calls, Trane's among them. An event goes in only if a filing gives its terms and its day. Any other stays out and is named. Then go for the first closes at Alpaca after a dry run, up to 30 calls with the second answers, between noon and midnight NZ. Over either limit, stop.
+> S. HR, WTW and CHRD: the dividend the company paid is taken out once, and nothing else. The company's own filing shows the amount.
+> T. TT: the ruling of 8 Dec is replaced if the filing gives the whole rate. If not, it stands.
+> U. Large cash dividends: where the lab's day is over a holder's by more than 1 point, the day gets the holder's return: the close plus the dividend, over the close before. That is VC, MLI, DPS, KDP, GEN and AIV, and HR if it still qualifies. Below 1 point is a known limit.
+> V. Of the 16 spin-offs at Alpaca's own amount: Kellogg, MDU and W. P. Carey are measured on the files on disk, and put right only if they are over 1 point off. The 13 from June 2024 on go on the Phase 3 list, to be settled before the lockbox is opened.
+> W. The 969 unread reports are a known limit. The review of this work reads a sample.
+> X. Part B is in two halves. The first is the calls, the fixes and the checks on the prices, then stop. The seventh build, the control table, the bound and the baseline wait until the lab has its own copy of the stock lists and the engine pin has moved, on main. This branch does not merge main before that.
+> Y. CLAUDE.md is brought in line with the new rule on who pushes, in a commit of its own.
+> Z. Ruling R's limit at SEC is 30 calls. That covers HR's filing, one with Aimco's final amount, and any second try.
+> AA. Charter, BellRing and Aimco of February 2019 go in at what a holder of one old share received, in the same form as ruling U: what the holder has at the close, in new shares and cash, over the close before. Charter's share counts are put on the new basis from that day. Aimco goes in only on a final amount from a filing. If none gives it, it stays out and is named.
+> BB. For Aimco in February 2019 and November 2020, check whether a reverse split came with the dividend, and whether the lab carries it. The two are put right together, or not at all.
+
+And: "The pull's own check of a first close is run on the 14 closes already on disk too. One that fails is read, never let through."
