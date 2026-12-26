@@ -343,3 +343,116 @@ A hold's size is how much more, or less, it is worth at its end than the lab sai
 - They are 19 names in the S&P 500 and 11 in the S&P 400, of about 51,000 and 40,000 member holds. **The errors nearly all ran one way: the lab said the holder lost what was handed to him in shares.**
 - Entered from June 2024 on, inside the lockbox: 4, 6, 12 and 18 holds of the S&P 400, all Commerce's. They are counted and given no size.
 - Momentum changes in 143 member months of the S&P 500 and 231 of the S&P 400. The control table still holds the old figures until the second half makes it again.
+
+# Part C: the review settled, and the last six calls
+
+Written on 27 Dec 2026, from 12:20pm NZ (from the clock), by rulings EE to HH and CC (`research/HANDOFF.md`, word for word). Parts A and B stay as they were written, but for the dated note at the top of Part B. Part B's own runs of three of the
+checks are now the files `returns_*_run2.json`. No entry, gate, baseline or bound was run and no table was made. `tests/research/test_report_02d_c.py` holds the tables below to the result files.
+
+## C.1 Bottom line
+
+- **57 days of 44 keys are now right, and a second reading holds each of them.** It was made apart from the first, and a test runs it before every commit. It sees all six faults the review planted and no check saw.
+- **Three of the six events left out are in**: Starwood, Pfizer and Realty Income. **Three stay out**: Occidental, GameStop and Park.
+- **Aimco's day of 2019** no longer shows its reverse split in momentum or in the share count. Its return is the same.
+- **Over all 3,256,220 key days, exactly the four days these rulings name changed**, each only in the figures its ruling changes.
+- **One thing to know about Pfizer** (C.4): one of its reports gives an hour that points to the day before. No member hold and no month of momentum would differ.
+- **DuPont's share count follows its exchange offer** (C.6). There is nothing to rule on.
+- **Calls**: 3 at SEC and 3 at Alpaca, each made once after its dry run. None is left.
+
+## C.2 The second reading (ruling EE)
+
+`returns_second_reading.py` holds the lab to `own_terms.csv` and the closes of the review, and for a later event to `returns_second_terms.csv` and `returns_second_closes.json`. It looks in two places:
+
+- **The tables**: every ruled term, day and close, and what the lab's tables do on that day to momentum's closes and to the share count. This part is a test, so it runs before every commit.
+- **The lab's own days**: the return, momentum and the share count read off the price files, each held to what that kind of event should do. This part needs the data, so it is a script. A test refuses its result once any of the tables it read has changed.
+
+All 57 days hold in both. Before ruling FF was carried out it named one day by itself: Aimco's, 21 Feb 2019. The six faults that passed every check were planted again, in copies only:
+
+| Planted | Key | Seen in the tables | Seen in the lab's days | The honest control beside it |
+|---|---|---|---|---|
+| A wrong ratio, far off | ZD | Yes | Yes | Passes |
+| A wrong ratio, near: one for eleven | JCI | Yes | Yes | Passes |
+| A wrong company's close: the key's own | KAR | Yes | Yes | Passes |
+| A close 4 dollars too low | BDX | Yes | Yes | Passes |
+| A stock dividend put in the returns alone | CBSH | Yes | Yes | Passes |
+| A wrong day, made the same way everywhere | PNR | Yes | Yes | Passes |
+
+- **The three events added** were read from the filings by a separate reader, who was not shown the first reading. Both agree on every term, day and close. That reader said it remembered Pfizer's day in a general way, so for that one it was not fully blind.
+- **What it still cannot see**: an event nobody has listed, and a mistake that both readings make.
+
+## C.3 Aimco, 21 Feb 2019 (ruling FF)
+
+| Figure | Before | After | Member months changed |
+|---|---|---|---|
+| The day's return | +1.81% | +1.81% | None |
+| Momentum's day | -2.18% | +0.88% | 11 |
+| What the day does to the share count | x 0.9697 | x 1.0000 | 3 |
+
+- All are in the S&P 500. Momentum is about 3 points higher in 11 months, as of March 2019 to January 2020. The share count and the market cap are 3.1% higher in 3 months, as of February to April 2019: 148,766,616 shares and not 144,256,115. The review had
+  estimated 2 months; the lab's own code gives 3. The universe table still holds the old count until the seventh build.
+- The cash part still shows in momentum, as every cash dividend does.
+- **November 2020 is a known limit.** On 3 Nov 2020 momentum reads -16.1%, where the day with the $7.38 paid in shares put in is +6.9%. The other $0.82 was cash. No member month's momentum reads across that day. One member month is as of a later day, 30 Nov 2020.
+
+## C.4 The three that went in
+
+| Key | Day | Closes | What one share came with | The lab's day before | The lab's day now | A holder's day |
+|---|---|---|---|---|---|---|
+| HOT | 13 May 2016 | 80.89, 74.12 | 0.4309 ILG at 14.47 | -8.4% | -0.7% | -0.7% |
+| PFE | 17 Nov 2020 | 37.33, 36.04 | 0.124079 VTRS at 16.34 | -3.4% | +2.0% | +2.0% |
+| O | 15 Nov 2021 | 72.74, 71.14 | 1/10 ONL at 21.30 | -2.2% | +0.7% | +0.7% |
+
+- **Starwood**: the press release of 12 May 2016 says that "until the close of business today" a share still trades the regular way with the right to the ILG shares. So 13 May is the first day without it, by the filing's own word.
+- **Pfizer**, by ruling GG: its report 0001193125-20-294847 says the deal was completed on 16 Nov 2020, with no hour, and that Viatris "will begin trading tomorrow, November 17, 2020". The next trading day is Alpaca's day, and the close fell on it.
+  **Against it**: its other report of the same deal (0001193125-20-298356) does give an hour, 12:01 a.m. on 16 Nov, which alone would make the 16th the first day. The close fell on both days, 3.3% and then 3.5%.
+  No member hold starts or ends between the two days and no window of momentum has its edge there, so the choice moves no result.
+- **Realty Income**, by rulings CC and GG: Alpaca's second answer is one series with the first. The one copy of SEC's list in the 45 days after the day, of 1 Dec 2021, gives ONL to Orion. It was handed out on Friday 12 Nov 2021 with no hour given.
+  The next trading day is Alpaca's day, and the close fell on it. No filing on disk says in words when a share trades without the right.
+
+## C.5 What stays as it was
+
+**Kellogg and W. P. Carey** could be measured at last. Both closes pass the pull's check. Both days are under ruling V's 1 point, so both stay at Alpaca's own amount:
+
+| Key | Day | The new company's close | The lab's day | A holder's day | The gap |
+|---|---|---|---|---|---|
+| K | 2 Oct 2023 | 13.35 | -5.48% | -6.17% | 0.69 points |
+| WPC | 2 Nov 2023 | 10.47 | +4.30% | +3.39% | 0.91 points |
+
+Their rates (0.25 and 1/15) are those of Alpaca's typed list. No filing was read for them.
+
+**Out, by name, with no further calls:**
+
+- **Occidental** (3 Aug 2020, about 3.8%). Its terms are whole now: 0.125 of a warrant a share. No filing gives the first day without the warrants. They were handed out on 3 Aug with no hour, which would make it the 4th. The close rose on the 4th and fell on
+  the 3rd, so the three disagree (ruling GG). No close of the warrants is on disk either.
+- **GameStop** (3 Oct 2025) and **Park** (17 Jan 2017), as in B.3. Neither crosses a member hold entered to May 2024.
+
+## C.6 DuPont, 1 Feb 2021
+
+**Yes, the universe table's share count follows the 197,410,113 shares taken in**, from the member month as of 26 Feb 2021. It reads 538,089,014 there, from the cover dated 10 Feb 2021, which is 195,760,591 fewer than the month before. That month is as
+of 29 Jan 2021, before the offer closed, so its count was right. Of the 12 member months looked at, the furthest off is 1.7%. None is over 10%, and nothing was changed.
+
+## C.7 The checks
+
+- **Every key and day** (`returns_cc_compare.json`): 4 changed of 3,256,220. The returns changed on 3 of them, momentum on 4 and the share count on 1. Any other difference is rounding, under 1 part in 10^15, and only in those four keys.
+- **Against the lab before part B** (`returns_b_every_key_cc.json`): 57 days changed and 57 are ruled. Momentum changed on 47 of them and the share count on 18.
+- **`returns_events`**: all 57 ruled days are right. **`returns_opposite`**: none is taken out twice, and as many days have nothing to explain them as before, 97. **`returns_same_company`**: nothing new.
+- **One column not to be read**: in `returns_events.json` the list's own size for Aimco's day of 2019 (7.0%) is not a reading of the lab. That list was made for part A. Since part B it adds the cash twice, and now it leaves out the reverse split too. The test of
+  the ruled days in the same file uses the ruled terms, and it finds the day right.
+
+## C.8 How many member holds changed, and by how much
+
+As in B.5: levels read from the closes, entries to May 2024, no return of a hold worked out and none joined to a signal.
+
+| Index | Trading days | Changed by these rulings | The middle change | Changed by parts B and C | Worth more, less | The middle change | The largest | Over 5% | Over 25% |
+|---|---|---|---|---|---|---|---|---|---|
+| S&P 500 | 21 | 3 | 5.6% | 21 | 17, 4 | 5.6% | 51% | 13 | 3 |
+| S&P 500 | 63 | 9 | 5.6% | 65 | 51, 14 | 5.6% | 126% | 38 | 12 |
+| S&P 500 | 126 | 17 | 5.6% | 133 | 104, 29 | 5.6% | 126% | 80 | 28 |
+| S&P 500 | 252 | 29 | 5.6% | 262 | 202, 60 | 5.6% | 126% | 156 | 57 |
+| S&P 400 | 21 | 0 | None | 23 | 23, 0 | 4.4% | 138% | 10 | 5 |
+| S&P 400 | 63 | 0 | None | 63 | 63, 0 | 5.0% | 138% | 30 | 15 |
+| S&P 400 | 126 | 0 | None | 113 | 113, 0 | 5.0% | 138% | 57 | 29 |
+| S&P 400 | 252 | 0 | None | 241 | 241, 0 | 5.0% | 138% | 125 | 60 |
+
+- The holds these rulings changed are Starwood's, Pfizer's and Realty Income's. Each is worth more than the lab said, by 8.4% at most.
+- **Momentum** changed in 36 more member months of the S&P 500: 11 each of Aimco, Pfizer and Realty Income, and 3 of Starwood. With part B's it is 179, and 231 in the S&P 400.
+- None of the new ones was entered from June 2024 on.
