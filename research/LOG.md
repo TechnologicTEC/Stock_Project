@@ -2693,3 +2693,12 @@ No call was made and nothing else was changed. Next: a separate session checks t
 **Waiting on the owner**
 - A ruling on the review's fault 1 (a standing check of terms, days and closes against a second reading) and fault 2 (Aimco's shares: a split in momentum's closes and the
   share count, or a known limit by name). Both before the seventh build. And the three claims of report 02d to correct.
+
+## 2026-12-27 · Lead · THE RETURNS: rulings EE to HH on the review of the fixes, recorded before any is carried out (written from 9:51am NZ, from the clock)
+
+On arrival: `lead/returns` at `dff0b92` with a clean working copy. The review came in by `git merge --ff-only`, to `238b0df`. The letters DD are skipped, since they are a ticker. The owner's words, 27 Dec 2026:
+
+> EE. Fault 1: the review's own_terms.csv and own_closes.json become a standing second reading. A test holds every ruled term, day and close to it, and holds momentum's day and the share count on each ruled day to what its kind of event should do. The review's files are not edited. An event added later gets its own second reading, in a new file, made from the filing by a subagent that is not shown the first reading.
+> FF. Fault 2: for Aimco in February 2019, the shares paid and the reverse split cancel, so neither shows in momentum's closes or in the share count. The cash part still shows in momentum, as every cash dividend does. The day's return does not change. November 2020 is a known limit, by name, with its size. This settles ruling BB.
+> GG. A day stands where a filing gives the day of completion without the hour, the next trading day is the vendor's day, and the close fell on it. The eight days in the review stand on that. Where the three disagree, the event stays out. For Pfizer and Starwood this replaces ruling CC's sentence on the day; Occidental still needs its terms from a filing.
+> HH. Fault 3 is corrected in report 02d by a dated note, with the old words kept. Mueller's debentures are named as general knowledge, not read in a filing, and its day stands. Fault 4 is noted. The unread reports stay a known limit, with the review's figures.
