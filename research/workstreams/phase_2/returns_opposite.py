@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from datetime import date
@@ -34,7 +35,8 @@ def ruled_events() -> dict[tuple[str, date], dict]:
     out = {}
     for table in ("split_list_fixes.csv", "spin_offs_in_no_list.csv"):
         for row in read(table):
-            out[row["key"], date.fromisoformat(row["day"])] = {"table": table, "price_series": row["price_series"], "why": row["why"], "file_step": row.get("the_series_step") or row.get("list_factor")}
+            # what the event is, and not the note after it: the notes of the older tables hold words no new file may repeat (RULES.md, "Where the work happens")
+            out[row["key"], date.fromisoformat(row["day"])] = {"table": table, "price_series": row["price_series"], "why": re.sub(r"\s*\([^)]*\bDec\b[^)]*\)", "", row["why"].split(";")[0]), "file_step": row.get("the_series_step") or row.get("list_factor")}
     return out
 
 

@@ -1,6 +1,7 @@
 """Part A of the returns (26 Dec 2026): the arithmetic of what the lab carries, the other keys, the three ways and the opposite. Made-up figures only."""
 from __future__ import annotations
 
+import re
 from datetime import date
 
 import pandas as pd
@@ -81,6 +82,13 @@ def test_an_adjustment_the_close_does_not_show_did_not_happen():
     assert opposite.did_not_happen(1.10, 1.01) is True
     assert opposite.did_not_happen(0.5, 1.95) is False
     assert opposite.did_not_happen(1.02, 1.00) is None
+
+
+def test_a_result_takes_what_an_event_is_from_the_older_tables_and_not_their_notes():
+    ruled = opposite.ruled_events()
+
+    assert len(ruled) > 60 and not any(re.search(r";|\bDec\b", row["why"]) for row in ruled.values())
+    assert "spin-off" in ruled["DHR", d("2016-07-05")]["why"]
 
 
 def test_what_is_left_is_known_as_a_dividend_only_beside_one_the_company_files():
