@@ -69,6 +69,30 @@ def holders_day(way: str, rate: float | None, close: float | None, split: float,
     return None
 
 
+STILL = 0.005
+
+
+def still_wrong(rows: list[dict], ruled: set[tuple[str, str]]) -> list[str]:
+    """The events that go in by part B's rulings and are not as a holder's day is, by over half a point, or for which no figure is to be had. rows: {"key", "day", "gap"}."""
+    gaps = {(row["key"], row["day"]): row["gap"] for row in rows}
+    return [f"{key} {day}" for key, day in sorted(ruled) if gaps.get((key, day)) is None or abs(gaps[key, day]) > STILL]
+
+
+def ruled_gaps(at: dict) -> list[dict]:
+    """For each row of returns_b_ruled.csv, the lab's day less a holder's. at {(key, day): the row of returns_carried}."""
+    from research.workstreams.phase_2 import returns_b_every_key as every
+
+    terms = {(row["key"], row["day"]): row["rate_after_the_day"] for row in rows_of(every.TERMS)}
+    closes = {(one["key"], one["day"]): one["the_check"]["close_on_the_day"] for one in json.loads((HERE / "results" / "returns_b_first_closes.json").read_text(encoding="utf-8"))["each"]}
+    out = []
+    for row in rows_of(every.RULED):
+        place, bar = (row["key"], row["day"]), at.get((row["key"], date.fromisoformat(row["day"])))
+        handed = row["how"] == "handed out"
+        out.append({"key": place[0], "day": place[1], "gap": None if bar is None else bar["carried"] * bar["raw"] / bar["raw_before"]
+                    - every.holders_day({**row, "rate_after_the_day": terms[place] if handed else ""}, bar["raw_before"], bar["raw"], closes[place] if handed else None)})
+    return out
+
+
 def touched(day: date, as_of: list[date], entries: list[date], place: dict, days: list[date]) -> dict:
     """Of a key's member months in one index: how many holds cross the day, by length, and how many months' windows hold it, by feature.
     place   {day: its place among the traded days}"""
@@ -103,7 +127,10 @@ def main() -> None:
 
     frame = returns_carried.frame()
     events = rows_of(EVENTS)
-    at = {(row["key"], row["day"]): row for row in frame[frame["key"].isin({row["key"] for row in events})].to_dict("records")}
+    by_ruling = rows_of(HERE / "returns_b_ruled.csv")
+    at = {(row["key"], row["day"]): row for row in frame[frame["key"].isin({row["key"] for row in events + by_ruling})].to_dict("records")}
+    gaps = ruled_gaps(at)
+    wrong = still_wrong(gaps, {(row["key"], row["day"]) for row in by_ruling})
     files = prices.default_files()
 
     def close_on(symbol: str, day: date) -> float | None:
@@ -128,7 +155,7 @@ def main() -> None:
         rate = float(row["rate"]) if row["rate"] else None
         cash = bar["dividend"]
         if row["group"] == "another amount" or (row["size_way"] == "cash" and row["group"] == "other key"):
-            cash = round(cash - rate, 4) if row["size_way"] == "ratio" else 0.0                  # the multiplier listed as cash is no cash; a dividend's own amount is in `rate`
+            cash = round(cash - rate, 4) if row["size_way"] == "ratio" and cash >= rate else cash if row["size_way"] == "ratio" else 0.0                 # the multiplier listed as cash is no cash; a dividend's own amount is in `rate`
         new_close = close_on(row["symbol"], day) if row["size_way"] == "close" else None
         if row["size_way"] == "close" and new_close is None:
             raise SystemExit(f"{key} {day}: no close of {row['symbol']} on disk")
@@ -153,7 +180,8 @@ def main() -> None:
               {index: list(one[index]["to_may_2024"]["holds"].values()) + list(one[index]["holds_from_june_2024"].values()) for index in settings if index in one}, flush=True)
     live = [one for one in out_events if one["touches"] != "nothing"]
     first_closes = sorted({one["alpaca_close"] for one in live if one["alpaca_close"]})
-    out = {"what_it_is": __doc__, "run": engine_pin.stamp(), "sentences_held": len(said), "days_43": dict(Counter(row["verdict"] for row in days43)), "events": out_events,
+    out = {"what_it_is": __doc__, "run": engine_pin.stamp(), "ruled_in": len(by_ruling), "ruled_in_and_still_wrong": wrong, "the_largest_gap_of_those_ruled_in": max(gaps, key=lambda one: abs(one["gap"])),
+           "left_as_they_are": [f"{one['key']} {one['day']}" for one in out_events if (one["key"], one["day"]) not in {(row["key"], row["day"]) for row in by_ruling}], "sentences_held": len(said), "days_43": dict(Counter(row["verdict"] for row in days43)), "events": out_events,
            "count": {f"{group}, {kind}": sum(one["group"] == group and one["class"] == kind for one in out_events) for group in GROUPS for kind in CLASSES},
            "touch": dict(Counter(one["touches"] for one in out_events)), "holds_to_may_2024": {str(hold): sum(one[index]["to_may_2024"]["holds"][hold] for one in out_events for index in settings if index in one) for hold in HOLDS},
            "first_closes_needed": first_closes, "alpaca_calls": len(first_closes), "sec_filings_needed": sorted(f"{one['key']} {one['day']}" for one in live if int(one["sec_calls"])), "sec_calls": sum(int(one["sec_calls"]) for one in live)}

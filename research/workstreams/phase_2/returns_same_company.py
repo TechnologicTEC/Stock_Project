@@ -18,7 +18,7 @@ TABLES = HERE.parent / "phase-1"
 APART = 0.005
 # the tables that change or cut a price, and the column that holds the day
 RULED = {"split_list_fixes.csv": "day", "spin_offs_in_no_list.csv": "day", "dividends_listed_twice.csv": "ex_day", "dividends_of_another_company.csv": "ex_day",
-         "dividends_at_the_filed_amount.csv": "ex_day"}
+         "dividends_at_the_filed_amount.csv": "ex_day", "../phase_2/days_as_ruled.csv": "day"}
 
 
 def groups(numbers: dict[str, set[str]], pairs: list[tuple[str, str]]) -> list[list[str]]:

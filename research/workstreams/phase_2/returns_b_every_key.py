@@ -75,7 +75,7 @@ def expected(row: dict, raw_before: float, raw: float, handed_close: float | Non
     from research.workstreams.phase_2.returns_b_first_closes import ratio
 
     if row["how"] == "once":
-        return raw / (raw_before - ratio(row["cash"]))
+        return ratio(row["new_shares"]) * raw / (raw_before - ratio(row["cash"] or "0"))
     return holders_day(row, raw_before, raw, handed_close)
 
 

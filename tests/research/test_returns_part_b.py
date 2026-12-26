@@ -130,6 +130,58 @@ def test_a_holders_day_from_the_terms_and_the_closes_as_traded():
     assert every.expected({**row, "how": "once", "cash": "5"}, 100.0, 96.0, None) == pytest.approx(96 / 95)
 
 
+def test_the_opposite_reads_a_ruled_day_as_once_or_as_twice():
+    from research.workstreams.phase_2 import returns_opposite as opposite
+
+    row = {"raw_before": 100.0, "raw": 70.0, "carried": 1.0}
+    handed = {"price_series": "spin-off factor"}
+    assert opposite.what_of({**row, "left": 1 / 0.7}, handed, 0.7, None, None)[0] == "ruled, once"
+    assert opposite.what_of({**row, "left": 1 / 0.49}, handed, 0.7, None, None)[0] == "TWICE OR ANOTHER AMOUNT"
+    holder = {"price_series": "holder", "new_shares": 1.0, "cash": 20.0}                             # a holder's day is 0.90; the vendor's way gives 0.875
+    assert opposite.what_of({**row, "left": 1.03, "carried": 0.9 / 0.7}, holder, None, None, None)[0] == "ruled, once"
+    assert opposite.what_of({**row, "left": 1.03, "carried": 1.25}, holder, None, None, None)[0] == "TWICE OR ANOTHER AMOUNT"
+    assert opposite.what_of({**row, "left": 1.03}, None, None, None, None)[0] == "NOTHING EXPLAINS IT"
+
+
+def test_a_ruled_days_cash_takes_the_place_of_what_the_vendor_lists():
+    from datetime import date
+
+    from research.workstreams.phase_2 import returns_carried as carried
+
+    day = date(2020, 12, 1)
+    assert carried.with_the_rulings({day: [0.27, 1.05], date(2020, 9, 1): [0.27]}, [{"day": day, "cash": 0.27}]) == {day: [0.27], date(2020, 9, 1): [0.27]}
+    assert carried.with_the_rulings({}, [{"day": day, "cash": 9.0}]) == {day: [9.0]}
+
+
+def test_an_event_that_goes_in_and_still_shows_a_gap_is_named():
+    from research.workstreams.phase_2 import returns_events as events
+
+    rows = [{"key": "AA", "day": "2020-01-02", "gap": 0.0003}, {"key": "BB", "day": "2020-01-02", "gap": -0.05}, {"key": "CC", "day": "2020-01-02", "gap": None}, {"key": "DD", "day": "2020-01-02", "gap": -0.3}]
+    ruled = {("AA", "2020-01-02"), ("BB", "2020-01-02"), ("CC", "2020-01-02"), ("EE", "2020-01-02")}
+    assert events.still_wrong(rows, ruled) == ["BB 2020-01-02", "CC 2020-01-02", "EE 2020-01-02"]
+
+
+def test_a_hold_changes_only_by_the_days_it_crosses():
+    from research.workstreams.phase_2 import returns_b_holds as holds
+
+    days = [(10, 1.5), (20, 0.5)]
+    assert holds.worth(days, 9, 10) == 1.5 and holds.worth(days, 10, 20) == 0.5 and holds.worth(days, 9, 20) == 0.75
+    assert holds.worth(days, 10, 19) is None and holds.worth([], 0, 99) is None                     # bought at the close of the day: it does not cross it
+    got = holds.sizes([1.5, 0.98, 1.001])
+    assert (got["holds"], got["worth_more"], got["worth_less"], got["median"], got["largest"]) == (3, 2, 1, 0.02, 0.5) and got["by_size"] == {"over 1%": 2, "over 5%": 1, "over 10%": 1, "over 25%": 1}
+
+
+def test_a_plant_takes_out_the_one_row_it_names(tmp_path):
+    from research.workstreams.phase_2 import returns_b_plants as plants
+
+    table = tmp_path / "in.csv"
+    table.write_text("key,day\nAA,1\nAA,2\n", encoding="utf-8")
+    (tmp_path / "out").mkdir()
+    assert plants.without(table, "AA,1", tmp_path / "out").read_text(encoding="utf-8") == "key,day\nAA,2\n"
+    with pytest.raises(ValueError):
+        plants.without(table, "AA", tmp_path / "out")
+
+
 def test_only_a_filing_as_sent_is_saved():
     assert filings.is_whole(b"<SEC-DOCUMENT>0001-18-1.txt : 20180604\n<DOCUMENT>\n<TYPE>8-K")
     assert not filings.is_whole(b"<!DOCTYPE html><title>Your request</title>")

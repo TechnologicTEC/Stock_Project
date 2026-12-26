@@ -343,8 +343,26 @@ def test_the_labs_own_fixes_table_reads_and_names_each_event_once():
     fixes = split_lists.read_fixes(prices.default_fixes())
 
     rows = [(key, fix["day"]) for key, found in fixes.items() for fix in found]
-    assert len(rows) == len(set(rows)) == 48           # the 45 of the owner's ruling on the lists, and three splits of 2015 (below)
+    # the 45 of the owner's ruling on the lists, three splits of 2015 (below), and 18 of 26 Dec 2026 (rulings Q and AA): 15 stock dividends, Charter's exchange, and the
+    # reverse splits of DWDP and Enovis with a hand-out the same day
+    assert len(rows) == len(set(rows)) == 66
     assert fixes["CYH"][0]["count_scaling"] is None and fixes["SLGN"][0]["count_scaling"] == 2.0
+
+
+def test_a_stock_dividend_and_an_exchange_of_shares_scale_the_closes_and_the_share_count_alike():
+    from research.lab import prices
+
+    fixes = split_lists.read_fixes(prices.default_fixes())
+
+    ratios = {"CBSH": (1.05, 10), "TR": (1.03, 4), "MDC": (1.05, 1), "CHTR": (0.9042, 1)}
+    for key, (ratio, count) in ratios.items():
+        assert len(fixes[key]) == count and all(fix["count_scaling"] == ratio and fix["list_factor"] is None for fix in fixes[key])
+        day = fixes[key][0]["day"]
+        assert split_lists.for_price_series(fixes[key][:1], [], {})[0]["multiplier"] == pytest.approx(1 / ratio) and split_lists.for_share_counts([], fixes[key][:1]) == [(day, ratio)]
+    for key, listed in (("DWDP", []), ("ENOV", [(date(2022, 4, 5), 1 / 3)])):
+        fix = [one for one in fixes[key] if one["day"] in (date(2019, 6, 3), date(2022, 4, 5))]
+        got = split_lists.for_price_series(fix, listed, {fix[0]["day"]: 0.6})
+        assert len(got) == 1 and got[0]["multiplier"] == pytest.approx((3 if key == "DWDP" else 1) * 0.6) and fix[0]["count_scaling"] == pytest.approx(1 / 3)
 
 
 def test_three_splits_from_before_the_first_price_bar_scale_a_count_and_change_no_close():
@@ -484,22 +502,22 @@ def test_every_spin_off_row_of_the_labs_table_has_the_engines_factor_in_the_pull
     # used"): 14 rows moved from "as is" and Emergent's from "remove" (Aptevo's bars begin 8 trading days before
     # its listed day, inside his 10). 35 from that night ("Wherever terms and a close are cited and checked, the
     # engine's factor is used, whatever the gap": CUZ, XRX, AIV and DELL; and MET, DD and DWDP by his changed
-    # rule for bars before the listed day).
-    assert len(wanted) == 35
+    # rule for bars before the listed day). 38 from 26 Dec 2026: DWDP and ENOV (ruling Q), and TT (ruling T).
+    assert len(wanted) == 38
     assert all(0.0 < factors[key][day] < 1.0 for key, day in wanted)
     assert factors["EBS"][date(2016, 8, 1)] == pytest.approx(0.9554, abs=5e-5)
     assert factors["MET"][date(2017, 8, 7)] == pytest.approx(0.8964, abs=5e-5)
     assert factors["DD"][date(2019, 4, 2)] == factors["DWDP"][date(2019, 4, 2)] == pytest.approx(0.6606, abs=5e-5)
 
 
-def test_the_two_spin_offs_still_left_as_is_are_the_known_limits_the_owner_named():
-    """8 Dec 2026, that night. Nine were left that evening; by his answers seven took the engine's factor. The two
-    that stay: HSIC ("an expected rate is not a cited rate. As is, listed.") and TT (no rate in any filing read)."""
+def test_the_one_spin_off_still_left_as_is_is_the_known_limit_the_owner_named():
+    """8 Dec 2026, that night. Nine were left that evening; by his answers seven took the engine's factor. Two stayed: HSIC ("an expected rate is not a cited rate. As
+    is, listed.") and TT (no rate in any filing read), until ruling T of 26 Dec 2026: Trane's own report gives the whole rate."""
     from research.lab import prices
 
     fixes = split_lists.read_fixes(prices.default_fixes())
 
     left = sorted((key, fix["day"].isoformat()) for key, found in fixes.items() for fix in found
                   if fix["price_series"] == "as is" and "spin-off" in fix["why"])
-    assert left == [("HSIC", "2019-02-08"), ("TT", "2020-03-02")]
+    assert left == [("HSIC", "2019-02-08")]
     assert not any(fix["price_series"] == "remove" and "spin-off" in fix["why"] for found in fixes.values() for fix in found)

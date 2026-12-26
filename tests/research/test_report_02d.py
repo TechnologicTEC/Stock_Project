@@ -15,7 +15,9 @@ MOMENTUM = "momentum (the score, the control table)"
 
 
 def result(name: str) -> dict:
-    return json.loads((RESULTS / f"returns_{name}.json").read_text(encoding="utf-8"))
+    """Part A's own result: the first run of a check that part B ran again."""
+    first = RESULTS / f"returns_{name}_run1.json"
+    return json.loads((first if first.is_file() else RESULTS / f"returns_{name}.json").read_text(encoding="utf-8"))
 
 
 def section(heading: str) -> str:

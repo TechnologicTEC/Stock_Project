@@ -1,0 +1,188 @@
+{
+  "source": "Alpaca daily bars as traded, read only, for the first closes of part B of the returns, by research/workstreams/phase_2/returns_b_first_closes.py",
+  "pulled_at": "2026-12-26T07:18:51.632740+00:00",
+  "files": [
+    {
+      "file": "ADNT.second.json",
+      "rows": 11,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 633,
+      "sha256": "49e38c4d526ad485b8d356ae0593252443c07075665cd78850bca1281ce274ab"
+    },
+    {
+      "file": "CCSI.first.json",
+      "rows": 12,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 659,
+      "sha256": "4986a7911165697ef28de9384f0ed80b322bfbdb9fd2b74dd5a323cb98d7b18f"
+    },
+    {
+      "file": "CNXC.second.json",
+      "rows": 12,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 677,
+      "sha256": "44ac204881532e372346c8d6a081f40bded0ff8febfdf26d3046258074b11113"
+    },
+    {
+      "file": "CTVA.second.json",
+      "rows": 11,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 649,
+      "sha256": "411da967e85bc46a40f14300efa6bb2d4b569e9d71e0e957ee16894e0a050ed8"
+    },
+    {
+      "file": "EMBC.first.json",
+      "rows": 14,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 735,
+      "sha256": "14f6088ca49e79bb51dc1bcc5b037b9c233ef626c0f8aca0abf2cb751e4cb578"
+    },
+    {
+      "file": "FG.first.json",
+      "rows": 27,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1121,
+      "sha256": "e86ed332ff7842a6dd19690fb8f53549cfdfb4ed9970c68ff09d6f51f070ce64"
+    },
+    {
+      "file": "IAA.second.json",
+      "rows": 10,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 593,
+      "sha256": "9cb0bfbab07df64d3e87c7d67da612121b00325d60f68ecc70d4577a27df1372"
+    },
+    {
+      "file": "IR.second.json",
+      "rows": 30,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1418,
+      "sha256": "95e153af79aeda5a4a1f38895ca8c90bb283447680ad599a74fa2a013d46061e"
+    },
+    {
+      "file": "KLXE.first.json",
+      "rows": 18,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 902,
+      "sha256": "8b74d22aabb32ed9b9c1ee3a98719ad4372724d01e2a30fe5d27dc1419b81996"
+    },
+    {
+      "file": "KLXE.second.json",
+      "rows": 23,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1102,
+      "sha256": "062eba67a6fd073a2a838fe8e469a242d5d3e964dcd62b1631cb1a553f9bad2e"
+    },
+    {
+      "file": "LEN.B.first.json",
+      "rows": 28,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1281,
+      "sha256": "b30a28f6d66176c0ec055725ddce4218654aa7a00d5a9b32b6cfb08db44a601e"
+    },
+    {
+      "file": "LEN.B.second.json",
+      "rows": 32,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1441,
+      "sha256": "57de59ce6127e00baed914d212a6220136deab3fc21501f2dca08ba988aad8f9"
+    },
+    {
+      "file": "MAXN.first.json",
+      "rows": 7,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 468,
+      "sha256": "075c408c478c45d0712c73d3f4c3996c50ea097f96209cfb5623b22b41a6c9b7"
+    },
+    {
+      "file": "MAXN.second.json",
+      "rows": 11,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 628,
+      "sha256": "76aae06a1899d5e219af846c216f2107169b1c61b93db8cff0cc9e45003c886c"
+    },
+    {
+      "file": "MBC.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 424,
+      "sha256": "fddf7de0b0baac166d69277fde51ae6b29198b62e8378d4cbbccb03a73554df8"
+    },
+    {
+      "file": "NATL.first.json",
+      "rows": 27,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1167,
+      "sha256": "15db743e718a8690c4b02e9a38fd84a8e936ae1ad0e3bd0347290eff72423e11"
+    },
+    {
+      "file": "NVT.second.json",
+      "rows": 11,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 640,
+      "sha256": "a19845fd9926d5082ab22a2a63e8013735e43b388e566a3afdd5accbdd691663"
+    },
+    {
+      "file": "ONL.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 431,
+      "sha256": "38049710eb09be8dc680e817121cb11823d954856dfea59c3e7357ef7b0adbf0"
+    },
+    {
+      "file": "SLVM.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 431,
+      "sha256": "34594ba64172db86304799839b564c2202485ac3884aa89854da78d49b39e546"
+    },
+    {
+      "file": "VTRS.second.json",
+      "rows": 13,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 732,
+      "sha256": "70f2238b458f2d958c4b60b93c988d01d6125863d6d711991213830727637b1a"
+    },
+    {
+      "file": "VTS.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 432,
+      "sha256": "5f0ea8eb352138c411224a5699a3ad592911d5859a5bcbbd85868b1373a0aff0"
+    },
+    {
+      "file": "VVV.second.json",
+      "rows": 30,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1411,
+      "sha256": "17c53bdefea913dcbff1e195a591d27e9933a32109bd563826a803ad2e474f5f"
+    },
+    {
+      "file": "WH.second.json",
+      "rows": 11,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 637,
+      "sha256": "07bfd04d1b4ddc8b96645ef010cf3a35e1a152fb25f0156dbdb914f671147442"
+    },
+    {
+      "file": "YUMC.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 441,
+      "sha256": "91e962240bb1c73475cc23d344e6e2350e2db2835d0b447f4740ceb1606f8975"
+    },
+    {
+      "file": "YUMC.second.json",
+      "rows": 11,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 644,
+      "sha256": "c94acdaac9b56a2d2ed27efab5bc81fc2b6edc5b99ce4003b5d80bb5c0e4918a"
+    },
+    {
+      "file": "ZIMV.first.json",
+      "rows": 14,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 722,
+      "sha256": "12554e5dab6ea5170b03a6edafc165b67e38ff9d2e9dffc836e01f3217d71355"
+    }
+  ]
+}

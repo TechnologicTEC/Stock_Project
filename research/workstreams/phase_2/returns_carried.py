@@ -90,8 +90,13 @@ def _start() -> None:
             _RATES.setdefault(row["symbol"], {}).setdefault(date.fromisoformat(row["ex_date"]), []).append(float(row["rate"]))
 
 
+def with_the_rulings(rates: dict, rows: list[dict]) -> dict:
+    """The dividends of each day, with the ruled cash in the place of what the lists hold on a day of the lab's table of days as ruled (part B, 26 Dec 2026)."""
+    return {**rates, **{row["day"]: [row["cash"]] for row in rows}}
+
+
 def of_key(asked: tuple[str, tuple[str, ...]]) -> list[dict]:
-    from research.lab import prices
+    from research.lab import days_as_ruled, prices
     from research.workstreams.phase_2.market_caps_returns import price_facts
 
     key, symbols = asked
@@ -105,6 +110,7 @@ def of_key(asked: tuple[str, tuple[str, ...]]) -> list[dict]:
     for symbol in symbols:
         for day, found in _RATES.get(symbol, {}).items():
             rates.setdefault(day, []).extend(found)
+    rates = with_the_rulings(rates, days_as_ruled.read_table(prices.default_files().days_ruled).get(key, []))
     volume = {day: size for day, _, size in prices.own_bars(key, prices.default_files())}
     return [{"key": key, **row, "volume": volume.get(row["day"])} for row in rows_of(got["raw"], got["stretches"], splits, rates)]
 

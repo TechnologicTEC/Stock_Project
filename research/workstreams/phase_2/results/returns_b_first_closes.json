@@ -1,0 +1,1199 @@
+{
+  "what_it_is": "\nTHE FIRST CLOSES OF PART B OF THE RETURNS (ruling R, and the owner's word that the pull's own check is run on the closes already on disk too; 26 Dec 2026), and\nthe engine's factor from each. Written and committed before it is run. NOTHING IS APPLIED TO A SERIES HERE. Closes on single days: no return.\n\nTHE EVENTS are the rows of returns_b_terms.csv: each hand-out that goes in, with its rate for one share AS IT WAS AFTER THE DAY (DWDP and ENOV had a reverse\nsplit the same day), and Pfizer's, whose close is checked though the event stays out (`goes_in` no: it gets no factor).\n\nWHAT IS ASKED OF ALPACA, read only, bars as traded, one call an answer, as the pulls of 8 to 12 Dec asked:\n  the first answer    30 days before the day to 7 days after, asked as of 7 days after. Not asked where the lab holds the company's bars: those are the first answer\n  the second answer   30 days before the day to 14 days after, asked as of 14 days after. Not asked for a day from 2021, where SEC's dated ticker lists stand in its\n                      place, nor where two answers are on disk already\nNO MORE THAN 30 CALLS (ruling R), noon to midnight NZ. An answer that is saved is not asked again.\n\nTHE CHECK is the pull's own (research.lab.spin_off_rules): a_new_listing for a company that began to trade with the event, already_trades for one that traded before\n(LogMeIn, Valvoline, Ingersoll Rand, Lennar's class B). ONE THAT FAILS HAS NO FACTOR and is read, never let through.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<data> [RESEARCH_ENV_FILE=<main .env>] python -m research.workstreams.phase_2.returns_b_first_closes [--dry-run]\n",
+  "run": {
+    "repo_commit": "17486563d6be2259d946a07f54568787a7b6faca",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "calls_made_this_run": 26,
+  "answers_needed": 26,
+  "allowed": 30,
+  "events": 29,
+  "with_a_factor": 27,
+  "failed_the_check": [
+    [
+      "O",
+      "2021-11-15",
+      "ONL",
+      [
+        "SEC's dated lists do not carry its number, and only its number, under the symbol"
+      ]
+    ]
+  ],
+  "each": [
+    {
+      "key": "YUM",
+      "day": "2016-11-01",
+      "symbol": "YUMC",
+      "new_company": "Yum China",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 26.19,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2016-11-01",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2016-11-01",
+          "to": "2016-11-08",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 26.19,
+          "volume": 119935674.0,
+          "open": 24.51,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2016-10-31",
+        "close_as_traded_the_day_before": 86.28,
+        "close_as_traded_on_the_day": 60.69,
+        "fully_adjusted_step": 0.9999011369253584,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.698549723756906
+    },
+    {
+      "key": "CTXS",
+      "day": "2017-02-01",
+      "symbol": "LOGM",
+      "new_company": "LogMeIn",
+      "rate_after_the_day": "0.171844291",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, whose two answers were one series when they were pulled",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 106.6,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 106.6,
+          "volume": 17995319.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2017-01-31",
+        "close_as_traded_the_day_before": 91.19,
+        "close_as_traded_on_the_day": 71.24,
+        "fully_adjusted_step": 1.0000764635888804,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.7954568167654925
+    },
+    {
+      "key": "ASH",
+      "day": "2017-05-15",
+      "symbol": "VVV",
+      "new_company": "Valvoline",
+      "rate_after_the_day": "2.745338",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 22.96,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 22.96,
+          "volume": 19203753.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "earlier",
+        "the_day_before": "2017-05-12",
+        "close_as_traded_the_day_before": 121.75,
+        "close_as_traded_on_the_day": 62.93,
+        "fully_adjusted_step": 0.9999496808243887,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.49959130652531647
+    },
+    {
+      "key": "PNR",
+      "day": "2018-05-01",
+      "symbol": "NVT",
+      "new_company": "nVent",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 22.72,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2018-05-01",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2018-05-01",
+          "to": "2018-05-08",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 22.72,
+          "volume": 57113236.0,
+          "open": 21.17,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2018-04-30",
+        "close_as_traded_the_day_before": 67.28,
+        "close_as_traded_on_the_day": 44.82,
+        "fully_adjusted_step": 0.9999003448669296,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.6636067515546343
+    },
+    {
+      "key": "WYN",
+      "day": "2018-06-01",
+      "symbol": "WH",
+      "new_company": "Wyndham Hotels",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 61.4,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2018-06-01",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2018-06-01",
+          "to": "2018-06-08",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 61.4,
+          "volume": 6389464.0,
+          "open": 59.59,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2018-05-31",
+        "close_as_traded_the_day_before": 108.44,
+        "close_as_traded_on_the_day": 48.71,
+        "fully_adjusted_step": 0.9999605728543347,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.44237580601216964
+    },
+    {
+      "key": "TNL",
+      "day": "2018-06-01",
+      "symbol": "WH",
+      "new_company": "Wyndham Hotels",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 61.4,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2018-06-01",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2018-06-01",
+          "to": "2018-06-08",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 61.4,
+          "volume": 6389464.0,
+          "open": 59.59,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2018-05-31",
+        "close_as_traded_the_day_before": 108.44,
+        "close_as_traded_on_the_day": 48.71,
+        "fully_adjusted_step": 0.9999605728543347,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.44237580601216964
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "symbol": "CTVA",
+      "new_company": "Corteva",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 24.81,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2019-06-03",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2019-06-03",
+          "to": "2019-06-10",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 24.81,
+          "volume": 21903330.0,
+          "open": 26.54,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2019-05-31",
+        "close_as_traded_the_day_before": 30.52,
+        "close_as_traded_on_the_day": 76.1,
+        "fully_adjusted_step": 0.9998480790875874,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.7541373501139629
+    },
+    {
+      "key": "KAR",
+      "day": "2019-06-28",
+      "symbol": "IAA",
+      "new_company": "IAA",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 38.78,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2019-06-28",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 5,
+          "from": "2019-06-28",
+          "to": "2019-07-05",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 38.78,
+          "volume": 4656799.0,
+          "open": 38.59,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2019-06-27",
+        "close_as_traded_the_day_before": 62.08,
+        "close_as_traded_on_the_day": 25.0,
+        "fully_adjusted_step": 0.9999546042807366,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.39197240514267795
+    },
+    {
+      "key": "SNX",
+      "day": "2020-12-01",
+      "symbol": "CNXC",
+      "new_company": "Concentrix",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 105.0,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 1,
+          "first_bar": "2020-11-24",
+          "trading_days_before_the_listed_day": 4,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 7,
+          "from": "2020-11-24",
+          "to": "2020-12-08",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 105.0,
+          "volume": 1817514.0,
+          "open": 80.0,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2020-11-30",
+        "close_as_traded_the_day_before": 160.31,
+        "close_as_traded_on_the_day": 76.02,
+        "fully_adjusted_step": 1.000059421050157,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.419953596287703
+    },
+    {
+      "key": "XPO",
+      "day": "2021-08-02",
+      "symbol": "GXO",
+      "new_company": "GXO Logistics",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 63.07,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-08-02",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001852244 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 63.07,
+          "volume": 6291731.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-07-30",
+        "close_as_traded_the_day_before": 138.69,
+        "close_as_traded_on_the_day": 83.95,
+        "fully_adjusted_step": 0.999922751475593,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.571010746837165
+    },
+    {
+      "key": "ZD",
+      "day": "2021-10-08",
+      "symbol": "CCSI",
+      "new_company": "Consensus Cloud Solutions",
+      "rate_after_the_day": "1/3",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 64.88,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 6,
+          "first_bar": "2021-09-30",
+          "trading_days_before_the_listed_day": 6,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001866633 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 64.88,
+          "volume": 5354518.0,
+          "open": 52.0,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-10-07",
+        "close_as_traded_the_day_before": 142.84,
+        "close_as_traded_on_the_day": 114.1,
+        "fully_adjusted_step": 1.0,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.8406601503020777
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "symbol": "ESAB",
+      "new_company": "ESAB",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "the lab's file",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 44.88,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2022-04-05",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001877322 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 44.88,
+          "volume": 2414926.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2022-04-04",
+        "close_as_traded_the_day_before": 39.06,
+        "close_as_traded_on_the_day": 70.45,
+        "fully_adjusted_step": 0.3333333333333333,
+        "split_adjusted_step": 0.3333333333333333
+      },
+      "the_engines_spin_off_factor": 0.6108558050810716
+    },
+    {
+      "key": "VYX",
+      "day": "2023-10-17",
+      "symbol": "NATL",
+      "new_company": "NCR Atleos",
+      "rate_after_the_day": "1/2",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 21.34,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2023-10-17",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 21
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001974138 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 21.34,
+          "volume": 15487560.0,
+          "open": 20.5,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2023-10-16",
+        "close_as_traded_the_day_before": 27.08,
+        "close_as_traded_on_the_day": 16.18,
+        "fully_adjusted_step": 1.0,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.602607076350093
+    },
+    {
+      "key": "JCI",
+      "day": "2016-10-31",
+      "symbol": "ADNT",
+      "new_company": "Adient",
+      "rate_after_the_day": "1/10",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 45.51,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2016-10-31",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2016-10-31",
+          "to": "2016-11-07",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 45.51,
+          "volume": 31011148.0,
+          "open": 47.0,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2016-10-28",
+        "close_as_traded_the_day_before": 43.76,
+        "close_as_traded_on_the_day": 40.32,
+        "fully_adjusted_step": 0.9999485368811559,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.8985759176305409
+    },
+    {
+      "key": "BIIB",
+      "day": "2017-02-02",
+      "symbol": "BIVV",
+      "new_company": "Bioverativ",
+      "rate_after_the_day": "1/2",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, whose two answers were one series when they were pulled",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 44.98,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 14,
+          "first_bar": "2017-01-12",
+          "trading_days_before_the_listed_day": 14,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 20,
+          "from": "2017-01-12",
+          "to": "2017-02-09",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 44.98,
+          "volume": 37751294.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2017-02-01",
+        "close_as_traded_the_day_before": 281.69,
+        "close_as_traded_on_the_day": 264.23,
+        "fully_adjusted_step": 1.0,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9215611049107143
+    },
+    {
+      "key": "KLXI",
+      "day": "2018-09-17",
+      "symbol": "KLXE",
+      "new_company": "KLX Energy Services",
+      "rate_after_the_day": "0.4",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 29.99,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 12,
+          "first_bar": "2018-08-29",
+          "trading_days_before_the_listed_day": 12,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 18,
+          "from": "2018-08-29",
+          "to": "2018-09-24",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 29.99,
+          "volume": 7869016.0,
+          "open": 28.44,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2018-09-14",
+        "close_as_traded_the_day_before": 73.6,
+        "close_as_traded_on_the_day": 62.42,
+        "fully_adjusted_step": 1.0,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.8387981079337777
+    },
+    {
+      "key": "SPWR",
+      "day": "2020-08-27",
+      "symbol": "MAXN",
+      "new_company": "Maxeon Solar",
+      "rate_after_the_day": "1/8",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 19.0,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 1,
+          "first_bar": "2020-08-26",
+          "trading_days_before_the_listed_day": 1,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 7,
+          "from": "2020-08-26",
+          "to": "2020-09-03",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 19.0,
+          "volume": 4247635.0,
+          "open": 19.05,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2020-08-26",
+        "close_as_traded_the_day_before": 13.62,
+        "close_as_traded_on_the_day": 11.045,
+        "fully_adjusted_step": 1.0000129341007564,
+        "split_adjusted_step": 1.0000129341007564
+      },
+      "the_engines_spin_off_factor": 0.8230253353204173
+    },
+    {
+      "key": "PFE",
+      "day": "2020-11-17",
+      "symbol": "VTRS",
+      "new_company": "Viatris",
+      "rate_after_the_day": "0.124079",
+      "goes_in": "no",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 16.34,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 3,
+          "first_bar": "2020-11-12",
+          "trading_days_before_the_listed_day": 3,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 9,
+          "from": "2020-11-12",
+          "to": "2020-11-24",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 16.34,
+          "volume": 72112076.0,
+          "open": 15.39,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2020-11-16",
+        "close_as_traded_the_day_before": 37.33,
+        "close_as_traded_on_the_day": 36.04,
+        "fully_adjusted_step": 1.0002720030968062,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": null
+    },
+    {
+      "key": "MRK",
+      "day": "2021-06-03",
+      "symbol": "OGN",
+      "new_company": "Organon",
+      "rate_after_the_day": "1/10",
+      "goes_in": "yes",
+      "answers_from": "the lab's file",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 37.0,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-06-03",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001821825 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 37.0,
+          "volume": 40781448.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-06-02",
+        "close_as_traded_the_day_before": 75.87,
+        "close_as_traded_on_the_day": 73.91,
+        "fully_adjusted_step": 1.0000455298890294,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9523257312202036
+    },
+    {
+      "key": "IP",
+      "day": "2021-10-01",
+      "symbol": "SLVM",
+      "new_company": "Sylvamo",
+      "rate_after_the_day": "1/11",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 33.0,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-10-01",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001856485 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 33.0,
+          "volume": 14359803.0,
+          "open": 31.55,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-09-30",
+        "close_as_traded_the_day_before": 55.92,
+        "close_as_traded_on_the_day": 53.26,
+        "fully_adjusted_step": 0.9999123198754993,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.946676146462851
+    },
+    {
+      "key": "IBM",
+      "day": "2021-11-04",
+      "symbol": "KD",
+      "new_company": "Kyndryl",
+      "rate_after_the_day": "1/5",
+      "goes_in": "yes",
+      "answers_from": "the lab's file",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 26.38,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-11-04",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001867072 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 26.38,
+          "volume": 63863240.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-11-03",
+        "close_as_traded_the_day_before": 127.13,
+        "close_as_traded_on_the_day": 120.85,
+        "fully_adjusted_step": 1.000007626361005,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9581688153116725
+    },
+    {
+      "key": "O",
+      "day": "2021-11-15",
+      "symbol": "ONL",
+      "new_company": "Orion Office",
+      "rate_after_the_day": "1/10",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": false,
+        "close_on_the_day": null,
+        "why_not": [
+          "SEC's dated lists do not carry its number, and only its number, under the symbol"
+        ],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-11-15",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": null,
+        "bar": {
+          "close": 21.3,
+          "volume": 22773130.0,
+          "open": 22.15,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-11-12",
+        "close_as_traded_the_day_before": 72.74,
+        "close_as_traded_on_the_day": 71.14,
+        "fully_adjusted_step": 1.0001273124779433,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": null
+    },
+    {
+      "key": "ZBH",
+      "day": "2022-03-01",
+      "symbol": "ZIMV",
+      "new_company": "ZimVie",
+      "rate_after_the_day": "1/10",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 25.53,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 6,
+          "first_bar": "2022-02-16",
+          "trading_days_before_the_listed_day": 8,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 2
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001876588 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 25.53,
+          "volume": 9144595.0,
+          "open": 31.55,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2022-02-28",
+        "close_as_traded_the_day_before": 127.19,
+        "close_as_traded_on_the_day": 124.14,
+        "fully_adjusted_step": 1.000028459272851,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9798489261443016
+    },
+    {
+      "key": "BDX",
+      "day": "2022-04-01",
+      "symbol": "EMBC",
+      "new_company": "Embecta",
+      "rate_after_the_day": "1/5",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 30.5,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 8,
+          "first_bar": "2022-03-22",
+          "trading_days_before_the_listed_day": 8,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001872789 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 30.5,
+          "volume": 32013752.0,
+          "open": 32.36,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2022-03-31",
+        "close_as_traded_the_day_before": 266.0,
+        "close_as_traded_on_the_day": 262.5,
+        "fully_adjusted_step": 1.0000083160083162,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.97728965003723
+    },
+    {
+      "key": "FNF",
+      "day": "2022-12-01",
+      "symbol": "FG",
+      "new_company": "F&G Annuities & Life",
+      "rate_after_the_day": "68/1000",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 19.13,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2022-12-01",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 21
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001934850 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 19.13,
+          "volume": 2911023.0,
+          "open": 22.0,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2022-11-30",
+        "close_as_traded_the_day_before": 40.36,
+        "close_as_traded_on_the_day": 38.54,
+        "fully_adjusted_step": 1.0000970174272452,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9673490819972671
+    },
+    {
+      "key": "FBIN",
+      "day": "2022-12-15",
+      "symbol": "MBC",
+      "new_company": "MasterBrand",
+      "rate_after_the_day": "1",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 7.7,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2022-12-15",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001941365 under the symbol (2 of 3 copies)",
+        "bar": {
+          "close": 7.7,
+          "volume": 25623005.0,
+          "open": 8.21,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2022-12-14",
+        "close_as_traded_the_day_before": 61.9,
+        "close_as_traded_on_the_day": 57.62,
+        "fully_adjusted_step": 1.0000824944841953,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.8821187997550521
+    },
+    {
+      "key": "JEF",
+      "day": "2023-01-17",
+      "symbol": "VTS",
+      "new_company": "Vitesse Energy",
+      "rate_after_the_day": "1/8.49668",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 14.4,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2023-01-17",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001944558 under the symbol (4 of 4 copies)",
+        "bar": {
+          "close": 14.4,
+          "volume": 6021838.0,
+          "open": 14.99,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2023-01-13",
+        "close_as_traded_the_day_before": 40.47,
+        "close_as_traded_on_the_day": 38.32,
+        "fully_adjusted_step": 0.9999962253303559,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9576461591282931
+    },
+    {
+      "key": "LEN",
+      "day": "2017-11-09",
+      "symbol": "LEN.B",
+      "new_company": "Lennar class B",
+      "rate_after_the_day": "1/50",
+      "goes_in": "yes",
+      "answers_from": "this pull",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 49.88,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 49.88,
+          "volume": 198397.0,
+          "open": 48.41,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2017-11-08",
+        "close_as_traded_the_day_before": 58.56,
+        "close_as_traded_on_the_day": 58.93,
+        "fully_adjusted_step": 1.0001364751790096,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9833532462504756
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "symbol": "IR",
+      "new_company": "Ingersoll Rand (Gardner Denver)",
+      "rate_after_the_day": "0.8824",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, and this pull's second answer",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 32.8,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 32.8,
+          "volume": 55927964.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2020-02-28",
+        "close_as_traded_the_day_before": 129.04,
+        "close_as_traded_on_the_day": 100.55,
+        "fully_adjusted_step": 1.1374878139618874,
+        "split_adjusted_step": 1.1374173644777434
+      },
+      "the_engines_spin_off_factor": 0.776491527863497
+    }
+  ]
+}

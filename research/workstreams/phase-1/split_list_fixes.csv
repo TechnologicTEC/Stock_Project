@@ -32,7 +32,7 @@ HON,2018-10-01,1.011,none,spin-off factor,spin-off (Garrett Motion); as is until
 HON,2018-10-29,1.032,none,spin-off factor,spin-off (Resideo); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
 FMC,2019-03-04,1.153,none,spin-off factor,spin-off (Livent); as is until 8 Dec 2026 (Tane: a company that already trades is handed out: Livent's close on the day times the cited rate)
 VFC,2019-05-23,1.062,none,spin-off factor,spin-off (Kontoor Brands); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
-TT,2020-03-02,1.1374,none,as is,spin-off (the Industrial segment); a known limit (no rate in any filing read)
+TT,2020-03-02,1.1374,none,spin-off factor,spin-off (the Industrial segment); as is until 26 Dec 2026 (no rate in any filing read). The owner 26 Dec 2026 ruling T: replaced since a filing gives the whole rate (0001466258-20-000117)
 FTV,2020-10-09,1.195,none,spin-off factor,spin-off (Vontier); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
 CMD,2016-07-25,2.9996,none,remove,data error: no event in the filings read
 RRD,2016-10-03,0.125,1/3,split 1/3 and spin-off factor,a one-for-three reverse split with two spin-offs the same day
@@ -47,3 +47,21 @@ SLGN,2017-05-30,,2,split 2,a two-for-one split missing from the lists and from t
 GPN,2015-11-02,,2,as is,a two-for-one split paid on 2 November 2015 (unchecked_jump_rulings.csv); before the first price bar (4 January 2016) so no price file's list holds it and there is no close before it to change. Tane 7 Dec 2026: a split scales the count from its date
 EW,2015-12-11,,2,as is,a two-for-one split paid on 11 December 2015 (unchecked_jump_rulings.csv); before the first price bar (4 January 2016) so no price file's list holds it and there is no close before it to change. Tane 7 Dec 2026: a split scales the count from its date
 ROST,2015-06-11,,2,as is,a two-for-one split effective 11 June 2015 (unchecked_jump_rulings.csv); before the first price bar (4 January 2016) so no price file's list holds it and there is no close before it to change. Tane 7 Dec 2026: a split scales the count from its date
+DWDP,2019-06-03,,1/3,split 1/3 and spin-off factor,a one-for-three reverse split with a spin-off (Corteva) the same day; the same event as DD's under a second key whose files list nothing that day. The owner 26 Dec 2026 ruling Q
+ENOV,2022-04-05,0.3333,1/3,split 1/3 and spin-off factor,a one-for-three reverse split with a spin-off (ESAB) the same day; the files list the split alone. The owner 26 Dec 2026 ruling Q
+CHTR,2016-05-18,,0.9042,split 0.9042,each old share became 0.9042 of a new one (0001193125-16-596195). The owner 26 Dec 2026 ruling AA: what a holder of one old share received; the share counts are on the new basis from that day
+MDC,2016-12-02,,1.05,split 1.05,a 5% stock dividend (0001437749-17-001467). The owner 26 Dec 2026 ruling Q: a stock dividend goes in as a split in the prices and in the share counts
+CBSH,2016-11-30,,1.05,split 1.05,a 5% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+CBSH,2017-11-29,,1.05,split 1.05,a 5% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+CBSH,2018-11-29,,1.05,split 1.05,a 5% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+CBSH,2019-12-02,,1.05,split 1.05,a 5% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+CBSH,2020-12-01,,1.05,split 1.05,a 5% stock dividend; the 1.05 that Alpaca lists in dollars comes out in phase_2/days_as_ruled.csv. The owner 26 Dec 2026 ruling Q
+CBSH,2021-12-01,,1.05,split 1.05,a 5% stock dividend; the 1.05 that Alpaca lists in dollars comes out in phase_2/days_as_ruled.csv. The owner 26 Dec 2026 ruling Q
+CBSH,2022-12-01,,1.05,split 1.05,a 5% stock dividend; the 1.05 that Alpaca lists in dollars comes out in phase_2/days_as_ruled.csv. The owner 26 Dec 2026 ruling Q
+CBSH,2023-12-01,,1.05,split 1.05,a 5% stock dividend; the 1.05 that Alpaca lists in dollars comes out in phase_2/days_as_ruled.csv. The owner 26 Dec 2026 ruling Q
+CBSH,2024-12-03,,1.05,split 1.05,a 5% stock dividend; the 1.05 that Alpaca lists in dollars comes out in phase_2/days_as_ruled.csv. The owner 26 Dec 2026 ruling Q
+CBSH,2025-12-02,,1.05,split 1.05,a 5% stock dividend; the 1.05 that Alpaca lists in dollars comes out in phase_2/days_as_ruled.csv. The owner 26 Dec 2026 ruling Q
+TR,2016-03-04,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+TR,2017-03-03,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+TR,2018-03-05,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q
+TR,2019-03-04,,1.03,split 1.03,a 3% stock dividend (phase_2/returns_events.csv). The owner 26 Dec 2026 ruling Q

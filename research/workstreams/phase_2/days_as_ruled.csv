@@ -1,0 +1,18 @@
+key,day,kind,new_shares,cash,the_series_step,ruling,rests_on,why
+CBSH,2020-12-01,once,1,0.27,1.020450,Q,Alpaca's cash list: 0.27 and 1.05 that day; its typed list has 1.05 as a stock dividend,"The 1.05 is the multiplier of the 5% stock dividend and no cash: it comes out. The quarter's dividend stays in, once. The shares are in split_list_fixes.csv"
+CBSH,2021-12-01,once,1,0.2625,1.019006,Q,Alpaca's cash list: 0.2625 and 1.05 that day; its typed list has 1.05 as a stock dividend,The same
+CBSH,2022-12-01,once,1,0.265,1.017866,Q,Alpaca's cash list: 0.265 and 1.05 that day; its typed list has 1.05 as a stock dividend,The same
+CBSH,2023-12-01,once,1,0.27,1.026553,Q,Alpaca's cash list: 0.27 and 1.05 that day; its typed list has 1.05 as a stock dividend,The same
+CBSH,2024-12-03,once,1,0.27,1.018359,Q,Alpaca's cash list: 0.27 and 1.05 that day; its typed list has 1.05 as a stock dividend,The same
+CBSH,2025-12-02,once,1,0.275,1.024984,Q,Alpaca's cash list: 0.275 and 1.05 that day; its typed list has 1.05 as a stock dividend,The same
+WTW,2021-12-30,once,1,0.80,1.043788,S,"The company's own figures: dividends declared a share of 0.80 for July to September 2021 (0001564590-21-052630) and 3.02 for the year (0000950170-22-001932)","The series took out 10.03. 9.23 of it is in no list and no filing, and the close did not fall"
+CHRD,2022-07-01,once,1,15,1.159106,S,returns_b_said.csv (0001193125-22-189506),The series took out 16.70
+HR,2022-07-21,once,1,4.82,1.493944,S,returns_b_said.csv (0001193125-22-202185),The series took out 9.65. Taken out once the day is under 1 point from a holder's so ruling U does not reach it
+VC,2016-01-25,holder,1,43.40,1.726587,U,Alpaca's cash list,A large cash dividend: 42% of the close before
+MLI,2017-03-10,holder,1,8,1.258552,U,Alpaca's cash list,A large dividend: 21% of the close before
+DPS,2018-07-10,holder,1,103.75,6.211042,U,Alpaca's cash list,A large cash dividend: 84% of the close before
+KDP,2018-07-10,holder,1,103.75,6.211042,U,Alpaca's cash list under DPS,The same under the later key
+GEN,2020-02-03,holder,1,12,1.730820,U,"The company's own figures: dividends declared a share of 12.40 for the year to 3 Apr 2020 (0000849399-20-000004) and 0.275 for its first nine months (0000849399-20-000002), so 12.125 in the last quarter, 0.125 of it the regular one",A large cash dividend: 42% of the close before; listed under none of the tickers the lab asks for
+AIV,2019-02-21,holder,1/1.03119,2.02/1.03119,0.969813,AA and BB,returns_b_said.csv (0000922864-19-000024; 0000922864-19-000009),"The dividend of 2.02 a share was paid on the shares after the reverse split of the evening before, which the file carries. Both are in this row"
+AIV,2020-11-03,holder,1,8.20,1.802522,U and BB,Alpaca's cash list; 0001193125-20-274940,"In the place of the row of dividends_listed_twice.csv. Its reverse split, 1 for 1.23821, is carried on 1 Dec 2020"
+BRBR,2022-03-11,holder,1,2.97,1.000000,AA,returns_said.csv (0001193125-22-072132),Each old share became one new one and 2.97 in cash

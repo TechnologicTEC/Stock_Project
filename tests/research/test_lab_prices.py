@@ -301,7 +301,7 @@ def test_the_labs_own_factors_are_the_three_pulls_results_and_the_answers_judged
     # companies that already traded (Wabtec on GE's day of 2019 among them)
     assert names == ["spin_off_first_closes.json", "spin_off_as_is_first_closes.json", "spin_off_closes_by_rule.json",
                      "spin_off_closes_by_changed_rule.json", "spin_off_no_list_first_closes.json", "big_steps_first_closes.json",
-                     "seven_first_closes.json", "seven_closes_on_the_day.json"]
+                     "seven_first_closes.json", "seven_closes_on_the_day.json", "returns_b_first_closes.json"]     # the ninth, 26 Dec 2026: part B of the returns
     assert prices.default_files().spin_off_factors == prices.default_spin_off_factors()
 
 
@@ -680,10 +680,18 @@ def test_the_labs_own_files_name_the_table_of_spin_offs_in_no_list():
     # and the 7 of 2021-26 read further on 11 Dec, after the fix was recorded with what it touches (commit ab8eda8).
     the_8 = [("GE", "2019-02-25"), ("BFH", "2021-11-08"), ("EXC", "2022-02-02"), ("POST", "2022-03-11"), ("T", "2022-04-11"),
              ("DHR", "2023-10-02"), ("FLEX", "2024-01-03"), ("BDX", "2026-02-10")]
+    # The hand-outs of report 02d that the files miss altogether, whose terms, day and close are cited and checked (rulings Q and R, 26 Dec 2026)
+    the_24 = [("YUM", "2016-11-01"), ("CTXS", "2017-02-01"), ("ASH", "2017-05-15"), ("PNR", "2018-05-01"), ("WYN", "2018-06-01"), ("TNL", "2018-06-01"), ("KAR", "2019-06-28"),
+              ("SNX", "2020-12-01"), ("XPO", "2021-08-02"), ("ZD", "2021-10-08"), ("VYX", "2023-10-17"), ("JCI", "2016-10-31"), ("BIIB", "2017-02-02"), ("KLXI", "2018-09-17"),
+              ("SPWR", "2020-08-27"), ("MRK", "2021-06-03"), ("IP", "2021-10-01"), ("IBM", "2021-11-04"), ("ZBH", "2022-03-01"), ("BDX", "2022-04-01"), ("FNF", "2022-12-01"),
+              ("FBIN", "2022-12-15"), ("JEF", "2023-01-17"), ("LEN", "2017-11-09")]
     assert {where: row["price_series"] for where, row in rows.items()} == {
         ("VAR", "2017-01-30"): "spin-off factor", ("DTE", "2021-07-01"): "spin-off factor", ("FTI", "2021-02-16"): "as is",
-        **{where: "spin-off factor" for where in the_15}, **{where: "spin-off factor" for where in the_8}}
+        **{where: "spin-off factor" for where in the_15}, **{where: "spin-off factor" for where in the_8}, **{where: "spin-off factor" for where in the_24}}
     factors = prices.spin_off_factors(files.spin_off_factors)
+    assert all(_day(day) in factors[key] for key, day in the_24)
+    assert factors["YUM"][_day("2016-11-01")] == pytest.approx(60.69 / (60.69 + 26.19)) and factors["WYN"] == factors["TNL"]
+    assert "PFE" not in factors and "O" not in factors and "HOT" not in factors                   # out by ruling R: the day, the pull's check, the day
     assert all(_day(day) in factors[key] for key, day in the_8)
     assert factors["GE"][_day("2019-02-25")] == pytest.approx(0.9625, abs=5e-5)                 # Wabtec, a company that already traded
     assert factors["POST"][_day("2022-03-11")] == pytest.approx(0.6821, abs=5e-5)

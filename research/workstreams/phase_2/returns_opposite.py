@@ -36,8 +36,27 @@ def ruled_events() -> dict[tuple[str, date], dict]:
     for table in ("split_list_fixes.csv", "spin_offs_in_no_list.csv"):
         for row in read(table):
             # what the event is, and not the note after it: the notes of the older tables hold words no new file may repeat (RULES.md, "Where the work happens")
-            out[row["key"], date.fromisoformat(row["day"])] = {"table": table, "price_series": row["price_series"], "why": re.sub(r"\s*\([^)]*\bDec\b[^)]*\)", "", row["why"].split(";")[0]), "file_step": row.get("the_series_step") or row.get("list_factor")}
+            out[row["key"], date.fromisoformat(row["day"])] = {"table": table, "price_series": row["price_series"], "why": re.sub(r"\s*\([^)]*\bDec\b[^)]*\)", "", re.split(r";|\. The owner", row["why"])[0]), "file_step": row.get("the_series_step") or row.get("list_factor")}
+    from research.lab import days_as_ruled, prices
+
+    for key, rows in days_as_ruled.read_table(prices.default_days_ruled()).items():                # part B, 26 Dec 2026
+        for row in rows:
+            out[key, row["day"]] = {"table": "days_as_ruled.csv", "price_series": row["kind"], "why": re.split(r"; |\. ", row["why"])[0], "file_step": row["the_series_step"], "new_shares": row["new_shares"], "cash": row["cash"]}
     return out
+
+
+def what_of(row: dict, ruled: dict | None, factor: float | None, typed: list | None, filed: float | None) -> tuple[str, float | None]:
+    """(what a day with something left is, what is left beyond its ruling: 1 where the event is taken out once). A holder's day is held to what one old share became."""
+    if ruled is None:
+        return ("a spin-off on Alpaca's typed list" if typed and "spin_offs" in typed else "a cash dividend in the company's own filings" if filed else "NOTHING EXPLAINS IT"), None
+    beyond = None
+    if ruled["price_series"] == "holder":
+        beyond = round(row["carried"] * row["raw"] / (ruled["new_shares"] * row["raw"] + ruled["cash"]), 6)
+    elif factor and "factor" in ruled["price_series"]:
+        beyond = round(row["left"] * factor, 6)
+    if beyond is None:
+        return "ruled, at the vendor's own amount or by a split", None
+    return ("TWICE OR ANOTHER AMOUNT" if abs(beyond - 1) > LEFT else "ruled, once"), beyond
 
 
 def factors() -> dict:
@@ -125,15 +144,11 @@ def main() -> None:
         one = {**facts(row), "ruled": ruled.get((row["key"], row["day"]))}
         factor = engine.get((row["key"], row["day"]))
         one["engines_factor"] = factor
-        # what the ruling's own factor leaves: 1 where the event is taken out once
-        one["beyond_the_ruling"] = round(row["left"] * factor, 6) if factor and one["ruled"] and "factor" in one["ruled"]["price_series"] else None
         one["did_not_happen"] = did_not_happen(row["left"], row["against"])
         one["cash_it_would_be"] = round(implied(row["left"], row["raw_before"]), 4)
         one["filed_as_a_dividend"] = filed_as(one["cash_it_would_be"], row["day"], filed[row["key"]]) if row["left"] > 1 else None
         one["typed"] = next((typed[row["key"], day] for day in (row["day"],) if (row["key"], day) in typed), None)
-        one["what"] = ("a spin-off on Alpaca's typed list" if one["ruled"] is None and one["typed"] and "spin_offs" in one["typed"] else
-                       "a cash dividend in the company's own filings" if one["ruled"] is None and one["filed_as_a_dividend"] else "NOTHING EXPLAINS IT" if one["ruled"] is None else "TWICE OR ANOTHER AMOUNT" if one["beyond_the_ruling"] is not None and abs(one["beyond_the_ruling"] - 1) > LEFT
-                       else "ruled, once" if one["beyond_the_ruling"] is not None else "ruled, at the vendor's own amount or by a split")
+        one["what"], one["beyond_the_ruling"] = what_of(row, one["ruled"], factor, one["typed"], one["filed_as_a_dividend"])
         listed.append(one)
     # one event on two days, and a large cash dividend beside a ruled event
     beside = []
