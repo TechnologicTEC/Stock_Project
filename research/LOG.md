@@ -2648,3 +2648,16 @@ And: "The pull's own check of a first close is run on the 14 closes already on d
 
 **Waiting on the owner**
 - Pfizer's, Starwood's and Occidental's days, one SEC report each, and whether an out-of-date copy of SEC's list counts against Realty Income's. The second half waits for the lab's own stock lists and the engine pin, on `main`.
+
+## 2026-12-26 · Lead · THE RETURNS: ruling CC on what stayed out, recorded and not carried out (written from 8:46pm NZ, from the clock)
+
+The owner's words, 26 Dec 2026, evening:
+
+> CC. A later session makes at most 3 calls at SEC (Pfizer, Starwood, Occidental) and 3 at Alpaca (Orion again, and the first closes of WK Kellogg and Net Lease Office), after a dry run of each.
+> Pfizer, Starwood and Occidental go in only if a filing gives both the terms and the first day without the hand-out. A fall in the price does not settle the day.
+> Realty Income goes in if Alpaca's second answer and a later copy of SEC's list both give ONL to Orion; an out-of-date copy then does not count.
+> Kellogg and W. P. Carey follow ruling V once measured.
+> Whatever fails stays out as a known limit, by name, with no further calls. GameStop and Park stay out.
+> These calls wait until the fixes have been checked by a separate session.
+
+No call was made and nothing else was changed. Next: a separate session checks the fixes.

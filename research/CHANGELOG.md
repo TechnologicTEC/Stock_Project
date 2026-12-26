@@ -10743,3 +10743,16 @@ And: "The pull's own check of a first close is run on the 14 closes already on d
 - FBHS is left, as HLS and OAS are: nothing of its reads across the day.
 
 **Not changed**: any price file as pulled, any other row of an older table, any recorded entry, the universe table, the control table.
+
+## 2026-12-26 (night: THE RETURNS: ruling CC on what stayed out, recorded and not carried out)
+
+Written from 8:46pm NZ, from the clock. **The ruling** (the owner, 26 Dec 2026):
+
+> CC. A later session makes at most 3 calls at SEC (Pfizer, Starwood, Occidental) and 3 at Alpaca (Orion again, and the first closes of WK Kellogg and Net Lease Office), after a dry run of each.
+> Pfizer, Starwood and Occidental go in only if a filing gives both the terms and the first day without the hand-out. A fall in the price does not settle the day.
+> Realty Income goes in if Alpaca's second answer and a later copy of SEC's list both give ONL to Orion; an out-of-date copy then does not count.
+> Kellogg and W. P. Carey follow ruling V once measured.
+> Whatever fails stays out as a known limit, by name, with no further calls. GameStop and Park stay out.
+> These calls wait until the fixes have been checked by a separate session.
+
+**Not changed**: anything but the records. No call was made.

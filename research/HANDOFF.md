@@ -19,7 +19,7 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 - Working files in the data folder's scratch: `returns_part_a_carried.parquet`, made again after the fixes (**delete it after any change to a price**), and `returns_part_b_before.parquet` and `_after.parquet`, the two sides of the comparison. Keep both until the review: the first cannot
   be made again from today's tables.
 
-### Rulings Q to BB on report 02d, word for word (the owner, 26 Dec 2026, evening)
+### Rulings Q to CC on report 02d, word for word (the owner, 26 Dec 2026, evening)
 
 > Q. The confirmed events go in: hand-outs with the engine's factor as ruled on 8 Dec, and stock dividends as splits, in the prices and in the share counts. Where Alpaca lists a stock dividend's multiplier as dollars, that row comes out. Tootsie Roll's $1.03 of 2020 to 2025, and the ten that touch nothing, are known limits.
 > R. The likely ones: go for the SEC filings after a dry run, up to 25 calls, Trane's among them. An event goes in only if a filing gives its terms and its day. Any other stays out and is named. Then go for the first closes at Alpaca after a dry run, up to 30 calls with the second answers, between noon and midnight NZ. Over either limit, stop.
@@ -36,7 +36,16 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 
 And, with Z to BB: "The pull's own check of a first close is run on the 14 closes already on disk too. One that fails is read, never let through."
 
-**Q to V, Y, Z, AA and BB are carried out, and so is the first half of X.** W is a known limit; its sample is for the review.
+After the first half was done (recorded from 8:46pm NZ, from the clock):
+
+> CC. A later session makes at most 3 calls at SEC (Pfizer, Starwood, Occidental) and 3 at Alpaca (Orion again, and the first closes of WK Kellogg and Net Lease Office), after a dry run of each.
+> Pfizer, Starwood and Occidental go in only if a filing gives both the terms and the first day without the hand-out. A fall in the price does not settle the day.
+> Realty Income goes in if Alpaca's second answer and a later copy of SEC's list both give ONL to Orion; an out-of-date copy then does not count.
+> Kellogg and W. P. Carey follow ruling V once measured.
+> Whatever fails stays out as a known limit, by name, with no further calls. GameStop and Park stay out.
+> These calls wait until the fixes have been checked by a separate session.
+
+**Q to V, Y, Z, AA and BB are carried out, and so is the first half of X.** W is a known limit; its sample is for the review. **CC is not carried out: no call of it is made.**
 
 **The second half waits for two things, both on `main`: the lab's own copy of the stock lists, and the moved engine pin** (ruling X). Then, on this branch:
 
@@ -48,11 +57,11 @@ And, with Z to BB: "The pull's own check of a first close is run on the 14 close
 5. The baseline, its rule committed first. This branch changes prices it reads, so equality is not the rule: the days of `returns_b_ruled.csv` are what may move it.
 6. The records, the search of every commit, the push and one pull request.
 
-**For the owner's word, before or with the second half** (report 02d, B.3):
+**What comes first: a separate session checks the fixes. Then a later session carries out ruling CC**, before the seventh build, which is made after the last fix (ruling J). What it starts from (report 02d, B.3):
 
-- **Pfizer and Starwood**: one SEC report each may give the day. Pfizer's is 5.4% and crosses 22 holds, Starwood's about 7.6% and 14.
-- **Realty Income**: its close fails the pull's check because one of three copies of SEC's list is out of date. A word that such a copy does not count, or one call at Alpaca for a second answer.
-- **Occidental**: one more report may give its rate and day. If none of the four goes in, all are known limits as they stand.
+- **SEC, at most 3**: Pfizer's report of 16 Nov 2020 (0001193125-20-294847), Starwood's of 12 May 2016 (0001104659-16-120268) and Occidental's of 27 Jul 2020 (0001140361-20-016673). `returns_b_filings.py` stops at 30, ruling Z's limit, and all 30 are used: the 3 need their own count.
+- **Alpaca, at most 3**: Orion (ONL) again, and the first closes of WK Kellogg (KLG, 2 Oct 2023) and Net Lease Office (NLOP, 2 Nov 2023). Noon to midnight NZ.
+- **The later copies of SEC's list are on disk**: from January to March 2022 all six give ONL to Orion alone.
 
 **What the second half should know:**
 
