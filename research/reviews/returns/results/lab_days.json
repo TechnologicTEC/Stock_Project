@@ -1,0 +1,1872 @@
+{
+  "what_it_is": "\nTHE REVIEW OF THE RETURNS FIXES, STEP 4: what the lab hands out on each ruled day, beside the reviewer's own figure (results/own_days.json, made by own_days.py from\nthe closes as traded and own_terms.csv alone). No call, no return of a hold, nothing joined to a signal: each figure is a level on two days that follow each other.\n\nFor each ruled day:\n  a hold        the close over the close before in the stretches of prices.stretches_for(adjusted=\"all\"), which is what returns.forward_return divides (read, not called)\n  momentum      the same in adjusted=\"split\"\n  a share count the product of prices.share_splits on the day\n  the two files the same three in returns_part_b_before.parquet and returns_part_b_after.parquet\nand the terms of own_terms.csv against returns_b_ruled.csv and returns_b_terms.csv.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.returns.lab_days\n",
+  "ruled": 54,
+  "the_reviewers": 54,
+  "on_one_side_only": [],
+  "terms_that_differ": [],
+  "a_hold_off_as_ruled_by_over_0.05_points": [],
+  "a_hold_off_a_holders_by_over_0.05_points": [
+    [
+      "CHRD",
+      "2022-07-01",
+      "S",
+      0.306
+    ],
+    [
+      "HR",
+      "2022-07-21",
+      "S",
+      0.095
+    ]
+  ],
+  "momentum_off_the_day_with_no_cash_by_over_0.05_points": [],
+  "a_share_count_not_the_reviewers": [
+    [
+      "AIV",
+      "2019-02-21",
+      0.9696806931024049,
+      0.9697533917124874
+    ]
+  ],
+  "the_file_after_is_not_the_lab_now": [],
+  "momentum_changed": 43,
+  "a_share_count_changed": 17,
+  "each": [
+    {
+      "key": "VC",
+      "day": "2016-01-25",
+      "ruling": "U",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0229762481822589,
+        "as_ruled": 1.0229762481822589,
+        "with_no_cash_in_it": 0.6022297624818226,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0229762481822586,
+        "momentum": 0.6022297624818226,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0229762481822586,
+        "momentum": 0.6022297624818226,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.0398018448923811,
+        "momentum": 0.6022297624818226,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": -2.220446049250313e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "TR",
+      "day": "2016-03-04",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0159852941176473,
+        "as_ruled": 1.0160277204364496,
+        "with_no_cash_in_it": 1.0133382352941178,
+        "count_factor": 1.03
+      },
+      "the_lab_now": {
+        "a_hold": 1.015818253343824,
+        "momentum": 1.0133382352941176,
+        "a_share_count": 1.03
+      },
+      "the_file_after": {
+        "a_hold": 1.015818253343824,
+        "momentum": 1.0133382352941176,
+        "a_share_count": 1.03
+      },
+      "the_file_before": {
+        "a_hold": 0.9862313139260425,
+        "momentum": 0.9838235294117648,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -0.02094670926255926,
+        "a_hold_off_a_holders": -0.01670407738232349,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CHTR",
+      "day": "2016-05-18",
+      "ruling": "AA",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0111335660896932,
+        "as_ruled": 1.0111335660896932,
+        "with_no_cash_in_it": 1.0111335660896932,
+        "count_factor": 0.9042
+      },
+      "the_lab_now": {
+        "a_hold": 1.011133566089693,
+        "momentum": 1.011133566089693,
+        "a_share_count": 0.9042
+      },
+      "the_file_after": {
+        "a_hold": 1.011133566089693,
+        "momentum": 1.011133566089693,
+        "a_share_count": 0.9042
+      },
+      "the_file_before": {
+        "a_hold": 1.1182631785995278,
+        "momentum": 1.1182631785995278,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": -2.220446049250313e-14,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "JCI",
+      "day": "2016-10-31",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0253884826325412,
+        "as_ruled": 1.0253884826325412,
+        "with_no_cash_in_it": 1.0253884826325412,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0253884826325412,
+        "momentum": 1.0253884826325412,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0253884826325412,
+        "momentum": 1.0253884826325412,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9213419791372991,
+        "momentum": 0.9213893967093236,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "YUM",
+      "day": "2016-11-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0069541029207232,
+        "as_ruled": 1.0069541029207232,
+        "with_no_cash_in_it": 1.0069541029207232,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0069541029207232,
+        "momentum": 1.0069541029207232,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0069541029207232,
+        "momentum": 1.0069541029207232,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.7033379694019471,
+        "momentum": 0.7034075104311543,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2016-11-30",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0047913043478263,
+        "as_ruled": 1.0048101265822786,
+        "with_no_cash_in_it": 1.0008782608695654,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 1.0048703573931324,
+        "momentum": 1.0008782608695652,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 1.0048703573931324,
+        "momentum": 1.0008782608695652,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9570193879934594,
+        "momentum": 0.9532173913043479,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.006023081085371196,
+        "a_hold_off_a_holders": 0.007905304530608781,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "MDC",
+      "day": "2016-12-02",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0049830763444905,
+        "as_ruled": 1.0049830763444905,
+        "with_no_cash_in_it": 1.0049830763444905,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 1.0049540347293158,
+        "momentum": 1.0049830763444905,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 1.0049540347293158,
+        "momentum": 1.0049830763444905,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9570990806945863,
+        "momentum": 0.9571267393757051,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -0.002904161517469639,
+        "a_hold_off_a_holders": -0.002904161517469639,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CTXS",
+      "day": "2017-02-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9821098960478123,
+        "as_ruled": 0.9821098960478123,
+        "with_no_cash_in_it": 0.9821098960478123,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9821098960478123,
+        "momentum": 0.9821098960478124,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9821098960478123,
+        "momentum": 0.9821098960478124,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.781285746968657,
+        "momentum": 0.7812260116240816,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 1.1102230246251565e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "BIIB",
+      "day": "2017-02-02",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0178565089282545,
+        "as_ruled": 1.0178565089282545,
+        "with_no_cash_in_it": 1.0178565089282545,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0178565089282545,
+        "momentum": 1.0178565089282545,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0178565089282545,
+        "momentum": 1.0178565089282545,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9380169690084845,
+        "momentum": 0.9380169690084845,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "TR",
+      "day": "2017-03-03",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9907061790668349,
+        "as_ruled": 0.9906850353892822,
+        "with_no_cash_in_it": 0.98843631778058,
+        "count_factor": 1.03
+      },
+      "the_lab_now": {
+        "a_hold": 0.9907684597393919,
+        "momentum": 0.9884363177805798,
+        "a_share_count": 1.03
+      },
+      "the_file_after": {
+        "a_hold": 0.9907684597393919,
+        "momentum": 0.9884363177805798,
+        "a_share_count": 1.03
+      },
+      "the_file_before": {
+        "a_hold": 0.9619111259605747,
+        "momentum": 0.9596469104665826,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.00834243501096621,
+        "a_hold_off_a_holders": 0.006228067255698022,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "MLI",
+      "day": "2017-03-10",
+      "ruling": "U",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0577960441818648,
+        "as_ruled": 1.0577960441818648,
+        "with_no_cash_in_it": 0.8522989982019008,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.057796044181865,
+        "momentum": 0.852255214219665,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.057796044181865,
+        "momentum": 0.852255214219665,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.0726628267611875,
+        "momentum": 0.852255214219665,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": 2.220446049250313e-14,
+        "momentum_off_no_cash": -0.004378398223581215,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "ASH",
+      "day": "2017-05-15",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0346033714989733,
+        "as_ruled": 1.0346033714989733,
+        "with_no_cash_in_it": 1.0346033714989733,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.034603371498973,
+        "momentum": 1.034603371498973,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.034603371498973,
+        "momentum": 1.034603371498973,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.5168528411850413,
+        "momentum": 0.5168788501026694,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": -2.220446049250313e-14,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "LEN",
+      "day": "2017-11-09",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0233538251366119,
+        "as_ruled": 1.0233538251366119,
+        "with_no_cash_in_it": 1.0233538251366119,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.023353825136612,
+        "momentum": 1.0233538251366119,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.023353825136612,
+        "momentum": 1.0233538251366119,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.0064556434818825,
+        "momentum": 1.0063183060109289,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": 2.220446049250313e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2017-11-29",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0322561289216527,
+        "as_ruled": 1.0323810343343949,
+        "with_no_cash_in_it": 1.0283987656437512,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 1.0323929299796057,
+        "momentum": 1.0283987656437512,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 1.0323929299796057,
+        "momentum": 1.0283987656437512,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9832313618853388,
+        "momentum": 0.9794273958511915,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0011895645210868722,
+        "a_hold_off_a_holders": 0.013680105795299546,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "TR",
+      "day": "2018-03-05",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9809305760709011,
+        "as_ruled": 0.980879739336493,
+        "with_no_cash_in_it": 0.978271787296898,
+        "count_factor": 1.03
+      },
+      "the_lab_now": {
+        "a_hold": 0.9808953488372092,
+        "momentum": 0.9782717872968981,
+        "a_share_count": 1.03
+      },
+      "the_file_after": {
+        "a_hold": 0.9808953488372092,
+        "momentum": 0.9782717872968981,
+        "a_share_count": 1.03
+      },
+      "the_file_before": {
+        "a_hold": 0.9523255813953488,
+        "momentum": 0.949778434268833,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.001560950071621825,
+        "a_hold_off_a_holders": -0.0035227233691870197,
+        "momentum_off_no_cash": 1.1102230246251565e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "PNR",
+      "day": "2018-05-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0038644470868012,
+        "as_ruled": 1.0038644470868012,
+        "with_no_cash_in_it": 1.0038644470868012,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0038644470868014,
+        "momentum": 1.0038644470868012,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0038644470868014,
+        "momentum": 1.0038644470868012,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.666104837350413,
+        "momentum": 0.6661712247324614,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": 2.220446049250313e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "TNL",
+      "day": "2018-06-01",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.015400221320546,
+        "as_ruled": 1.015400221320546,
+        "with_no_cash_in_it": 1.015400221320546,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.4491707811115331,
+        "momentum": 0.449188491331612,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "WYN",
+      "day": "2018-06-01",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.015400221320546,
+        "as_ruled": 1.015400221320546,
+        "with_no_cash_in_it": 1.015400221320546,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.4491707811115331,
+        "momentum": 0.449188491331612,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "DPS",
+      "day": "2018-07-10",
+      "ruling": "U",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0184376516254245,
+        "as_ruled": 1.0184376516254245,
+        "with_no_cash_in_it": 0.17944363577551353,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.1145320197044337,
+        "momentum": 0.17944363577551353,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "KDP",
+      "day": "2018-07-10",
+      "ruling": "U",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0184376516254245,
+        "as_ruled": 1.0184376516254245,
+        "with_no_cash_in_it": 0.17944363577551353,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.1145320197044337,
+        "momentum": 0.17944363577551353,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "KLXI",
+      "day": "2018-09-17",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.011086956521739,
+        "as_ruled": 1.011086956521739,
+        "with_no_cash_in_it": 1.011086956521739,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.011086956521739,
+        "momentum": 1.011086956521739,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.011086956521739,
+        "momentum": 1.011086956521739,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.8480978260869566,
+        "momentum": 0.8480978260869566,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2018-11-29",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9871680748340375,
+        "as_ruled": 0.9871224165341813,
+        "with_no_cash_in_it": 0.9836225105612554,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 0.9872641509433958,
+        "momentum": 0.9836225105612554,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 0.9872641509433958,
+        "momentum": 0.9836225105612554,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.940251572327044,
+        "momentum": 0.9367833433916717,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.014173440921450009,
+        "a_hold_off_a_holders": 0.00960761093583562,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "AIV",
+      "day": "2019-02-21",
+      "ruling": "AA and BB",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0180930826523775,
+        "as_ruled": 1.0180930826523775,
+        "with_no_cash_in_it": 0.9782375007345905,
+        "count_factor": 0.9697533917124874
+      },
+      "the_lab_now": {
+        "a_hold": 1.0180930826523775,
+        "momentum": 0.978228672985782,
+        "a_share_count": 0.9696806931024049
+      },
+      "the_file_after": {
+        "a_hold": 1.0180930826523775,
+        "momentum": 0.978228672985782,
+        "a_share_count": 0.9696806931024049
+      },
+      "the_file_before": {
+        "a_hold": 0.978297161936561,
+        "momentum": 0.978228672985782,
+        "a_share_count": 0.9696806931024049
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": -0.0008827748808504232,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": false
+    },
+    {
+      "key": "TR",
+      "day": "2019-03-04",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0146535454300352,
+        "as_ruled": 1.0146891891891892,
+        "with_no_cash_in_it": 1.0122270153680237,
+        "count_factor": 1.03
+      },
+      "the_lab_now": {
+        "a_hold": 1.014513986013986,
+        "momentum": 1.0122270153680237,
+        "a_share_count": 1.03
+      },
+      "the_file_after": {
+        "a_hold": 1.014513986013986,
+        "momentum": 1.0122270153680237,
+        "a_share_count": 1.03
+      },
+      "the_file_before": {
+        "a_hold": 0.984965034965035,
+        "momentum": 0.9827446751145861,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -0.017520317520314244,
+        "a_hold_off_a_holders": -0.01395594160491509,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.1021188291830493,
+        "as_ruled": 1.1021188291830493,
+        "with_no_cash_in_it": 1.1021188291830493,
+        "count_factor": 0.3333333333333333
+      },
+      "the_lab_now": {
+        "a_hold": 1.1019513942849328,
+        "momentum": 1.1021188291830495,
+        "a_share_count": 0.3333333333333333
+      },
+      "the_file_after": {
+        "a_hold": 1.1019513942849328,
+        "momentum": 1.1021188291830495,
+        "a_share_count": 0.3333333333333333
+      },
+      "the_file_before": {
+        "a_hold": 2.4930681133212778,
+        "momentum": 2.4934469200524245,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -0.01674348981164364,
+        "a_hold_off_a_holders": -0.01674348981164364,
+        "momentum_off_no_cash": 2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "KAR",
+      "day": "2019-06-28",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0273840206185567,
+        "as_ruled": 1.0273840206185567,
+        "with_no_cash_in_it": 1.0273840206185567,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.027384020618557,
+        "momentum": 1.0273840206185567,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.027384020618557,
+        "momentum": 1.0273840206185567,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.4026879044300647,
+        "momentum": 0.4027061855670103,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": 2.220446049250313e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2019-12-02",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9993659555422947,
+        "as_ruled": 0.9993634865957767,
+        "with_no_cash_in_it": 0.9954870953304491,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 0.9994362698261039,
+        "momentum": 0.995487095330449,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 0.9994362698261039,
+        "momentum": 0.995487095330449,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9518440665010511,
+        "momentum": 0.9480829479337609,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.007278323032722245,
+        "a_hold_off_a_holders": 0.007031428380921412,
+        "momentum_off_no_cash": -1.1102230246251565e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "GEN",
+      "day": "2020-02-03",
+      "ruling": "U",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0256861365235748,
+        "as_ruled": 1.0256861365235748,
+        "with_no_cash_in_it": 0.6034482758620688,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0256861365235748,
+        "momentum": 0.6034482758620688,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0256861365235748,
+        "momentum": 0.6034482758620688,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.0444601270289344,
+        "momentum": 0.6034482758620688,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "ruling": "T",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0035083694978302,
+        "as_ruled": 1.0035083694978302,
+        "with_no_cash_in_it": 1.0035083694978302,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0035705249116416,
+        "momentum": 1.00350836949783,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0035705249116416,
+        "momentum": 1.00350836949783,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.8863484167224721,
+        "momentum": 0.886293521375055,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.006215541381138223,
+        "a_hold_off_a_holders": 0.006215541381138223,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "SPWR",
+      "day": "2020-08-27",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9853157121879589,
+        "as_ruled": 0.9853157121879589,
+        "with_no_cash_in_it": 0.9853157121879589,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.985315712187959,
+        "momentum": 0.9853284563606574,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.985315712187959,
+        "momentum": 0.9853284563606574,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.8109502831969793,
+        "momentum": 0.8109502831969793,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 1.1102230246251565e-14,
+        "a_hold_off_a_holders": 1.1102230246251565e-14,
+        "momentum_off_no_cash": 0.0012744172698475609,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "AIV",
+      "day": "2020-11-03",
+      "ruling": "U and BB",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0946450809464507,
+        "as_ruled": 1.0946450809464507,
+        "with_no_cash_in_it": 0.8393524283935244,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0946450809464507,
+        "momentum": 0.8392147698060295,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0946450809464507,
+        "momentum": 0.8392147698060295,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.1267056212888424,
+        "momentum": 0.8392147698060295,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": -0.013765858749492654,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2020-12-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0088841722255912,
+        "as_ruled": 1.0089206880803776,
+        "with_no_cash_in_it": 1.0047907822922983,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 1.0089206880803774,
+        "momentum": 1.0047907822922986,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 1.0089206880803774,
+        "momentum": 1.0047907822922986,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9765132709566546,
+        "momentum": 0.9569436021831413,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": 0.0036515854786145496,
+        "momentum_off_no_cash": 2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "SNX",
+      "day": "2020-12-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.1291871998003866,
+        "as_ruled": 1.1291871998003866,
+        "with_no_cash_in_it": 1.1291871998003866,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.1291871998003868,
+        "momentum": 1.1291871998003866,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.1291871998003868,
+        "momentum": 1.1291871998003866,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.47423440327011995,
+        "momentum": 0.47420622543821345,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": 2.220446049250313e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "MRK",
+      "day": "2021-06-03",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.022933965994464,
+        "as_ruled": 1.022933965994464,
+        "with_no_cash_in_it": 1.022933965994464,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.022933965994464,
+        "momentum": 1.022933965994464,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.022933965994464,
+        "momentum": 1.022933965994464,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9742106908408878,
+        "momentum": 0.9741663371556609,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "XPO",
+      "day": "2021-08-02",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0600620087965968,
+        "as_ruled": 1.0600620087965968,
+        "with_no_cash_in_it": 1.0600620087965968,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0600620087965966,
+        "momentum": 1.0600620087965966,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0600620087965966,
+        "momentum": 1.0600620087965966,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.6052600402795878,
+        "momentum": 0.60530679933665,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": -2.220446049250313e-14,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "IP",
+      "day": "2021-10-01",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.006080114449213,
+        "as_ruled": 1.006080114449213,
+        "with_no_cash_in_it": 1.006080114449213,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.006080114449213,
+        "momentum": 1.006080114449213,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.006080114449213,
+        "momentum": 1.006080114449213,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9523485364193328,
+        "momentum": 0.9524320457796852,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "ZD",
+      "day": "2021-10-08",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9502006907495565,
+        "as_ruled": 0.9502006907495565,
+        "with_no_cash_in_it": 0.9502006907495565,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9502006907495565,
+        "momentum": 0.9502006907495565,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9502006907495565,
+        "momentum": 0.9502006907495565,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.7987958555026603,
+        "momentum": 0.7987958555026603,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "IBM",
+      "day": "2021-11-04",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9921025721702195,
+        "as_ruled": 0.9921025721702195,
+        "with_no_cash_in_it": 0.9921025721702195,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9921025721702195,
+        "momentum": 0.9921025721702194,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9921025721702195,
+        "momentum": 0.9921025721702194,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.950608995876091,
+        "momentum": 0.9506017462440022,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": -1.1102230246251565e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2021-12-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9853151862464185,
+        "as_ruled": 0.9852597519324107,
+        "with_no_cash_in_it": 0.9815544412607451,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 0.9852597519324107,
+        "momentum": 0.9815544412607451,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 0.9852597519324107,
+        "momentum": 0.9815544412607451,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.952580927384077,
+        "momentum": 0.934813753581662,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": -0.005543431400778509,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "WTW",
+      "day": "2021-12-30",
+      "ruling": "S",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9978610074235625,
+        "as_ruled": 0.9978538063375837,
+        "with_no_cash_in_it": 0.9945057249507193,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9978538063375836,
+        "momentum": 0.9945057249507193,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9978538063375836,
+        "momentum": 0.9945057249507193,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.0380535055350553,
+        "momentum": 0.9945057249507193,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -1.1102230246251565e-14,
+        "a_hold_off_a_holders": -0.000720108597895841,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "ZBH",
+      "day": "2022-03-01",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9960924600990644,
+        "as_ruled": 0.9960924600990644,
+        "with_no_cash_in_it": 0.9960924600990644,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9960924600990645,
+        "momentum": 0.9960924600990644,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9960924600990645,
+        "momentum": 0.9960924600990644,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9760479041916168,
+        "momentum": 0.9760201273685039,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 1.1102230246251565e-14,
+        "a_hold_off_a_holders": 1.1102230246251565e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "BRBR",
+      "day": "2022-03-11",
+      "ruling": "AA",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0054864667154353,
+        "as_ruled": 1.0054864667154353,
+        "with_no_cash_in_it": 0.8968544257498171,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0054864667154353,
+        "momentum": 0.8968544257498171,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0054864667154353,
+        "momentum": 0.8968544257498171,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.8968544257498171,
+        "momentum": 0.8968544257498171,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "BDX",
+      "day": "2022-04-01",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0097744360902257,
+        "as_ruled": 1.0097744360902257,
+        "with_no_cash_in_it": 1.0097744360902257,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0097744360902254,
+        "momentum": 1.0097744360902257,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0097744360902254,
+        "momentum": 1.0097744360902257,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9868503118503119,
+        "momentum": 0.9868421052631579,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": -2.220446049250313e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9842123229220003,
+        "as_ruled": 0.9842123229220003,
+        "with_no_cash_in_it": 0.9842123229220003,
+        "count_factor": 0.3333333333333333
+      },
+      "the_lab_now": {
+        "a_hold": 0.9842123229220003,
+        "momentum": 0.9842123229220003,
+        "a_share_count": 0.3333333333333333
+      },
+      "the_file_after": {
+        "a_hold": 0.9842123229220003,
+        "momentum": 0.9842123229220003,
+        "a_share_count": 0.3333333333333333
+      },
+      "the_file_before": {
+        "a_hold": 0.6012118108892303,
+        "momentum": 0.6012118108892303,
+        "a_share_count": 0.3333333333333333
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CHRD",
+      "day": "2022-07-01",
+      "ruling": "S",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.021783806000822,
+        "as_ruled": 1.024847632442569,
+        "with_no_cash_in_it": 0.898479243732018,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0248476324425693,
+        "momentum": 0.898479243732018,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0248476324425693,
+        "momentum": 0.898479243732018,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.0414330977333657,
+        "momentum": 0.898479243732018,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": 0.3063826441747297,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "HR",
+      "day": "2022-07-21",
+      "ruling": "S",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0047961630695443,
+        "as_ruled": 1.0057447681575709,
+        "with_no_cash_in_it": 0.8396711202466598,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0057447681575706,
+        "momentum": 0.8396711202466598,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0057447681575706,
+        "momentum": 0.8396711202466598,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 1.2544217687074832,
+        "momentum": 0.8396711202466598,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": 0.09486050880262997,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2022-12-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9957955152162307,
+        "as_ruled": 0.9957805907172996,
+        "with_no_cash_in_it": 0.9922584089695675,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 0.9957805907172994,
+        "momentum": 0.9922584089695674,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 0.9957805907172994,
+        "momentum": 0.9922584089695674,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9618912080961416,
+        "momentum": 0.9450080085424453,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": -2.220446049250313e-14,
+        "a_hold_off_a_holders": -0.0014924498931256913,
+        "momentum_off_no_cash": -1.1102230246251565e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "FNF",
+      "day": "2022-12-01",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9871367690782954,
+        "as_ruled": 0.9871367690782954,
+        "with_no_cash_in_it": 0.9871367690782954,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9871367690782955,
+        "momentum": 0.9871367690782954,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9871367690782955,
+        "momentum": 0.9871367690782954,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9549984898822108,
+        "momentum": 0.9549058473736373,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 1.1102230246251565e-14,
+        "a_hold_off_a_holders": 1.1102230246251565e-14,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "FBIN",
+      "day": "2022-12-15",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0552504038772212,
+        "as_ruled": 1.0552504038772212,
+        "with_no_cash_in_it": 1.0552504038772212,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 1.0552504038772212,
+        "momentum": 1.0552504038772212,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 1.0552504038772212,
+        "momentum": 1.0552504038772212,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9309330102129132,
+        "momentum": 0.9308562197092084,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "JEF",
+      "day": "2023-01-17",
+      "ruling": "R",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9887516582168308,
+        "as_ruled": 0.9887516582168308,
+        "with_no_cash_in_it": 0.9887516582168308,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9887516582168309,
+        "momentum": 0.9887516582168309,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9887516582168309,
+        "momentum": 0.9887516582168309,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.9468706536856745,
+        "momentum": 0.9468742278230788,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 1.1102230246251565e-14,
+        "a_hold_off_a_holders": 1.1102230246251565e-14,
+        "momentum_off_no_cash": 1.1102230246251565e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "VYX",
+      "day": "2023-10-17",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9915066469719351,
+        "as_ruled": 0.9915066469719351,
+        "with_no_cash_in_it": 0.9915066469719351,
+        "count_factor": 1.0
+      },
+      "the_lab_now": {
+        "a_hold": 0.9915066469719351,
+        "momentum": 0.9915066469719351,
+        "a_share_count": 1.0
+      },
+      "the_file_after": {
+        "a_hold": 0.9915066469719351,
+        "momentum": 0.9915066469719351,
+        "a_share_count": 1.0
+      },
+      "the_file_before": {
+        "a_hold": 0.5974889217134417,
+        "momentum": 0.5974889217134417,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": 0.0,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2023-12-01",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 1.0337453035396482,
+        "as_ruled": 1.0339264413518887,
+        "with_no_cash_in_it": 1.0284061696658098,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 1.033926441351889,
+        "momentum": 1.0284061696658098,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 1.033926441351889,
+        "momentum": 1.0284061696658098,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 1.0054409430968034,
+        "momentum": 0.9794344473007712,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": 0.0181137812240717,
+        "momentum_off_no_cash": 0.0,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2024-12-03",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9905331510594667,
+        "as_ruled": 0.9904980790340284,
+        "with_no_cash_in_it": 0.9868421052631579,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 0.9904980790340286,
+        "momentum": 0.9868421052631576,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 0.9904980790340286,
+        "momentum": 0.9868421052631576,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9571041541240217,
+        "momentum": 0.9398496240601503,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 2.220446049250313e-14,
+        "a_hold_off_a_holders": -0.0035072025438065424,
+        "momentum_off_no_cash": -2.220446049250313e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    },
+    {
+      "key": "CBSH",
+      "day": "2025-12-02",
+      "ruling": "Q",
+      "terms_differ": [],
+      "own": {
+        "a_holders_day": 0.9797155963302754,
+        "as_ruled": 0.9796127247579531,
+        "with_no_cash_in_it": 0.9746697247706424,
+        "count_factor": 1.05
+      },
+      "the_lab_now": {
+        "a_hold": 0.9796127247579531,
+        "momentum": 0.9746697247706423,
+        "a_share_count": 1.05
+      },
+      "the_file_after": {
+        "a_hold": 0.9796127247579531,
+        "momentum": 0.9746697247706423,
+        "a_share_count": 1.05
+      },
+      "the_file_before": {
+        "a_hold": 0.9514487079091621,
+        "momentum": 0.928256880733945,
+        "a_share_count": 1.0
+      },
+      "points": {
+        "a_hold_off_as_ruled": 0.0,
+        "a_hold_off_a_holders": -0.010287157232224953,
+        "momentum_off_no_cash": -1.1102230246251565e-14,
+        "the_file_after_off_the_lab_now": 0.0
+      },
+      "count_as_the_reviewers": true
+    }
+  ]
+}

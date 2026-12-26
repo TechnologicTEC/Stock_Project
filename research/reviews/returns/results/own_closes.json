@@ -1,0 +1,615 @@
+{
+  "what_it_is": "\nTHE REVIEW OF THE RETURNS FIXES: THE REVIEWER'S OWN DAYS (steps 1 to 4 of method.md). Its own arithmetic on the price files as the pulls wrote them. It imports\nnothing of the lab's but where the data folder is: no door, no table of fixes, no factor. Every figure is a LEVEL on two days that follow each other.\n\n  look      for each ruled day: the closes as traded the day before and on the day, and the key's move against the middle move of every key, on the two days\n            before, the day and the two days after. A hand-out or a dividend shows as a fall against the market on its first day without it\n  closes    step 2: for each company handed out, its close on the day in every answer on disk, the bars before the day, the day's volume and open, and the\n            closes of the next five days\n  days      step 4: a holder's day, the day with no cash in it and the share-count factor, from own_terms.csv and the closes as traded, written to\n            results/own_days.json for the comparison with what the lab hands out\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.returns.own_days look|closes|days\n",
+  "each": [
+    {
+      "key": "YUM",
+      "day": "2016-11-01",
+      "symbol": "YUMC",
+      "close_by_answer": {
+        "first answer": 26.19,
+        "second answer": 26.19
+      },
+      "answers_agree": true,
+      "first_bar": "2016-11-01",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 119935674.0,
+      "middle_volume_of_the_next_five": 12305647.0,
+      "open": 24.51,
+      "next_five_closes": [
+        26.59,
+        26.85,
+        27.58,
+        26.76,
+        26.59
+      ]
+    },
+    {
+      "key": "CTXS",
+      "day": "2017-02-01",
+      "symbol": "LOGM",
+      "close_by_answer": {
+        "key file": 106.6
+      },
+      "answers_agree": true,
+      "first_bar": "2016-01-04",
+      "bars_before_the_day": 272,
+      "of_them_with_volume": 272,
+      "last_close_before": 108.1,
+      "volume_on_the_day": 17995319.0,
+      "middle_volume_of_the_next_five": 1814527.0,
+      "open": null,
+      "next_five_closes": [
+        103.0,
+        101.8,
+        102.75,
+        101.1,
+        100.45
+      ]
+    },
+    {
+      "key": "ASH",
+      "day": "2017-05-15",
+      "symbol": "VVV",
+      "close_by_answer": {
+        "key file": 22.96,
+        "second answer": 22.96
+      },
+      "answers_agree": true,
+      "first_bar": "2016-09-23",
+      "bars_before_the_day": 160,
+      "of_them_with_volume": 160,
+      "last_close_before": 22.65,
+      "volume_on_the_day": 19203753.0,
+      "middle_volume_of_the_next_five": 5580078.0,
+      "open": 23.01,
+      "next_five_closes": [
+        23.51,
+        23.11,
+        22.95,
+        22.61,
+        22.31
+      ]
+    },
+    {
+      "key": "PNR",
+      "day": "2018-05-01",
+      "symbol": "NVT",
+      "close_by_answer": {
+        "key file": 22.72,
+        "second answer": 22.72
+      },
+      "answers_agree": true,
+      "first_bar": "2018-05-01",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 57113236.0,
+      "middle_volume_of_the_next_five": 5970212.0,
+      "open": 21.17,
+      "next_five_closes": [
+        22.76,
+        23.51,
+        24.9,
+        25.34,
+        24.63
+      ]
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "symbol": "CTVA",
+      "close_by_answer": {
+        "key file": 24.81,
+        "second answer": 24.81
+      },
+      "answers_agree": true,
+      "first_bar": "2019-06-03",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 21903330.0,
+      "middle_volume_of_the_next_five": 11549480.0,
+      "open": 26.54,
+      "next_five_closes": [
+        27.75,
+        28.01,
+        26.9,
+        26.31,
+        25.31
+      ]
+    },
+    {
+      "key": "KAR",
+      "day": "2019-06-28",
+      "symbol": "IAA",
+      "close_by_answer": {
+        "key file": 38.78,
+        "second answer": 38.78
+      },
+      "answers_agree": true,
+      "first_bar": "2019-06-28",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 4656799.0,
+      "middle_volume_of_the_next_five": 3535650.0,
+      "open": 38.59,
+      "next_five_closes": [
+        40.97,
+        41.61,
+        40.95,
+        40.48,
+        39.98
+      ]
+    },
+    {
+      "key": "SNX",
+      "day": "2020-12-01",
+      "symbol": "CNXC",
+      "close_by_answer": {
+        "key file": 105.0,
+        "second answer": 105.0
+      },
+      "answers_agree": true,
+      "first_bar": "2020-11-24",
+      "bars_before_the_day": 1,
+      "of_them_with_volume": 1,
+      "last_close_before": 80.0,
+      "volume_on_the_day": 1817514.0,
+      "middle_volume_of_the_next_five": 596413.0,
+      "open": 80.0,
+      "next_five_closes": [
+        99.94,
+        101.73,
+        101.21,
+        115.14,
+        104.37
+      ]
+    },
+    {
+      "key": "XPO",
+      "day": "2021-08-02",
+      "symbol": "GXO",
+      "close_by_answer": {
+        "key file": 63.07
+      },
+      "answers_agree": true,
+      "first_bar": "2021-08-02",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 6291731.0,
+      "middle_volume_of_the_next_five": 3280518.0,
+      "open": null,
+      "next_five_closes": [
+        66.38,
+        70.53,
+        65.6,
+        64.0,
+        64.87
+      ]
+    },
+    {
+      "key": "ZD",
+      "day": "2021-10-08",
+      "symbol": "CCSI",
+      "close_by_answer": {
+        "first answer": 64.88
+      },
+      "answers_agree": true,
+      "first_bar": "2021-09-30",
+      "bars_before_the_day": 6,
+      "of_them_with_volume": 6,
+      "last_close_before": 56.04,
+      "volume_on_the_day": 5354518.0,
+      "middle_volume_of_the_next_five": 674699.0,
+      "open": 52.0,
+      "next_five_closes": [
+        60.92,
+        63.61,
+        66.09,
+        65.25,
+        63.67
+      ]
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "symbol": "ESAB",
+      "close_by_answer": {
+        "key file": 44.88
+      },
+      "answers_agree": true,
+      "first_bar": "2022-04-05",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 2414926.0,
+      "middle_volume_of_the_next_five": 1569610.0,
+      "open": null,
+      "next_five_closes": [
+        45.05,
+        45.76,
+        46.91,
+        48.73,
+        52.41
+      ]
+    },
+    {
+      "key": "VYX",
+      "day": "2023-10-17",
+      "symbol": "NATL",
+      "close_by_answer": {
+        "first answer": 21.34
+      },
+      "answers_agree": true,
+      "first_bar": "2023-09-18",
+      "bars_before_the_day": 21,
+      "of_them_with_volume": 0,
+      "last_close_before": 32.51,
+      "volume_on_the_day": 15487560.0,
+      "middle_volume_of_the_next_five": 2376149.0,
+      "open": 20.5,
+      "next_five_closes": [
+        21.31,
+        22.1,
+        22.7,
+        22.16,
+        23.58
+      ]
+    },
+    {
+      "key": "WYN",
+      "day": "2018-06-01",
+      "symbol": "WH",
+      "close_by_answer": {
+        "key file": 61.4,
+        "second answer": 61.4
+      },
+      "answers_agree": true,
+      "first_bar": "2018-06-01",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 6389464.0,
+      "middle_volume_of_the_next_five": 3148330.0,
+      "open": 59.59,
+      "next_five_closes": [
+        63.16,
+        66.43,
+        62.47,
+        61.89,
+        62.88
+      ]
+    },
+    {
+      "key": "JCI",
+      "day": "2016-10-31",
+      "symbol": "ADNT",
+      "close_by_answer": {
+        "key file": 45.51,
+        "second answer": 45.51
+      },
+      "answers_agree": true,
+      "first_bar": "2016-10-31",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 31011148.0,
+      "middle_volume_of_the_next_five": 4405606.0,
+      "open": 47.0,
+      "next_five_closes": [
+        45.3,
+        45.0,
+        44.75,
+        44.2,
+        44.6
+      ]
+    },
+    {
+      "key": "BIIB",
+      "day": "2017-02-02",
+      "symbol": "BIVV",
+      "close_by_answer": {
+        "key file": 44.98
+      },
+      "answers_agree": true,
+      "first_bar": "2017-01-12",
+      "bars_before_the_day": 14,
+      "of_them_with_volume": 14,
+      "last_close_before": 44.45,
+      "volume_on_the_day": 37751294.0,
+      "middle_volume_of_the_next_five": 6420562.0,
+      "open": null,
+      "next_five_closes": [
+        44.38,
+        42.83,
+        44.44,
+        42.96,
+        42.4
+      ]
+    },
+    {
+      "key": "KLXI",
+      "day": "2018-09-17",
+      "symbol": "KLXE",
+      "close_by_answer": {
+        "first answer": 29.99,
+        "second answer": 29.99
+      },
+      "answers_agree": true,
+      "first_bar": "2018-08-29",
+      "bars_before_the_day": 12,
+      "of_them_with_volume": 12,
+      "last_close_before": 28.9,
+      "volume_on_the_day": 7869016.0,
+      "middle_volume_of_the_next_five": 752965.0,
+      "open": 28.44,
+      "next_five_closes": [
+        29.42,
+        28.86,
+        28.93,
+        29.33,
+        28.79
+      ]
+    },
+    {
+      "key": "SPWR",
+      "day": "2020-08-27",
+      "symbol": "MAXN",
+      "close_by_answer": {
+        "first answer": 19.0,
+        "second answer": 19.0
+      },
+      "answers_agree": true,
+      "first_bar": "2020-08-26",
+      "bars_before_the_day": 1,
+      "of_them_with_volume": 1,
+      "last_close_before": 37.62,
+      "volume_on_the_day": 4247635.0,
+      "middle_volume_of_the_next_five": 915080.0,
+      "open": 19.05,
+      "next_five_closes": [
+        20.05,
+        20.78,
+        21.81,
+        20.85,
+        20.76
+      ]
+    },
+    {
+      "key": "MRK",
+      "day": "2021-06-03",
+      "symbol": "OGN",
+      "close_by_answer": {
+        "key file": 37.0
+      },
+      "answers_agree": true,
+      "first_bar": "2021-06-03",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 40781448.0,
+      "middle_volume_of_the_next_five": 20743124.0,
+      "open": null,
+      "next_five_closes": [
+        34.15,
+        31.42,
+        28.91,
+        28.45,
+        30.33
+      ]
+    },
+    {
+      "key": "IP",
+      "day": "2021-10-01",
+      "symbol": "SLVM",
+      "close_by_answer": {
+        "first answer": 33.0
+      },
+      "answers_agree": true,
+      "first_bar": "2021-10-01",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 14359803.0,
+      "middle_volume_of_the_next_five": 2436521.0,
+      "open": 31.55,
+      "next_five_closes": [
+        28.01,
+        25.9,
+        24.8,
+        26.0,
+        26.5
+      ]
+    },
+    {
+      "key": "IBM",
+      "day": "2021-11-04",
+      "symbol": "KD",
+      "close_by_answer": {
+        "key file": 26.38
+      },
+      "answers_agree": true,
+      "first_bar": "2021-11-04",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 63863240.0,
+      "middle_volume_of_the_next_five": 11334491.0,
+      "open": null,
+      "next_five_closes": [
+        24.25,
+        23.75,
+        20.83,
+        21.24,
+        21.3
+      ]
+    },
+    {
+      "key": "ZBH",
+      "day": "2022-03-01",
+      "symbol": "ZIMV",
+      "close_by_answer": {
+        "first answer": 25.53
+      },
+      "answers_agree": true,
+      "first_bar": "2022-02-16",
+      "bars_before_the_day": 8,
+      "of_them_with_volume": 6,
+      "last_close_before": 38.0,
+      "volume_on_the_day": 9144595.0,
+      "middle_volume_of_the_next_five": 1433972.0,
+      "open": 31.55,
+      "next_five_closes": [
+        24.31,
+        24.49,
+        23.69,
+        22.47,
+        22.91
+      ]
+    },
+    {
+      "key": "BDX",
+      "day": "2022-04-01",
+      "symbol": "EMBC",
+      "close_by_answer": {
+        "first answer": 30.5
+      },
+      "answers_agree": true,
+      "first_bar": "2022-03-22",
+      "bars_before_the_day": 8,
+      "of_them_with_volume": 8,
+      "last_close_before": 33.33,
+      "volume_on_the_day": 32013752.0,
+      "middle_volume_of_the_next_five": 5390659.0,
+      "open": 32.36,
+      "next_five_closes": [
+        31.4,
+        30.0,
+        29.98,
+        29.4,
+        32.54
+      ]
+    },
+    {
+      "key": "FNF",
+      "day": "2022-12-01",
+      "symbol": "FG",
+      "close_by_answer": {
+        "first answer": 19.13
+      },
+      "answers_agree": true,
+      "first_bar": "2022-11-01",
+      "bars_before_the_day": 21,
+      "of_them_with_volume": 0,
+      "last_close_before": 8.39,
+      "volume_on_the_day": 2911023.0,
+      "middle_volume_of_the_next_five": 1019434.0,
+      "open": 22.0,
+      "next_five_closes": [
+        19.25,
+        19.31,
+        19.5,
+        19.05,
+        18.24
+      ]
+    },
+    {
+      "key": "FBIN",
+      "day": "2022-12-15",
+      "symbol": "MBC",
+      "close_by_answer": {
+        "first answer": 7.7
+      },
+      "answers_agree": true,
+      "first_bar": "2022-12-15",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 25623005.0,
+      "middle_volume_of_the_next_five": 9610291.0,
+      "open": 8.21,
+      "next_five_closes": [
+        9.3,
+        8.47,
+        7.5,
+        7.54,
+        7.72
+      ]
+    },
+    {
+      "key": "JEF",
+      "day": "2023-01-17",
+      "symbol": "VTS",
+      "close_by_answer": {
+        "first answer": 14.4
+      },
+      "answers_agree": true,
+      "first_bar": "2023-01-17",
+      "bars_before_the_day": 0,
+      "of_them_with_volume": 0,
+      "last_close_before": null,
+      "volume_on_the_day": 6021838.0,
+      "middle_volume_of_the_next_five": 1376469.0,
+      "open": 14.99,
+      "next_five_closes": [
+        15.56,
+        14.95,
+        15.5,
+        15.09,
+        15.07
+      ]
+    },
+    {
+      "key": "LEN",
+      "day": "2017-11-09",
+      "symbol": "LEN.B",
+      "close_by_answer": {
+        "first answer": 49.88,
+        "second answer": 49.88
+      },
+      "answers_agree": true,
+      "first_bar": "2017-10-10",
+      "bars_before_the_day": 22,
+      "of_them_with_volume": 22,
+      "last_close_before": 49.91,
+      "volume_on_the_day": 198397.0,
+      "middle_volume_of_the_next_five": 120834.0,
+      "open": 48.41,
+      "next_five_closes": [
+        49.55,
+        48.76,
+        48.85,
+        48.43,
+        48.2
+      ]
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "symbol": "IR",
+      "close_by_answer": {
+        "key file": 32.8,
+        "second answer": 32.8
+      },
+      "answers_agree": true,
+      "first_bar": "2017-05-12",
+      "bars_before_the_day": 704,
+      "of_them_with_volume": 704,
+      "last_close_before": 32.79,
+      "volume_on_the_day": 55927964.0,
+      "middle_volume_of_the_next_five": 17772582.0,
+      "open": 33.06,
+      "next_five_closes": [
+        31.7,
+        30.95,
+        26.83,
+        27.79,
+        23.33
+      ]
+    }
+  ]
+}
