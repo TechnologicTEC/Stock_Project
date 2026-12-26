@@ -51,6 +51,22 @@ def test_every_ruled_term_day_and_close_and_what_each_does_is_the_second_reading
     assert reading.differences(where, other) == []
 
 
+def test_the_run_on_the_price_files_holds_and_was_made_on_the_tables_as_they_stand():
+    """The lab's three figures on each ruled day need the price files, which are not in git. The script reads them; this holds its result, and the tables it was made on."""
+    body = json.loads((WHERE / "results" / "returns_second_reading.json").read_text(encoding="utf-8"))
+    other = reading.second()
+    lab = {(one["key"], date.fromisoformat(one["day"])): one["the_lab"] for one in body["each"]}
+    assert body["tables"] == reading.hashes(reading.places()), "a table changed after the run: run returns_second_reading again (its earlier result renamed first)"
+    assert set(lab) == set(other) and reading.wrong_days(lab, other) == [] and body["differences"] == [] and body["wrong_days"] == []
+
+
+def test_the_six_faults_were_seen_by_both_layers_on_the_price_files_beside_a_control_that_passes():
+    plants = json.loads((WHERE / "results" / "returns_second_reading_plants.json").read_text(encoding="utf-8"))["plants"]
+    assert sorted(one["plant"] for one in plants) == sorted(what for what, _ in SIX)
+    for one in plants:
+        assert one["the_control_passes"] and one["control"] == {"the_tables": [], "the_labs_days": [], "lines_of_other_keys": []} and one["seen_in"] == ["the_tables", "the_labs_days"], one["plant"]
+
+
 def test_aimco_in_february_2019_shows_in_no_momentum_and_no_count_by_ruling_ff_and_no_other_day_is_excepted():
     aimco = "AIV", date(2019, 2, 21)
     one = _one(new_shares=1 / 1.03119, count=1 / 1.03119, cash=2.02 / 1.03119)

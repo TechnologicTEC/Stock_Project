@@ -1,0 +1,122 @@
+{
+  "what_it_is": "\nAIMCO'S TWO DIVIDENDS PAID IN SHARES, BEFORE AND AFTER RULING FF (the owner, 27 Dec 2026; the review's fault 2). In February 2019 and in November 2020 Aimco paid most of a\ndividend in new shares, and a reverse split took as many away.\n\n\"Before\" is the lab's tables without the one row ruling FF added to split_list_fixes.csv, in a copy that is thrown away. \"After\" is the lab's tables as they stand. For each side:\n  the day       21 Feb 2019: the lab's day in the closes a return is read from, its day in the closes momentum reads, and what the day does to a share count\n  momentum      for each of its member months: the figure the engine's own momentum factor reads (engine.screener), from the closes the lab's loader hands the engine\n  share count   for each of its member months: the shares and the market cap that the universe table's own code gives (build_universe.frames). NO TABLE IS WRITTEN\nA member month has changed where the two sides differ. Of November 2020, a known limit by ruling FF: what the closes show, and the member months that read across the days.\n\nNo call is made. The momentum of a month is a level of the closes on two days before it; no return of a hold is worked out, and nothing is joined to a signal.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_aimco\n",
+  "run": {
+    "repo_commit": "af9362b15f2df420f00ff142f59ae1c87a082280",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "member_months": {
+    "sp500": [
+      "2016-01",
+      "2020-12",
+      60
+    ]
+  },
+  "the_day": {
+    "returns": {
+      "before": 1.0180930826523775,
+      "after": 1.0180930826523775
+    },
+    "momentum": {
+      "before": 0.978228672985782,
+      "after": 1.0088152522208407
+    },
+    "share_count": {
+      "before": 0.9696806931024049,
+      "after": 1.0
+    }
+  },
+  "changed": {
+    "sp500": {
+      "momentum": {
+        "2019-04": [
+          16.93577323286688,
+          20.592040312508985
+        ],
+        "2019-05": [
+          19.156883671291357,
+          22.88259889970561
+        ],
+        "2019-06": [
+          17.228464419475653,
+          20.893883165203462
+        ],
+        "2019-07": [
+          14.986945169712795,
+          18.58227763803624
+        ],
+        "2019-08": [
+          15.946322760543708,
+          19.57165238547138
+        ],
+        "2019-09": [
+          8.782336463997375,
+          12.183667508072382
+        ],
+        "2019-10": [
+          14.036558779138009,
+          17.602175221503536
+        ],
+        "2019-11": [
+          15.163115845539267,
+          18.763956697008567
+        ],
+        "2019-12": [
+          14.37332913980185,
+          17.94947548545578
+        ],
+        "2020-01": [
+          18.828798938288017,
+          22.54425583962707
+        ],
+        "2020-02": [
+          1.1467215524845642,
+          4.309307457566125
+        ]
+      },
+      "shares": {
+        "2019-03": [
+          144256115.31337932,
+          148766616.0
+        ],
+        "2019-04": [
+          144256115.31337932,
+          148766616.0
+        ],
+        "2019-05": [
+          144256115.31337932,
+          148766616.0
+        ]
+      },
+      "market_cap": {
+        "2019-03": [
+          7058451722.28365,
+          7279150520.88
+        ],
+        "2019-04": [
+          7254640039.109846,
+          7481473118.64
+        ],
+        "2019-05": [
+          7120481851.868403,
+          7343120165.76
+        ]
+      }
+    }
+  },
+  "november_2020": {
+    "the_day_as_momentum_reads_it": 0.8392147698060295,
+    "the_same_with_the_shares_paid_in_it": 1.0691158156911584,
+    "cash_a_share": 0.82,
+    "in_shares_a_share": 7.38,
+    "member_months_whose_momentum_reads_across_it": [],
+    "member_months_as_of_on_or_after_the_day": [
+      "2020-12"
+    ]
+  }
+}
