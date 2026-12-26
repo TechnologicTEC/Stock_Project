@@ -14,6 +14,11 @@ WHAT WAS DONE OTHER THAN AS THE METHOD SAYS (said, not hidden):
   - returns_same_company is not asked: it compares the keys of one company, and no plant here is on a key that has another.
   - the pull's own check of a first close is not asked: it reads the answers saved by the pull, and a plant in the result file does not touch them. Nothing
     runs it again after the pull, so it cannot see a close changed afterwards. That is said as a finding, not tested.
+  - RUN AGAIN, with two plants added after the first run was read (its result is kept as plants_run1.json). The first run's three forms of the wrong day were
+    all stopped by the door, and only because the copy kept the step measured on the right day (0.9999) where the wrong day's is 1.0000: a row really made on
+    the wrong day would carry that day's step. So a fourth form writes the step the file holds on the wrong day. And the door refuses a split row that scales
+    a price and no count, so "a stock dividend in the price and not in the share count" could not be planted that way: a second form puts the new shares in
+    the table of days as ruled and leaves the split row out, which the door allows. The first eleven are run again unchanged.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.returns.plants
 """
@@ -41,7 +46,16 @@ PLANTS = [  # (what, key, the ruled day, the day to look at)
     ("a stock dividend in the share count and not in the price", "CBSH", "2016-11-30", "2016-11-30"),
     ("a wrong company's close, far off (KAR's own for IAA's)", "KAR", "2019-06-28", "2019-06-28"),
     ("a wrong company's close, near (4 dollars under Embecta's)", "BDX", "2022-04-01", "2022-04-01"),
+    ("the wrong day: a row made on the wrong day, with that day's step, in every table", "PNR", "2018-05-01", "2018-05-02"),
+    ("a stock dividend in the returns alone: new shares in the table of days as ruled and no split row", "CBSH", "2016-11-30", "2016-11-30"),
 ]
+
+
+def step_on(key: str, day: str, files) -> float:
+    """The step the fully adjusted file holds on a day, as the lab measures it: what a row made on that day would carry."""
+    from research.lab import prices
+
+    return prices.series_step(key, date.fromisoformat(day), files)["fully_adjusted_step"]
 
 
 def rewritten(text: str, start: str, new_start: str) -> str:
@@ -76,9 +90,16 @@ def closes_with(body: dict, key: str, day: str, *, close: float | None = None, r
 
 def copies(what: str, files, folder: Path) -> dict:
     """The copies of one plant: {"files": the lab's Files on the copies, "ruled": a ruled table or None, "terms": the same, "closes": the file of closes}."""
-    text = {name: path.read_text(encoding="utf-8") for name, path in (("fixes", files.fixes), ("no_list", files.no_list), ("ruled", PHASE_2 / "returns_b_ruled.csv"), ("terms", PHASE_2 / "returns_b_terms.csv"))}
+    text = {name: path.read_text(encoding="utf-8") for name, path in (("fixes", files.fixes), ("no_list", files.no_list), ("days", files.days_ruled), ("ruled", PHASE_2 / "returns_b_ruled.csv"), ("terms", PHASE_2 / "returns_b_terms.csv"))}
     closes = json.loads(files.spin_off_factors[-1].read_text(encoding="utf-8"))
-    if what.startswith("the wrong day"):
+    if what.startswith("a stock dividend in the returns alone"):
+        text["fixes"] = "".join(line for line in text["fixes"].splitlines(keepends=True) if not line.startswith("CBSH,2016-11-30,"))
+        text["days"] += f"CBSH,2016-11-30,holder,1.05,0.225,{step_on('CBSH', '2016-11-30', files):.6f},planted,planted,planted\n"
+    elif what.startswith("the wrong day: a row made on the wrong day"):
+        text["no_list"] = rewritten(text["no_list"], "PNR,2018-05-01,NVT,spin-off factor,0.999900,", f"PNR,2018-05-02,NVT,spin-off factor,{step_on('PNR', '2018-05-02', files):.6f},")
+        closes = closes_with(closes, "PNR", "2018-05-01", new_day="2018-05-02")
+        text["ruled"], text["terms"] = rewritten(text["ruled"], "PNR,2018-05-01,", "PNR,2018-05-02,"), rewritten(text["terms"], "PNR,2018-05-01,", "PNR,2018-05-02,")
+    elif what.startswith("the wrong day"):
         text["no_list"] = rewritten(text["no_list"], "PNR,2018-05-01,", "PNR,2018-05-02,")
         if "alone" not in what:
             closes = closes_with(closes, "PNR", "2018-05-01", new_day="2018-05-02")
@@ -106,11 +127,11 @@ def copies(what: str, files, folder: Path) -> dict:
     tables = folder / "phase-1"
     (folder / "results").mkdir()
     tables.mkdir()
-    paths = {"fixes": tables / "split_list_fixes.csv", "no_list": tables / "spin_offs_in_no_list.csv", "ruled": folder / "returns_b_ruled.csv", "terms": folder / "returns_b_terms.csv"}
+    paths = {"fixes": tables / "split_list_fixes.csv", "no_list": tables / "spin_offs_in_no_list.csv", "days": folder / "days_as_ruled.csv", "ruled": folder / "returns_b_ruled.csv", "terms": folder / "returns_b_terms.csv"}
     for name, path in paths.items():
         path.write_text(text[name], encoding="utf-8")
     (folder / "results" / "returns_b_first_closes.json").write_text(json.dumps(closes), encoding="utf-8")
-    other = dataclasses.replace(files, fixes=paths["fixes"], no_list=paths["no_list"], spin_off_factors=(*files.spin_off_factors[:-1], folder / "results" / "returns_b_first_closes.json"))
+    other = dataclasses.replace(files, fixes=paths["fixes"], no_list=paths["no_list"], days_ruled=paths["days"], spin_off_factors=(*files.spin_off_factors[:-1], folder / "results" / "returns_b_first_closes.json"))
     return {"files": other, "ruled": paths["ruled"], "terms": paths["terms"], "tables": tables, "folder": folder}
 
 
@@ -121,15 +142,15 @@ def read_through(made: dict | None):
     from research.workstreams.phase_2 import returns_b_every_key as every
     from research.workstreams.phase_2 import returns_events, returns_same_company
 
-    kept = (prices.default_files, prices.default_spin_off_factors, every.RULED, every.TERMS, returns_events.HERE, returns_same_company.TABLES)
+    kept = (prices.default_files, prices.default_spin_off_factors, prices.default_days_ruled, every.RULED, every.TERMS, returns_events.HERE, returns_same_company.TABLES)
     try:
         if made is not None:
             other = made["files"]
-            prices.default_files, prices.default_spin_off_factors = (lambda: other), (lambda: other.spin_off_factors)
+            prices.default_files, prices.default_spin_off_factors, prices.default_days_ruled = (lambda: other), (lambda: other.spin_off_factors), (lambda: other.days_ruled)
             every.RULED, every.TERMS, returns_events.HERE, returns_same_company.TABLES = made["ruled"], made["terms"], made["folder"], made["tables"]
         yield
     finally:
-        prices.default_files, prices.default_spin_off_factors, every.RULED, every.TERMS, returns_events.HERE, returns_same_company.TABLES = kept
+        prices.default_files, prices.default_spin_off_factors, prices.default_days_ruled, every.RULED, every.TERMS, returns_events.HERE, returns_same_company.TABLES = kept
 
 
 def asked(key: str, day: str, before) -> dict:
