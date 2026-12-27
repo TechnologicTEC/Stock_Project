@@ -255,6 +255,27 @@ Also settled here, as readings of the method and not changes to it:
 - A workstream's combination entry is taken at the widest spread among its
   members' families.
 
+## 5b. Corrected on 27 Dec 2026, after the review
+
+The review found the method carried out wrongly in two places. Both are put right.
+The first run's result is kept as `next_workstream_chances_run1.json`, and the script
+was run again. **These corrections were made with the first run's figures and the
+review in hand**, so the answer gives both runs.
+
+1. **The cut for publication fell on years that were already after it.** Section 2a
+   cuts a figure "from before publication". Hou, Xue and Zhang's years, 1967 to
+   2016, are mostly after publication for the older ideas (earnings yield, 1977;
+   book-to-market, 1980), and those were cut by the full 58% all the same. Now the
+   cut falls only on the share of the source's years before publication
+   (`next_workstream_published.csv`). A figure that mixes x before and 0.42 x after
+   leaves 0.42 / (b + 0.42 (1 - b)) of itself after publication, where b is that share.
+2. **One idea had a tier the list does not give it**: growth of capital spending
+   over one year, which the list has under its own name and calls indirect. It is B.
+
+Beside the main run, the script is run once more on the lab's own slope
+(`--labs-slope`), which the rule of Section 2a does not use. It goes to a file of its
+own, so that the answer can be read both ways.
+
 ## 6. How the answer is checked
 
 A subagent that did not write the answer is given it, this method, the table of

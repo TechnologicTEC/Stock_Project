@@ -37,6 +37,18 @@ def test_the_cases_follow_the_basis():
     assert nxt.cases({**row, "basis": "all_after"}, 25.0, default=(0.01, 0.02)) == pytest.approx((0.02, 0.02))
 
 
+def test_the_cut_for_publication_falls_only_on_the_years_before_it():
+    """The review's point 1: a figure whose years are mostly after publication was cut as if they were all before."""
+    row = {"spread": "1.00", "groups": "5", "basis": "large_before", "high_spread": "", "high_groups": ""}
+    assert nxt.cases(row, 25.0, default=(0.0, 0.0), before=0.0) == pytest.approx((0.04, 0.04))
+    assert nxt.cases(row, 25.0, default=(0.0, 0.0), before=1.0) == pytest.approx((0.015, 0.04))
+    # half of the years before: the figure is a mix of x and 0.42 x, so what is left after publication is 0.42 / 0.71 of it
+    assert nxt.cases(row, 25.0, default=(0.0, 0.0), before=0.5) == pytest.approx((0.025, 0.04))
+    assert nxt.share_before({"published": "1980", "sample_from": "1967", "sample_to": "2016"}) == pytest.approx(13 / 50)
+    assert nxt.share_before({"published": "2020", "sample_from": "1967", "sample_to": "2016"}) == 1.0
+    assert nxt.share_before(None) == 1.0
+
+
 def test_an_idea_with_no_figure_takes_the_default_and_a_large_one_is_cut_to_the_cap():
     blank = {"spread": "", "groups": "", "basis": "none", "high_spread": "", "high_groups": ""}
     assert nxt.cases(blank, 25.0, default=(0.01, 0.02)) == (0.01, 0.02)

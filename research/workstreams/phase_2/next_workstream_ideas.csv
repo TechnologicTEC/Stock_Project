@@ -29,7 +29,7 @@ ws,idea,what,tier,tier_note,family,months,data,close,counted,spread,groups,basis
 05,DISP,"Low forecast dispersion",A,B,other,0,none,no,no,0.19,10,large_before,,,"Hou, Xue and Zhang 2020, not significant; confirmed. No free history of estimates"
 07,NSI,"Little net share issuance over a year",A,B,filed,101,has,no,yes,0.64,10,large_before,,,"Hou, Xue and Zhang 2020 (t 4.47); confirmed. Fama and French 2008: in big stocks too"
 07,AG,"Low asset growth",A,B,filed,101,has,yes,yes,0.44,10,large_before,,,"Hou, Xue and Zhang 2020 (t 2.89); confirmed. Fama and French 2008: absent in big stocks. Near WS02-NOA and WS02-INVCH"
-07,IG,"Low growth of capital spending",A,B,filed,101,has,no,yes,0.46,10,large_before,,,"Hou, Xue and Zhang 2020, one-year growth (t 3.76); confirmed"
+07,IG,"Low growth of capital spending",B,B,filed,101,has,no,yes,0.46,10,large_before,,,"Hou, Xue and Zhang 2020, one-year growth (t 3.76); confirmed. The list has one-year growth under its own name and calls it indirect, so tier B (the review's point 4); the two-year version it rates clear needs two years back"
 07,RDM,"Research spending over market value",A,B,other,100,has,no,yes,0.70,10,large_before,,,"Hou, Xue and Zhang 2020 as the note gives it (t 2.75); not confirmed in the lookup"
 07,DIVCUT,"No dividend cut or omission",A,B,other,101,has,no,yes,0.92,flag:0.01,all_before,,,"Michaely, Thaler and Womack 1995 as the note gives it, -11% in twelve months; not confirmed. The share is assumed"
 07,DIVINIT,"A dividend begun",A,B,other,101,has,no,yes,0.62,flag:0.01,all_before,,,"The list's own figure, 0.625% a month, equal weights, 1964-1988. The share is assumed"

@@ -29,14 +29,17 @@ from __future__ import annotations
 import csv
 import json
 import math
+import sys
 from pathlib import Path
 
 import numpy as np
 
 REPO = Path(__file__).resolve().parents[3]
 HERE = Path(__file__).resolve().parent
-RESULT = HERE / "results" / "next_workstream_chances.json"
+LABS_SLOPE = "--labs-slope" in sys.argv                   # beside the main run: the lab's own slope, though it is not near a line
+RESULT = HERE / "results" / ("next_workstream_chances_labs_slope.json" if LABS_SLOPE else "next_workstream_chances.json")
 IDEAS = HERE / "next_workstream_ideas.csv"
+PUBLISHED = HERE / "next_workstream_published.csv"
 WS06 = ("REV1M", "LOWVOL", "SEASON", "HIGH52", "REVIND", "INDMOM", "GOLDEN", "RSI", "MACD", "BOLL", "LOWIVOL", "STEADY", "RESMOM")
 WS02 = ("GPA", "NOA", "INVCH", "PACC", "ACCR", "CFOA", "DGPA")
 INDEXES = ("sp500", "sp400")
@@ -71,11 +74,23 @@ def _stepped(ic: float) -> float:
     return round(round(ic / STEP) * STEP, 6)
 
 
-def cases(row: dict, per_ic: float, *, default: tuple) -> tuple:
-    """(central, high) for one idea. The low case is zero for every idea (method 5a, point 2)."""
+def share_before(found: dict | None) -> float:
+    """The share of a source's sample years that are before the idea's publication. 1 where nothing is recorded."""
+    if not found:
+        return 1.0
+    first, last = int(found["sample_from"]), int(found["sample_to"])
+    return min(1.0, max(0.0, (int(found["published"]) - first) / (last - first + 1)))
+
+
+def cases(row: dict, per_ic: float, *, default: tuple, before: float = 1.0) -> tuple:
+    """(central, high) for one idea. The low case is zero for every idea (method 5a, point 2). `before` is the share of
+    the source's years that are before publication: the cut falls on those alone (the review's point 1). A figure that
+    mixes x before and (1 - CUT) x after leaves (1 - CUT) / (before + (1 - CUT)(1 - before)) of itself after publication."""
     if BASES[row["basis"]] is None:
         return default
     central_share, high_share = BASES[row["basis"]]
+    if row["basis"].endswith("_before"):
+        central_share = high_share * (1.0 - CUT) / (before + (1.0 - CUT) * (1.0 - before))
     source = ic_of(float(row["spread"]), row["groups"], per_ic)
     high = source * high_share
     if row["high_spread"]:
@@ -110,6 +125,12 @@ def ranked(rows) -> list:
 def ideas() -> list:
     with IDEAS.open(encoding="utf-8", newline="") as handle:
         return list(csv.DictReader(handle))
+
+
+def published() -> dict:
+    """{(workstream, idea): its year of publication and its source's sample years}, for the sources that span it."""
+    with PUBLISHED.open(encoding="utf-8", newline="") as handle:
+        return {(row["ws"], row["idea"]): row for row in csv.DictReader(handle)}
 
 
 def _recorded(workstream: str, entry: str, index: str) -> dict:
@@ -147,7 +168,9 @@ def main() -> None:
     seen = {index: {**{f"WS06-{e}": _recorded("ws_06", f"WS06-{e}", index) for e in WS06},
                     **{f"WS02-{e}": _recorded("ws_02", f"WS02-{e}", index) for e in WS02 + ("ALL",)}} for index in INDEXES}
     found = {index: conversion([(one["mean"], one["spread"]) for one in seen[index].values()]) for index in INDEXES}
-    per_ic = {index: found[index]["slope"] if found[index]["used"] else ASSUMED[index] for index in INDEXES}
+    per_ic = {index: found[index]["slope"] if (found[index]["used"] or LABS_SLOPE) else ASSUMED[index] for index in INDEXES}
+    when = published()
+    before = lambda row: share_before(when.get((row["ws"], row["idea"])))
     spread, noise = {}, {}
     for index in INDEXES:
         price = _median(seen[index][f"WS06-{e}"]["sd"] for e in WS06)
@@ -158,7 +181,8 @@ def main() -> None:
     level = {"A": 0.05, "B": 0.005}
 
     rows = ideas()
-    sourced = [cases(row, per_ic["sp500"], default=(0.0, 0.0)) for row in rows if row["counted"] == "yes" and row["basis"] != "none"]
+    sourced = [cases(row, per_ic["sp500"], default=(0.0, 0.0), before=before(row)) for row in rows
+               if row["counted"] == "yes" and row["basis"] != "none"]
     default = (_median(c for c, _ in sourced), _median(h for _, h in sourced))
     by_ws: dict = {}
     for row in rows:
@@ -173,11 +197,12 @@ def main() -> None:
         tests = len(counted) + 1
         lone = lambda months: power.lone_fdr_bar(n=months, tests=TESTS_NOW + tests)
         for row in its:
-            central, high = cases(row, per_ic["sp500"], default=default)
+            central, high = cases(row, per_ic["sp500"], default=default, before=before(row))
             months, family = int(row["months"]), row["family"]
             sizes = {"zero": 0.0, "central": central, "high": high}
             one = {**{key: row[key] for key in ("ws", "idea", "what", "tier", "tier_note", "family", "data", "close", "counted", "source")},
                    "months": months, "central": central, "high": high, "a_default": row["basis"] == "none",
+                   "share_of_the_sources_years_before_publication": before(row),
                    "sp500": {"at_its_tier": {k: chance(v, "sp500", family, months, level[row["tier"]]) for k, v in sizes.items()},
                              "at_the_first_rules_tier": {k: chance(v, "sp500", family, months, level[row["tier_note"]]) for k, v in sizes.items()}},
                    "sp400": {"on_the_predicted_side": {k: (power.chance(v, sd=spread["sp400"][family], n=months, bar=0.0) if months > 1 else 0.0)
@@ -237,6 +262,7 @@ def main() -> None:
     path = results.write_new(RESULT, {
         "what": "the chance of clearing the program's bars, idea by idea and workstream by workstream; the method is "
                 "research/plans/next-workstream-method.md", "no_return_read": True, "tests_now": TESTS_NOW,
+        "run": "the lab's own slope, beside the main run" if LABS_SLOPE else "the main run, the second: the cut falls on the years before publication alone",
         "conversion": {index: {**found[index], "quintile_spread_for_an_ic_of_1": per_ic[index], "assumed_if_not_used": ASSUMED[index]} for index in INDEXES},
         "spread_by_family": spread, "noise_bars": {index: {str(a): b for a, b in noise[index].items()} for index in INDEXES},
         "bars_at_101_months": {index: {tier: _bar(WINDOW, noise[index][level[tier]], level[tier]) for tier in "AB"} for index in INDEXES},
