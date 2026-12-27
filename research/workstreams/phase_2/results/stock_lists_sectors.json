@@ -1,0 +1,117 @@
+{
+  "rule": "Does every member month keep its sector now that the lab reads its own copy of the two stock lists, and what would the site's new lists have changed? (Project\ndecision, 27 Dec 2026.) Written and committed before it is run. The sector here is the one a name is scored on (research.lab.profiles): the engine's bucket, with the\nindustry's words, the company's name and the part of the rule that gave them. The universe table's own sector comes from a fixed table of codes and reads no list.\n\nTHREE RUNS OF THE RULE, each by that commit's own code, taken whole out of git into a folder that is thrown away, on the same data:\n  before      cbb3b65, when the lab read the site's lists and they were those of 17 Nov 2026\n  the lab's   this commit, on the lab's own copy\n  the site's  a28d74a, when the lab still read the site's lists and they had been refreshed on 26 Dec 2026\n\nTHE RULE, before the run. For every name in the lab's universe table of either index (the file its record names, by its hash), over every month it holds:\n  1. PASSES when no member month differs in any of the four between \"before\" and \"the lab's\". If one does, stop: nothing goes on.\n  2. No pass mark: every name that differs between \"before\" and \"the site's\", with its months, both sectors and the votes that moved it. Expected: Granite (GVA) alone,\n     48 months of 2016 to 2019. Anything else is named.\n  3. No pass mark: the names scored in the control table (held to its record's hash), and how many have there the sector \"the lab's\" gives.\n\nNo return, no score, no call: it all runs inside research.lab.pull.no_network().\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.stock_lists_sectors\n",
+  "run": {
+    "repo_commit": "33a40cb878956388f9e2d13db2eca043e1b5fe2d",
+    "engine_tree": "ce107d0d5a1af13ee36180f9bccf2f0e8807c689",
+    "engine_last_commit": "9c48b0147fd1bf1857e7110f0e115ba794eb3139",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": false,
+    "sector_classification": "unchanged"
+  },
+  "commits": {
+    "before": "cbb3b65",
+    "the_labs": "33a40cb878956388f9e2d13db2eca043e1b5fe2d",
+    "the_sites": "a28d74a"
+  },
+  "tables": {
+    "sp500": {
+      "file": "universe_sp500.parquet",
+      "sha256": "dc8c674437e1bcf93e27d3d84045d232c9ce79a3b74249b35246346c5eea3980"
+    },
+    "sp400": {
+      "file": "universe_sp400.parquet",
+      "sha256": "7612f111958fa9437194f209790bb24de28f2e9fbb6b32ee55596a02f6d1a797"
+    },
+    "control_table": {
+      "file": "control_table.parquet",
+      "sha256": "ba8a24fbb85fc8225c019dab9fac46dd9ee75b585ff1acdb51c87c0623012b59"
+    }
+  },
+  "names_with_a_vote": {
+    "before": 897,
+    "the_labs": 897,
+    "the_sites": 890
+  },
+  "indexes": {
+    "sp500": {
+      "1_before_and_the_labs": {
+        "names": 723,
+        "member_months": 66547,
+        "names_that_differ": 0,
+        "member_months_that_differ": 0,
+        "member_months_with_another_sector": 0,
+        "changed": []
+      },
+      "2_before_and_the_sites": {
+        "names": 723,
+        "member_months": 66547,
+        "names_that_differ": 0,
+        "member_months_that_differ": 0,
+        "member_months_with_another_sector": 0,
+        "changed": []
+      },
+      "3_beside_the_control_table": {
+        "names_scored": 666,
+        "the_same_sector": 666,
+        "another": {}
+      }
+    },
+    "sp400": {
+      "1_before_and_the_labs": {
+        "names": 889,
+        "member_months": 52800,
+        "names_that_differ": 0,
+        "member_months_that_differ": 0,
+        "member_months_with_another_sector": 0,
+        "changed": []
+      },
+      "2_before_and_the_sites": {
+        "names": 889,
+        "member_months": 52800,
+        "names_that_differ": 1,
+        "member_months_that_differ": 48,
+        "member_months_with_another_sector": 48,
+        "changed": [
+          {
+            "key": "GVA",
+            "member_months": 48,
+            "first": "2016-01",
+            "last": "2019-12",
+            "what_differs": [
+              "sector"
+            ],
+            "was": {
+              "sector": "General",
+              "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+              "name": "GRANITE CONSTRUCTION INC",
+              "given_by": "Phase 0's fallback by SEC industry code"
+            },
+            "would_be": {
+              "sector": "Industrials / Materials",
+              "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+              "name": "GRANITE CONSTRUCTION INC",
+              "given_by": "Phase 0's fallback by SEC industry code"
+            },
+            "code": "1600",
+            "votes_were": {
+              "Industrials / Materials": 2,
+              "General": 2
+            },
+            "votes_would_be": {
+              "Industrials / Materials": 2,
+              "General": 1
+            }
+          }
+        ]
+      },
+      "3_beside_the_control_table": {
+        "names_scored": 803,
+        "the_same_sector": 803,
+        "another": {}
+      }
+    }
+  },
+  "passes": true
+}
