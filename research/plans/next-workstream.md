@@ -9,30 +9,43 @@ before any chance was worked out. Every chance below is in
 `next_workstream_chances.py` from `next_workstream_ideas.csv`, which was committed
 before the script was run. No return was read.
 
+**Corrected the same day, after its review** (part 10 says what the review found
+and what was done). The script was run a second time; the first run's result is
+kept as `next_workstream_chances_run1.json`. Every figure below is the second
+run's unless it says otherwise. Where the first words were wrong they are replaced,
+and part 10 names each.
+
 Each statement is one of three kinds. **Source**: what a paper or a file says.
 **Worked out**: arithmetic done here. **Assumed**: a choice no source settles.
 
 ## The answer
 
 1. **No remaining workstream has a fair chance of a clear result on these 101
-   months, at the sizes it is reasonable to expect.** (Worked out.) A fair chance was
-   set, before any figure, at one in two. The two best reach 9% to 23% (WS-07) and 5% to
-   25% (WS-01).
-2. **If one is run all the same, the method puts WS-07 first** (investment, issuance
-   and capital allocation), then WS-01 (valuation), WS-04 (earnings) and WS-03
-   (debt). WS-07 and WS-01 are tied by the method's own rule, and the tie is
-   broken by a hair. The other six cannot be told apart: each is under 6%.
-3. **A clear result would be weak evidence.** With no effect at all, WS-07 would
-   still show at least one "clears both bars" about 8% of the time, against 23% at
-   best with the expected effects. So roughly one clear result in three would be
-   luck, even if the expected sizes are right. (Worked out.)
+   months, at the sizes it is reasonable to expect.** (Worked out, on the
+   assumptions listed in part 9.) A fair chance was set, before any figure, at one
+   in two. No workstream's best single entry is above 9%. Counting its entries as
+   independent, the best reaches 32% (WS-01). On the lab's own conversion, which the
+   method's rule does not use, those figures are 19% and 54%: the one place a figure
+   passes one half, and it counts eight valuation ratios as eight separate chances.
+2. **The figures do not choose between WS-01 (valuation), WS-04 (earnings) and
+   WS-07 (investment, issuance).** The first run put WS-07 first. The corrected run
+   puts WS-01 first, then WS-04 and WS-07. Each has a best entry at 9%. WS-03
+   (debt) is behind them. The other six cannot be told apart: each is under 6%.
+   What does separate the three is in part 6: the data, how many ideas are close to
+   a result already seen, and what happens if nothing has shrunk.
+3. **A clear result would be weak evidence.** With no effect at all, one of the
+   three would still show at least one "clears both bars" 4% to 8% of the time,
+   against 24% to 32% at best with the expected effects. How many clear results
+   would be luck depends on how likely the effects are to be there at all, which
+   nobody knows. (Worked out.)
 4. **Nothing is likely to pass the FDR step.** A lone discovery needs a t of about
    3.3 after any of these workstreams. No workstream gets one through more than
-   about 4% of the time. (Worked out.)
+   about 6% of the time. (Worked out.)
 5. **The picture changes only if the effects have not shrunk since the papers.**
    If each idea were as large today as in its paper's own test among large stocks
-   (the high case), WS-07 would give a clear result 51% to 77% of the time. That is
-   what running it would really test.
+   (the high case), the three would give a clear result 22% to 73% of the time.
+   Only WS-07 has a single entry with an even chance then: net share issuance, at
+   51%. That is what running any of them would really test.
 6. **The honest options are at the end.** The cheapest that keeps the question
    open is a short list: one idea, or a handful, each chosen before it is run. None
    of the options needs Section 6 changed but two, which are named there.
@@ -45,15 +58,15 @@ takes the entries as independent. The truth lies between. All are worked out.
 
 | Rank | Workstream | Ideas counted, tests added | Data | At least one clear result: expected sizes | The same with no effect at all | The same if nothing has shrunk | Through the FDR step, expected sizes |
 |---|---|---|---|---|---|---|---|
-| 1 | WS-07 Investment, issuance | 6, 7 | The lab has all 6 | 9% to 23% | 8% | 51% to 77% | 3% at most |
-| 2 | WS-01 Valuation | 8, 9 | The lab has all 8 | 5% to 25% | 8% | 22% to 73% | 4% at most |
-| 3 | WS-04 Earnings | 6, 7 | 1 ready; 5 need a request | 5% to 15% | 4% | 22% to 64% | 4% at most |
+| 1 to 3, not separable | WS-01 Valuation | 8, 9 | The lab has all 8 | 9% to 32% | 8% | 22% to 73% | 6% at most |
+| | WS-04 Earnings | 6, 7 | 1 ready; 5 need a request | 9% to 24% | 4% | 22% to 64% | 6% at most |
+| | WS-07 Investment, issuance | 6, 7 | The lab has all 6 | 9% to 24% | 7% | 51% to 73% | 4% at most |
 | 4 | WS-03 Debt | 10, 11 | The lab has all 10 | 4% to 20% | 9% | 9% to 42% | 2% at most |
 | 5 to 10 | WS-05 Analysts | 1, 1 | A pull; no free history is confirmed | 5% | 1% | 5% | under 1% |
 | | WS-11 Short interest | 4, 5 | A pull; 29 months at most for three | 2% to 4% | 2% | 3% to 8% | 1% |
 | | WS-13 Events | 2, 3 | 1 ready; 1 needs a request | 3% | 2% | 3% | under 1% |
 | | WS-10 News, attention | 7, 8 | Pulls from new sources | 1% to 2% | 1% | 2% to 5% | 2% |
-| | WS-09 Text | 7, 8 | A large pull of filings | 1% to 2% | 1% | 4% to 9% | 1% |
+| | WS-09 Text | 7, 8 | A large pull of filings | 1% to 2% | 1% | 4% to 8% | 1% |
 | | WS-08 Insiders | 5, 6 | A pull of SEC's bulk files | 1% at most | 1% at most | 1% to 3% | 1% at most |
 | Not candidates | WS-12 Macro | none | | No idea in its note ranks single stocks, so the harness has nothing to judge (source: the note) | | | |
 | | WS-14 Combining | none | | Phase 3: it combines promoted signals, and none is promoted | | | |
@@ -89,7 +102,7 @@ Zimmermann (2022): value weights or a size screen take about 30% off (confirmed)
 | Case | What it is | Typical size here |
 |---|---|---|
 | Low | Zero: Green, Hand and Zhang is a source that finds these effects gone at this size | 0 |
-| Central ("expected") | The paper's large-stock figure, cut by 58% for publication | 0.005 to 0.015 |
+| Central ("expected") | The paper's large-stock figure, cut by 58% on its years before publication | 0.005 to 0.015 |
 | High ("nothing has shrunk") | The paper's large-stock figure as it stands | 0.01 to 0.035 |
 
 **The conversion did not come out as hoped, and this matters.** The method was to
@@ -99,9 +112,11 @@ in the S&P 400, under the 0.8 set beforehand. So, as the method said, **the
 conversion is assumed**: stocks' monthly returns spread 8% apart in the S&P 500 and
 10% in the S&P 400. The lab's own slope, loose as it is, points to a smaller
 spread across stocks (about 5.6%). If that were right, every IC here would be about
-1.4 times larger. The best single entry's expected chance would then be about 19%
-and not 9% (read off the result's own table: a filed-figure signal, Tier A, at
-0.015). The answer to the main question would not change.
+1.4 times larger. The script was run once more that way
+(`next_workstream_chances_labs_slope.json`). The best single entry's expected
+chance is then 19% and not 9%, and the count that takes entries as independent
+reaches 54% for WS-01, 47% for WS-04 and 41% for WS-07. **So the main answer leans
+on this one assumption more than on any other.**
 
 **Worked out, as report 02a does.** The chance is the share of a noncentral
 Student's t above the bar. Months: 101 unless the data starts late. Bars at 101
@@ -118,7 +133,7 @@ What that gives at 101 months, in the S&P 500:
 | 0 | 1.3% | 0.1% | 1.3% | 0.1% |
 | 0.005 | 4% | 0.3% | 3% | 0.2% |
 | 0.01 | 9% | 1% | 5% | 0.5% |
-| 0.015 | 19% | 4% | 9% | 1% |
+| 0.015 | 19% | 3.5% | 9% | 1% |
 | 0.02 | 34% | 8% | 15% | 2% |
 | 0.03 | 68% | 31% | 32% | 8% |
 | 0.05 | 99% | 90% | 75% | 39% |
@@ -140,10 +155,10 @@ the chance of being on the predicted side, which is all Tier A asks there.
 |---|---|---|---|---|---|
 | Little net share issuance over a year | 0.64 (t 4.47) | A | 0.01, 0.025 | 9%, 51% | 83% |
 | Low asset growth | 0.44 (t 2.89) | A | 0.005, 0.015 | 4%, 19% | 69% |
-| Low growth of capital spending | 0.46 (t 3.76) | A | 0.005, 0.015 | 4%, 19% | 69% |
-| Research spending over market value | 0.70 (t 2.75), not confirmed | A | 0.01, 0.025 | 5%, 22% | 75% |
+| Low growth of capital spending | 0.46 (t 3.76) | B: the list calls the one-year version indirect | 0.01, 0.015 | 1%, 4% | 83% |
+| Research spending over market value | 0.70 (t 2.75), not confirmed | A | 0.015, 0.025 | 9%, 22% | 84% |
 | No dividend cut; a dividend begun (two flags) | Event studies; about 1 name in 100 flagged (assumed) | A | 0, 0.005 | 1%, 3% each | 50% |
-| The combination | | B | 0.008, 0.023 | 0.3%, 3.5% | |
+| The combination | | B | 0.010, 0.023 | 0.5%, 3.5% | |
 
 - **Source.** Fama and French (2008) find net issuance in big stocks too (slope
   -1.71, t -5.28), and asset growth "absent for big stocks" (confirmed).
@@ -163,10 +178,10 @@ the chance of being on the predicted side, which is all Tier A asks there.
 | Enterprise multiple | 0.54 (t 2.86) | A | 0.01, 0.02 | 5%, 15% | 75% |
 | Operating cash flow to price | 0.70 (t 3.14) | A | 0.01, 0.025 | 5%, 22% | 75% |
 | Net payout yield | 0.64 (t 3.40) | A | 0.01, 0.025 | 5%, 22% | 75% |
-| Earnings yield; book-to-market; sales-to-price | 0.44, 0.54, 0.50 | A | 0.005 to 0.01, 0.015 to 0.02 | 3% to 5%, 9% to 15% | 63% to 75% |
+| Earnings yield; book-to-market; sales-to-price | 0.44, 0.54, 0.50 | A | 0.01, 0.015, 0.01; then 0.015 to 0.02 | 5%, 9%, 5%; then 9% to 15% | 75% to 84% |
 | Cheapness inside the industry | 0.19 in the largest fifth, not significant (Golubov and Konstantinidi 2019) | B | 0.005, 0.005 | 0.2% | 63% |
 | Cheap and profitable together | 0.62, thirds of the 500 largest (Novy-Marx 2013) | B | 0.015, 0.035 | 1%, 13% | 84% |
-| The combination | | B | 0.014, 0.033 | 1%, 10% | |
+| The combination | | B | 0.017, 0.033 | 1.5%, 10% | |
 
 - **Close to what is seen.** Earnings yield, book-to-market and sales-to-price are
   the three parts of the site's own valuation factor, which is recorded as not shown
@@ -183,13 +198,13 @@ the chance of being on the predicted side, which is all Tier A asks there.
 
 | Idea | Source's figure | Tier | Expected IC, and if nothing has shrunk | Chance in the S&P 500: expected, not shrunk | Data |
 |---|---|---|---|---|---|
-| Return around the last announcement | 0.70 (t 5.45) | A | 0.01, 0.025 | 5%, 22% | A request: announcement days |
-| Earnings surprise against own past | 0.46 (t 3.48) | A | 0.005, 0.015 | 4%, 19% | A request: more than a year of quarters |
+| Return around the last announcement | 0.70 (t 5.45) | A | 0.015, 0.025 | 9%, 22% | A request: announcement days |
+| Earnings surprise against own past | 0.46 (t 3.48) | A | 0.01, 0.015 | 9%, 19% | A request: more than a year of quarters |
 | Revenue surprise | 0.32 (t 2.28) | A | 0.005, 0.01 | 4%, 9% | The same |
 | Earnings acceleration | 0.90, equal weights (a draft) | B | 0.005, 0.015 | 0.3%, 4% | The same |
 | A year's change in return on equity | 0.75 (t 5.53) | B | 0.01, 0.025 | 1%, 18% | The lab has it |
 | Expected to report next month | 0.61, a flag (Frazzini and Lamont 2007) | B | 0.015, 0.035 | 1%, 13% | A request: announcement days |
-| The combination | | B | 0.013, 0.032 | 1%, 10% | |
+| The combination | | B | 0.015, 0.032 | 1%, 10% | |
 
 - **Source.** Martineau (2022): for large stocks, drift after earnings has been
   "non-existent since 2006" (confirmed). So the low case is the likely one for the
@@ -197,8 +212,11 @@ the chance of being on the predicted side, which is all Tier A asks there.
 - **Close to what is seen.** The change in return on equity is near WS02-DGPA,
   whose S&P 400 result came out on the wrong side.
 - **Limits.** The lab reads annual and quarterly reports, not the press release
-  that comes first, so the announcement day is not in its tables. Whether the
-  filing lists on disk hold it was not checked: the data folder was not opened.
+  that comes first, so the announcement day is not in its tables. The lab's saved
+  filing lists hold form and item codes (`research/lab/deals.py` reads them), so
+  the days are probably on disk. It is still a request. The data folder was not
+  opened. The announcement return is taken at a price signal's spread, which is an
+  assumption: at a filed figure's spread its chance would be 19% and not 9%.
 
 **WS-03, debt.** Ten ideas, all on figures the lab has. Four have an expected IC
 of 0.005 at Tier A and a chance of 4% each (little net debt raised, 0.30, t 2.45;
@@ -229,13 +247,14 @@ WS-02: two of its pairs ranked the stocks +0.68 and +0.46 alike.
 
 | Workstream | Its IC at the expected sizes, if the members are 0.1, 0.3 or 0.6 alike | Chance at Tier B, S&P 500, at 0.3 alike: expected, not shrunk |
 |---|---|---|
-| WS-01 | 0.019, 0.014, 0.011 | 1%, 10% |
-| WS-04 | 0.017, 0.013, 0.010 | 1%, 10% |
-| WS-07 | 0.010, 0.008, 0.006 | 0.3%, 3.5% |
+| WS-01 | 0.023, 0.017, 0.013 | 1.5%, 10% |
+| WS-04 | 0.020, 0.015, 0.012 | 1%, 10% |
+| WS-07 | 0.013, 0.010, 0.008 | 0.5%, 3.5% |
 | WS-03 | 0.009, 0.007, 0.005 | 0.3%, 1% |
 
-**In no workstream does the combination have a better chance than the best single
-entry.** Averaging lifts the IC above a typical member's, though not above the
+**At the expected sizes, in no workstream does the combination have a better
+chance than the best single entry.** (If nothing has shrunk and the members are
+only 0.1 alike, WS-01's and WS-04's combinations edge past their best entry.) Averaging lifts the IC above a typical member's, though not above the
 best member's where some members are near zero. And Tier B's bar is 3.23 where
 Tier A's is 2.25, which costs more than the averaging gains. Valuation ratios are surely more than
 0.3 alike, so WS-01's figure is generous. One thing may help a little: WS02-ALL's
@@ -253,20 +272,50 @@ takes the wider one.
 ### 6. The ranking, the best case for the first choice, and the case against
 
 **The ranking is the script's**, by the figure fixed in the method: the chance of at
-least one clear result at the expected sizes, entries taken as independent. WS-01
-has 25% and WS-07 23%. Within five points they are tied, and the tie goes to the
-lower chance with no effect at all: 7.9% against 8.0%. **That is a hair.** What
-truly separates them is the best single entry: 9% against 5%.
+least one clear result at the expected sizes, entries taken as independent. **It is
+not robust, and this note no longer names a first choice on it.**
 
-By the method's first tier rule (Tier A only where the note records the rating)
-almost every idea is Tier B and every workstream is under 10%. Without the ideas
-close to a row already seen, WS-07 is 9% to 20%, WS-03 4% to 20% and WS-01 5% to 16%.
+| Reading | The first four, in order |
+|---|---|
+| The first run, before the review | WS-07, WS-01, WS-04, WS-03 |
+| The corrected run | WS-01, WS-04, WS-07, WS-03 |
+| The corrected run, without the ideas close to a row already seen | WS-04, WS-07, WS-01, WS-03 |
+| The corrected run, by the tier rule as first committed | WS-04 first, at 9% to 14%; every other under 7% |
 
-**The best case for WS-07.**
+- In the corrected run WS-01 has 32%, and WS-04 and WS-07 24% each. All three have
+  a best entry at 9%.
+- WS-01's eight points come from holding six Tier A ratios that are much alike. The
+  count takes them as six separate chances.
+- The 9% itself leans on an assumption: a signal from filed figures is taken as
+  calmer (0.111) than one with a price in it (0.171). WS-02's own entries ran from
+  6% to 14% at the same true IC.
+- **Section 5a of the method, written after the papers' figures were known, decides
+  much of the order.** By the tier rule as first committed almost every idea is
+  Tier B. Without the ideas close to a row already seen, WS-04 is 9% to 23%, WS-07
+  9% to 21%, WS-03 4% to 20% and WS-01 5% to 16%.
 
-- It holds the one idea in the whole list that a source finds among big stocks by
-  name: net share issuance. Its t in Hou, Xue and Zhang (4.47) is the highest of
-  any Tier A idea on figures the lab already hands over.
+**What does separate the three.**
+
+| | WS-01 | WS-04 | WS-07 |
+|---|---|---|---|
+| Ideas on figures the lab already hands over | 8 of 8 | 1 of 6 | 6 of 6 |
+| Ideas that would go to the owner first, as close to a result already seen | 4 | 1 | 1 |
+| The chance of a clear result with no effect at all | 8% | 4% | 7% |
+| The best single entry if nothing has shrunk | 22% | 22% | 51% |
+
+**The best case for WS-01, the corrected run's first.** It has the most Tier A
+ideas, all on data the lab has. Valuation is the site's front-runner, so even a
+null says something about the site. Three of its ideas are not parts of the site's
+own factor. **The case against it.** Half its ideas would go to the owner first,
+and without them it is 5% to 16%. Its ratios are much alike, so its true chance is
+near the 9%. The incremental row would cost it most, since valuation is one of the
+four controls. Book-to-market is weak among the largest stocks.
+
+**The best case for WS-07, the first run's first.**
+
+- It holds an idea that a source finds among big stocks by name: net share
+  issuance. Its t in Hou, Xue and Zhang (4.47) is the highest of any Tier A idea on
+  figures the lab already hands over.
 - It reads filed figures, which are calm. The same true IC is seen about twice as
   often as in a price signal.
 - The lab has every figure it needs. No request, no pull.
@@ -286,8 +335,12 @@ close to a row already seen, WS-07 is 9% to 20%, WS-03 4% to 20% and WS-01 5% to
   stocks. Green, Hand and Zhang say such effects are gone since 2003.
 - **Share counts are the lab's weakest filed figures**, and the market caps were
   being repaired this week.
-- **A clear result would not settle it.** About one in three would be luck, and the
-  FDR step would very likely turn it down.
+- **A clear result would not settle it.** With no effect at all a clear result
+  still comes 7% of the time, and the FDR step would very likely turn a true one down.
+- **The same arithmetic on the notes' own figures points lower.** Net share
+  issuance is 0.86 in its paper's years and 0.64 over 1967 to 2016, which leaves
+  about 0.17 a month for the years outside the paper's (the review's sum, made
+  again here). That is under the 0.30 the expected case uses.
 
 ### 7. The plain answer, and the options
 
@@ -309,12 +362,13 @@ owner's.**
 | Option | What it is | What it costs | Section 6 |
 |---|---|---|---|
 | A. Stop testing single signals now | Phase 2 ends at 62 tests. The program reports that nothing is shown and why the months cannot show it | No test. The questions stay open. The watchlist's one written rule is still owed | No change. The program's plan (Sections 5 and 7) is the owner's to cut short |
-| B. One idea | Net share issuance alone, registered and run once | 1 test. 9% if the effect has shrunk as usual, 51% if not at all, 1.3% if there is none. A "not shown" would say little | No change. A workstream of one entry has no combination; that is a rule of 24 Dec, not of Section 6 |
-| C. A short list across workstreams | The ideas with an expected IC of 0.01 or more at Tier A: seven of them, from WS-07, WS-01 and WS-04 | 7 or 8 tests. About 9% to 34% for at least one, and about 9% with no effect at all (arithmetic on the result's rows, not the script's) | No change. Section 7 groups ideas by workstream, and it is not frozen |
-| D. One whole workstream | WS-07, or WS-01 | 7 or 9 tests, and a session or two. 9% to 23%, or 5% to 25% | No change |
+| B. One idea | Net share issuance alone, registered and run once | 1 test. 9% if the effect has shrunk as usual, 51% if not at all, 1.3% if there is none. A "not shown" would say little | No change to Section 6. But `RULES.md` has every new workstream register a combination entry, so one idea alone needs the owner's ruling |
+| C. A short list across workstreams | The ideas with an expected IC of 0.01 or more at Tier A: ten of them, from WS-01, WS-04 and WS-07 | 13 tests: the ten, and a combination entry for each of three registry files. 9% to 52% for at least one, and 12% with no effect at all (arithmetic on the result's rows, not the script's). The 52% counts six valuation ratios as separate chances | No change to Section 6. It needs a ruling on how entries from three workstreams are filed |
+| D. One whole workstream | WS-01, WS-04 or WS-07 | 9, 7 or 7 tests, and a session or two. 9% to 32%, or 9% to 24% | No change |
 | E. Wait for months | Each month adds one. An effect of 0.02 from filed figures needs 155 | Years. And the months from June 2024 are the lockbox | **Needs 6.3 changed** to use lockbox months for anything but Phase 3's one run |
-| F. A longer history | Prices before 2016, with the companies that left | **Source:** the lab's free price history starts on 4 January 2016, and the methods note names no free source before it. Even back to 2009 gives about 185 months | **Needs 6.3 changed** (the splits), and a source that is not known to be free |
+| F. A longer history | Prices before 2016, with the companies that left | **Source:** the lab's free price history starts on 4 January 2016, and the methods note names no free source before it. Even back to 2009 gives about 185 months, and in 2012 only 37% of names had all three fundamental factors (Section 6.3) | **Needs 6.3 changed** (the splits), and a source that is not known to be free |
 | G. Stop after a set number | Fix now how many more entries the program will run, and which | The owner's rule. It caps the FDR step's cost | No change |
+| H. Measure the decay before spending a test | Read each idea's published long-short returns for the years after its publication, from the open data `PROGRAM.md` names (Chen and Zimmermann's), and set the expected sizes from that | No lab test. But it is a look at returns inside the test window: an idea read this way has in part been seen. So it needs the owner's word, and the definitions registered first | No change |
 
 Two things would raise the chances and are **not** free, so they are named and not
 proposed: judging a combination at Tier A's bar, and counting the longer holds in a
@@ -355,3 +409,30 @@ tier's rule. Both are Section 6.4.
   designs its own list, and adds ten ideas of its own.
 - That months are independent. Report 02a found that drawing the recorded months in
   blocks lowers a price signal's chance by up to 8 points.
+- That the decay after publication is the average one, 58%, for every idea.
+
+### 10. What the review found, and what was done (27 Dec 2026)
+
+A subagent that did not write this note was told to prove the ranking wrong. It made
+18 rows' sizes and chances again, and all ten workstreams' figures, and found them
+equal to the result file. Its seven points, each checked here against its source:
+
+| The review's point | Checked against | What was done |
+|---|---|---|
+| 1. One cut of 58% for every idea double counts: the source's years are mostly after publication for the older ideas. And the notes hold some ideas' own figures outside their paper's years | `ws-07-capital.md`, lines 182 to 183; the list's years of publication | **Stands.** The cut now falls on the years before publication alone (method, Section 5b), and the script was run again. The sums from the notes' own figures are named in part 6 and not used in the rank: they rest on 7 to 16 years each |
+| 2. "The method puts WS-07 first" is not supported. Three orders are in the result and WS-07 leads one; Section 5a decides the order | The result's `ranking`; the first run | **Stands.** The answer no longer names a first choice. Part 6 gives the orders and says what Section 5a changed |
+| 3. "9% against 5%" rests on the assumed spread by family | Report 02a, line 90; `findings/ws_02.md` | **Stands.** Said in part 6 and under WS-04 |
+| 4. Growth of capital spending over one year is not Tier A | The list itself: `grcapx1y`, "indirect" | **Stands.** The row is Tier B, and the script was run again |
+| 5. "No fair chance" survives, but several figures are "slim" and not "poor", and it rests on assumptions | The run on the lab's own slope | **Stands.** The answer gives both conversions and names the one figure above one half |
+| 6. Options B and C need a ruling; C is 10 tests or more; F ignores how thin the early filings are; an option is missing | `RULES.md`, "the combination entry"; Section 6.3 | **Stands.** The table is corrected, and option H is added with its cost |
+| 7. Words: "one in three would be luck"; "the one idea"; "in no workstream"; three printed figures; the filing lists | The result file; `research/lab/deals.py` | **Stands.** Each is corrected |
+
+- **Not taken up:** the review's own most favourable case (a cut prorated to each
+  idea's years, unrounded, on the lab's slope) gives ceilings of 44% to 49% and no
+  best entry above 21%. The corrected run and the run on the lab's slope bracket it.
+- **Not done by the review, and still open:** Hou, Xue and Zhang's own table was
+  not opened by it; the S&P 400 figures were not checked; no source was found for
+  the spread across stocks.
+- **One slip in making this note:** eight small corrections to the first draft
+  were made with a one-line script and not with the file tools, against the rule.
+  The file was checked whole afterwards (357 lines, every change in place).

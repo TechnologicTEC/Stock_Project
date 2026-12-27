@@ -10675,3 +10675,20 @@ filing that would settle them." Rulings I to L are in `HANDOFF.md`.
 - Garmin is on the list though it is under 10% once the thousands are out: its cover is the shares issued in every report.
 
 **Not changed**: any price, count, list or rule the table is made with.
+
+## 2026-12-27 (WHICH WORKSTREAM NEXT: a planning note, its method and its figures; nothing decided)
+
+**Why**: the owner asked which workstream, if any, should come next, with the chance of a clear result worked out as report 02a does. No ruling was given or needed: the note decides nothing.
+
+| What changed | Where | Why |
+|---|---|---|
+| The method, committed before any literature note was read; Section 5a added before any chance was worked out; Section 5b after the review | `research/plans/next-workstream-method.md` | What makes an idea worth testing, and the one figure the workstreams are ranked by |
+| The table of ideas (61 rows, 56 counted) and the years of publication | `phase_2/next_workstream_ideas.csv`, `next_workstream_published.csv` | Each idea's source figure and how it is read |
+| The script and its tests (10) | `phase_2/next_workstream_chances.py`, `tests/research/test_next_workstream_chances.py` | Report 02a's formula, idea by idea and workstream by workstream. It reads recorded reports alone |
+| Three results | `phase_2/results/next_workstream_chances_run1.json` (the first run), `next_workstream_chances.json` (the second, after the review), `next_workstream_chances_labs_slope.json` | The first is kept; the second puts right the cut for publication and one tier |
+| The note | `research/plans/next-workstream.md` | The answer, one table of the workstreams, the reasons, and the review's seven points with what was done |
+
+- At the expected sizes no workstream's best entry clears its bars more than 9% of the time, and none has a fair chance (one in two): `next_workstream_chances.json`.
+- Section 6 is not changed and no change to it is proposed. Two options would need Section 6.3 changed, and the note names them.
+
+**Not changed**: any bar, rule, registry file, lab code or data. `HANDOFF.md` is not touched: the newest is on `lead/returns`.
