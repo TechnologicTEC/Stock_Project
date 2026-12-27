@@ -36,3 +36,19 @@ The branch is `research/ws-18-final-three`, started from `4d43c77`, the last com
 - Desai, Rajgopal and Venkatachalam's published pages are a scan with no text. A text copy was read.
 
 **Not done, by the rulings**: no entry registered, no feature built, no run, gate, baseline or bound, no return worked out, the data folder not opened, no call to SEC, Alpaca or Finnhub, no push.
+
+The hand-over's commit was `3558301`. Every research test: 3,862 passed, 3 skipped, 143.66 s.
+
+## 2026-12-27 · Five more rulings, on the design, word for word (3:52pm NZ, from the clock)
+
+- F6. WS18-OCFP may be registered, though it is close to the site's valuation factor, WS02-CFOA and WS02-PACC. Its likeness to every row already seen is measured from values alone, and reported in the entry. Under 0.80 with every one of them, it goes ahead without another ruling. At 0.80 or more with any of them, in either index, it is the same test again: it is dropped and not replaced. The size is read without its sign.
+- F7. A clear result for WS18-OCFP is always reported with those three rows beside it, and with the words that two of them already leaned the same way.
+- F8. The splits of 2014 and 2015 are not pulled or read. WS18-NSI keeps its 87 months or so.
+- F9. The check of the change in a share count is made, before registration and before any return is read: the twenty values farthest from zero that pass the size rule, in each index, held to the filings on disk. An error found is recorded as a known limit, or goes by the materiality rule. The size rule is not moved. If more than five of the twenty in either index are wrong, it comes back for a ruling.
+- F10. For WS18-NSI and WS18-RDM the line of 0.50 stands as written.
+
+**What was brought in line**: the design (Sections 3 to 11), the three entries' drafts and the hand-over. No definition of an entry was changed. No ruling is waited for now.
+
+**What F9 leaves open, settled in the design's Section 8 before any value is seen**: a value that stands in several months counts once; what "wrong" means; and a value whose filing is not on disk is listed as not checked, and none is drawn in its place.
+
+Nothing was registered, built, run, measured or pushed. The commit that holds this line runs every research test; its pass line is given in the session's last message.

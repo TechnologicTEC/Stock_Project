@@ -1,8 +1,8 @@
 # WS-18, the final three: the design
 
 Written 27 Dec 2026, from 3:34pm NZ (from the clock), on branch `research/ws-18-final-three`. **A design. Nothing
-is registered, built or run, and no return was worked out.** The rulings it follows, F1 to F5, are in `LOG.md`,
-word for word. The data folder was not opened: every count below is from a result file already in the
+is registered, built or run, and no return was worked out.** The rulings it follows, F1 to F10, are in `LOG.md`,
+word for word; F6 to F10 came after the design's review, and it was brought in line with them the same day. The data folder was not opened: every count below is from a result file already in the
 repository, and is named.
 
 Each statement is one of three kinds. **Source**: what a paper, the list or a file says. **Worked out**:
@@ -14,8 +14,9 @@ arithmetic done here. **Chosen**: a choice no source settles, listed again in Se
    Zimmermann's list rates each "clear": `ShareIss1Y`, `RD` and `cfp`.
 2. **The figure for research spending is settled.** Hou, Xue and Zhang (2020), Table 3, give 0.70% a month, t
    2.75. The planning note's "not confirmed" can come off.
-3. **One idea needs a ruling before it is registered: operating cash flow to price.** It is a price ratio, as the
-   site's own valuation factor is, and its top line is WS02-CFOA's and half of WS02-PACC's. All three rows have been seen.
+3. **Operating cash flow to price is close to three rows already seen, and may be registered (ruling F6).** It is a price ratio, as the
+   site's own valuation factor is, and its top line is WS02-CFOA's and half of WS02-PACC's. If it ranks the stocks 0.80 or more like any row
+   already seen, it is the same test again and is dropped.
 4. **Research spending speaks for a third of the S&P 500 and a quarter of the S&P 400.** The rest file no such
    line and have no value.
 5. **The likeliest result is "not shown" for all four entries.** At the size expected, a single entry clears its bars 5%
@@ -130,10 +131,11 @@ first paper's years and 0.64 over all of them leave about 0.17 a month for the y
 - A count filed again at another value is not blanked (13 and 5 member months for the cover, 245 and 170 for the balance sheet).
 - About one member month in eight has no cover count with a year before. How many the balance sheet fills is not known until it is
   counted. The gap is worst in Telecom / Media (46.2% and 57.4% have a cover count at all, `filings_coverage.json`).
-- No standing check of the lab looks at the change in a count over a year (Section 8).
+- No standing check of the lab looks at the change in a count over a year. One is made before registration (ruling F9; Section 8), on twenty values in each index. It says little of the rest.
 - The first year or so of the window has no value, so discovery is judged on about 56 months and not 70.
 
-**Close to a result already seen? No.** No entry so far reads a share count or a purchase of shares. No ruling is needed on what it is made of.
+**Close to a result already seen? No.** No entry so far reads a share count or a purchase of shares. No ruling is needed on what it is made of. How like it is to every row already seen is
+measured before registration all the same, and at 0.50 or more it goes to the owner (ruling F10).
 
 ## 4. WS18-RDM: research spending over market value
 
@@ -208,7 +210,7 @@ which is near the middle.
 
 **Close to a result already seen? Not by what it is made of.** No entry so far reads research spending. But the market value is under it, and
 high values are past losers with low profit, so it may lean on the valuation, momentum and profitability controls. How much is not known.
-**It is measured from values before registration, against every row already seen** (Section 8), and a close relative goes to the owner.
+**It is measured from values before registration, against every row already seen** (Section 8), and at 0.50 or more it goes to the owner (ruling F10).
 
 ## 5. WS18-OCFP: operating cash flow to price
 
@@ -252,7 +254,7 @@ large as in the source it would be 0.025.
 - Twelve months on two bases with no second version: 3.6% and 4.3% of the figures put together, most in 2018 (9.1% and 11.4%).
 - 10 member months at another scale in the S&P 500, none found in the S&P 400.
 
-**Close to a result already seen? Yes, to three. It needs a ruling.**
+**Close to a result already seen? Yes, to three. Ruled on: it may be registered (F6).**
 
 | Row seen | How it is close | What was seen (figures with no verdict of their own unless said) |
 |---|---|---|
@@ -261,15 +263,20 @@ large as in the source it would be 0.025.
 | WS02-PACC, low percent operating accruals | The same cash flow is half of it: cash flow less profit, over the size of the profit | S&P 500 -0.0045 (t -0.42); S&P 400 -0.0031. Not shown |
 
 `RULES.md` (23 Dec 2026): "An entry close to a row already seen is allowed only if its definition was committed before that row was seen.
-Otherwise it comes to me." This definition was not. F1 names the idea, but does not say that this rule was weighed. **So it is put as a
-question, in Section 10.** For allowing it: the definition is the paper's of 2004, and nothing in it was fitted to any of the three. Against: the two nearest rows
-lean the predicted way, so a clear result would be partly one already glimpsed. (The third leans the other way.) The planning note marked this idea "close: no"; this design does not
-agree with it.
+Otherwise it comes to me." This definition was not. So it was put as a question. For allowing it: the definition is the
+paper's of 2004, and nothing in it was fitted to any of the three. Against: the two nearest rows lean the predicted way, so a clear result would be partly one already glimpsed. (The third
+leans the other way.) The planning note marked this idea "close: no"; this design does not agree with it.
+
+**What was ruled**
+- F6: it may be registered. Its likeness to every row already seen is measured from values alone and reported in the entry. **Under 0.80 with every one of them it goes ahead without another
+  ruling. At 0.80 or more with any of them, in either index, the sign left out, it is dropped and not replaced.** The line of 0.50 is not put to this entry.
+- F7: a clear result is always reported with those three rows beside it, and with the words that two of them already leaned the same way.
 
 ## 6. The draft registry entries
 
 **Text only. `registry/ws_18.yaml` does not exist, and this session does not make it.** The session that registers copies this, fills in the
-date, itself, and the places marked `<...>` from Section 8's measures, and changes nothing else. All four go in one commit.
+date, itself, and the places marked `<...>` from Section 8's measures, and changes nothing else. All four go in one commit. (If an entry is dropped before then, it is
+left out, and WS18-ALL loses its name from `combines` and the words that speak of it, and gains the line on banks at the end of this section.)
 
 ```yaml
 workstream: ws-18
@@ -313,8 +320,11 @@ questions:
       Pontiff and Woodgate find nothing before 1970; the poor returns are in the top
       fifth of issuers alone; no source has a figure among large stocks after 2016; the
       two figures of Hou, Xue and Zhang leave about 0.17 a month for the years outside
-      the first paper's, an IC of about 0.006. No row already seen reads a share count. Median rank correlation with the four
-      controls and WS-02's entries: <from the measure>. Coverage: <by index and year>.
+      the first paper's, an IC of about 0.006. No row already seen reads a share count.
+      Median monthly rank correlation with every row already seen, by index: <from the
+      measure; each under 0.50 in size, or the ruling given>. Coverage: <by index and
+      year>. Of the twenty values farthest from zero, held to the filings before
+      registration: <how many are wrong, by index>.
     predicted_sign: 1
     rough_size: 0.01
     horizon: 21 trading days
@@ -361,8 +371,8 @@ questions:
       For: Hou, Xue and Zhang (2020) 0.70% a month, t 2.75, value weights, 1976 to 2016,
       companies with spending above zero alone. Against: 0.47, t 1.38, in the first
       paper's years. High values are past losers with low profit, so it may lean on the
-      controls. Median rank correlation with the four controls and WS-02's entries:
-      <from the measure>. IT SPEAKS FOR PART OF THE INDEX ONLY: 31.4% of the S&P 500's
+      controls. Median monthly rank correlation with every row already seen, by index:
+      <from the measure; each under 0.50 in size, or the ruling given>. IT SPEAKS FOR PART OF THE INDEX ONLY: 31.4% of the S&P 500's
       member months and 26.7% of the S&P 400's have a figure, most of them in
       technology, health care and industry. Coverage: <by index and year>.
     predicted_sign: 1
@@ -415,13 +425,17 @@ questions:
       with negative cash flows left out; 0.57, t 2.11, in the first paper's years.
       Against: no figure for large stocks alone was found, and value measures have been
       weak since 2007.
-      CLOSE TO THREE ROWS ALREADY SEEN, and allowed by <the ruling, its date and words>. The
-      site's valuation factor: 2016 to 2021 +0.0113 (t 0.55) and +0.0068 (t 0.37), 2021 to
+      CLOSE TO THREE ROWS ALREADY SEEN, and allowed by a ruling of 27 Dec 2026 (F6, in
+      research/workstreams/ws_18/LOG.md), made before any value of it was seen: "Under 0.80
+      with every one of them, it goes ahead without another ruling. At 0.80 or more with any
+      of them, in either index, it is the same test again: it is dropped and not replaced."
+      The site's valuation factor: 2016 to 2021 +0.0113 (t 0.55) and +0.0068 (t 0.37), 2021 to
       2026 +0.0218 (t 1.17) and +0.0249 (t 1.48), S&P 500 then S&P 400. WS02-CFOA, the same
       cash flow over assets: +0.0178 (t 1.44) and +0.0087, not shown. WS02-PACC, of which
       the same cash flow is half: -0.0045 (t -0.42) and -0.0031, not shown. None of these is
-      evidence for or against this entry. Median rank correlation with the four controls and
-      WS-02's entries: <from the measure>. Coverage: <by index and year>.
+      evidence for or against this entry. Median monthly rank correlation with every row
+      already seen, by index: <from the measure; each under 0.80 in size>. Coverage: <by
+      index and year>.
     predicted_sign: 1
     rough_size: 0.01
     horizon: 21 trading days
@@ -431,7 +445,9 @@ questions:
       bars at 5%; the mean IC is on the wrong side in discovery or in validation; the
       incremental IC is on the wrong side; the S&P 400's headline is on the wrong side.
       The findings report says beside the incremental row that the controls skip the
-      fourth quarter and this entry does not. "Not shown" is the likeliest result: at a
+      fourth quarter and this entry does not. A clear result is always reported with the
+      three rows above beside it, and with the words that two of them already leaned the
+      same way (ruling F7, 27 Dec 2026). "Not shown" is the likeliest result: at a
       true IC of 0.01 it clears its bars about 5% of the time.
     reason_for_one_index: none
     noise_seed: 18000003
@@ -525,6 +541,8 @@ The chance of each, at the planning note's figures (worked out there; in the S&P
 - It would be weak evidence. With no effect in any of the three, one would still clear its bars 4% of the time.
 - WS18-NSI: that companies which buy back shares did better here. WS18-RDM: that it held among companies that file research spending, and no wider. WS18-OCFP: only with its
   incremental row beside it, and with the words on the fourth quarter.
+- **A clear result for WS18-OCFP is always reported with three rows beside it** (ruling F7): the site's valuation factor, WS02-CFOA and WS02-PACC, **and with the words that two of them already leaned the same way**.
+  That holds wherever the result is given: the registry entry, the findings report, the hand-over and any later summary.
 - A mean rank IC of 0.10 or more is stamped "suspect". It is treated as a fault, and the work stops.
 
 **A result close to the bar**: "not shown", on the predicted side, with a t at or above the one-sided 5% value of Student's t (about 1.66).
@@ -544,15 +562,23 @@ The chance of each, at the planning note's figures (worked out there; in the S&P
 
 **Before registration (F4)**
 1. `lead/returns` on `main` with its second half: the split list with the stock dividends, the seventh build of the market caps, the control table made again, the bound and the baseline.
-2. The ruling on WS18-OCFP, or it is dropped.
+2. **The check of the change in a share count (ruling F9)**, before any return is read:
+   - *Drawn*: in each index, the twenty values of WS18-NSI farthest from zero, either side, among those the definition leaves standing, the size rule included. A value that stands in several months is one value: one company and one pair of counts. Equal
+     distances go by the key, then the month.
+   - *Held to*: the filings on disk. No call is made. One whose filing is not on disk is listed by name as not checked, is counted neither right nor wrong, and none is drawn in its place.
+   - *Wrong* means that the company's shares did not change by about that much: a split missed or put in twice, a figure at another scale, shares issued for shares outstanding, one class for all, or another company's count. Shares issued in a merger are right.
+   - *Then*: an error found is recorded as a known limit, or goes by the materiality rule. **The size rule is not moved.** Five or fewer wrong in each index: the work goes on. **More than five of the twenty in either index: it comes back for a ruling**, and nothing is registered before it.
+   - The rule is written in the script's own text and committed before the draw.
 3. **Measures from values alone, no return**, by a script of this workstream's with its rule committed first, as WS-02's `candidate_values.py`:
    - coverage of each entry by index, year and sector; for WS18-NSI also from which count, and how many are blanked for size, for the split list's first day and for a zero;
    - the median monthly rank correlation of each with **every row already seen**: the four controls, the parts of the site's valuation factor, WS-02's seven entries and their combination, and WS-06's thirteen; and with each other.
-   - **A close relative is one at 0.50 or more, either sign, in either index, with any row already seen.** The figure is WS-02's line of 24 Dec 2026, which it put to the site's factor and its parts. An entry at or over it goes to the owner before registration.
-     Likeness among the three themselves is given and decides nothing.
+     The size is read without its sign, in each index by itself, and held to the line before it is rounded. Each figure is reported in the entry.
+   - **For WS18-NSI and WS18-RDM the line is 0.50** (ruling F10): at 0.50 or more with any row already seen, in either index, the entry goes to the owner before registration. The figure is WS-02's of 24 Dec 2026, which it put to the site's factor and its parts.
+   - **For WS18-OCFP the line is 0.80** (ruling F6): under it with every row already seen, the entry goes ahead without another ruling. At 0.80 or more with any of them, in either index, it is dropped and not replaced.
+   - Likeness among the three themselves is given and decides nothing.
    - **"Too few values" has one test**: the rule of `RULES.md`, at least 20 names with a value in at least half of the window's months, in both indexes. WS-02 also asked for half of the companies that are not financial. That was a limit of its own and is not used here:
      WS18-RDM would fail it, with at most 39% and 35% of them, and that is known now. F1 names the idea, and its narrow reach is stated in place of a limit.
-   - **Nothing measured there changes a definition.** Its only effects are: the places marked `<...>` are filled, a close relative goes for a ruling, or an entry with too few values is dropped.
+   - **Nothing measured there changes a definition.** Its only effects are: the places marked `<...>` are filled, WS18-NSI or WS18-RDM goes for a ruling, WS18-OCFP is dropped, or an entry with too few values is dropped.
 
 **Before the first run**: `research.lab.enough_values ws_18` in both indexes. WS18-RDM is the one to watch; at 158 and 107 names a month it should pass.
 
@@ -561,8 +587,8 @@ The chance of each, at the planning note's figures (worked out there; in the S&P
 | What | Needed? | What is done |
 |---|---|---|
 | The seventh build of the market caps, and the split list with stock dividends | Yes | Both come with `lead/returns` |
-| The splits and stock dividends from mid-2014 to 3 January 2016 | Not asked for | WS18-NSI is blank where it would need them. A list read from the filings would give back about 14 months. It is a pull and a reading of its own, and the lead may choose it before registration. The one line of the definition then goes, and nothing else changes |
-| A check of the change in a share count over a year. The six standing checks look at the counts and not at their change, and at no split between the two days | Asked for | The lead decides. A short one: of the values that are farthest from zero and pass the size rule, twenty in each index, drawn before any return, held to the filings on disk. An error found is a known limit or goes by the materiality rule; the size rule is not moved |
+| The splits and stock dividends from mid-2014 to 3 January 2016 | No: ruled out (F8) | They are not pulled or read. WS18-NSI is blank where it would need them, and keeps its 87 months or so |
+| A check of the change in a share count over a year. The six standing checks look at the counts and not at their change, and at no split between the two days | Yes: ruled (F9) | Made by this workstream before registration, as item 2 above says |
 | The rulings on wrong cover counts (J and O) for the filed counts | Not asked for | They reach the market caps alone. A known limit, with its size in Section 3 |
 | One count for a company with several classes of share, a year apart | Not asked for | Blank, or the balance sheet's |
 | Spending from an annual report for more than 200 days | Not asked for | A limit, Section 4 |
@@ -591,7 +617,8 @@ the three ideas in these indexes has been worked out by anyone in the program, a
 | Research spending below zero blank | No source ranks it | No |
 | No line filed is blank | The paper, the list's code, and Hou, Xue and Zhang | No |
 | Expected size 0.01 for RDM, where the planning note has 0.015 | The unrounded 0.0135, and the wider spread of such stocks | It decides nothing in a run |
-| 0.50 for a close relative | WS-02's line | No |
+| 0.50 for WS18-NSI and WS18-RDM; 0.80 for WS18-OCFP | WS-02's line, and ruling F10; ruling F6 | Not this session's. Both were set before any likeness was measured |
+| How the twenty share counts are drawn, and what "wrong" means | Ruling F9; the words it leaves open are settled here | No. No value of the entry has been seen |
 | "Close to the bar" from the one-sided 5% value | A usual level, for a sign said beforehand | It changes no verdict |
 
 **Where the design could look ahead, and why it does not**: counts and figures are as first filed, by the day public; a split after the as-of day is not put in; Pontiff and Woodgate's rule that waits three months is not used; market caps are the as-of
@@ -608,9 +635,10 @@ day's. **What remains**: the SIC code is today's; the lab's lists of splits, of 
 
 ## 10. What waits for a ruling
 
-**One.** May WS18-OCFP be registered, though it is close to the site's valuation factor, to WS02-CFOA and to WS02-PACC, all three already seen? If not, it is dropped under F2 and not replaced, and the combination is of the other two.
+**Nothing now.** The one question, whether WS18-OCFP may be registered, was answered on 27 Dec 2026 by ruling F6.
 
-Everything else is settled above. The measures of Section 8 may bring a second question, if another entry proves a close relative.
+Three things measured before registration could still bring one: WS18-NSI or WS18-RDM at 0.50 or more with a row already seen (F10), and more than five of the twenty share counts wrong in either index (F9). If WS18-OCFP is dropped
+(F6), no ruling is needed: the combination is of the other two, with what Section 6 says of that.
 
 ## 11. What the review found, and what was done (27 Dec 2026)
 
@@ -621,7 +649,7 @@ points was checked here against its source.
 |---|---|---|
 | 1. The split list starts in January 2016, and a change over a year reaches back to mid-2014. A missed two-for-one would rank as the largest issuer | `pull.py` (the first bar, 4 Jan 2016); `prices.own_splits`; the fixes table on this branch and on `lead/returns` (three splits before 2016 in each); the market caps' review on CalAtlantic | **Stands, and it is the one that mattered.** Such a value is blank. 87 months, and the chances worked out again |
 | 2. "Too few values" had no line before registration, and WS-02's stricter one was not named | `RULES.md`, 24 Dec 2026; WS-02's `CANDIDATES.md` | **Stands.** One test, the rule's; that WS18-RDM would fail WS-02's is said |
-| 3. The line for a close relative left out most rows already seen | `RULES.md`, 23 Dec 2026 | **Stands.** 0.50 now holds for every row seen, WS-06's too |
+| 3. The line for a close relative left out most rows already seen | `RULES.md`, 23 Dec 2026 | **Stands.** Every row seen is measured, WS-06's too. (The lines are since rulings F6 and F10's) |
 | 4. WS18-OCFP is close to WS02-PACC as well, which leans the other way; and the planning note marked it "close: no" | `registry/ws_02.yaml`; the entry's reports | **Stands.** The row is added in the table, the entry and the question |
 | 5. "Financial companies have no value" in the combination is not true of one that files research spending | `combination.py`; Section 4's own 2.8% | **Stands.** Corrected |
 | 6. "Not this session's" does not answer whether a seen result moved the three ideas | The planning note | **Stands.** Section 9 says that it could have |
