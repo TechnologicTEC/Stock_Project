@@ -1,0 +1,53 @@
+{
+  "rule": "this script's docstring",
+  "old_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+  "new_engine_tree": "403f7325f99b6344da2c9d42b1da165e32e178b1",
+  "files_that_differ": [
+    "M\tbot/executor.py",
+    "M\tbot/risk.py",
+    "M\tdata/sp400.txt",
+    "M\tdata/sp500.txt"
+  ],
+  "lab_files_searched": 113,
+  "engine_functions_the_search_reaches": 554,
+  "changed": [
+    {
+      "file": "bot/executor.py",
+      "function": "cushion_for",
+      "how": "changed",
+      "the_lab_names_it": [
+        "research/lab0/bot_sim.py"
+      ],
+      "engine_code_that_names_it": [],
+      "reached_from_the_lab_by": [
+        "research/lab0/bot_sim.py",
+        "bot/executor.py:cushion_for"
+      ]
+    },
+    {
+      "file": "bot/risk.py",
+      "function": "(top-level code)",
+      "how": "changed",
+      "the_lab_names_it": [],
+      "engine_code_that_names_it": [],
+      "reached_from_the_lab_by": [
+        "research/lab0/bot_sim.py",
+        "bot/risk.py:(top-level code)"
+      ]
+    },
+    {
+      "file": "bot/risk.py",
+      "function": "least_cash_to_leave",
+      "how": "added",
+      "the_lab_names_it": [],
+      "engine_code_that_names_it": [
+        "bot/executor.py:cushion_for"
+      ],
+      "reached_from_the_lab_by": [
+        "research/lab0/bot_sim.py",
+        "bot/executor.py:cushion_for",
+        "bot/risk.py:least_cash_to_leave"
+      ]
+    }
+  ]
+}
