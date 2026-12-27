@@ -63,7 +63,8 @@ class Target:
     reason: str
     sizing: str = "level"
     # A retry of a buy this month's rebalance couldn't pay for
-    # (screener_common.refused_this_month). See `cushion_for`.
+    # (screener_common.refused_this_month). A label: since 26 Dec 2026 the cash
+    # rule treats it like any other buy (`cushion_for`).
     refill: bool = False
 
 
@@ -81,7 +82,7 @@ class Order:
     reason: str
     notional: float | None = None   # buys and partial trims
     qty: float | None = None        # full exits, to avoid leaving dust behind
-    refill: bool = False            # carried from its Target; see cushion_for
+    refill: bool = False            # carried from its Target
 
 
 def band_for(equity: float) -> float:
@@ -154,19 +155,23 @@ def plan(
 def cushion_for(orders: list[Order], *, equity: float, cash: float) -> float:
     """The cash this run's buys may not touch. Pure.
 
-    Normally half the cushion (`risk.cushion_to_keep` less what buys may dip
-    into, `risk.CUSHION_BUYS_MAY_USE`): it is there for a sale that fills below
-    the price it was counted at, leaving a same-run buy short. A run
-    whose orders are ONLY retry buys (`Order.refill`) has no sale to come up
-    short, so it may use the cushion — the owner, 3 Nov 2026, after composite could
-    spend $577.84 above its cushion and ZION's full slot was $585.57. The buy is
-    still whole and still has to fit in the cash itself (`fund`), so the account
-    never goes negative.
+    A run that sells something, in full or as a trim: half the cushion
+    (`risk.cushion_to_keep` less what buys may dip into,
+    `risk.CUSHION_BUYS_MAY_USE`). It is there for a sale that fills below the
+    price it was counted at, leaving a same-run buy short.
+
+    A run with no sale has nothing to come up short, so its buys may use the
+    whole cushion, but must leave 1% of the account in cash
+    (`risk.MIN_CASH_LEFT`) — the owner, 26 Dec 2026, one rule for every bot. From
+    3 Nov 2026 until then only a run of monthly retry buys could, and down to $0.
+
+    Never more than the cash there is, so the journal never calls money "held
+    back" that the account doesn't have. A buy is still whole and still has to
+    fit in the cash itself (`fund`), so buys are never planned below $0.
     """
-    if orders and all(o.side == "buy" and o.refill for o in orders):
-        return 0.0
-    # Otherwise buys may dip into part of it (risk.CUSHION_BUYS_MAY_USE).
-    return risk.cushion_to_keep(equity, cash) * (1.0 - risk.CUSHION_BUYS_MAY_USE)
+    if any(o.side == "sell" for o in orders):
+        return risk.cushion_to_keep(equity, cash) * (1.0 - risk.CUSHION_BUYS_MAY_USE)
+    return max(0.0, min(risk.least_cash_to_leave(equity), cash))
 
 
 @dataclass(frozen=True)

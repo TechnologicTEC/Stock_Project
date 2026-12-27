@@ -903,9 +903,10 @@ def test_the_attempt_count_does_not_bleed_across_similar_tickers():
 
 
 # --------------------------------------------------------------------------
-# A retry buy may use the cushion when nothing is being sold (the owner, 3 Nov 2026).
-# The cushion is for a sale that fills below the price it was counted at; a run
-# of retry buys alone has no sale to come up short. 3 Nov: composite could spend
+# A run with no sale may use the whole cushion, but leaves 1% of the account in
+# cash (the owner, 26 Dec 2026; one rule for every bot). The cushion is for a sale
+# that fills below the price it was counted at, and such a run has none. From
+# 3 Nov 2026 only a run of retry buys could, and down to $0: composite could spend
 # $577.84 above its cushion and ZION's full slot was $585.57.
 # --------------------------------------------------------------------------
 
@@ -917,24 +918,80 @@ def test_a_retry_target_becomes_a_retry_order():
     assert orders and orders[0].refill is True
 
 
-def test_retry_buys_alone_may_use_the_cushion():
-    from engine.bot import executor as ex
-
-    orders = [ex.Order(ticker="ZION", side="buy", reason="r", notional=585.57, refill=True)]
-    assert ex.cushion_for(orders, equity=9_245.77, cash=1_040.13) == 0.0
-    funded, short = ex.fund(orders, [], cash=1_040.13, keep=0.0)
-    assert [o.ticker for o in funded] == ["ZION"] and not short
+def _fund_by_the_rule(orders, *, equity, cash, positions=()):
+    """What the runner does with the cash: cushion_for, then fund."""
+    keep = executor.cushion_for(orders, equity=equity, cash=cash)
+    return executor.fund(orders, list(positions), cash=cash, keep=keep)
 
 
-def test_half_the_cushion_still_applies_when_anything_else_is_traded():
-    from engine.bot import executor as ex
+def test_the_least_cash_a_run_with_no_sale_leaves_is_one_percent():
+    assert risk.MIN_CASH_LEFT == 0.01
+    assert risk.least_cash_to_leave(10_000.0) == pytest.approx(100.0)
 
-    retry = ex.Order(ticker="ZION", side="buy", reason="r", notional=585.57, refill=True)
-    sale = ex.Order(ticker="AMCR", side="sell", reason="r", qty=10.0)
-    plain = ex.Order(ticker="MU", side="buy", reason="r", notional=585.57)
-    for orders in ([retry, sale], [retry, plain], [plain]):
-        # Half of it: buys may dip into the other half (the owner, 3 Nov 2026).
-        assert ex.cushion_for(orders, equity=9_245.77, cash=1_040.13) == pytest.approx(231.14, abs=0.01)
+
+def test_with_no_sale_a_buy_may_use_the_whole_cushion():
+    """creator_conviction, 21 Dec 2026, 21:45 UTC: BE's slot was $1,000.23 and the
+    account held $1,160.62. Half the $421 cushion held back refused it, on this run
+    and the seven after it, with nothing being sold on any of them."""
+    funded, short = _fund_by_the_rule([_buy(1_000.23, "BE")], equity=8_423.03, cash=1_160.62)
+    assert [o.ticker for o in funded] == ["BE"] and not short
+    assert funded[0].notional == pytest.approx(1_000.23)              # whole, never in part
+
+
+def test_with_no_sale_a_buy_that_leaves_under_one_percent_is_refused_whole():
+    """$10,000 account: at least $100 stays. $400.01 of $500 would leave $99.99."""
+    funded, short = _fund_by_the_rule([_buy(400.01)], equity=10_000.0, cash=500.0)
+    assert funded == []
+    assert short[0].available == pytest.approx(400.0)
+    assert short[0].order.notional == pytest.approx(400.01)           # not cut down
+    funded, short = _fund_by_the_rule([_buy(400.0)], equity=10_000.0, cash=500.0)
+    assert len(funded) == 1 and not short                             # exactly 1% left is enough
+
+
+def test_a_run_with_a_sale_keeps_half_the_cushion():
+    """creator_conviction, 21 Dec 2026, 12:30 UTC: APLD was sold in the same run,
+    counted at $721.20, and filled at $700.61. Half the cushion stays held back."""
+    held = [executor.Position("APLD", qty=57.6, market_value=721.20)]
+    orders = [executor.Order(ticker="APLD", side="sell", qty=57.6, reason="out"), _buy(1_009.56, "BE")]
+    assert executor.cushion_for(orders, equity=8_501.59, cash=460.01) == pytest.approx(212.54, abs=0.01)
+    funded, short = _fund_by_the_rule(orders, equity=8_501.59, cash=460.01, positions=held)
+    assert [o.ticker for o in funded] == ["APLD"]
+    assert short[0].available == pytest.approx(968.67, abs=0.01)
+
+
+def test_a_trim_counts_as_a_sale():
+    trim = executor.Order(ticker="AMCR", side="sell", notional=50.0, reason="Trimming to target.")
+    assert executor.cushion_for([trim, _buy(100.0)], equity=10_000.0, cash=500.0) == pytest.approx(250.0)
+
+
+def test_with_no_sale_the_second_buy_counts_what_the_first_will_spend():
+    """Each fits on its own ($1,000 of cash, $100 must stay); together they don't."""
+    orders = [_buy(500.0, "BE"), _buy(500.0, "MU")]
+    funded, short = _fund_by_the_rule(orders, equity=10_000.0, cash=1_000.0)
+    assert [o.ticker for o in funded] == ["BE"]
+    assert [g.order.ticker for g in short] == ["MU"]
+    assert short[0].available == pytest.approx(400.0)
+    funded, short = _fund_by_the_rule(orders, equity=10_000.0, cash=1_100.0)
+    assert [o.ticker for o in funded] == ["BE", "MU"] and not short   # $100 left, exactly 1%
+
+
+def test_with_cash_already_below_zero_nothing_is_bought_and_nothing_is_called_held_back():
+    assert executor.cushion_for([_buy(50.0)], equity=10_250.0, cash=-313.70) == 0.0
+    funded, short = _fund_by_the_rule([_buy(50.0)], equity=10_250.0, cash=-313.70)
+    assert funded == [] and short[0].available == 0.0
+    # Under 1% there: all of it is held back, and no more than is there.
+    assert executor.cushion_for([_buy(50.0)], equity=10_000.0, cash=60.0) == pytest.approx(60.0)
+
+
+def test_a_retry_buy_leaves_one_percent_like_any_other():
+    """One rule for every bot (the owner, 26 Dec 2026). A monthly retry could
+    spend the cash down to $0 before."""
+    retry = executor.Order(ticker="ZION", side="buy", reason="r", notional=585.57, refill=True)
+    assert executor.cushion_for([retry], equity=9_245.77, cash=1_040.13) == pytest.approx(92.46, abs=0.01)
+    funded, short = _fund_by_the_rule([retry], equity=9_245.77, cash=1_040.13)
+    assert [o.ticker for o in funded] == ["ZION"] and not short       # 3 Nov's retry still goes through
+    funded, short = _fund_by_the_rule([retry], equity=9_245.77, cash=600.0)
+    assert not funded and short                                       # would have left $14.43
 
 
 def test_a_retry_still_never_takes_cash_below_zero():
@@ -966,10 +1023,8 @@ def test_a_rebalance_buy_may_dip_into_half_the_cushion():
     assert not short_now and "ZION" in [o.ticker for o in funded]
 
 
-def test_half_the_cushion_is_still_never_spent():
-    from engine.bot import executor as ex
-
-    orders = [ex.Order(ticker="MU", side="buy", reason="r", notional=400.0)]
-    funded, short = ex.fund(orders, [], cash=500.0,
-                            keep=ex.cushion_for(orders, equity=10_000.0, cash=500.0))
-    assert not funded and short[0].available == pytest.approx(250.0)          # 500 - half of 500
+def test_half_the_cushion_is_still_never_spent_beside_a_sale():
+    orders = [executor.Order(ticker="AMCR", side="sell", reason="r", notional=100.0), _buy(400.0, "MU")]
+    funded, short = _fund_by_the_rule(orders, equity=10_000.0, cash=500.0)
+    assert [o.ticker for o in funded] == ["AMCR"]
+    assert short[0].available == pytest.approx(350.0)          # 500 + the 100 sale - half of 500
