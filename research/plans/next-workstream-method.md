@@ -205,6 +205,56 @@ the platform (for example whether a pipeline is kept).
 
 For a single idea the same three words are used of its own chance.
 
+## 5a. Added on 27 Dec 2026, after the notes were read and before any chance was worked out
+
+The method above was committed at `346c58e` before any literature note was read.
+Read, the notes showed five places where it could not be carried out as written, or
+would mislead. They are settled here, **before the script exists and before any
+chance is worked out**. What was known when this was written: the papers' figures
+(the table of ideas), and rough sizes from mental arithmetic with an assumed
+conversion. No chance had been worked out for any idea.
+
+1. **The tier.** The notes of most workstreams record no rating from Chen and
+   Zimmermann's list. The rule above would make every idea there Tier B, which is
+   not what a workstream registers: it reads the list (`RULES.md`, "How a tier is
+   read off the list"). So the list itself was read (`SignalDoc.csv`, the
+   repository's `master`, 27 Dec 2026, 331 rows; WS-06 and WS-02 read release
+   v2.1.0). **The ranking uses the tier as the list rates the idea; the ranking by
+   the first rule is given beside it.** An idea whose definition here is not the
+   list's own stays B.
+2. **The low case is zero for every idea.** Green, Hand and Zhang (2017) find
+   that, outside the smallest stocks, the returns to published characteristics as
+   a class are not different from zero since 2003. That is "a source that finds
+   the effect gone at this size". So the low case is the control, and "half of the
+   central case" is never used.
+3. **The default.** 0.02 was set before any figure was read. The figures that can
+   be turned into an IC come out well under it, so the default would put an idea
+   with no evidence above the ideas with evidence. **An idea with no figure that
+   can be turned into an IC takes the median central case, and the median high
+   case, of the ideas that have one.** The script works both out.
+4. **A yes-or-no signal** (an event flag) has no top and bottom tenth. For one, a
+   source's gap between the flagged names and the rest is turned into an IC as the
+   gap, times root(p x (1 - p)), over the spread across stocks, where p is the
+   share of names flagged in a month. The spread across stocks is the conversion's
+   quintile figure over 2.80. **p is assumed** for each such idea, and said.
+5. **Two more bases.** A figure for all stocks from years after publication is
+   halved for size and not cut for publication. Where the central case rests on a
+   large-stock test after publication and the first paper's own figure is larger,
+   the first paper's figure is the high case.
+
+Also settled here, as readings of the method and not changes to it:
+
+- An idea is **counted** in its workstream's figure only if it can be built on
+  free, point-in-time data, with enough months left in the window to be an entry.
+  The others are listed with the reason.
+- An idea **close to a row already seen** would go to the owner before it is
+  registered (`RULES.md`, 23 Dec). It is counted, and the workstream's figure is
+  also given without such ideas.
+- An idea that two workstreams could hold is counted once, under the one whose
+  part of Section 7 names it.
+- A workstream's combination entry is taken at the widest spread among its
+  members' families.
+
 ## 6. How the answer is checked
 
 A subagent that did not write the answer is given it, this method, the table of
