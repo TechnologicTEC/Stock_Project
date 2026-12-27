@@ -1,8 +1,8 @@
 # WS-18, the final three: the design
 
 Written 27 Dec 2026, from 3:34pm NZ (from the clock), on branch `research/ws-18-final-three`. **A design. Nothing
-is registered, built or run, and no return was worked out.** The rulings it follows, F1 to F10, are in `LOG.md`,
-word for word; F6 to F10 came after the design's review, and it was brought in line with them the same day. The data folder was not opened: every count below is from a result file already in the
+is registered, built or run, and no return was worked out.** The rulings it follows, F1 to F11, are in `LOG.md`,
+word for word; F6 to F11 came after the design's review, and it was brought in line with them the same day. The data folder was not opened: every count below is from a result file already in the
 repository, and is named.
 
 Each statement is one of three kinds. **Source**: what a paper, the list or a file says. **Worked out**:
@@ -131,7 +131,7 @@ first paper's years and 0.64 over all of them leave about 0.17 a month for the y
 - A count filed again at another value is not blanked (13 and 5 member months for the cover, 245 and 170 for the balance sheet).
 - About one member month in eight has no cover count with a year before. How many the balance sheet fills is not known until it is
   counted. The gap is worst in Telecom / Media (46.2% and 57.4% have a cover count at all, `filings_coverage.json`).
-- No standing check of the lab looks at the change in a count over a year. One is made before registration (ruling F9; Section 8), on twenty values in each index. It says little of the rest.
+- No standing check of the lab looks at the change in a count over a year. One is made before registration (rulings F9 and F11; Section 8), on twenty values in each index, of which at least fifteen must be held to a filing. It says little of the rest.
 - The first year or so of the window has no value, so discovery is judged on about 56 months and not 70.
 
 **Close to a result already seen? No.** No entry so far reads a share count or a purchase of shares. No ruling is needed on what it is made of. How like it is to every row already seen is
@@ -324,7 +324,8 @@ questions:
       Median monthly rank correlation with every row already seen, by index: <from the
       measure; each under 0.50 in size, or the ruling given>. Coverage: <by index and
       year>. Of the twenty values farthest from zero, held to the filings before
-      registration: <how many are wrong, by index>.
+      registration: <how many could be held to one, at least fifteen, and how many are
+      wrong, by index>.
     predicted_sign: 1
     rough_size: 0.01
     horizon: 21 trading days
@@ -562,12 +563,14 @@ The chance of each, at the planning note's figures (worked out there; in the S&P
 
 **Before registration (F4)**
 1. `lead/returns` on `main` with its second half: the split list with the stock dividends, the seventh build of the market caps, the control table made again, the bound and the baseline.
-2. **The check of the change in a share count (ruling F9)**, before any return is read:
+2. **The check of the change in a share count (rulings F9 and F11)**, before any return is read:
    - *Drawn*: in each index, the twenty values of WS18-NSI farthest from zero, either side, among those the definition leaves standing, the size rule included. A value that stands in several months is one value: one company and one pair of counts. Equal
      distances go by the key, then the month.
    - *Held to*: the filings on disk. No call is made. One whose filing is not on disk is listed by name as not checked, is counted neither right nor wrong, and none is drawn in its place.
+   - *Enough of them* (ruling F11): **the check counts only if at least fifteen of the twenty in each index can be held to a filing.** If fewer can, in either index, the filings that are missing are put in a request in `research/requests/`, by name and with their exact count, and
+     **nothing is registered until they are read or a ruling is given**. The twenty drawn do not change: once the filings are read, the same twenty are judged.
    - *Wrong* means that the company's shares did not change by about that much: a split missed or put in twice, a figure at another scale, shares issued for shares outstanding, one class for all, or another company's count. Shares issued in a merger are right.
-   - *Then*: an error found is recorded as a known limit, or goes by the materiality rule. **The size rule is not moved.** Five or fewer wrong in each index: the work goes on. **More than five of the twenty in either index: it comes back for a ruling**, and nothing is registered before it.
+   - *Then*: an error found is recorded as a known limit, or goes by the materiality rule. **The size rule is not moved.** At least fifteen held to a filing and five or fewer wrong, in each index: the work goes on. **More than five of the twenty in either index: it comes back for a ruling**, and nothing is registered before it.
    - The rule is written in the script's own text and committed before the draw.
 3. **Measures from values alone, no return**, by a script of this workstream's with its rule committed first, as WS-02's `candidate_values.py`:
    - coverage of each entry by index, year and sector; for WS18-NSI also from which count, and how many are blanked for size, for the split list's first day and for a zero;
@@ -588,7 +591,7 @@ The chance of each, at the planning note's figures (worked out there; in the S&P
 |---|---|---|
 | The seventh build of the market caps, and the split list with stock dividends | Yes | Both come with `lead/returns` |
 | The splits and stock dividends from mid-2014 to 3 January 2016 | No: ruled out (F8) | They are not pulled or read. WS18-NSI is blank where it would need them, and keeps its 87 months or so |
-| A check of the change in a share count over a year. The six standing checks look at the counts and not at their change, and at no split between the two days | Yes: ruled (F9) | Made by this workstream before registration, as item 2 above says |
+| A check of the change in a share count over a year. The six standing checks look at the counts and not at their change, and at no split between the two days | Yes: ruled (F9, F11) | Made by this workstream before registration, as item 2 above says |
 | The rulings on wrong cover counts (J and O) for the filed counts | Not asked for | They reach the market caps alone. A known limit, with its size in Section 3 |
 | One count for a company with several classes of share, a year apart | Not asked for | Blank, or the balance sheet's |
 | Spending from an annual report for more than 200 days | Not asked for | A limit, Section 4 |
@@ -618,7 +621,7 @@ the three ideas in these indexes has been worked out by anyone in the program, a
 | No line filed is blank | The paper, the list's code, and Hou, Xue and Zhang | No |
 | Expected size 0.01 for RDM, where the planning note has 0.015 | The unrounded 0.0135, and the wider spread of such stocks | It decides nothing in a run |
 | 0.50 for WS18-NSI and WS18-RDM; 0.80 for WS18-OCFP | WS-02's line, and ruling F10; ruling F6 | Not this session's. Both were set before any likeness was measured |
-| How the twenty share counts are drawn, and what "wrong" means | Ruling F9; the words it leaves open are settled here | No. No value of the entry has been seen |
+| How the twenty share counts are drawn, and what "wrong" means | Rulings F9 and F11; the words they leave open are settled here | No. No value of the entry has been seen |
 | "Close to the bar" from the one-sided 5% value | A usual level, for a sign said beforehand | It changes no verdict |
 
 **Where the design could look ahead, and why it does not**: counts and figures are as first filed, by the day public; a split after the as-of day is not put in; Pontiff and Woodgate's rule that waits three months is not used; market caps are the as-of
@@ -637,7 +640,8 @@ day's. **What remains**: the SIC code is today's; the lab's lists of splits, of 
 
 **Nothing now.** The one question, whether WS18-OCFP may be registered, was answered on 27 Dec 2026 by ruling F6.
 
-Three things measured before registration could still bring one: WS18-NSI or WS18-RDM at 0.50 or more with a row already seen (F10), and more than five of the twenty share counts wrong in either index (F9). If WS18-OCFP is dropped
+Three things found before registration could still bring one: WS18-NSI or WS18-RDM at 0.50 or more with a row already seen (F10); more than five of the twenty share counts wrong in either index (F9); and fewer than fifteen of them that can be held to a
+filing (F11), which brings a request, and a ruling if the filings are not read. If WS18-OCFP is dropped
 (F6), no ruling is needed: the combination is of the other two, with what Section 6 says of that.
 
 ## 11. What the review found, and what was done (27 Dec 2026)

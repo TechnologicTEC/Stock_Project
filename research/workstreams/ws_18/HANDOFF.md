@@ -1,10 +1,10 @@
 # WS-18 hand-over: the final three
 
-Written 27 Dec 2026, from 3:52pm NZ (from the clock), after rulings F6 to F10. It replaces the one of 3:45pm.
+Written 27 Dec 2026, from 3:52pm NZ, and brought up to date from 4:00pm (from the clock), after rulings F6 to F11. It replaces the one of 3:45pm.
 
 ## Where it stands
 
-- **The design is written, reviewed, and in line with rulings F1 to F10**: `design.md`. The rulings are in `LOG.md`, word for word.
+- **The design is written, reviewed, and in line with rulings F1 to F11**: `design.md`. The rulings are in `LOG.md`, word for word.
 - **No ruling is waited for.** WS18-OCFP may be registered (F6).
 - **Nothing is registered, built or run.** `registry/ws_18.yaml` does not exist: the draft entries are text inside the design. No return was worked out, the data folder was not opened, and nothing
   in `research/lab` was changed.
@@ -26,6 +26,7 @@ Written 27 Dec 2026, from 3:52pm NZ (from the clock), after rulings F6 to F10. I
 
 1. **Wait for `main`** (F4): the returns' second half, with the seventh build of the market caps and the control table. The split list with stock dividends comes with it, and WS18-NSI needs it. Then merge `main` here.
 2. **The check of the change in a share count** (F9): the twenty values farthest from zero that pass the size rule, in each index, held to the filings on disk, by a rule committed first. The size rule is not moved. More than five wrong in either index: back for a ruling.
+   **It counts only if at least fifteen of the twenty in each index can be held to a filing** (F11). If fewer can, the missing filings go in a request with their exact count, and nothing is registered until they are read or a ruling is given. The twenty drawn do not change.
 3. **The measures from values alone**, by a rule committed first: coverage, and how like each entry is to every row already seen, the sign left out, in each index.
 
    | Entry | The line | At or over it, with any row, in either index |

@@ -52,3 +52,11 @@ The hand-over's commit was `3558301`. Every research test: 3,862 passed, 3 skipp
 **What F9 leaves open, settled in the design's Section 8 before any value is seen**: a value that stands in several months counts once; what "wrong" means; and a value whose filing is not on disk is listed as not checked, and none is drawn in its place.
 
 Nothing was registered, built, run, measured or pushed. The commit that holds this line runs every research test; its pass line is given in the session's last message.
+
+That commit was `bd47ba5`. Every research test: 3,862 passed, 3 skipped, 134.57 s.
+
+## 2026-12-27 · One more ruling, word for word (4:00pm NZ, from the clock)
+
+- F11. The share-count check counts only if at least fifteen of the twenty in each index can be held to a filing. If fewer can, the filings that are missing are put in a request with their exact count, and nothing is registered until they are read or a ruling is given. The twenty drawn do not change.
+
+**What was brought in line**: the design (Sections 3, 8, 9 and 10), the place for the check in WS18-NSI's draft entry, and the hand-over. No definition was changed. Nothing was registered, built, run, measured or pushed.
