@@ -1,84 +1,77 @@
-# WS-18 hand-over: the final three
+# WS-18 hand-over: the final three, of which two are left
 
-Written 28 Dec 2026, from 10:35pm NZ (from the clock). It replaces the one of 9:50pm that night.
+Written 29 Dec 2026, from 9:30am NZ (from the clock). It replaces the one of 10:35pm on 28 Dec.
 
-## Where it stands: stopped before registration, by ruling F13
+## Where it stands: stopped before registration, by ruling F10
 
-- **The first check of the share counts counts, and passes.** All 69 reports are on disk. All forty values, twenty in each index, are held to a filing and right.
-- **The second check, of the companies whose count fell most, does not pass in the S&P 500.** All twenty are held to a filing. **Four of the S&P 500's ten are wrong, where the ruling allows two.** One of the S&P 400's ten is wrong, which is within it. So it comes back for a ruling.
-- **Nothing is registered, built or run.** `registry/ws_18.yaml` does not exist, and the program's count of tests is still 62. **The measures from values alone (coverage, likeness) were not started**, since the work stops at a check that fails. No return was read and no IC worked out.
-- `main` is still at `c975192`, which the branch holds. Nothing is pushed.
-- No definition, line or size rule was changed. The rulings F1 to F14 are in `LOG.md`, the design in `design.md`.
+- **WS18-NSI is dropped, by ruling F15.** Neither version of the condition blanks all five wrong values: both keep FFIN. It is not replaced (F2), and the second check was not made again, since F16 asks for it with the version chosen and there is none.
+- **WS18-RDM is over its line.** It and the site's valuation factor rank the S&P 500 **0.5104** alike in the middle month, where the line is 0.50. In the S&P 400 it is 0.4561. By ruling F10 it goes to the owner before registration.
+- **WS18-OCFP is under its line of 0.80 with all 28 rows already seen, in both indexes.** The nearest is price to sales, 0.6344 and 0.5607.
+- Both have enough values: 20 names or more in 100 of the 101 months, in both indexes.
+- **Nothing is registered, built or run.** `registry/ws_18.yaml` does not exist, and the program's count of tests is still 62. No return was read, no IC worked out, no call made, nothing pushed.
+- `main` is still at `c975192`, which the branch holds. The rulings F1 to F17 are in `LOG.md`, the design in `design.md`.
 
-## What the second check found
+## The ruling that is waited for
 
-The value is the fall in the share count over a year: +0.20 is a fifth fewer shares. "Months" is how many member months the drawn value stands in.
+**May WS18-RDM be registered, at 0.5104 with the site's valuation factor in the S&P 500?** What bears on it:
 
-**The five that are wrong**
+- The line was set before the figure was seen, and is over by 0.0104. It was read before rounding.
+- Every other row is far under it. The next in the S&P 500 is WS06-STEADY at -0.237, and in the S&P 400 WS02-PACC at 0.271. The factor's own three ratios are at 0.155 to 0.214 and 0.039 to 0.247. Why the factor is so much nearer than its parts was not measured. One difference is known: the site
+  scores a ratio on its sector's own scale, and the parts here are plain ratios.
+- WS18-OCFP is 0.527 and 0.477 alike with the same factor, and goes ahead under the line that ruling F6 gave it.
+- That factor's row has been seen, and leans the predicted way in both periods and both indexes, with no verdict (the design, Section 5). So a clear result for WS18-RDM could be partly one already glimpsed.
+- **If it is dropped, one entry is left, and ruling F17 says to stop.** Then WS18-OCFP needs a word of its own, and there is nothing to combine.
 
-| Index, number | Key | The value | What the filings say | The value's two counts | The filings' two counts | Months | Why |
-|---|---|---|---|---|---|---|---|
-| S&P 500, 1 | A | +0.4755 | +0.0129 | 612,000,000 to 321,000,000 | 325,521,700 to 321,337,443 | 3, from 2017-07 | Shares issued, for shares outstanding: 287 million were in treasury, and were then retired. From the balance sheet's count |
-| S&P 500, 2 | SEE | +0.3177 | +0.1301 | 229,996,518 to 156,925,124 | 180,394,303 to 156,925,124 | 3, from 2018-12 | Shares issued, for shares outstanding: the first cover gives the larger count, and its own balance sheet gives both |
-| S&P 500, 4 | CPAY | +0.2936 | +0.0211 | 122,850,784 to 86,781,185 | 88,648,486 to 86,781,185 | 4, from 2019-12 | The same: the first cover gives the shares issued |
-| S&P 500, 7 | JBHT | +0.2127 | +0.0052 | 106,258,961 to 83,657,096 | 106,258,961 to 105,705,006 | 3, from 2021-03 | The second cover's shares held by non-affiliates were filed as the count outstanding |
-| S&P 400, 1 | FFIN | +0.4766 | -0.0468 | 271,404,268 to 142,051,466 | 135,702,134 to 142,051,466 | 3, from 2020-05 | A split put in twice: the first cover already had the two for one of June 2019 in it. The count rose |
+**One reading to strike if it is wrong.** WS18-NSI's drop turns on FFIN alone. Its report of 30 April 2019 had already restated the count and the average for a two for one split that took effect on 4 June, so the report bears its count out, and the lab then puts the split in again. The rule, committed before anything
+was measured, takes the average as the report gives it and puts in only splits in effect by the count's day. **The ruling does not say what is done where the average already holds a later split.** Were it taken out, FFIN's value would be blank. That was not measured on the sixty. Nothing is changed without a ruling.
 
-**The fifteen that are right**, each equal to its reports' own figures: DD, DVA, MPC, DVN, SIG and EBAY in the S&P 500 (+0.1958 to +0.2940); CAR, LOPE, HTZ, AN, XPO, BLDR, AZTA, VVV and TRN in the S&P 400 (+0.2490 to +0.3088).
+## What was measured of WS18-NSI (rulings F15, 29 Dec 2026)
 
-The exact counts of all sixty, the documents, and what changed each count where the report says: `share_counts_said.csv` and `share_counts_second_said.csv`. The verdicts: `results/share_counts_check.json` and `results/share_counts_second_check.json`.
+| | Of the five wrong, kept | Of the fifty-five right, kept | Of all its values, blanked: S&P 500, S&P 400 |
+|---|---|---|---|
+| Version 1 | 1 (FFIN) | 35 | 2.30%, 3.19% |
+| Version 2 | 1 (FFIN) | 48 | 1.26%, 1.96% |
 
-**What to know for the ruling**
-- The five values stand in 16 member months, of 36,924 with a value in the S&P 500 and 28,864 in the S&P 400. **That is only the values drawn.** The same companies' values in the months beside them, and any smaller error of the same kind elsewhere, were not looked at.
-- **Every one of the five puts its company too high.** Two of the three largest values of the S&P 500, and the largest of the S&P 400, are not real. In each index these are the names that the entry would rank first.
-- A wrong count can come back a year later on the other side, as the count before (design, Section 3).
-- **None of the five is new. Each fault was already on the program's record, and none of those records reaches the filed counts that this entry reads.** The design names that limit for the market caps' rulings alone.
+- By name, year and sign: the design's Section 12, `results/count_averages_sixty.json` and `results/count_averages_blanks_*.json`.
+- Of 48,213 cover counts and 32,738 balance sheet counts, 1,851 and 1,243 have no average in their report, and stand (`results/count_averages.json`; a count is there once for each key).
+- The tables are in the data folder, `panels/ws_18/`: `count_averages.parquet` and `nsi_rows_<index>.parquet`, each held to its hash by a result. No entry that is left reads them.
 
-  | Key | Where it was already seen |
-  |---|---|
-  | CPAY, JBHT | Ruled for the market caps (ruling J): `phase_2/market_cap_count_rulings.csv`, the same two reports |
-  | A | `phase_2/market_caps_cover_list.csv`: "The balance sheet's tag holds the shares issued". That note stands on 105 of the list's 436 rows |
-  | SEE | `research/reviews/market_caps_review.md`, issue 3: the company corrected the cover by an amendment of 27 Nov 2017, to 180,386,348, and the lab keeps the first value filed |
-  | FFIN | `phase-1/split_list_rulings.csv`: "A count restated BEFORE a split takes effect is scaled a second time by the lab". It was called a fault of its own kind, and not counted |
+## What was measured of the two (`results/values_only_sp500.json`, `_sp400.json`, `_follows.json`)
 
-- That cover list sets 436 reports' covers beside their own balance sheets, and finds the balance sheet right in 30 and the cover in 404. It was made for the market caps. How much of it touches this entry's values was not measured.
-- The three readings were not moved. SEE is the only one of the five where the company did buy back a good part: 13%, read as 32%.
+| | WS18-RDM, S&P 500 / S&P 400 | WS18-OCFP, S&P 500 / S&P 400 |
+|---|---|---|
+| Member months with a value | 30.2% / 26.2% | 73.0% / 68.8% |
+| In 2016, and in 2024 | 25.3%, 36.0% / 22.5%, 29.7% | 66.7%, 78.4% / 62.4%, 73.5% |
+| Names in the middle month | 149 / 101 | 381 / 281 |
+| First month | February 2016 | February 2016 |
 
-**What a ruling could say. None of these was measured, and none is proposed as measured:**
-1. The five are known limits, and the work goes on to the measures as designed.
-2. The months whose count a report shows to be wrong are blanked, or take the report's own count, by a list. The records above are a start on one. The ruling would need to say how far the search goes.
-3. The cover's count is held to the same report's balance sheet before it is used. That is a change to the definition, before any result is seen, and its cost in coverage would be measured first.
-4. WS18-NSI is dropped and not replaced (F2). Then WS18-ALL is of two, with what the design's Section 6 says of that.
-
-## The pull
-
-- 109 calls, 109 reports, none failed (rulings F12 to F14). `share_counts_pull.py`; the reports are in `raw/edgar_phase1/filings_read/ws_18_share_counts/`, and the manifest is in git. **Every call ruled is spent.** Another needs a new word.
+- The two rank the stocks 0.265 and 0.205 alike. That decides nothing.
+- WS18-RDM's values come from the first tag in 88.8% and 96.3%, and from the second in the rest. The findings report gives this.
+- WS18-ALL, of the two, has a value in 74.0% and 70.0% of member months.
+- The draft of WS18-RDM says that 31.4% and 26.7% "have a figure". That is before property trusts and names with no market cap are left out. Its place for coverage takes the 30.2% and 26.2%.
+- The tables were those now on `main`, named by their hashes in each file.
 
 ## What comes next, in order
 
-1. **The ruling on the second check.** It is recorded word for word before anything is done under it. If it changes the definition, the design and the draft entry are changed in a commit of their own before any value is measured, and the two draws are of the definition before.
-2. **The measures from values alone** (design, Section 8, item 3), by a rule committed first, on the tables now on `main`, named by their hashes. The pattern is `ws_02/candidate_values.py`. `share_counts.nsi` is the entry's value as it was drawn, and `share_counts_second.all_months` makes every member month of it, about a minute and a half with both indexes side by side.
-
-   | Entry | The line | At or over it, with any row already seen, in either index |
-   |---|---|---|
-   | WS18-NSI, WS18-RDM | 0.50 (F10) | Stop before registration and show it |
-   | WS18-OCFP | 0.80 (F6) | Dropped, not replaced, and WS18-ALL changed as Section 6 says. Under it with every row: goes ahead |
-
-   An entry with too few values, by the one test in `RULES.md`, is dropped, and that is said.
-3. **Registration** in one commit, from the drafts of Section 6. Only the date, the session and the places marked `<...>` are filled in, with the second check's result beside the first's. The count of tests becomes 62 plus the entries registered.
-4. **Then a session of its own builds the features, test first, and runs nothing.** After it: `enough_values` in both indexes, and the runs one at a time, the combination last.
-5. A clear result for WS18-OCFP is always reported with its three rows beside it, and with the words that two of them already leaned the same way (F7). After these entries the search closes, whatever they show (F3).
+1. **The ruling on WS18-RDM**, recorded word for word before anything is done under it.
+2. **If it may be registered**: the registration, in one commit, from the drafts of the design's Section 6, which are of WS18-RDM, WS18-OCFP and WS18-ALL. Only the date, the session and the places marked `<...>` are filled in, from the result files above, with the ruling given for WS18-RDM. The seeds stay 18000002 to
+   18000004. The count of tests becomes 65.
+3. **Then a session of its own builds the features, test first, and runs nothing.** After it: `enough_values` in both indexes, and the runs one at a time, the combination last.
+4. A clear result for WS18-OCFP is always reported with its three rows beside it, and with the words that two of them already leaned the same way (F7). After these entries the search closes, whatever they show (F3).
 
 ## For the lead
 
 - The ruling, above.
 - `PROGRAM.md` Section 7 has no WS-18.
 - The branch holds one file outside a workstream's own paths, the pull's manifest under `research/data/raw/`. Ruling F14 allows it.
-- FFIN's split is rightly in the lab's list; it is the count of 30 April 2019 that already had it. The same fault in other names was not looked for here.
+- **The lab's table of filed figures dates one report by a list that has changed since.** The table was made on 24 Dec 2026 and the older filing lists were fetched on 25 Dec. They give Salesforce's report filed on 1 June 2020 (0001108524-22-000007) an acceptance day of 24 February 2022, so a table made again today would date its
+  figures 20 months later. It is the only such report among the share counts from 2016 on. Other items were not looked at, and nothing was changed.
+- FFIN's fault, a count restated before its split took effect and scaled once more by the lab, is as it was. It touches the filed counts of any entry that reads a change in them.
 
 ## Starter prompt for the next session
 
-> You are a workstream session: WS-18, the final three. Follow research/RULES.md. Work in the worktree of branch research/ws-18-final-three; its working copy should be clean. Start only when a ruling on the second check of the share counts is given with this prompt; if there is none, stop and say so. Set RESEARCH_DATA_ROOT to the main folder's research/data.
-> Merge main if it has moved. Read research/HANDOFF.md, then this workstream's HANDOFF.md, LOG.md and design.md whole. Record the ruling first, word for word, in this workstream's log. Carry it out as it says, and no further.
-> Then do steps 2 and 3 of "What comes next" in this hand-over, in their order, with their stops: the measures from values alone by a rule committed first, and the registration in one commit. Read no return and work out no IC. Make no call. Build no feature file and run nothing.
-> Then bring the records up to date, with a starter prompt for the session after, which builds the features test first and runs nothing. Stop there and push nothing.
+> You are a workstream session: WS-18, the final three. Follow research/RULES.md. Work in the worktree of branch research/ws-18-final-three; its working copy should be clean. Start only when a ruling on WS18-RDM is given with this prompt; if there is none, stop and say so. Set RESEARCH_DATA_ROOT to the main folder's research/data.
+> Merge main if it has moved. Read research/HANDOFF.md, then this workstream's HANDOFF.md, LOG.md and design.md whole. Record the ruling first, word for word, in this workstream's log.
+> If WS18-RDM may be registered: do step 2 of "What comes next" in this hand-over. Copy the draft entries into research/registry/ws_18.yaml, fill in only the date, the session and the places marked <...>, each figure copied from its result file, and commit all three together. Show that the registry check passes and that the count of tests is 65.
+> If it may not: one entry is left. Stop, unless the ruling says what is done with it.
+> Then bring the records up to date, with a starter prompt for the session after, which builds the features test first and runs nothing. Read no return and work out no IC. Make no call, build no feature file, run no entry and push nothing.

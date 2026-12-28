@@ -588,7 +588,7 @@ day's. **What remains**: the SIC code is today's; the lab's lists of splits, of 
 
 (Note, 28 Dec 2026: one thing waits now. The second check of the share counts, ruling F13, found four of the S&P 500's ten largest falls in the count wrong, where two are allowed. The hand-over has them.)
 
-(Note, 29 Dec 2026: that is ruled on, by F15 to F17. WS18-NSI is dropped: Section 12.)
+(Note, 29 Dec 2026: that is ruled on, by F15 to F17. WS18-NSI is dropped: Section 12. One thing waits now. WS18-RDM and the site's valuation factor rank the S&P 500 0.5104 alike, over the line of 0.50, so by ruling F10 it goes to the owner before registration. The hand-over has the figures.)
 
 **Nothing now.** The one question, whether WS18-OCFP may be registered, was answered on 27 Dec 2026 by ruling F6.
 

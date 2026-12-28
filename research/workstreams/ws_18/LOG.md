@@ -180,3 +180,51 @@ On arrival: the working copy clean at `a7e0807`, `main` still at `c975192`, whic
   The version used is the one that blanks all five wrong values and keeps the most of the fifty-five right ones; if they are equal, version 1. If neither blanks all five, WS18-NSI is dropped. The 1.15 is not moved. No other repair is made.
 - F16. With the version chosen, the second check is made again by ruling F13's rule: the ten largest values above zero in each index, one for each company. A value already held to its filings keeps its verdict. Reports that are missing may be pulled without asking again, at most 40 calls, as ruling F14 allows. At least eight of the ten must be held to a filing, and no more than two may be wrong, in each index. If it does not pass, WS18-NSI is dropped and not replaced, by ruling F2, and nothing more is tried. The first check stands.
 - F17. If WS18-NSI is dropped, the work goes on without another ruling: WS18-ALL is of the other two, as Section 6 of the design says. If only one entry is left, stop.
+
+## 2026-12-29 · WS18-NSI is dropped by ruling F15; WS18-RDM is over its line. Stopped before registration, by ruling F10 (first commit 8:50am, written from 9:31am NZ, from the clock)
+
+**Done**
+- `00f3274` rulings F15 to F17, before anything was done under them. `main` had not moved.
+- `cbde938` and `c7cdd05` the condition's rule for both versions, in the text of `count_averages.py`, with 44 tests, before either was measured. `296303c` the record of its table. `945cd4d` both versions measured.
+- `7607bb7` the design and the drafts: when and why the condition was added, that the entry is dropped, and WS18-ALL of the other two.
+- `6b0fa5a` the rule for the measures from values alone, in the text of `values_only.py`, with 22 tests, each seen to fail first. `eab09de` the measures.
+- The commit that holds this line: the hand-over, this entry and a note in the design's Section 10.
+
+**Numbers**
+- On the sixty (`results/count_averages_sixty.json`): version 1 keeps one of the five wrong values and 35 of the 55 right; version 2 keeps the same one and 48. The one is FFIN. So neither blanks all five, and the entry is dropped. The right values lost, by name, are in the design's Section 12.
+- Of all its values (`results/count_averages_blanks_*.json`), S&P 500 then S&P 400: version 1 blanks 848 of 36,924 (2.30%) and 921 of 28,864 (3.19%); version 2 blanks 466 (1.26%) and 567 (1.96%). By sign, version 1: above zero 1.62% and 2.41%, below zero 3.39% and 3.93%. Version 2: 1.11% and 1.74%, 1.44% and 2.15%.
+  The years are in the files. A value has one count with no average in its report in 378 and 270 member months, and two in 595 and 654.
+- WS18-RDM and the site's valuation factor: 0.5104 in the S&P 500, 0.4561 in the S&P 400, line 0.50 (`results/values_only_*.json`). WS18-OCFP's nearest row is price to sales: 0.6344 and 0.5607, line 0.80.
+- Both have 20 names or more in 100 of the 101 months, in both indexes.
+
+**Found**
+- FFIN's report had already put a later split into its count and its average alike. So the report bears the count out, and the fault is the lab's putting the split in again. No average from the same report can show that.
+- The older filing lists were fetched a day after the lab's table of filed figures was made, and date one report of Salesforce's 20 months later. The first try to make the table of averages stopped on it and wrote nothing. The table now takes each count's day from the lab's own. The hand-over has it for the lead.
+
+**Settled here before anything was measured, to be struck if wrong**: the points under "SETTLED HERE" in `count_averages.py`. One decides the outcome: an average is taken as its report gives it, and a later split that it already holds is not taken out. The hand-over puts it to the owner.
+
+**Not as it should be**
+- The message of the last measuring commit first gave two figures from memory, 0.4556 and 0.6345, where the files say 0.4561 and 0.6344. It was not pushed. The message was put right by amending that commit, whose files did not change; the hook then ran every test. Its first form was `bb8115c`.
+- A `sed -i` was typed once, on the null device. It changed no file. Two empty here-strings of the same kind of habit did nothing either.
+- One of the 41 first tests of the condition passed on the empty stub, since the stub gave the "none" that it asks for.
+- The measures from values took four minutes and 42 seconds, both indexes side by side, and left 1.2 GB of memory free. Run them one after the other next time.
+
+**The hook's times** (all NZ, 29 Dec 2026; one session working)
+
+| Commit | From | Passed | Seconds |
+|---|---|---|---|
+| `00f3274` | 8:50am | 341 | 50.98 |
+| `cbde938` | 8:54am | 4,248 | 218.31 |
+| `c7cdd05` | 9:01am | 4,251 | 207.85 |
+| `296303c` | 9:06am | 341 | 50.48 |
+| `945cd4d` | 9:10am | 341 | 49.29 |
+| `7607bb7` | 9:14am | 341 | 49.79 |
+| `6b0fa5a` | 9:17am | 4,273 | 173.62 |
+| `bb8115c`, then amended | 9:25am | 341 | 59.28 |
+| `eab09de` | 9:26am | 5,107 | 225.62 |
+
+Those of over 4,000 also skipped 3. All are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done**: the second check again (there is no version to make it with, so no report was pulled), and the registration. The program's count of tests is still 62. No feature was built, no entry or gate run, no return read, no IC worked out, no call made, nothing pushed.
+
+**Waiting on the owner**: a ruling on WS18-RDM.
