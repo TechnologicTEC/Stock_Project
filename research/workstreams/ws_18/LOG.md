@@ -60,3 +60,47 @@ That commit was `bd47ba5`. Every research test: 3,862 passed, 3 skipped, 134.57 
 - F11. The share-count check counts only if at least fifteen of the twenty in each index can be held to a filing. If fewer can, the filings that are missing are put in a request with their exact count, and nothing is registered until they are read or a ruling is given. The twenty drawn do not change.
 
 **What was brought in line**: the design (Sections 3, 8, 9 and 10), the place for the check in WS18-NSI's draft entry, and the hand-over. No definition was changed. Nothing was registered, built, run, measured or pushed.
+
+## 2026-12-28 · The check of the share counts: too few can be held to a filing. Stopped before registration, by ruling F11 (first commit 9:28pm, written from 9:50pm NZ, from the clock)
+
+On arrival: the working copy clean at `5b95e51`, pull request 18 merged on `main` (`c975192`), and no other program using the data folder.
+
+**Done**
+- `3bbb1fe` `main` merged in. The log and the changelog conflicted; both sides are kept, in date order, and no line of either was lost.
+- `95c93f0` the check's rule, in the text of `share_counts.py`, with 27 tests, each but two seen to fail first. Before the draw.
+- `8f3d33a` the draw, made from `95c93f0`. `df95a47` what the filings on disk say, read by hand, before the outcome was worked out.
+- `245a562` the outcome, and the request for the reports that are missing.
+- The commit that holds this line: the hand-over, this entry, and a dated note in the design that the watchlist's rule is now ruling L5.
+
+**Numbers** (`results/share_counts_draw_*.json`, `results/share_counts_check.json`)
+- Drawn from 12,524 different pairs of counts in the S&P 500 (36,924 member months with a value) and 9,925 in the S&P 400 (28,864).
+- Held to a filing: 1 of 20 and 3 of 20, where F11 asks for 15. All four right, none wrong. Not checked: 19 and 17.
+- Reports missing: 69, 38 and 31, none for both indexes.
+- LIN: the value -0.925, the filings' change -0.914. PR: -0.985 and -0.919. MDR: -0.910 and -0.906, and -0.887 for both.
+
+**Found**
+- Every one of the forty is a count that nearly doubled (-0.88 to -0.99). A fall in the count cannot reach half without being blank, so the farthest from zero are all on one side. The check says nothing of companies that bought shares back.
+
+**Settled here before the draw, to be struck if wrong**: what a filing on disk is (not SEC's facts files, which the counts are made from); 75 days; and a quarter of the value's size. The reasons are in the script's text.
+
+**Not as it should be**
+- MDR's two are held to its reports of April and May 2018. Nothing on disk says what it issued after that, up to the second count's day.
+- The two tests of what is on disk were written after the code they test.
+- The first command to look for conflict marks was refused by the guard against here-documents. Nothing had been merged by it.
+- The draw took two and a half minutes, both indexes side by side.
+
+**The hook's times** (all NZ, 28 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `3bbb1fe` | 9:28pm, 9:32pm | 4,997 | 229.82 |
+| `95c93f0` | 9:37pm, 9:40pm | 4,190 | 185.79 |
+| `8f3d33a` | 9:43pm, 9:44pm | 341 | 52.82 |
+| `df95a47` | 9:45pm, 9:48pm | 4,190 | 174.92 |
+| `245a562` | 9:49pm, 9:50pm | 341 | 51.68 |
+
+The first, second and fourth also skipped 3. All are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done**: the measures from values alone, and the registration. No feature was built, no entry or gate run, no return read, no IC worked out, no call made, nothing pushed.
+
+**Waiting on the owner**: the 69 reports of `research/requests/ws_18_share_count_reports.md`, or a ruling in their place.

@@ -550,6 +550,7 @@ The chance of each, at the planning note's figures (worked out there; in the S&P
 - **It is recorded as "not shown", and is treated in every way as any other "not shown".** The word "close" gives it no right to anything: no second look, no other window, no other universe, no sector version.
 - It is said to be what luck gives about one time in twenty for each entry with no effect, and also what a true effect of 0.01 to 0.02 often gives. The months cannot tell the two apart.
 - Whether it goes on a watchlist is settled once, by the program's one written rule for every entry, which is not written yet.
+  (Note, 28 Dec 2026: it is written now. It is ruling L5, word for word in `research/LOG.md` of that day, and it is applied once, in the closing report.)
 
 **"Not shown"**: everything else.
 - **It is not "no effect".** With the spreads the planning note uses, a mean of zero would leave room for a true IC of about 0.024 either way for WS18-NSI and 0.034 for the
