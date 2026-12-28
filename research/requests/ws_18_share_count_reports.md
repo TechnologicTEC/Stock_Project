@@ -1,5 +1,7 @@
 # Request: 69 quarterly and annual reports, for WS-18's check of the share counts
 
+**ANSWERED on 28 Dec 2026** (rulings F12 and F14, `research/workstreams/ws_18/LOG.md`): all 69 reports were pulled that night, one call each, and saved whole in `raw/edgar_phase1/filings_read/ws_18_share_counts/`. The forty values were then judged: all forty are right (`results/share_counts_check.json`). The same pull fetched 40 more, for the second check of ruling F13; they are listed in `results/share_counts_second_lacks.json`. What follows is the request as it was made.
+
 Asked for by workstream WS-18 on 28 Dec 2026, under ruling F11. It is needed for registry entry WS18-NSI (little net share issuance over a year), which is not registered yet.
 
 **What is asked for**: 69 reports from SEC, one document each: the main document SEC's filing list names. **69 calls**, if each is fetched by its address:

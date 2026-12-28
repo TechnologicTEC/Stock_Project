@@ -639,6 +639,8 @@ day's. **What remains**: the SIC code is today's; the lab's lists of splits, of 
 
 ## 10. What waits for a ruling
 
+(Note, 28 Dec 2026: one thing waits now. The second check of the share counts, ruling F13, found four of the S&P 500's ten largest falls in the count wrong, where two are allowed. The hand-over has them.)
+
 **Nothing now.** The one question, whether WS18-OCFP may be registered, was answered on 27 Dec 2026 by ruling F6.
 
 Three things found before registration could still bring one: WS18-NSI or WS18-RDM at 0.50 or more with a row already seen (F10); more than five of the twenty share counts wrong in either index (F9); and fewer than fifteen of them that can be held to a

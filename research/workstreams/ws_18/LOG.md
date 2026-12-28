@@ -119,3 +119,50 @@ On arrival: the working copy clean at `00792ff`, `main` still at `c975192`, whic
 
 - The dry run counted 109 calls: the request's 69 and the second check's 40, none on both lists, 32 companies. The run made 109. **All 109 reports were saved whole, 321,145,134 bytes; none failed.** SEC only, 0.11 seconds apart, reading only the line that says who is asking.
 - The script: `share_counts_pull.py`, at `7987750`. The reports: `raw/edgar_phase1/filings_read/ws_18_share_counts/`, with `tries.json`; the manifest is in git under the same path. No figure of them goes into any table.
+
+## 2026-12-28 · The two checks of the share counts: the first passes, the second does not. Stopped before registration, by ruling F13 (first commit 10:09pm, written from 10:36pm NZ, from the clock)
+
+**Done**
+- `1518c41` rulings F12 to F14, before anything was done under them.
+- `3176269` the second check's rule, in the text of `share_counts_second.py`, with 9 tests, each seen to fail first. Before the draw. `0e834b9` the draw, and the 40 reports it lacks, by name (`results/share_counts_second_lacks.json`).
+- `7987750` and `2a788d3` the pull, above: its script with 8 tests, then its manifest and its record.
+- `8b49f10` what the 109 reports say of the sixty values, before either outcome was worked out. The first check's earlier result was renamed `_run1` there: it was run again because the 69 reports are now on disk.
+- `60a7006` the two outcomes.
+- The commit that holds this line: the request marked as answered, a dated note in the design's Section 10, the hand-over and this entry.
+
+**Numbers** (`results/share_counts_check.json`, `results/share_counts_second_check.json`)
+- The first check: 20 of 20 held in each index, all forty right. The farthest from its filings is PR in the S&P 400, by 0.066.
+- The second check: 10 of 10 held in each index. **Wrong: 4 in the S&P 500 (A, SEE, CPAY, JBHT), where ruling F13 allows two, and 1 in the S&P 400 (FFIN).**
+- The second draw was made from the first's own tables and gave the first's own counts: 36,924 and 28,864 member months with a value. Of these 23,151 and 14,246 are above zero.
+- The five wrong values stand in 16 member months. The hand-over has each with its exact counts.
+
+**Found**
+- Three of the five take shares issued for shares outstanding, one takes the shares held by non-affiliates, and one has a split put in twice. Each puts its company too high.
+- **None is new.** Each fault was already in a table or a review of the program's, made for the market caps or the split list, and none of those reaches the filed counts. The hand-over says where.
+
+**Settled here before the draw, to be struck if wrong**: "one for each company" goes by the key and by the company number in its filings, so that two tickers of one company, or one ticker under two companies' filings, are drawn once.
+
+**How the reports were read**: a script printed only the passages that give a share count or say what changed it, and those were read. Afterwards 131 figures of the two tables were looked up again in the reports they name. Four were not in them, each for a known reason: two are the one for three worked out, one is the lab's own doubled count, and one comes from the annual report named beside it.
+
+**Not as it should be**
+- One command was typed with an empty here-document at its end. The guard refused it before it ran, and no file was touched.
+- The first draft of the hand-over called three of the five faults new. The program's own records were searched after that and not before.
+- That draft also carried a time a minute ahead of the clock. It was put right before the commit.
+
+**The hook's times** (all NZ, 28 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `1518c41` | 10:09pm, 10:10pm | 341 | 85.91 |
+| `3176269` | 10:12pm, 10:15pm | 4,199 | 171.28 |
+| `0e834b9` | 10:17pm, 10:17pm | 341 | 46.02 |
+| `7987750` | 10:19pm, 10:22pm | 4,207 | 168.56 |
+| `2a788d3` | 10:24pm, 10:27pm | 4,207 | 169.95 |
+| `8b49f10` | 10:30pm, 10:34pm | 4,207 | 193.63 |
+| `60a7006` | 10:34pm, 10:35pm | 341 | 42.85 |
+
+Those of over 4,000 also skipped 3. All are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done, since the work stops at a check that fails**: the measures from values alone, and the registration. The program's count of tests is still 62. No feature was built, no entry or gate run, no return read, no IC worked out, no call made to Alpaca, nothing pushed.
+
+**Waiting on the owner**: a ruling on the second check.
