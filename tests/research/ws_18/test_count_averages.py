@@ -134,6 +134,20 @@ def test_a_count_with_no_average_in_its_report_is_a_row_with_none():
     assert row["average"] is None and row["within"] is True and row["deal"] is None
 
 
+def test_a_count_has_the_day_of_the_labs_own_table_and_one_that_differs_is_named():
+    mine = [{"filings": "1", "item": "shares_cover_page", "period_end": DAY, "date": D("2022-02-24"), "count": 90.0}, {"filings": "1", "item": "shares_engine_tag", "period_end": DAY, "date": D("2020-05-05"), "count": 80.0}]
+    labs = {("1", "shares_cover_page", DAY): (D("2020-06-01"), 90.0), ("1", "shares_engine_tag", DAY): (D("2020-05-05"), 80.0)}
+    rows, moved = ca.on_the_labs_days(mine, labs)
+    assert [row["date"] for row in rows] == [D("2020-06-01"), D("2020-05-05")]
+    assert moved == [{"filings": "1", "item": "shares_cover_page", "period_end": "2020-04-28", "the lab's day": "2020-06-01", "the day by the lists on disk now": "2022-02-24"}]
+
+
+@pytest.mark.parametrize("labs", [{("1", "shares_cover_page", DAY): (D("2020-06-01"), 91.0)}, {("2", "shares_cover_page", DAY): (D("2020-06-01"), 90.0)}])
+def test_a_count_of_another_value_or_one_the_table_lacks_stops_the_run(labs):
+    with pytest.raises(SystemExit, match="not the lab's own"):
+        ca.on_the_labs_days([{"filings": "1", "item": "shares_cover_page", "period_end": DAY, "date": D("2020-06-01"), "count": 90.0}], labs)
+
+
 # --- the entry's value with the condition -----------------------------------------------------------------
 
 NOW, THEN = D("2020-04-28"), D("2019-04-30")

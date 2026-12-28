@@ -27,7 +27,9 @@ SETTLED HERE BEFORE ANYTHING IS MEASURED, to be struck if wrong
 
 THE TABLE, panels/ws_18/count_averages.parquet, one for both indexes: one row for each key, set of filings, item and count from 4 January 2016 on, dated the day the count's
 report became public ("date"), so that a view hands over nothing filed later. count, average (on the count's day's basis), average_start, average_end, accession, within
-(borne out), deal (its day, or none). It is held to its hash, results/count_averages.json. The run that makes it stops unless every count equals the lab's own table's.
+(borne out), deal (its day, or none). It is held to its hash, results/count_averages.json. The run that makes it stops unless every count equals the lab's own table's, and each
+row takes its day from that table, which is what the entry reads. (Added 29 Dec 2026, after the first try to make it stopped and before anything was measured: the older filing
+lists were fetched a day after the lab's table was made, and give one report of June 2020 an acceptance day in 2022. A count whose day differs is named in the record.)
 
 THE LINE AFTER IT. If over 10% of WS18-NSI's values are blanked in either index by the version used, the work stops: that is likely a fault.
 
@@ -120,6 +122,23 @@ def rows_of(facts: dict, accepted: dict, splits: list[tuple[date, float]], liste
     return out
 
 
+def on_the_labs_days(rows: list[dict], labs: dict) -> tuple[list[dict], list[dict]]:
+    """(the rows with each count dated as the lab's own table of filed figures dates it, the counts whose day the lists on disk now give otherwise). labs: {(filings, item, day
+    counted): (the day it became public, the count)}. A count the table here lacks, or has at another value, stops the run."""
+    mine = {(row["filings"], row["item"], row["period_end"]): row["count"] for row in rows}
+    unlike = sorted(one for one, (_, value) in labs.items() if mine.get(one) != value)
+    if unlike:
+        raise SystemExit(f"{len(unlike)} counts are not the lab's own table's, {unlike[0]} the first. Nothing is written. STOP.")
+    out, moved = [], {}
+    for row in rows:
+        day = labs.get((row["filings"], row["item"], row["period_end"]), (row["date"], None))[0]
+        if day != row["date"]:
+            moved[row["filings"], row["item"], row["period_end"]] = {"filings": row["filings"], "item": row["item"], "period_end": row["period_end"].isoformat(), "the lab's day": day.isoformat(),
+                                                                     "the day by the lists on disk now": row["date"].isoformat()}
+        out.append({**row, "date": day})
+    return out, list(moved.values())
+
+
 # --- the entry's value with the condition -----------------------------------------------------------------
 
 def with_the_condition(rows: pd.DataFrame, table: pd.DataFrame, version: int) -> pd.DataFrame:
@@ -199,31 +218,30 @@ def make_table() -> None:
     from research.lab.results import write_new, write_new_table
     from research.workstreams.phase_2.filings_coverage import start_worker
 
-    commit, names, lab_rows, from_tables = working_copy.require_clean(), {}, [], {}
+    commit, names, labs, from_tables, splits = working_copy.require_clean(), {}, {}, {}, {}
     for index in first.INDEXES:
         lab = run_settings.for_index(index)
         tables = lab.lab_tables("filed_figures", "filed_for")
         from_tables[index] = {name: lab.lab_table(name).about["sha256"] for name in tables}
         whose, figures = tables["filed_for"], tables["filed_figures"]
         for key, filings in whose[["key", "filings"]].astype(str).drop_duplicates().itertuples(index=False):
-            names.setdefault(filings, {}).setdefault(key, [(day, float(size)) for day, size in prices.share_splits(key, lab.files)])
+            if key not in splits:
+                splits[key] = [(day, float(size)) for day, size in prices.share_splits(key, lab.files)]
+            names.setdefault(filings, {})[key] = splits[key]
         mine = figures[(figures["item"].isin(first.ITEMS) & (figures["kind"] == "balance")).to_numpy()]
-        lab_rows += [row for row in mine[["filings", "item", "period_end", "date", "value"]].astype({"filings": str, "item": str}).itertuples(index=False, name=None)
-                     if row[2] >= first.SPLIT_LIST_STARTS]
+        labs.update({row[:3]: row[3:] for row in mine[["filings", "item", "period_end", "date", "value"]].astype({"filings": str, "item": str}).itertuples(index=False, name=None)
+                     if row[2] >= first.SPLIT_LIST_STARTS})
     jobs = [(filings, sorted(keys.items())) for filings, keys in sorted(names.items())]
     with ProcessPoolExecutor(WORKERS, initializer=start_worker) as pool:
         got = list(pool.map(one_set, jobs, chunksize=8))
-    frame = pd.DataFrame([row for rows, _ in got for row in rows], columns=COLUMNS).sort_values(["key", "filings", "item", "period_end"], ignore_index=True)
-    mine = {(row.filings, row.item, row.period_end): (row.date, row.count_) for row in frame.rename(columns={"count": "count_"}).itertuples()}
-    unlike = [row for row in set(lab_rows) if mine.get(row[:3]) != (row[3], row[4])]
-    if unlike:
-        raise SystemExit(f"{len(unlike)} counts are not the lab's own table's, {sorted(unlike)[0]} the first. Nothing is written. STOP.")
+    dated, moved = on_the_labs_days([row for rows, _ in got for row in rows], labs)
+    frame = pd.DataFrame(dated, columns=COLUMNS).sort_values(["key", "filings", "item", "period_end"], ignore_index=True)
     path = write_new_table(paths.panels(FOLDER) / TABLE, frame)
     by_item = {item: {"counts": len(some), "with no average": int(some["average"].isna().sum()), "borne out, or with no average": int(some["within"].sum()),
                       "not borne out, with a deal": int((~some["within"].astype(bool) & some["deal"].notna()).sum())} for item, some in frame.groupby("item")}
     write_new(RECORD, {"what_it_is": "the average share count of the report that first gave each count, by the rule in count_averages.py; no return is read", "commit": commit,
                        "made from": from_tables, "file": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "rows": len(frame), "sets of filings": len(jobs),
-                       "counts equal to the lab's own table's": len(set(lab_rows)), "by item": by_item, "companies with a page of filings from 2015 on not on disk": sorted({cik for _, gone in got for cik in gone})})
+                       "counts equal to the lab's own table's": len(labs), "counts whose day the lists on disk now give otherwise": moved, "by item": by_item, "companies with a page of filings from 2015 on not on disk": sorted({cik for _, gone in got for cik in gone})})
     print(len(frame), "rows,", len(jobs), "sets of filings;", by_item)
 
 
