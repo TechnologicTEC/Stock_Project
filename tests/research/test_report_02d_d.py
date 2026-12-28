@@ -86,6 +86,57 @@ def test_the_words_of_the_bound():
             assert [int(word) for word in text.replace(" and", ",").split(", ")] == figures and text in WORDS
 
 
+def could(head: dict, low: float, high: float, noise_moves: float) -> bool:
+    from research.workstreams.phase_2.market_caps_ic_bound import could_change
+
+    return could_change(low, high, students_bar=head["students_bar"], noise_bar=head["noise_bar"], noise_moves=noise_moves, clears=head["clears_both"])
+
+
+def test_noas_t_is_above_both_of_its_bars_as_they_stand():
+    head = result("returns_d_bound")["indexes"]["sp500"]["entries"]["WS02-NOA"]["headline_21"]
+    recorded = json.loads((REPO / "research/workstreams/ws_02/results/WS02-NOA_sp500.json").read_text(encoding="utf-8"))["verdict_at_the_registered_tier"]
+    assert (head["students_bar"], head["noise_bar"]) == (recorded["students_bar"], recorded["noise_bar"])
+    assert f"{head['t_highest']:.2f}, {head['students_bar']:.2f}, {head['noise_bar']:.2f}" == "2.49, 1.98, 2.25" and head["t_highest"] > max(head["students_bar"], head["noise_bar"])
+    assert "At +2.49 it is above both of its bars as they stand, the Student's of 1.98 and the noise bar of 2.25" in WORDS
+    assert "returns alone**, and only with its noise bar" not in WORDS and "1.06 is the most that its noise bar could itself move" in WORDS
+
+
+def test_all_nine_could_change_with_the_bars_as_they_stand():
+    found = result("returns_d_bound")
+    heads = {(index, name): found["indexes"][index]["entries"][name]["headline_21"] for index, names in found["a_verdict_could_still_change"].items() for name in names}
+    assert len(heads) == 9 and all(could(head, float(head["t_lowest"]), float(head["t_highest"]), 0.0) for head in heads.values())
+    assert "All nine could change with their bars as they stand" in WORDS
+    cleared = [(index, name) for index, one in found["indexes"].items() for name, entry in one["entries"].items() if entry["headline_21"]["clears_both"]]
+    assert cleared == [("sp500", "P1-KNOWN-NULL-3")] and "or at its highest for the one that cleared, P1-KNOWN-NULL-3" in WORDS
+
+
+def test_six_of_the_nine_could_not_change_on_the_returns_alone():
+    from research.workstreams.phase_2.market_caps_ic_bound import H2016_NAMES, NO_RETURN, TIES, largest_change, t_range
+
+    found, alone = result("returns_d_bound"), []
+    for index, names in found["a_verdict_could_still_change"].items():
+        for name in names:
+            entry, places = found["indexes"][index]["entries"][name], found["indexes"][index]["every_place_moved"]
+            head = entry["headline_21"]
+            if name == "WS00-H2016":
+                ic = json.loads((REPO / "research/workstreams/phase-1/results/ws00_h2016.json").read_text(encoding="utf-8"))["indexes"][index]["primary_test"]
+                first, last = entry["months_from_to"]
+                counts = {place.split()[0]: H2016_NAMES[index] for place in places if place.endswith(" 21") and first <= place.split()[0] <= last}
+                dates = ic["n_dates"]
+            else:
+                folder = {"WS06": "ws_06", "WS02": "ws_02"}.get(name[:4], "phase-1")
+                report = json.loads((REPO / f"research/workstreams/{folder}/results/{name}_{index}.json").read_text(encoding="utf-8"))
+                ic = report["by_horizon"]["21"]["ic"]
+                counts, dates = {day: report["coverage"]["by_date"][day]["with_a_value"] - NO_RETURN for day in ic["by_date"]}, ic["n_dates_eff"]
+            changes = [TIES * sum(largest_change(n, m) for _, m in places.get(f"{day} 21", [])) for day, n in counts.items()]
+            changes += [0.0] * (head["months"] - len(changes))
+            assert sum(changes) / len(changes) == pytest.approx(head["of_it_from_the_returns"], abs=1e-12), name
+            if could(head, *t_range(head["mean_ic"], ic["sd"], len(changes), dates, changes), head["the_noise_bar_moves_by_at_most"]):
+                alone.append((index, name))
+    assert alone == [("sp500", "WS02-ACCR"), ("sp500", "WS02-NOA"), ("sp500", "P1-KNOWN-NULL-3")]
+    assert "Six of the nine are there because how far a feature itself moved is not known" in WORDS and "The other three turn on the returns alone" in WORDS
+
+
 def test_the_baseline():
     found = result("returns_baseline_compare")
     first, second = found["rule_1"], found["rule_2"]

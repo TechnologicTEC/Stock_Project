@@ -572,9 +572,12 @@ move, which is not known and is taken as end to end. "Could change" is held to b
 | P1-KNOWN-NULL-4 | +0.0056 | 0.0017 | 0.0017 | +1.15 | +0.74 to +1.65 | No |
 | WS00-H2016 | -0.0192 | 0.0383 | 0.0017 | -1.34 | -6.22 to +2.06 | Yes |
 
-- **How to read "could change".** It is the worst case. Every unknown move is taken as far as it could go, all of them the same way in every month, with the noise bar at its lowest. How far a rerun would really move is not known, and this is not a sign that an entry works.
+- **How to read "could change".** It is the worst case. Every unknown move is taken as far as it could go, all of them the same way in every month, with the noise bar at its lowest, or at its highest for the one that cleared, P1-KNOWN-NULL-3. How far a rerun would really move is not known, and this is not a sign that an entry works.
+- **All nine could change with their bars as they stand.** None needs its noise bar to move as well.
 - **The three that turn on the returns alone** are WS02-ACCR, WS02-NOA and P1-KNOWN-NULL-3. ACCR's mean is on the wrong side of what was predicted, and stays there at both ends. P1-KNOWN-NULL-3 is the noise that cleared its bar: its verdict could only
-  go back to "not shown". **NOA is the one entry whose mean is on the predicted side at both ends and whose t could reach a bar on the returns alone**, and only with its noise bar about 1.06 lower.
+  go back to "not shown". **NOA is the one entry of a workstream whose mean is on the predicted side at both ends and whose t could reach a bar on the returns alone.** At +2.49 it is above both of its bars as they stand, the Student's of 1.98 and the noise bar of 2.25.
+- **Corrected on 28 Dec 2026, at night, two sentences above.** (1) NOA's said that its t could reach a bar "only with its noise bar about 1.06 lower". That was wrong: 1.06 is the most that its noise bar could itself move, since that bar is made from the same returns, and NOA's t does not need it to.
+  (2) "The noise bar at its lowest" was said of every entry. P1-KNOWN-NULL-3 had cleared, so it is held to the noise bar at its highest. No figure of the tables changed.
 - **The returns really moved** in 29, 72, 137 and 261 member holds of the S&P 500 at 21, 63, 126 and 252 trading days, and in 23, 63, 113 and 241 of the S&P 400. The middle one passed 69, 64, 42 and 34 names, and 82, 50, 35 and 28.
 - **47 of the 57 days reach a feature.** On the other ten only cash was put right, and the closes a feature reads did not change.
 - **The 2016 to 2021 test is not run again, whatever this shows.** Its result stands as recorded.
