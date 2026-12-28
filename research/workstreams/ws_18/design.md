@@ -590,6 +590,8 @@ day's. **What remains**: the SIC code is today's; the lab's lists of splits, of 
 
 (Note, 29 Dec 2026: that is ruled on, by F15 to F17. WS18-NSI is dropped: Section 12. One thing waits now. WS18-RDM and the site's valuation factor rank the S&P 500 0.5104 alike, over the line of 0.50, so by ruling F10 it goes to the owner before registration. The hand-over has the figures.)
 
+(Note, later on 29 Dec 2026: that is ruled on too, by F18 to F20. WS18-RDM may be registered, with the words of F18 beside any clear result; WS18-NSI stays dropped; and the false-discovery step is over 65 tests. The three entries are in `research/registry/ws_18.yaml`. No definition was changed. Nothing waits now.)
+
 **Nothing now.** The one question, whether WS18-OCFP may be registered, was answered on 27 Dec 2026 by ruling F6.
 
 Three things found before registration could still bring one: WS18-NSI or WS18-RDM at 0.50 or more with a row already seen (F10); more than five of the twenty share counts wrong in either index (F9); and fewer than fifteen of them that can be held to a

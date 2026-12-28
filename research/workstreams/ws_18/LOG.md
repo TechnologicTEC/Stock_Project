@@ -238,3 +238,52 @@ On arrival: the working copy clean at `8c25fec`, `main` still at `c975192`, whic
 - F18. WS18-RDM may be registered. It is 0.5104 alike with the site's valuation factor in the S&P 500 and 0.4561 in the S&P 400, where the line that brings an entry back for a ruling is 0.50. The definition is the paper's and was written before the figure was measured, every other row already seen is under 0.28, and the incremental row takes the valuation factor out. A clear result for it is always reported with the valuation factor's own rows beside it, with its incremental row, and with the words that the factor already leaned the same way. That holds in the registry entry, the findings report, the hand-over and any later summary.
 - F19. WS18-NSI stays dropped. The reading of ruling F15 that was committed before the measure stands, and no other repair is made. FFIN's fault, a later split already in a report's count and put in again by the lab, is a known limit of the filed share counts.
 - F20. The false-discovery step is over 65 tests: 62 and these three. Where ruling L6 says 66, it was written before WS18-NSI was dropped.
+
+## 2026-12-29 · The three entries registered, their features built and held to the measured values; nothing run (first commit 9:40am, written from 10:16am NZ, from the clock)
+
+**Done**
+- `b4d0e2c` rulings F18 to F20, before anything was done under them. Their figures were held to the result files first.
+- `5186965` the registration: WS18-RDM, WS18-OCFP and WS18-ALL in one commit, before any feature file existed. No draft spoke of WS18-NSI as an entry, and WS18-ALL has the words on banks. Only the six marked places differ from the drafts. The 116 figures filled in were looked up again in their files, and none is wrong. The
+  registry check names no problem. The count of tests is 65.
+- `a5efc8a` the features, with 42 tests. 41 failed on an empty stub. The other, a scan of the modules, was seen to fail with a forbidden import put in.
+- `86938b8` the rule of the comparison with the measured values, with 11 tests, before its first run. `39c4a84` and `148a1f5` its results.
+- `8b79be5` enough values, in both indexes, made side by side.
+- `d675344` the three run scripts, with 13 tests. Ten failed on a stub. The other three test the features, which were there, and were seen to fail with a table that no entry reads.
+- The commit that holds this line: the hand-over, this entry and a dated note in the design's Section 10.
+
+**Numbers**
+- Every value is the same to the last digit, S&P 500 then S&P 400, of 50,953 and 40,400 member months: values in 15,375 and 10,572 (WS18-RDM), 37,178 and 27,789 (WS18-OCFP), 37,703 and 28,296 (WS18-ALL). None differs, so there is none to name (`results/features_match_*.json`).
+- 20 names or more in 100 of the 101 months for each of the three, in both indexes (`results/enough_values_*.json`).
+
+**Found**
+- The result files of the measure hold no value, only what was found of them. So the comparison makes the values again by the script that measured them, and shows that they give back every count, share and likeness in those files.
+- The lab's helper for filed figures stops with a KeyError in a month where no name has a figure a year before and some figure was filed again. No real month is like that. The made-up month in the tests was given a company with two years; the lab was not changed. The hand-over has it for the lead.
+
+**Settled here, to be struck if wrong**
+- The place in WS18-RDM's entry for "the ruling given" holds ruling F18 word for word, and the valuation factor's own rows, as WS18-OCFP's draft already had them.
+- "The run scripts, one for each entry, by the pattern of WS-02's": three files with WS-02's lines, where WS-02 had one file that took the entry's name.
+
+**Not as it should be**
+- One command was typed with an empty here-document in it. The guard refused it before it ran, and no file was touched.
+- One command moved the shell into a folder, and the next two found no files. They read and changed nothing.
+- The first form of `features_match.py` started the scratch database by way of another script, which the lab's scan does not accept. The scan was run before the commit and showed it, and the script was put right.
+- The comparison for the S&P 400 was first started before the S&P 500's file was committed. It refused to run, as it should.
+
+**The hook's times** (all NZ, 29 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `b4d0e2c` | 9:40am, 9:41am | 341 | 37.22 |
+| `5186965` | 9:42am, 9:45am | 4,273 | 149.05 |
+| `a5efc8a` | 9:51am, 9:54am | 4,315 | 182.14 |
+| `86938b8` | 9:56am, 9:59am | 4,326 | 192.90 |
+| `39c4a84` | 10:00am, 10:01am | 341 | 48.09 |
+| `148a1f5` | 10:02am, 10:03am | 341 | 47.52 |
+| `8b79be5` | 10:09am, 10:10am | 341 | 55.32 |
+| `d675344` | 10:11am, 10:15am | 4,339 | 194.30 |
+
+Those of over 4,000 also skipped 3. All are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done, by the instructions**: no entry or gate run, no return read, no IC worked out, no call made to SEC or Alpaca, nothing pushed. No definition was changed.
+
+**Next**: a checking session, by the prompt in the hand-over. Nothing waits on the owner.
