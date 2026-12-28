@@ -22,6 +22,9 @@ here. The tests are tests/research/test_lab_rule_scan.py.
         (report 01a's list, with session B2's additions).
   the freeze   names_the_freeze: "a scan fails if any file under
         research/workstreams/ names phase-3.yaml or P3-FREEZE."
+  the site's lists   reads_the_sites_lists (27 Dec 2026): the lab reads its
+        own copy of the two stock lists (research.lab.stock_lists), and a scan
+        fails if anything but the records of past runs reads the site's.
 """
 from __future__ import annotations
 
@@ -78,6 +81,13 @@ WORKSTREAM_PREFIX = "ws_"
 NEW_FEATURE = "new_feature"
 BY_HAND_KEYWORDS = frozenset({"freeze", "registry_folder", "control_result", "run", "settings", "refused_names"})
 PRIVATE_NAMES = frozenset({"_MADE", "is_own", "labs_own", "_made_as", "_RUNS"})
+
+# The site's lists of today's members (project decision, 27 Dec 2026): the engine's module of them, their folder and their files. The
+# module's name is put together here so that this file is not one that names it.
+SITES_LISTS = ".".join(("engine", "universe"))
+SITES_LIST_FOLDER = ("engine", "data")
+SITES_LIST_FILES = re.compile(r"engine[\\/]+data(?!\w)|\bsp[45]00\.txt")
+DEFINITIONS = (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)
 
 # The freeze's one place (the owner, 14 Dec 2026): no file under research/workstreams/ names it.
 THE_FREEZES_NAMES = ("phase-3.yaml", "P3-FREEZE")
@@ -405,6 +415,112 @@ def reaches_behind_the_view(root) -> dict[str, list[str]]:
         if found:
             out[path.relative_to(root).as_posix()] = [f"line {line}: {what}" for line, what in sorted(set(found))]
     return dict(sorted(out.items()))
+
+
+def _project_names(tree: ast.AST) -> dict[str, str]:
+    """{a name in the file: the dotted name an import bound it to}, wherever the import is written."""
+    out: dict[str, str] = {}
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                out[alias.asname or alias.name.split(".")[0]] = alias.name if alias.asname else alias.name.split(".")[0]
+        elif isinstance(node, ast.ImportFrom) and not node.level and node.module:
+            for alias in node.names:
+                out[alias.asname or alias.name] = f"{node.module}.{alias.name}"
+    return out
+
+
+def _dotted_uses(tree: ast.AST, names: dict[str, str]) -> set[tuple[int, str]]:
+    """{(line, dotted name)}: every module or member an import names, and every a.b.c whose first part an import bound."""
+    out = set(_imports(tree))
+    for node in ast.walk(tree):
+        parts, at = [], node
+        while isinstance(at, ast.Attribute):
+            parts.append(at.attr)
+            at = at.value
+        if parts and isinstance(at, ast.Name) and at.id in names:
+            out.add((node.lineno, ".".join([names[at.id], *reversed(parts)])))
+    return out
+
+
+def _the_engines_routes(root: Path) -> set[str]:
+    """The dotted name of every function or class of the engine that uses the site's lists (SITES_LISTS), itself or through
+    another, however far down; and SITES_LISTS itself. A module whose own top lines use them is named whole."""
+    uses: dict[str, set[str]] = {}
+    for path in _python_files(root / "engine"):
+        module = ".".join(path.relative_to(root).with_suffix("").parts).removesuffix(".__init__")
+        if module == SITES_LISTS:
+            continue
+        tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+        names, own = _project_names(tree), {node.name for node in tree.body if isinstance(node, DEFINITIONS)}
+        for part in tree.body:
+            if isinstance(part, (ast.Import, ast.ImportFrom)):
+                continue                                                            # an import alone reads nothing
+            who = f"{module}.{part.name}" if isinstance(part, DEFINITIONS) else module
+            found = uses.setdefault(who, set())
+            found |= {name for _, name in _dotted_uses(part, names)}
+            for node in ast.walk(part):
+                if isinstance(node, ast.Name):
+                    found.add(f"{module}.{node.id}" if node.id in own else names.get(node.id, ""))
+    routes = {SITES_LISTS}
+    while True:
+        more = {who for who, found in uses.items() if who not in routes and any(_on_a_route(name, routes) for name in found)}
+        if not more:
+            return routes
+        routes |= more
+
+
+def _on_a_route(name: str, routes: set[str]) -> bool:
+    parts = name.split(".")
+    return any(".".join(parts[:n]) in routes for n in range(1, len(parts) + 1))
+
+
+def _names_the_lists_files(tree: ast.AST) -> list[tuple[int, str]]:
+    """[(line, what)]: a string that names the lists' folder, a list's file or the engine's module of them; or a path joined
+    from the folder's two names. Docstrings are words and are not read."""
+    words = {id(node.body[0].value) for node in ast.walk(tree) if isinstance(node, (ast.Module, *DEFINITIONS)) and node.body
+             and isinstance(node.body[0], ast.Expr)}
+    out = []
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, str) and id(node) not in words:
+            if SITES_LIST_FILES.search(node.value) or SITES_LISTS in node.value:
+                out.append((node.lineno, f"names {node.value[:60]!r}"))
+        joined = ([node.left.right if isinstance(node.left, ast.BinOp) else node.left, node.right]
+                  if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div) else node.args if isinstance(node, ast.Call) else [])
+        said = [part.value if isinstance(part, ast.Constant) else None for part in joined]
+        if any(tuple(said[at:at + 2]) == SITES_LIST_FOLDER for at in range(len(said))):
+            out.append((node.lineno, "joins the lists' folder"))
+    return out
+
+
+def reads_the_sites_lists(root) -> dict[str, list[str]]:
+    """{file: how} for every .py under research/ that can read the site's lists of today's members (engine/universe.py and
+    its two files), which follow the index and so change. The lab reads its own copy (research.lab.stock_lists).
+
+    By any of these routes: the engine's module of them, imported or named in a string; a function of the engine that uses
+    them, however many calls down (engine.screener is used by the lab, and one of its functions reads them); the files, by
+    their folder or name; or a module under research/ that does one of those, imported however far down. NOT SEEN: a script
+    another starts by its path, and a file name put together at the run. {} where there is none."""
+    from research.lab import script_scan
+
+    root = Path(root).resolve()
+    routes = _the_engines_routes(root)
+    files, graph = script_scan._graph(root)
+    ours = {name: path for name, path in files.items() if _under(name, "research")}
+    how: dict[str, list[str]] = {}
+    for name, path in ours.items():
+        tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+        found = _names_the_lists_files(tree) + [(line, f"uses {used}") for line, used in _dotted_uses(tree, _project_names(tree))
+                                                if _under(used, "engine") and _on_a_route(used, routes)]
+        if found:
+            how[name] = [f"line {line}: {what}" for line, what in sorted(set(found))]
+    only_ours = {name: {found for found in graph[name] if found in ours} for name in ours}
+    out = dict(how)
+    for name in ours.keys() - how.keys():
+        through = sorted(set(how) & script_scan._reached(name, only_ours))
+        if through:
+            out[name] = [f"through {ours[one].relative_to(root).as_posix()}" for one in through]
+    return {ours[name].relative_to(root).as_posix(): out[name] for name in sorted(out)}
 
 
 def features_that_open(root) -> dict[str, list[str]]:

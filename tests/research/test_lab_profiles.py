@@ -103,10 +103,15 @@ def test_a_name_is_looked_up_once():
 
 def test_the_labs_own_rule_is_made_from_the_labs_files(tmp_path, monkeypatch):
     """`lab_rule`: the platform's profiles as Phase 0 saved them, SEC's current ticker file, the filing indexes of both
-    pulls, the Finnhub files held for past members, the lab's two tables of members and today's two lists."""
+    pulls, the Finnhub files held for past members, the lab's two tables of members and the lab's own copy of the two
+    stock lists. The site's lists cannot be read here by any door of the engine's, and the rule is made without them."""
     import gzip
 
     from engine import universe
+    from research.lab import stock_lists
+
+    def the_sites(*_, **__):
+        raise AssertionError("the lab read the site's lists")
 
     raw = tmp_path / "raw"
     (raw / "prod_snapshot" / profiles.SNAPSHOT).mkdir(parents=True)
@@ -124,7 +129,9 @@ def test_the_labs_own_rule_is_made_from_the_labs_files(tmp_path, monkeypatch):
     (raw / "finnhub" / "past_members").mkdir(parents=True)
     (raw / "finnhub" / "past_members" / "AAP.json").write_text(json.dumps({"sector": "Banking", "name": "Advance Auto Parts Inc"}), encoding="utf-8")
     monkeypatch.setenv("RESEARCH_DATA_ROOT", str(tmp_path))
-    monkeypatch.setattr(universe, "tickers", lambda index: ("SOFT", "BANK") if index == "sp500" else ("ELEC",))
+    for door in ("tickers", "constituents", "_tickers", "_constituents", "_file"):
+        monkeypatch.setattr(universe, door, the_sites)
+    monkeypatch.setattr(stock_lists, "tickers", lambda index: ("SOFT", "BANK") if index == "sp500" else ("ELEC",))
 
     rule = profiles.lab_rule()
 

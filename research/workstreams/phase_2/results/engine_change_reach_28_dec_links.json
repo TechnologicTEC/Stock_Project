@@ -1,0 +1,96 @@
+{
+  "rule": "this script's docstring",
+  "first_search": "engine_change_reach_28_dec.json",
+  "new_engine_tree": "403f7325f99b6344da2c9d42b1da165e32e178b1",
+  "engine_code_reached": {
+    "research/lab": 131,
+    "research/lab0": 305
+  },
+  "control": {
+    "screener_validation.py:t_critical": [
+      "research/lab/h2016.py",
+      "screener_validation.py:t_critical"
+    ],
+    "screener_history.py:(top-level code)": [
+      "research/lab/market_cap.py",
+      "screener_history.py:(top-level code)"
+    ],
+    "data_sources/edgar_fundamentals.py:(top-level code)": [
+      "research/lab/loader.py",
+      "data_sources/edgar_fundamentals.py:(top-level code)"
+    ],
+    "spinoffs.py:factor": null,
+    "price_history.py:get_history_df": [
+      "research/lab/returns.py",
+      "screener_validation.py:forward_return_pct",
+      "screener_validation.py:_price_on_or_before",
+      "price_history.py:close_on_or_before",
+      "price_history.py:get_history_df"
+    ]
+  },
+  "changed": [
+    {
+      "file": "bot/executor.py",
+      "function": "cushion_for",
+      "how": "changed",
+      "linked_to_by": [],
+      "reached_from_research/lab_by": null,
+      "reached_from_research/lab0_by": [
+        "research/lab0/bot_sim.py",
+        "bot/executor.py:cushion_for"
+      ],
+      "the_first_search_said": [
+        "research/lab0/bot_sim.py",
+        "bot/executor.py:cushion_for"
+      ]
+    },
+    {
+      "file": "bot/risk.py",
+      "function": "(top-level code)",
+      "how": "changed",
+      "linked_to_by": [
+        "bot/executor.py:(top-level code)",
+        "bot/executor.py:cushion_for",
+        "bot/executor.py:submit",
+        "bot/journal.py:upsert_config",
+        "bot/strategies/creator_conviction.py:_notional_from_config",
+        "bot/strategies/creator_conviction.py:liquidity_notes",
+        "bot/strategies/golden_cross.py:(top-level code)",
+        "bot/strategies/golden_cross.py:build",
+        "bot/strategies/screener_common.py:_is_non_run",
+        "bot/strategies/screener_common.py:notional_for",
+        "bot/strategies/screener_common.py:refused_this_month",
+        "bot/strategies/spy_harness.py:(top-level code)",
+        "bot/strategies/spy_harness.py:build"
+      ],
+      "reached_from_research/lab_by": null,
+      "reached_from_research/lab0_by": [
+        "research/lab0/bot_sim.py",
+        "bot/risk.py:(top-level code)"
+      ],
+      "the_first_search_said": [
+        "research/lab0/bot_sim.py",
+        "bot/risk.py:(top-level code)"
+      ]
+    },
+    {
+      "file": "bot/risk.py",
+      "function": "least_cash_to_leave",
+      "how": "added",
+      "linked_to_by": [
+        "bot/executor.py:cushion_for"
+      ],
+      "reached_from_research/lab_by": null,
+      "reached_from_research/lab0_by": [
+        "research/lab0/bot_sim.py",
+        "bot/executor.py:cushion_for",
+        "bot/risk.py:least_cash_to_leave"
+      ],
+      "the_first_search_said": [
+        "research/lab0/bot_sim.py",
+        "bot/executor.py:cushion_for",
+        "bot/risk.py:least_cash_to_leave"
+      ]
+    }
+  ]
+}
