@@ -2863,3 +2863,36 @@ On arrival: `lead/returns` at `0281724` with a clean working copy, not on GitHub
 **Measured beside it, deciding nothing** (ruling L5 is not applied here)
 - In the S&P 500 seven more ranges cross L5's line, each at its own months: WS06-HIGH52, INDMOM, LOWVOL, RESMOM, REVIND, RSI and STEADY.
 - For SEASON the bound does say one thing: its t reaches +0.98 at most on the predicted side. Its verdict could change only on the side that was not predicted, as ACCR's could.
+
+## 2026-12-28 · Lead · THE RETURNS, FINISHED: ruling L6 recorded, report 02d put right, the hand-over closed; the branch is ready for its pull request (first commit 8:46pm, written from 8:54pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `9e2af74` ruling L6. `56ef911` report 02d, D.4, two sentences put right with a dated note.
+- The commit that holds this line: D.1 and D.6 closed, the known limits, the hand-over and its title, this entry, the changelog.
+
+**What was wrong in report 02d, D.4**
+- It said NOA's t could reach a bar "only with its noise bar about 1.06 lower". The bars are 1.98 and 2.25 and the t could be 2.49, so it is above both as they stand. 1.06 is the most that its noise bar could itself move (`returns_d_bound.json`, `the_noise_bar_moves_by_at_most`, 1.056). The sentence stood nowhere else.
+- It said the noise bar was taken "at its lowest" for every entry. P1-KNOWN-NULL-3 is the one that had cleared, and it is held to the noise bar at its highest.
+- Every other sentence of D.1 and D.4 was held to the result file and stands. Checked for the first time: all nine could change with their bars as they stand, and six of them could not on the returns alone. Tests now hold both.
+
+**Moved here from the hand-over**, where they stood word for word and nowhere else. They are carried out (the owner, 26 Dec 2026, evening):
+
+> O. GNW and DLTR: the same report's balance sheet count, for the months listed. GRMN: a known limit, since it is under 10% once the thousands are taken out. GME and RGEN: left as they are, a known limit until a later report is on disk.
+> P. Permian's 8 months: the cover stands if the three reports show that it counts both classes. If not, they are blank.
+
+**The search before the push** (8:54pm): the 42 commits from `main` to `56ef911`, the review's among them, 148,328 lines of messages and added text, with the repository's own check and a second one for names, paths, session ids, usage figures and attribution. Nothing was found. The commit that holds this line is searched the same way before the push.
+
+**The hook's times** (all NZ, 28 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `9e2af74` | 8:46pm, 8:47pm | 341 | 54.47 |
+| `56ef911` | 8:48pm, 8:52pm | 4,986 | 214.02 |
+
+The second also skipped 3. Both are under the five-minute line.
+
+**Not done**
+- No entry and no gate was run, no table and no recorded result was changed, and no call was made to SEC or Alpaca.
+
+**Waiting on the owner**
+- The merge of this branch's pull request. WS-18 may start after it.

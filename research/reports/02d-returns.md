@@ -460,14 +460,14 @@ As in B.5: levels read from the closes, entries to May 2024, no return of a hold
 # Part D: the tables made from the prices put right
 
 Written on 28 Dec 2026, from 6:08pm NZ (from the clock), by rulings L1 to L4 (`research/LOG.md`, 28 Dec 2026, word for word). Parts A to C stay as they were written. No entry and no gate was run, nothing was joined to a signal and no call was
-made. `tests/research/test_report_02d_d.py` holds the tables below to the result files.
+made. `tests/research/test_report_02d_d.py` holds the tables below to the result files. D.1, D.4 and D.6 were brought up to date from 8:48pm NZ the same night, for ruling L6 and the corrections D.4 names.
 
 ## D.1 Bottom line
 
 - **The seventh build of the universe table is in use.** 115 of its 119,347 rows changed, all of names the rulings give, and it passes its four checks.
 - **The control table is made again.** 412 of its 91,353 rows changed in a control, nearly all in momentum. Every changed row has a named cause.
 - **The bound says that nine verdicts could still change.** None is shown to have changed. Six of the nine are there because how far a feature itself moved is not known, and is taken as far as it could be. The other three turn on the returns alone.
-- **So nothing was run again and nothing was pushed** (ruling L4). Whether the entries are run again is open (D.6).
+- **So nothing was run again, and the work stopped before any push** (ruling L4). Settled the same night, by ruling L6: the recorded results stand, and no entry is run again (D.6).
 - **The 2021 to 2026 baseline hardly moves**: the S&P 500's score stays at +0.0275 (t 1.81), and the S&P 400's goes from +0.0203 to +0.0205 (t 1.49 to 1.51). Neither clears its bar of 2.00.
 
 ## D.2 The seventh build
@@ -595,9 +595,10 @@ move, which is not known and is taken as end to end. "Could change" is held to b
 - **The factors**: the largest move of a mean is 0.0002, profitability's in the S&P 400 (+0.0072 to +0.0074). No factor clears its bar, before or after.
 - **Not in it**: the rows of ZD, ENOV and VYX whose momentum looks back over their day keep their saved scores, since they are Phase 0's past members. With those rows left out the S&P 400's figure is +0.0202 (t 1.50).
 
-## D.6 What is open, and what is still a limit
+## D.6 What was settled, and what is still a limit
 
-1. **Open: are the 21 entries of WS-06 and WS-02 run again?** Ruling 5 (25 Dec 2026, `RULES.md`) says that if anything is, all 21 are, once each in both indexes, whatever they showed, with the old reports kept, as a correction of data and not a new test.
-2. **A limit**: a narrower bound would need each feature's own value before and after the fixes. That is no return and no IC, but it is a new step.
+1. **Settled: the 21 entries of WS-06 and WS-02 are not run again** (ruling L6, 28 Dec 2026, word for word in `research/LOG.md`). The recorded results stand, for the returns and for the market caps. The bound shows none of the nine verdicts to have changed. They could have changed in the worst case, and are named so in the closing report.
+2. **A limit: for WS06-INDMOM, RESMOM, REVIND and SEASON the bound settles nothing** (ruling L6). It takes their own moves as far as they could go, so whether a rerun would read the same is not known. One thing it does give: SEASON's t reaches +0.98 at most, so its verdict could change only on the side that was not predicted.
+   A narrower bound would need each feature's own value before and after the fixes. That is no return and no IC, but it is a new step.
 3. **The known limits of the share counts**: Garmin's to January 2020, Caesars' of October 2020, GameStop's and Repligen's of autumn 2026, and PG&E's of July to September 2023.
 4. **From part C, unchanged**: Occidental, GameStop and Park stay out by name, Kellogg and W. P. Carey stay at Alpaca's amount, and momentum shows a cash dividend as a fall.

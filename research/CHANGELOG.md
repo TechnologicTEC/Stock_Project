@@ -10857,3 +10857,15 @@ Written from 6:12pm NZ, from the clock. The figures are in the log's entry of th
 Written from 8:46pm NZ, from the clock, before any file is changed for it. **The ruling** (project decision, 28 Dec 2026). It settles what ruling 5 of 25 Dec 2026 left open, and the figures it gives were checked against the result files first (the log's entry of the same night).
 
 > L6. The 21 entries of WS-06 and WS-02 stand as recorded, and none is run again for the returns or the market caps. The bound of 28 Dec 2026 is a worst case: it says nine verdicts could change, and shows none that did. The reasons: the same fixes left the 2021 to 2026 baseline at +0.0275 in the S&P 500 and moved it by 0.0002 in the S&P 400; the 2016 to 2021 test and the known null are not run again in any case; and promotion also asks for the FDR step, where a lone entry among 66 tests needs a t of about 3.26 and WS02-NOA could reach 2.49 at most. For INDMOM, RESMOM, REVIND and SEASON the bound settles nothing, and that is a known limit. The closing report gives the nine by name and says "could have changed in the worst case", never "could not have changed". The FDR step and ruling L5 read the recorded figures. The closing report also names each entry whose range of t in the bound crosses L5's line, WS02-NOA and WS02-CFOA among them.
+
+**What changed for it, and with it** (from 8:48pm NZ)
+
+| What changed | Where | Why |
+|---|---|---|
+| Two sentences on the bound are put right, with a dated note | report 02d, D.4 | NOA's t of up to 2.49 is above both of its bars as they stand (1.98 and 2.25); 1.06 is the most its noise bar could itself move. And the one entry that had cleared is held to the noise bar at its highest, not its lowest |
+| The open item is closed, and the four entries the bound settles nothing for are named as a limit | report 02d, D.1 and D.6; the hand-over's known limits | Ruling L6 |
+| What the closing report must do is one list | the hand-over, "The lead's open list" | Rulings L5 and L6 |
+
+**Hand-over**: the open decision, the steps left on this branch, and rulings O and P are taken out. O and P stood word for word nowhere else, so they are now in the log's entry of the same night.
+
+**Not changed**: any table, any recorded entry or its report, any result file, any price, any rule.

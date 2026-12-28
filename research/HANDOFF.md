@@ -1,25 +1,24 @@
-# Research hand-over: the prices are put right and the tables made from them are made again; the bound says verdicts could still change, so one decision is open; and what a workstream starts from
+# Research hand-over: the prices are put right, the tables made from them are made again, and the recorded results stand; WS-18 is next; and what a workstream starts from
 
 **No workstream runs an entry before this branch, `lead/returns`, is on `main`.** WS-18 may start once it is. WS-01 waits for its own word.
 
-Brought up to date 28 Dec 2026, by 6:12pm NZ (from the clock), by the lead, on branch
+Brought up to date 28 Dec 2026, by 8:52pm NZ (from the clock), by the lead, on branch
 `lead/returns`. The next section is where the work stands. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
-## The returns: done, and one decision open
+## The returns: done, and the recorded results stand
 
-**In one line**: 57 days of 44 keys give what a holder had; the universe table (its seventh build), the control table and the baseline are made again from them; and the bound says nine verdicts could still change.
-**The branch is not pushed**: ruling L4 stops it before any push while a verdict could change. `main` at `a90b8ed` is merged into it. It holds the review's branch, `lead/returns-review`, whole.
+**In one line**: 57 days of 44 keys give what a holder had; the universe table (its seventh build), the control table and the baseline are made again from them; and no recorded entry is run again.
+The work goes to `main` as one pull request of branch `lead/returns`, which holds the review's branch, `lead/returns-review`, whole.
 
-**The open decision** (report 02d, D.4 and D.6): are the 21 entries of WS-06 and WS-02 run again? Ruling 5 (`RULES.md`, "Added on 25 Dec 2026"): if anything is, all 21 are, once each in both indexes, whatever they showed, with the old reports kept. It is a correction of data and not a
-new test. Nothing is run before that word. **The 2016 to 2021 test is never run again**, whatever the bound shows.
+**The decision is made** (ruling L6, 28 Dec 2026, word for word in `LOG.md`): the 21 entries of WS-06 and WS-02 stand as recorded, and none is run again for the returns or the market caps. **The 2016 to 2021 test is never run again.**
 
-- **The nine**: WS06-INDMOM, WS06-RESMOM, WS06-REVIND, WS06-SEASON, WS02-ACCR, WS02-NOA, P1-KNOWN-NULL-3 and the 2016 to 2021 test in the S&P 500, and that test in the S&P 400. It is a worst case. Only ACCR, NOA and the known null turn on the returns
-  alone; the others are there because a feature's own move is not known (`phase_2/results/returns_d_bound.json`).
+- **The nine whose verdict could have changed in the worst case**: WS06-INDMOM, WS06-RESMOM, WS06-REVIND, WS06-SEASON, WS02-ACCR, WS02-NOA, P1-KNOWN-NULL-3 and the 2016 to 2021 test in the S&P 500, and that test in the S&P 400. None is shown to have changed. Only ACCR, NOA and the known null turn on the returns
+  alone; the others are there because a feature's own move is not known (`phase_2/results/returns_d_bound.json`; report 02d, D.4). What the closing report says of them is in "The lead's open list".
 - **The control table is new** (28 Dec 2026): 412 of 91,353 rows changed in a control, each with a named cause (`returns_d_controls.json`). The old one is kept as `control_table_run1`, its file and its result. The recorded runs name the old one by its hash and are not touched.
 - **The latest baseline is `returns_with_...`**, at `0f8b77f` (`baseline_returns_rerun.py with`, and `returns_baseline_compare.json`): S&P 500 +0.0275 (t 1.81), S&P 400 +0.0205 (t 1.51). Hold the next one to it. With the ruled rows taken out in a copy, 2,902 of 2,905 values equal the one before.
-- **Rulings L1 to L5** are word for word in `LOG.md`, 28 Dec 2026. L1 to L4 are carried out. **L5, the watchlist's one rule, is applied once, in the closing report, and not before.**
+- **Rulings L1 to L6** are word for word in `LOG.md`, 28 Dec 2026. L1 to L4 are carried out. **L5, the watchlist's one rule, is applied once, in the closing report, and not before.** What L6 asks of that report waits for it too.
 - **What was done**: `research/reports/02d-returns.md`. Part B is the fixes. Part C is the review settled and the last six calls (27 Dec 2026). Part D is the tables. The review: `research/reports/02d-returns-review.md`; its files in `research/reviews/returns/` are not edited (ruling EE).
 - **The list of what was ruled in**: `phase_2/returns_b_ruled.csv`, 57 rows, with its terms in `returns_b_terms.csv`. What each filing says and what was decided: `returns_b_said.csv` and `returns_b_decided.csv`, and for the last six calls `returns_cc_said.csv` and `returns_cc_decided.csv`. The closes:
   `results/returns_b_first_closes.json` and `returns_cc_first_closes.json`.
@@ -38,8 +37,6 @@ Rulings Q to CC are carried out, and are word for word in `LOG.md`, 26 Dec 2026.
 > EE. Fault 1: the review's own_terms.csv and own_closes.json become a standing second reading. A test holds every ruled term, day and close to it, and holds momentum's day and the share count on each ruled day to what its kind of event should do. The review's files are not edited. An event added later gets its own second reading, in a new file, made from the filing by a subagent that is not shown the first reading.
 > GG. A day stands where a filing gives the day of completion without the hour, the next trading day is the vendor's day, and the close fell on it. The eight days in the review stand on that. Where the three disagree, the event stays out. For Pfizer and Starwood this replaces ruling CC's sentence on the day; Occidental still needs its terms from a filing.
 
-**What is left to do on this branch**, once the open decision is made: if nothing is run again, search every commit once more, push, and open one pull request. If the entries are run again, that comes first.
-
 **What to know:**
 
 - `phase-1/check_report_numbers.py` counts 48 and 26 rows in the two older tables, as report 01 says. They now hold 67 and 53, so those lines of it fail. Report 01 is a record of its day: the check is run on the tables of before 26 Dec 2026, or not at all.
@@ -55,12 +52,7 @@ Rulings Q to CC are carried out, and are word for word in `LOG.md`, 26 Dec 2026.
 - The old tables are beside the new one in the data folder, as `_build1` to `_build6`. The record of the hashes is `phase_2/results/feature_tables.json`; the ones before are `feature_tables_run1.json` and `feature_tables_run2.json`.
 - **The counts ruled for named months** are in `phase_2/market_cap_count_rulings.csv`, 81 member months of nine names, read by `research/lab/ruled_counts.py`. Each is looked up in the report it names, and a row that does not open exactly its months stops a build.
 - **Known and left**: Garmin's count to January 2020 (4% to 10% too large), Caesars' of 30 Oct 2020, GameStop's of September to November 2026 and Repligen's of October and November 2026 (not settled until a later report is on disk).
-- Rulings I to L and N are carried out, and are word for word in the archive file above. The list of covers beside their own balance sheets is `phase_2/market_caps_cover_list.csv`.
-
-### Rulings O and P, word for word (the owner, 26 Dec 2026, evening): carried out in the seventh build
-
-> O. GNW and DLTR: the same report's balance sheet count, for the months listed. GRMN: a known limit, since it is under 10% once the thousands are taken out. GME and RGEN: left as they are, a known limit until a later report is on disk.
-> P. Permian's 8 months: the cover stands if the three reports show that it counts both classes. If not, they are blank.
+- Rulings I to L and N to P are carried out. I to L and N are word for word in the archive file above, O and P in `LOG.md`, the night of 28 Dec 2026. The list of covers beside their own balance sheets is `phase_2/market_caps_cover_list.csv`.
 
 ### If the universe table is made again
 
@@ -113,8 +105,8 @@ review, issue 1; the program's middle figures are in
 `research/reports/02a-what-the-bars-miss.md`).
 
 **WS-02, quality, is closed** (25 Dec 2026). Its seven signals and their combination each ran
-once in both indexes, and none is shown. Its section is the last one here. **No next workstream
-is named yet**: each starts on the owner's word.
+once in both indexes, and none is shown. Its section is the last one here. **WS-18 is
+next**, once this branch is on `main`. Any other starts on the owner's word.
 
 Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
 by their short hash are on the lead's PC only, under a local tag that is never
@@ -153,8 +145,8 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
 
 - **Not a score that works.** The site's score is "not shown in 2016-2021" in
   both indexes (`WS00-H2016`), and on 2021 to 2026 it points the right way
-  but does not clear its bar (S&P 500 +0.0275, t 1.81; S&P 400 +0.0203, t
-  1.49). No factor is promoted. "Already-promoted features" is none.
+  but does not clear its bar (S&P 500 +0.0275, t 1.81; S&P 400 +0.0205, t
+  1.51). No factor is promoted. "Already-promoted features" is none.
 - **A tool that is hard to fool.** One call evaluates one feature, with every
   metric of Section 6.2, from its registry entry or not at all.
 - **The months.** January 2016 to May 2024: 70 months of discovery and 31 of
@@ -351,6 +343,9 @@ If your result leans on one of these, say so in your findings report, under
   - issue 11: a cover's count can be copied from a year before (Cardinal Health, one quarter, 1% to 2%), which one source
     cannot show.
 
+- **The recorded entries** (ruling L6, 28 Dec 2026; report 02d, D.4 and D.6): the 21 of WS-06 and WS-02, the known nulls and the 2016 to 2021 test ran before the returns and
+  the last market caps were put right, and stand as recorded. Nine verdicts could have changed in the worst case, and none is shown to have. For WS06-INDMOM, RESMOM, REVIND and
+  SEASON the bound settles nothing.
 - **The returns** (the owner, 26 and 27 Dec 2026; report 02d, Sections B.2 to B.4 and C.3 to C.5):
   - three events stay out: Occidental's warrants (3 Aug 2020, about 3.8%) cross member holds; GameStop's warrants (3 Oct 2025) and
     Park's dividend of 17 Jan 2017 cross none to May 2024;
@@ -422,11 +417,13 @@ trick is a known limit; the red team and the lockbox hold against that")
 
 ### The lead's open list
 
-**First: the open decision on the bound** ("The returns", at the top). The returns are done otherwise, the control table with them.
+What waits for the closing report (rulings L5 and L6, 28 Dec 2026, word for word in `LOG.md`), and what WS-02's close left (25 Dec 2026).
 
-Then what WS-02's close left (25 Dec 2026).
-
-1. **The watchlist's one rule is written** (ruling L5, 28 Dec 2026, word for word in `LOG.md`). It is applied once, in the closing report, to the entries of WS-06, WS-02 and WS-18, and nothing is put on the watchlist before it.
+1. **The closing report**:
+   - applies the watchlist's one rule once, to the entries of WS-06, WS-02 and WS-18. Nothing is put on the watchlist before it (L5);
+   - gives the nine verdicts by name and says "could have changed in the worst case", never "could not have changed" (L6);
+   - names each entry whose range of t in the bound crosses L5's line, WS02-NOA and WS02-CFOA among them (L6). The log's entry of that night has the others, measured;
+   - reads the recorded figures, for the FDR step and for L5 (L6).
 2. **WS02-DGPA's "yes" is read together with its side.** In the S&P 400 its report says
    `clears_both_at_5_percent: true`, and that is on the side that was not predicted (mean rank IC
    -0.0230, t -2.32). The field is the size of the t alone. Whatever reads the reports, for the FDR step
@@ -589,8 +586,8 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. The pull request of branch `lead/market-caps-review` is merged (26 Dec 2026).
-   **The returns are done on branch `lead/returns`, not pushed, and one decision is open: whether the 21 entries are run again (at the top). Then the branch's pull request. WS-18 may start once it is on `main`.** Then the other points of "The lead's open list", above.
+1. **The pull request of branch `lead/returns`. WS-18 may start once it is on `main`**: its design is on its own branch, and it merges `main` first.
+   Then the points of "The lead's open list", above.
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
    2026). **The FDR step waits** until the program's entries are all in (project
@@ -598,7 +595,7 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
    its reason, and before a run saved its noise t values. They stay as they are.
 3. **The combination entry is built** (24 Dec 2026), with the S&P 400 report's first table,
    the noise t values and the hook's choice of tests. All of it is on `main`.
-4. **Waiting for the owner's word**: which workstream is next.
+4. **Waiting for the owner's word**: WS-01, and any workstream after WS-18.
 
 ## WS-02, quality: closed
 

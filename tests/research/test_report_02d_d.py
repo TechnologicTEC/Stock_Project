@@ -137,6 +137,15 @@ def test_six_of_the_nine_could_not_change_on_the_returns_alone():
     assert "Six of the nine are there because how far a feature itself moved is not known" in WORDS and "The other three turn on the returns alone" in WORDS
 
 
+def test_what_ruling_l6_settled_and_what_it_leaves_as_a_limit():
+    found = result("returns_d_bound")
+    entries, last = found["indexes"]["sp500"]["entries"], " ".join(PART.partition("\n## D.6")[2].split())
+    unknown = [name for name in found["a_verdict_could_still_change"]["sp500"] if name.startswith("WS06")]
+    assert unknown == ["WS06-INDMOM", "WS06-RESMOM", "WS06-REVIND", "WS06-SEASON"] and "for WS06-INDMOM, RESMOM, REVIND and SEASON the bound settles nothing" in last
+    assert f"{entries['WS06-SEASON']['headline_21']['t_highest']:+.2f}" == "+0.98" and "SEASON's t reaches +0.98 at most" in last
+    assert "the 21 entries of WS-06 and WS-02 are not run again" in last and "ruling L6" in last and "is open (D.6)" not in WORDS and "**Open:" not in WORDS
+
+
 def test_the_baseline():
     found = result("returns_baseline_compare")
     first, second = found["rule_1"], found["rule_2"]
