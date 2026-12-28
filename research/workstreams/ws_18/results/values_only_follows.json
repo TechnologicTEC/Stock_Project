@@ -1,0 +1,107 @@
+{
+  "what_it_is": "what follows from the two measures by the rule in values_only.py",
+  "lines": {
+    "WS18-RDM": 0.5,
+    "WS18-OCFP": 0.8
+  },
+  "go on to registration": [],
+  "to the owner": [
+    "WS18-RDM and valuation, sp500: 0.5103565271327831"
+  ],
+  "dropped": {},
+  "not measured": [],
+  "nearest": {
+    "WS18-RDM": {
+      "sp500": [
+        [
+          "valuation",
+          0.51
+        ],
+        [
+          "WS06-STEADY",
+          -0.237
+        ],
+        [
+          "WS06-LOWVOL",
+          -0.228
+        ],
+        [
+          "EARNINGS_TO_PRICE",
+          0.214
+        ],
+        [
+          "WS06-HIGH52",
+          -0.205
+        ]
+      ],
+      "sp400": [
+        [
+          "valuation",
+          0.456
+        ],
+        [
+          "WS02-PACC",
+          0.271
+        ],
+        [
+          "WS06-HIGH52",
+          -0.27
+        ],
+        [
+          "WS06-LOWVOL",
+          -0.263
+        ],
+        [
+          "WS06-STEADY",
+          -0.254
+        ]
+      ]
+    },
+    "WS18-OCFP": {
+      "sp500": [
+        [
+          "SALES_TO_PRICE",
+          0.634
+        ],
+        [
+          "EARNINGS_TO_PRICE",
+          0.615
+        ],
+        [
+          "BOOK_TO_PRICE",
+          0.532
+        ],
+        [
+          "valuation",
+          0.527
+        ],
+        [
+          "WS02-PACC",
+          0.453
+        ]
+      ],
+      "sp400": [
+        [
+          "SALES_TO_PRICE",
+          0.561
+        ],
+        [
+          "EARNINGS_TO_PRICE",
+          0.558
+        ],
+        [
+          "valuation",
+          0.477
+        ],
+        [
+          "BOOK_TO_PRICE",
+          0.476
+        ],
+        [
+          "WS02-PACC",
+          0.41
+        ]
+      ]
+    }
+  }
+}

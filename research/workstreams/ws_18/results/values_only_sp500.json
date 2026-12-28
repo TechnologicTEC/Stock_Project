@@ -1,0 +1,222 @@
+{
+  "what_it_is": "WS-18's two entries measured from values alone, by the rule in values_only.py; no return is read",
+  "index": "sp500",
+  "commit": "6b0fa5ab400125342a58e970446549e5bb3f05d8",
+  "tables": {
+    "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+    "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+    "market_caps": "7c14a143569fce316b1cfe377898f90b785df8072ab1958471846e4b72bb0652",
+    "sic_codes": "7c14a143569fce316b1cfe377898f90b785df8072ab1958471846e4b72bb0652",
+    "spy_closes": {
+      "name": "spy_closes",
+      "file": "SPY.json",
+      "sha256": "96a28b28a910bc9f68962448dcf25808dea15db68727387cd32ed33291336ddc",
+      "rows": 2743,
+      "limit": "SPY's closes are total-return closes: its dividends are in it, and a feature's own closes (split-adjusted) have none in them. An adjusted close is moved by every later dividend, so a feature reads the changes of this series and never its level"
+    },
+    "control_table": "3a456e21e8eedda566968066f71106cf90cf4a6b56a6e8f7a04b30aaddf07119"
+  },
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "member_months": 50953,
+  "month_made_twice_and_equal": "2021-01",
+  "coverage": {
+    "WS18-RDM": {
+      "of_all_members": 30.2,
+      "by_year": {
+        "2016": 25.3,
+        "2017": 27.6,
+        "2018": 28.2,
+        "2019": 29.9,
+        "2020": 30.3,
+        "2021": 31.8,
+        "2022": 32.6,
+        "2023": 33.3,
+        "2024": 36.0
+      },
+      "by_sector": {
+        "Banks / Financials": 0.0,
+        "Biotech / Pharma": 88.9,
+        "Energy": 16.3,
+        "General": 20.2,
+        "Healthcare Services": 49.0,
+        "Industrials / Materials": 36.9,
+        "Real Estate / REITs": 0.0,
+        "Retail / Consumer": 16.7,
+        "Technology / Software": 73.4,
+        "Telecom / Media": 5.4,
+        "Utilities": 3.1,
+        "none": 11.6
+      },
+      "names_in_the_middle_month": 149,
+      "first_month": "2016-02",
+      "months_with_a_value": 100,
+      "months_with_20_names": 100,
+      "enough": true
+    },
+    "WS18-OCFP": {
+      "of_all_members": 73.0,
+      "by_year": {
+        "2016": 66.7,
+        "2017": 69.7,
+        "2018": 68.1,
+        "2019": 71.0,
+        "2020": 75.4,
+        "2021": 76.4,
+        "2022": 76.7,
+        "2023": 77.7,
+        "2024": 78.4
+      },
+      "by_sector": {
+        "Banks / Financials": 0.0,
+        "Biotech / Pharma": 92.3,
+        "Energy": 90.2,
+        "General": 94.6,
+        "Healthcare Services": 78.0,
+        "Industrials / Materials": 92.4,
+        "Real Estate / REITs": 0.0,
+        "Retail / Consumer": 89.8,
+        "Technology / Software": 92.5,
+        "Telecom / Media": 64.7,
+        "Utilities": 94.9,
+        "none": 11.6
+      },
+      "names_in_the_middle_month": 381,
+      "first_month": "2016-02",
+      "months_with_a_value": 100,
+      "months_with_20_names": 100,
+      "enough": true
+    },
+    "WS18-ALL": {
+      "of_all_members": 74.0,
+      "by_year": {
+        "2016": 67.7,
+        "2017": 72.3,
+        "2018": 70.0,
+        "2019": 72.3,
+        "2020": 75.9,
+        "2021": 76.7,
+        "2022": 76.9,
+        "2023": 78.3,
+        "2024": 78.8
+      },
+      "by_sector": {
+        "Banks / Financials": 0.0,
+        "Biotech / Pharma": 96.5,
+        "Energy": 90.2,
+        "General": 94.6,
+        "Healthcare Services": 79.2,
+        "Industrials / Materials": 94.0,
+        "Real Estate / REITs": 0.0,
+        "Retail / Consumer": 90.6,
+        "Technology / Software": 94.5,
+        "Telecom / Media": 64.7,
+        "Utilities": 95.0,
+        "none": 11.6
+      },
+      "names_in_the_middle_month": 384,
+      "first_month": "2016-02",
+      "months_with_a_value": 100,
+      "months_with_20_names": 100,
+      "enough": true
+    }
+  },
+  "why_blank": {
+    "WS18-RDM": {
+      "no figure in date": 32096,
+      "a property trust": 2953,
+      "no market cap": 529
+    },
+    "WS18-OCFP": {
+      "a bank, an insurer or a property company": 9981,
+      "no figure in date": 2091,
+      "no market cap": 1703
+    }
+  },
+  "research_spending_by_tag_pct": {
+    "ResearchAndDevelopmentExpense": 88.8,
+    "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost": 11.2
+  },
+  "alike": {
+    "WS18-RDM": {
+      "valuation": 0.5103565271327831,
+      "growth": -0.020479621000854795,
+      "profitability": -0.06402281140034258,
+      "momentum": -0.18297705272425321,
+      "EARNINGS_TO_PRICE": 0.21418958991669512,
+      "BOOK_TO_PRICE": 0.15455799972461412,
+      "SALES_TO_PRICE": 0.16465827350192658,
+      "WS02-GPA": 0.03157966168085101,
+      "WS02-NOA": 0.18841534405824878,
+      "WS02-INVCH": 0.025599480563340955,
+      "WS02-PACC": 0.13810980786767713,
+      "WS02-ACCR": -0.004163233636917847,
+      "WS02-CFOA": -0.016495493782543554,
+      "WS02-DGPA": 0.002816424765290522,
+      "WS02-ALL": 0.08471912143451409,
+      "WS06-BOLL": 0.052118370164232576,
+      "WS06-GOLDEN": -0.14122738001573565,
+      "WS06-HIGH52": -0.20521584274601384,
+      "WS06-INDMOM": 0.08213021452337435,
+      "WS06-LOWIVOL": -0.12185649309369091,
+      "WS06-LOWVOL": -0.22826047078907474,
+      "WS06-MACD": 0.010804586347492203,
+      "WS06-RESMOM": -0.06458338079988966,
+      "WS06-REV1M": 0.052764784164349064,
+      "WS06-REVIND": 0.05007066052227343,
+      "WS06-RSI": 0.07918821056044709,
+      "WS06-SEASON": -0.031636322479361156,
+      "WS06-STEADY": -0.23668195193718572
+    },
+    "WS18-OCFP": {
+      "valuation": 0.5270995517574519,
+      "growth": -0.10764214278722666,
+      "profitability": -0.244272229978532,
+      "momentum": -0.2586497119345243,
+      "EARNINGS_TO_PRICE": 0.614715614173444,
+      "BOOK_TO_PRICE": 0.5324434911844526,
+      "SALES_TO_PRICE": 0.634355396941937,
+      "WS02-GPA": -0.19423579113485495,
+      "WS02-NOA": -0.02257800834972555,
+      "WS02-INVCH": 0.24695449914620982,
+      "WS02-PACC": 0.45279097852684,
+      "WS02-ACCR": 0.3113885171608752,
+      "WS02-CFOA": 0.001311607689689701,
+      "WS02-DGPA": 0.006502936817032999,
+      "WS02-ALL": 0.22158019728764033,
+      "WS06-BOLL": 0.08956508364339495,
+      "WS06-GOLDEN": -0.2454890270295615,
+      "WS06-HIGH52": -0.2806451740052755,
+      "WS06-INDMOM": -0.1840132601046233,
+      "WS06-LOWIVOL": -0.176369270832392,
+      "WS06-LOWVOL": -0.09691518293937412,
+      "WS06-MACD": -0.003059665302587746,
+      "WS06-RESMOM": -0.09431643746738017,
+      "WS06-REV1M": 0.09675145440017961,
+      "WS06-REVIND": 0.07905857835520613,
+      "WS06-RSI": 0.1376413013018963,
+      "WS06-SEASON": -0.08765968383951413,
+      "WS06-STEADY": -0.24835253578464583
+    }
+  },
+  "alike_among_themselves": {
+    "WS18-RDM": {
+      "WS18-RDM": 1.0,
+      "WS18-OCFP": 0.2648350046486383,
+      "WS18-ALL": 0.8223599755890421
+    },
+    "WS18-OCFP": {
+      "WS18-RDM": 0.2648350046486383,
+      "WS18-OCFP": 1.0,
+      "WS18-ALL": 0.8960222447133697
+    },
+    "WS18-ALL": {
+      "WS18-RDM": 0.8223599755890421,
+      "WS18-OCFP": 0.8960222447133697,
+      "WS18-ALL": 1.0
+    }
+  }
+}
