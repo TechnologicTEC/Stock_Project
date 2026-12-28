@@ -2754,3 +2754,13 @@ Each also skipped 3. All are under the five-minute line.
 
 **Waiting on the owner**
 - Nothing in this work. The second half waits for the lab's own copy of the stock lists and the moved engine pin, both on `main`.
+
+## 2026-12-28 · Lead · THE RETURNS, PART B, SECOND HALF: rulings L1 to L5, recorded before any is carried out (written from 5:09pm NZ, from the clock)
+
+On arrival: `lead/returns` at `e54a914` with a clean working copy, pull request 17 merged on `main` (`a90b8ed`), and no other program using the data folder. The rulings (project decisions, 28 Dec 2026):
+
+> L1. The seventh build may change these names alone. By rulings J and O: CPAY, GXO, JBHT, PCG, RGA, PR, AA, GNW and DLTR, in the months listed. By the returns: CBSH, TR, MDC, CHTR, DWDP and AIV. The script that records the tables' hashes gets a new rule: the counts that move are the ones the row-by-row comparison explains by name, and nothing else. Any other changed row stops the build.
+> L2. Permian's blank months stay blank, as ruling J says. The full count was read in a report of May 2024, which nobody had in February.
+> L3. The old control table and its result are renamed and kept. Every changed row of the new one has a named cause: a ruled day of the returns, UAA's closes, or a market cap changed since 12 Dec 2026. One without a cause stops the work.
+> L4. The bound takes the 57 ruled days and UAA, with the lab's return before and after each fix, and counts the places really moved. Where a feature's own move is not known, it is taken as end to end, as before. If any verdict could still change, write the result, run no entry again, and stop before any push.
+> L5. The watchlist's one rule. An entry of WS-06, WS-02 or WS-18 goes on the watchlist only if all of these hold, read from its recorded reports: it was not promoted; its mean IC is on the predicted side in discovery, in validation, in the incremental row and in the S&P 400; and its S&P 500 headline t is at or above the one-sided 5% value of Student's t at its own months. Being on it gives no second run, no place in the score, the site or a bot, and no claim. It names what to look at first if the search opens again. The rule was written when the 21 results of WS-06 and WS-02 were known and those of WS-18 were not, and that is said beside it. It is applied once, in the closing report, and not here.
