@@ -166,3 +166,17 @@ Those of over 4,000 also skipped 3. All are under the five-minute line. This com
 **Not done, since the work stops at a check that fails**: the measures from values alone, and the registration. The program's count of tests is still 62. No feature was built, no entry or gate run, no return read, no IC worked out, no call made to Alpaca, nothing pushed.
 
 **Waiting on the owner**: a ruling on the second check.
+
+The hand-over's commit was `a7e0807`.
+
+## 2026-12-29 · Three more rulings, word for word, before anything is done under them (8:49am NZ, from the clock)
+
+On arrival: the working copy clean at `a7e0807`, `main` still at `c975192`, which the branch holds, and no other program using the data folder.
+
+- F15. WS18-NSI's definition gains one condition, before any return is read: each of its two counts must be borne out by the average share count in the report that first gave it. The average is us-gaap WeightedAverageNumberOfSharesOutstandingBasic, over the shortest period in that report that ends nearest to the count's day, as first filed. Only splits in effect by the count's day are put into the average. If the larger of the two is more than 1.15 times the smaller, the value is blank, and no other item is tried. A count whose report gives no average stands, and how many do is reported. Two versions are measured on the sixty values already held to filings:
+  - Version 1: as above.
+  - Version 2: the same, but a count also stands where the lab's list of deals has a deal with an S-4 completed between the first day of the average's period and the count's day.
+
+  The version used is the one that blanks all five wrong values and keeps the most of the fifty-five right ones; if they are equal, version 1. If neither blanks all five, WS18-NSI is dropped. The 1.15 is not moved. No other repair is made.
+- F16. With the version chosen, the second check is made again by ruling F13's rule: the ten largest values above zero in each index, one for each company. A value already held to its filings keeps its verdict. Reports that are missing may be pulled without asking again, at most 40 calls, as ruling F14 allows. At least eight of the ten must be held to a filing, and no more than two may be wrong, in each index. If it does not pass, WS18-NSI is dropped and not replaced, by ruling F2, and nothing more is tried. The first check stands.
+- F17. If WS18-NSI is dropped, the work goes on without another ruling: WS18-ALL is of the other two, as Section 6 of the design says. If only one entry is left, stop.
