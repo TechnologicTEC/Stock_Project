@@ -1,0 +1,1153 @@
+{
+  "what_it_is": "the check of the share counts by the rule in share_counts.py; no return is read",
+  "commit": "8b49f103db4d3289e0a6e4348f2f2642daf64efd",
+  "what_follows": {
+    "goes on": true,
+    "fewer than fifteen held": [],
+    "more than five wrong": []
+  },
+  "counted": {
+    "sp500": {
+      "right": 20
+    },
+    "sp400": {
+      "right": 20
+    }
+  },
+  "reports_missing": {
+    "sp500": 0,
+    "sp400": 0,
+    "both_together_each_once": 0
+  },
+  "missing": [],
+  "values": {
+    "sp500": [
+      {
+        "number": 1,
+        "key": "CTRA",
+        "value": -0.9906591954508928,
+        "before_period_end": "2021-07-28",
+        "period_end": "2022-08-02",
+        "report_now": {
+          "accession": "0000858470-22-000032",
+          "form": "10-Q",
+          "filed": "2022-08-03",
+          "as_filed": 795595177.0,
+          "main_document": "cog-20220630.htm",
+          "bytes": 8282047,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000858470-21-000049",
+          "form": "10-Q",
+          "filed": "2021-07-30",
+          "as_filed": 399664181.0,
+          "main_document": "cog-20210630.htm",
+          "bytes": 5958378,
+          "on_disk": []
+        },
+        "filing_before": 399664181.0,
+        "filing_now": 795595177.0,
+        "verdict": "right"
+      },
+      {
+        "number": 2,
+        "key": "WAB",
+        "value": -0.9843148319832951,
+        "before_period_end": "2019-02-20",
+        "period_end": "2020-02-14",
+        "report_now": {
+          "accession": "0001628280-20-002098",
+          "form": "10-K",
+          "filed": "2020-02-24",
+          "as_filed": 191711224.0,
+          "main_document": "wab-20191231.htm",
+          "bytes": 27900284,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001628280-19-002095",
+          "form": "10-K",
+          "filed": "2019-02-27",
+          "as_filed": 96613310.0,
+          "main_document": "wab1231201810k.htm",
+          "bytes": 22538355,
+          "on_disk": []
+        },
+        "filing_before": 96613310.0,
+        "filing_now": 191711224.0,
+        "verdict": "right"
+      },
+      {
+        "number": 3,
+        "key": "WAB",
+        "value": -0.983983740983512,
+        "before_period_end": "2018-10-24",
+        "period_end": "2019-10-25",
+        "report_now": {
+          "accession": "0001628280-19-013038",
+          "form": "10-Q",
+          "filed": "2019-11-01",
+          "as_filed": 191682482.0,
+          "main_document": "wab-20190930x10q.htm",
+          "bytes": 14267771,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001628280-18-013088",
+          "form": "10-Q",
+          "filed": "2018-10-30",
+          "as_filed": 96614946.0,
+          "main_document": "wab-20180930x10q.htm",
+          "bytes": 13214418,
+          "on_disk": []
+        },
+        "filing_before": 96614946.0,
+        "filing_now": 191682482.0,
+        "verdict": "right"
+      },
+      {
+        "number": 4,
+        "key": "LUMN",
+        "value": -0.9657846806475899,
+        "before_period_end": "2017-04-27",
+        "period_end": "2018-05-04",
+        "report_now": {
+          "accession": "0000018926-18-000020",
+          "form": "10-Q",
+          "filed": "2018-05-10",
+          "as_filed": 1078846346.0,
+          "main_document": "ctl2018033110q.htm",
+          "bytes": 7978146,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000018926-17-000023",
+          "form": "10-Q",
+          "filed": "2017-05-05",
+          "as_filed": 548812063.0,
+          "main_document": "ctl2017033110q.htm",
+          "bytes": 6261369,
+          "on_disk": []
+        },
+        "filing_before": 548812063.0,
+        "filing_now": 1078846346.0,
+        "verdict": "right"
+      },
+      {
+        "number": 5,
+        "key": "LUMN",
+        "value": -0.9652566434582095,
+        "before_period_end": "2017-07-27",
+        "period_end": "2018-08-03",
+        "report_now": {
+          "accession": "0000018926-18-000023",
+          "form": "10-Q",
+          "filed": "2018-08-09",
+          "as_filed": 1080123279.0,
+          "main_document": "ctl2018063010q.htm",
+          "bytes": 10222683,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000018926-17-000055",
+          "form": "10-Q",
+          "filed": "2017-08-07",
+          "as_filed": 549609275.0,
+          "main_document": "ctl2017063010q.htm",
+          "bytes": 8334067,
+          "on_disk": []
+        },
+        "filing_before": 549609275.0,
+        "filing_now": 1080123279.0,
+        "verdict": "right"
+      },
+      {
+        "number": 6,
+        "key": "LUMN",
+        "value": -0.9573908305614133,
+        "before_period_end": "2017-02-16",
+        "period_end": "2018-02-16",
+        "report_now": {
+          "accession": "0000018926-18-000012",
+          "form": "10-K",
+          "filed": "2018-03-01",
+          "as_filed": 1069861684.0,
+          "main_document": "ctl2017123110k.htm",
+          "bytes": 22262866,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000018926-17-000013",
+          "form": "10-K",
+          "filed": "2017-02-23",
+          "as_filed": 546575404.0,
+          "main_document": "ctl2016123110k.htm",
+          "bytes": 18460592,
+          "on_disk": []
+        },
+        "filing_before": 546575404.0,
+        "filing_now": 1069861684.0,
+        "verdict": "right"
+      },
+      {
+        "number": 7,
+        "key": "LUMN",
+        "value": -0.9554095843295274,
+        "before_period_end": "2016-10-27",
+        "period_end": "2017-11-02",
+        "report_now": {
+          "accession": "0000018926-17-000074",
+          "form": "10-Q",
+          "filed": "2017-11-09",
+          "as_filed": 1069003333.0,
+          "main_document": "ctl2017093010q.htm",
+          "bytes": 8907995,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000018926-16-000070",
+          "form": "10-Q",
+          "filed": "2016-11-04",
+          "as_filed": 546690239.0,
+          "main_document": "ctl2016093010q.htm",
+          "bytes": 7501528,
+          "on_disk": []
+        },
+        "filing_before": 546690239.0,
+        "filing_now": 1069003333.0,
+        "verdict": "right"
+      },
+      {
+        "number": 8,
+        "key": "WAB",
+        "value": -0.9520925254386826,
+        "before_period_end": "2018-07-25",
+        "period_end": "2019-07-29",
+        "report_now": {
+          "accession": "0001628280-19-009750",
+          "form": "10-Q",
+          "filed": "2019-08-01",
+          "as_filed": 188155130.0,
+          "main_document": "wab-20190630x10q.htm",
+          "bytes": 14665181,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001628280-18-009841",
+          "form": "10-Q",
+          "filed": "2018-07-31",
+          "as_filed": 96386379.0,
+          "main_document": "wab-20180630x10q.htm",
+          "bytes": 86094174,
+          "on_disk": []
+        },
+        "filing_before": 96386379.0,
+        "filing_now": 188155130.0,
+        "verdict": "right"
+      },
+      {
+        "number": 9,
+        "key": "OKE",
+        "value": -0.9490659509809161,
+        "before_period_end": "2017-04-24",
+        "period_end": "2018-04-23",
+        "report_now": {
+          "accession": "0001039684-18-000034",
+          "form": "10-Q",
+          "filed": "2018-05-02",
+          "as_filed": 411076188.0,
+          "main_document": "oke-2018331x10q.htm",
+          "bytes": 15527927,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001039684-17-000045",
+          "form": "10-Q",
+          "filed": "2017-05-03",
+          "as_filed": 210909327.0,
+          "main_document": "oke-2017331x10q.htm",
+          "bytes": 25243450,
+          "on_disk": []
+        },
+        "filing_before": 210909327.0,
+        "filing_now": 411076188.0,
+        "verdict": "right"
+      },
+      {
+        "number": 10,
+        "key": "OKE",
+        "value": -0.9483701922765319,
+        "before_period_end": "2017-02-21",
+        "period_end": "2018-02-22",
+        "report_now": {
+          "accession": "0001039684-18-000021",
+          "form": "10-K",
+          "filed": "2018-02-27",
+          "as_filed": 410634227.0,
+          "main_document": "oke10-k2017.htm",
+          "bytes": 33567472,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001039684-17-000019",
+          "form": "10-K",
+          "filed": "2017-02-28",
+          "as_filed": 210757806.0,
+          "main_document": "oke10-k2016.htm",
+          "bytes": 22097258,
+          "on_disk": []
+        },
+        "filing_before": 210757806.0,
+        "filing_now": 410634227.0,
+        "verdict": "right"
+      },
+      {
+        "number": 11,
+        "key": "LIN",
+        "value": -0.9247093577622082,
+        "before_period_end": "2017-09-30",
+        "period_end": "2018-09-30",
+        "report_now": {
+          "accession": "0001707925-18-000033",
+          "form": "10-Q",
+          "filed": "2018-11-09",
+          "as_filed": 551054569.0,
+          "main_document": "lindeplcq3201810q.htm",
+          "bytes": 3606437,
+          "on_disk": [
+            "filings_read/CIK0001707925_0001707925-18-000033_lindeplcq3201810q.htm"
+          ]
+        },
+        "report_before": {
+          "accession": "0000884905-17-000072",
+          "form": "10-Q",
+          "filed": "2017-10-26",
+          "as_filed": 286305341.0,
+          "main_document": "px-q3201710q.htm",
+          "bytes": 10098702,
+          "on_disk": []
+        },
+        "filing_before": 287907000.0,
+        "filing_now": 551055000.0,
+        "verdict": "right"
+      },
+      {
+        "number": 12,
+        "key": "GPN",
+        "value": -0.9099240933485657,
+        "before_period_end": "2019-07-25",
+        "period_end": "2020-07-26",
+        "report_now": {
+          "accession": "0001123360-20-000028",
+          "form": "10-Q",
+          "filed": "2020-08-03",
+          "as_filed": 299243280.0,
+          "main_document": "gpn20200630-10q.htm",
+          "bytes": 9505238,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001123360-19-000022",
+          "form": "10-Q",
+          "filed": "2019-07-30",
+          "as_filed": 156678101.0,
+          "main_document": "gpn20190630-10q.htm",
+          "bytes": 9523753,
+          "on_disk": []
+        },
+        "filing_before": 156678101.0,
+        "filing_now": 299243280.0,
+        "verdict": "right"
+      },
+      {
+        "number": 13,
+        "key": "FIS",
+        "value": -0.90907210874587,
+        "before_period_end": "2019-04-29",
+        "period_end": "2020-05-06",
+        "report_now": {
+          "accession": "0001136893-20-000111",
+          "form": "10-Q",
+          "filed": "2020-05-07",
+          "as_filed": 617833816.0,
+          "main_document": "fis-20200331.htm",
+          "bytes": 14979885,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001136893-19-000024",
+          "form": "10-Q",
+          "filed": "2019-04-30",
+          "as_filed": 323630424.0,
+          "main_document": "fis-10xq03x31x2019.htm",
+          "bytes": 6207136,
+          "on_disk": []
+        },
+        "filing_before": 323630424.0,
+        "filing_now": 617833816.0,
+        "verdict": "right"
+      },
+      {
+        "number": 14,
+        "key": "FIS",
+        "value": -0.9085857468906349,
+        "before_period_end": "2019-02-19",
+        "period_end": "2020-02-19",
+        "report_now": {
+          "accession": "0001136893-20-000032",
+          "form": "10-K",
+          "filed": "2020-02-20",
+          "as_filed": 616321624.0,
+          "main_document": "a10-k2019.htm",
+          "bytes": 19085182,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001136893-19-000008",
+          "form": "10-K",
+          "filed": "2019-02-21",
+          "as_filed": 322920584.0,
+          "main_document": "a10-k2018.htm",
+          "bytes": 14124953,
+          "on_disk": []
+        },
+        "filing_before": 322920584.0,
+        "filing_now": 616321624.0,
+        "verdict": "right"
+      },
+      {
+        "number": 15,
+        "key": "LHX",
+        "value": -0.9031304245573943,
+        "before_period_end": "2018-08-24",
+        "period_end": "2019-08-16",
+        "report_now": {
+          "accession": "0000202058-19-000090",
+          "form": "10-K",
+          "filed": "2019-08-22",
+          "as_filed": 223280849.0,
+          "main_document": "hrs628201910-k.htm",
+          "bytes": 25420478,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000202058-18-000063",
+          "form": "10-K",
+          "filed": "2018-08-27",
+          "as_filed": 117322936.0,
+          "main_document": "hrs629201810-k.htm",
+          "bytes": 18173432,
+          "on_disk": []
+        },
+        "filing_before": 117322936.0,
+        "filing_now": 223280849.0,
+        "verdict": "right"
+      },
+      {
+        "number": 16,
+        "key": "GPN",
+        "value": -0.9029215617502141,
+        "before_period_end": "2019-04-30",
+        "period_end": "2020-05-01",
+        "report_now": {
+          "accession": "0001123360-20-000020",
+          "form": "10-Q",
+          "filed": "2020-05-06",
+          "as_filed": 299105721.0,
+          "main_document": "gpn20200331-10q.htm",
+          "bytes": 8031992,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001123360-19-000016",
+          "form": "10-Q",
+          "filed": "2019-05-02",
+          "as_filed": 157182370.0,
+          "main_document": "gpn20190331-10q.htm",
+          "bytes": 7031264,
+          "on_disk": []
+        },
+        "filing_before": 157182370.0,
+        "filing_now": 299105721.0,
+        "verdict": "right"
+      },
+      {
+        "number": 17,
+        "key": "GPN",
+        "value": -0.9011484619637162,
+        "before_period_end": "2019-02-19",
+        "period_end": "2020-02-19",
+        "report_now": {
+          "accession": "0001123360-20-000009",
+          "form": "10-K",
+          "filed": "2020-02-21",
+          "as_filed": 299627279.0,
+          "main_document": "gpn20191231-10k.htm",
+          "bytes": 17818975,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001123360-19-000008",
+          "form": "10-K",
+          "filed": "2019-02-21",
+          "as_filed": 157603304.0,
+          "main_document": "gpn20181231-10k.htm",
+          "bytes": 16014046,
+          "on_disk": []
+        },
+        "filing_before": 157603304.0,
+        "filing_now": 299627279.0,
+        "verdict": "right"
+      },
+      {
+        "number": 18,
+        "key": "GPN",
+        "value": -0.8996457824617995,
+        "before_period_end": "2018-10-28",
+        "period_end": "2019-10-27",
+        "report_now": {
+          "accession": "0001123360-19-000034",
+          "form": "10-Q",
+          "filed": "2019-10-31",
+          "as_filed": 300548018.0,
+          "main_document": "gpn20190930-10q.htm",
+          "bytes": 13121186,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001123360-18-000042",
+          "form": "10-Q",
+          "filed": "2018-10-30",
+          "as_filed": 158212663.0,
+          "main_document": "gpn20180930-10q.htm",
+          "bytes": 7531312,
+          "on_disk": []
+        },
+        "filing_before": 158212663.0,
+        "filing_now": 300548018.0,
+        "verdict": "right"
+      },
+      {
+        "number": 19,
+        "key": "LHX",
+        "value": -0.8788603453249912,
+        "before_period_end": "2018-10-19",
+        "period_end": "2019-10-25",
+        "report_now": {
+          "accession": "0000202058-19-000103",
+          "form": "10-Q",
+          "filed": "2019-10-31",
+          "as_filed": 221064649.0,
+          "main_document": "l3harris927201910-qstub.htm",
+          "bytes": 13199046,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000202058-18-000106",
+          "form": "10-Q",
+          "filed": "2018-10-26",
+          "as_filed": 117658904.0,
+          "main_document": "hrsq1fy1910-q.htm",
+          "bytes": 7448419,
+          "on_disk": []
+        },
+        "filing_before": 117658904.0,
+        "filing_now": 221064649.0,
+        "verdict": "right"
+      },
+      {
+        "number": 20,
+        "key": "FIS",
+        "value": -0.8767093818457032,
+        "before_period_end": "2018-10-29",
+        "period_end": "2019-11-04",
+        "report_now": {
+          "accession": "0001136893-19-000192",
+          "form": "10-Q",
+          "filed": "2019-11-05",
+          "as_filed": 614600305.0,
+          "main_document": "fis-10xq09x30x2019.htm",
+          "bytes": 11804476,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001136893-18-000058",
+          "form": "10-Q",
+          "filed": "2018-10-30",
+          "as_filed": 327488268.0,
+          "main_document": "fis-10xq09x30x2018.htm",
+          "bytes": 11145437,
+          "on_disk": []
+        },
+        "filing_before": 327488268.0,
+        "filing_now": 614600305.0,
+        "verdict": "right"
+      }
+    ],
+    "sp400": [
+      {
+        "number": 1,
+        "key": "WBS",
+        "value": -0.9890420644002412,
+        "before_period_end": "2021-02-19",
+        "period_end": "2022-02-18",
+        "report_now": {
+          "accession": "0000801337-22-000011",
+          "form": "10-K",
+          "filed": "2022-02-25",
+          "as_filed": 179590244.0,
+          "main_document": "wbs-20211231.htm",
+          "bytes": 30102607,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000801337-21-000011",
+          "form": "10-K",
+          "filed": "2021-02-26",
+          "as_filed": 90289817.0,
+          "main_document": "wbs-20201231.htm",
+          "bytes": 29880832,
+          "on_disk": []
+        },
+        "filing_before": 90289817.0,
+        "filing_now": 179590244.0,
+        "verdict": "right"
+      },
+      {
+        "number": 2,
+        "key": "PR",
+        "value": -0.9853956679989219,
+        "before_period_end": "2022-07-31",
+        "period_end": "2023-07-31",
+        "report_now": {
+          "accession": "0001658566-23-000079",
+          "form": "10-Q",
+          "filed": "2023-08-03",
+          "as_filed": 565955410.0,
+          "main_document": "cdev-20230630.htm",
+          "bytes": 9832300,
+          "on_disk": [
+            "filings_read/CIK0001658566_0001658566-23-000079_cdev-20230630.htm"
+          ]
+        },
+        "report_before": {
+          "accession": "0001658566-22-000093",
+          "form": "10-Q",
+          "filed": "2022-08-04",
+          "as_filed": 285059255.0,
+          "main_document": "cdev-20220630.htm",
+          "bytes": 8396224,
+          "on_disk": []
+        },
+        "filing_before": 297060000.0,
+        "filing_now": 570078934.0,
+        "verdict": "right"
+      },
+      {
+        "number": 3,
+        "key": "MODG",
+        "value": -0.9750976504484568,
+        "before_period_end": "2020-09-30",
+        "period_end": "2021-09-30",
+        "report_now": {
+          "accession": "0000837465-21-000009",
+          "form": "10-Q",
+          "filed": "2021-11-09",
+          "as_filed": 186013802.0,
+          "main_document": "ely-20210930.htm",
+          "bytes": 15824817,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000837465-20-000016",
+          "form": "10-Q",
+          "filed": "2020-11-09",
+          "as_filed": 94179547.0,
+          "main_document": "ely-2020930x10q.htm",
+          "bytes": 12445121,
+          "on_disk": []
+        },
+        "filing_before": 94179547.0,
+        "filing_now": 186013802.0,
+        "verdict": "right"
+      },
+      {
+        "number": 4,
+        "key": "MODG",
+        "value": -0.9746164290502914,
+        "before_period_end": "2020-06-30",
+        "period_end": "2021-06-30",
+        "report_now": {
+          "accession": "0000837465-21-000007",
+          "form": "10-Q",
+          "filed": "2021-08-09",
+          "as_filed": 185936881.0,
+          "main_document": "ely-20210630.htm",
+          "bytes": 15783633,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000837465-20-000014",
+          "form": "10-Q",
+          "filed": "2020-08-07",
+          "as_filed": 94163544.0,
+          "main_document": "ely-2020630x10q.htm",
+          "bytes": 11972695,
+          "on_disk": []
+        },
+        "filing_before": 94163544.0,
+        "filing_now": 185936881.0,
+        "verdict": "right"
+      },
+      {
+        "number": 5,
+        "key": "WBS",
+        "value": -0.9696870014214857,
+        "before_period_end": "2021-04-30",
+        "period_end": "2022-04-29",
+        "report_now": {
+          "accession": "0000801337-22-000031",
+          "form": "10-Q",
+          "filed": "2022-05-13",
+          "as_filed": 178099467.0,
+          "main_document": "wbs-20220331.htm",
+          "bytes": 22199486,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000801337-21-000019",
+          "form": "10-Q",
+          "filed": "2021-05-06",
+          "as_filed": 90420187.0,
+          "main_document": "wbs-20210331.htm",
+          "bytes": 21139929,
+          "on_disk": []
+        },
+        "filing_before": 90420187.0,
+        "filing_now": 178099467.0,
+        "verdict": "right"
+      },
+      {
+        "number": 6,
+        "key": "MODG",
+        "value": -0.9650214569982452,
+        "before_period_end": "2021-01-31",
+        "period_end": "2022-01-31",
+        "report_now": {
+          "accession": "0000837465-22-000005",
+          "form": "10-K",
+          "filed": "2022-03-01",
+          "as_filed": 185187055.0,
+          "main_document": "ely-20211231.htm",
+          "bytes": 21561094,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000837465-21-000003",
+          "form": "10-K",
+          "filed": "2021-03-01",
+          "as_filed": 94241747.0,
+          "main_document": "ely-20201231.htm",
+          "bytes": 17544064,
+          "on_disk": []
+        },
+        "filing_before": 94241747.0,
+        "filing_now": 185187055.0,
+        "verdict": "right"
+      },
+      {
+        "number": 7,
+        "key": "MODG",
+        "value": -0.9623407805021589,
+        "before_period_end": "2020-03-31",
+        "period_end": "2021-03-31",
+        "report_now": {
+          "accession": "0000837465-21-000005",
+          "form": "10-Q",
+          "filed": "2021-05-10",
+          "as_filed": 184671923.0,
+          "main_document": "ely-20210331.htm",
+          "bytes": 13512208,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000837465-20-000010",
+          "form": "10-Q",
+          "filed": "2020-05-11",
+          "as_filed": 94107978.0,
+          "main_document": "ely-2020331x10q.htm",
+          "bytes": 10013513,
+          "on_disk": []
+        },
+        "filing_before": 94107978.0,
+        "filing_now": 184671923.0,
+        "verdict": "right"
+      },
+      {
+        "number": 8,
+        "key": "MODG",
+        "value": -0.9464113596252819,
+        "before_period_end": "2020-12-31",
+        "period_end": "2021-12-31",
+        "report_now": {
+          "accession": "0000837465-22-000005",
+          "form": "10-K",
+          "filed": "2022-03-01",
+          "as_filed": 186171615.0,
+          "main_document": "ely-20211231.htm",
+          "bytes": 21561094,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000837465-22-000005",
+          "form": "10-K",
+          "filed": "2022-03-01",
+          "as_filed": 95648648.0,
+          "main_document": "ely-20211231.htm",
+          "bytes": 21561094,
+          "on_disk": []
+        },
+        "filing_before": 94241747.0,
+        "filing_now": 185187055.0,
+        "verdict": "right"
+      },
+      {
+        "number": 9,
+        "key": "SYNH",
+        "value": -0.9451204310387851,
+        "before_period_end": "2016-09-30",
+        "period_end": "2017-09-30",
+        "report_now": {
+          "accession": "0001610950-17-000059",
+          "form": "10-Q",
+          "filed": "2017-11-09",
+          "as_filed": 104219471.0,
+          "main_document": "q32017form10-qdocument.htm",
+          "bytes": 11884032,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001610950-16-000060",
+          "form": "10-Q",
+          "filed": "2016-10-31",
+          "as_filed": 53579958.0,
+          "main_document": "q32016form10-qdocument.htm",
+          "bytes": 5856911,
+          "on_disk": []
+        },
+        "filing_before": 53579958.0,
+        "filing_now": 104219471.0,
+        "verdict": "right"
+      },
+      {
+        "number": 10,
+        "key": "WBS",
+        "value": -0.940933473025867,
+        "before_period_end": "2021-07-30",
+        "period_end": "2022-07-29",
+        "report_now": {
+          "accession": "0000801337-22-000040",
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "as_filed": 175833610.0,
+          "main_document": "wbs-20220630.htm",
+          "bytes": 24950592,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000801337-21-000026",
+          "form": "10-Q",
+          "filed": "2021-08-04",
+          "as_filed": 90592291.0,
+          "main_document": "wbs-20210630.htm",
+          "bytes": 23366413,
+          "on_disk": []
+        },
+        "filing_before": 90592291.0,
+        "filing_now": 175833610.0,
+        "verdict": "right"
+      },
+      {
+        "number": 11,
+        "key": "SYNH",
+        "value": -0.9367058214346804,
+        "before_period_end": "2017-02-21",
+        "period_end": "2018-02-21",
+        "report_now": {
+          "accession": "0001610950-18-000006",
+          "form": "10-K",
+          "filed": "2018-02-28",
+          "as_filed": 104584053.0,
+          "main_document": "a2017form10-k.htm",
+          "bytes": 16839452,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001610950-17-000005",
+          "form": "10-K",
+          "filed": "2017-02-28",
+          "as_filed": 54001001.0,
+          "main_document": "a2016form10-k.htm",
+          "bytes": 12220827,
+          "on_disk": []
+        },
+        "filing_before": 54001001.0,
+        "filing_now": 104584053.0,
+        "verdict": "right"
+      },
+      {
+        "number": 12,
+        "key": "WBS",
+        "value": -0.9209606668296026,
+        "before_period_end": "2021-12-31",
+        "period_end": "2022-12-31",
+        "report_now": {
+          "accession": "0000801337-23-000013",
+          "form": "10-K",
+          "filed": "2023-03-10",
+          "as_filed": 174007573.0,
+          "main_document": "wbs-20221231.htm",
+          "bytes": 34540577,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000801337-22-000011",
+          "form": "10-K",
+          "filed": "2022-02-25",
+          "as_filed": 90583621.0,
+          "main_document": "wbs-20211231.htm",
+          "bytes": 30102607,
+          "on_disk": []
+        },
+        "filing_before": 90584000.0,
+        "filing_now": 174008000.0,
+        "verdict": "right"
+      },
+      {
+        "number": 13,
+        "key": "WBS",
+        "value": -0.920874023208421,
+        "before_period_end": "2021-10-29",
+        "period_end": "2022-10-28",
+        "report_now": {
+          "accession": "0000801337-22-000046",
+          "form": "10-Q",
+          "filed": "2022-11-04",
+          "as_filed": 174009423.0,
+          "main_document": "wbs-20220930.htm",
+          "bytes": 25183434,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0000801337-21-000035",
+          "form": "10-Q",
+          "filed": "2021-11-03",
+          "as_filed": 90588670.0,
+          "main_document": "wbs-20210930.htm",
+          "bytes": 23554647,
+          "on_disk": []
+        },
+        "filing_before": 90588670.0,
+        "filing_now": 174009423.0,
+        "verdict": "right"
+      },
+      {
+        "number": 14,
+        "key": "MDR",
+        "value": -0.9096072694434442,
+        "before_period_end": "2018-02-16",
+        "period_end": "2019-02-21",
+        "report_now": {
+          "accession": "0001564590-19-003980",
+          "form": "10-K",
+          "filed": "2019-02-25",
+          "as_filed": 180796580.0,
+          "main_document": "mdr-10k_20181231.htm",
+          "bytes": 33819217,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001564590-18-002549",
+          "form": "10-K",
+          "filed": "2018-02-21",
+          "as_filed": 284032088.0,
+          "main_document": "mdr-10k_20171231.htm",
+          "bytes": 22948933,
+          "on_disk": []
+        },
+        "filing_before": 95299904.0,
+        "filing_now": 179799904.0,
+        "verdict": "right"
+      },
+      {
+        "number": 15,
+        "key": "MDR",
+        "value": -0.9075198314305518,
+        "before_period_end": "2017-10-30",
+        "period_end": "2018-10-26",
+        "report_now": {
+          "accession": "0001564590-18-025634",
+          "form": "10-Q",
+          "filed": "2018-10-30",
+          "as_filed": 180584114.0,
+          "main_document": "mdr-10q_20180930.htm",
+          "bytes": 18517838,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001564590-17-020633",
+          "form": "10-Q",
+          "filed": "2017-11-01",
+          "as_filed": 284008760.0,
+          "main_document": "mdr-10q_20170930.htm",
+          "bytes": 10565016,
+          "on_disk": []
+        },
+        "filing_before": 94669587.0,
+        "filing_now": 180584114.0,
+        "verdict": "right"
+      },
+      {
+        "number": 16,
+        "key": "MDR",
+        "value": -0.9072437535592431,
+        "before_period_end": "2017-07-21",
+        "period_end": "2018-07-27",
+        "report_now": {
+          "accession": "0001564590-18-018118",
+          "form": "10-Q",
+          "filed": "2018-07-31",
+          "as_filed": 180536768.0,
+          "main_document": "mdr-10q_20180630.htm",
+          "bytes": 17072775,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001564590-17-013890",
+          "form": "10-Q",
+          "filed": "2017-07-25",
+          "as_filed": 283975398.0,
+          "main_document": "mdr-10q_20170630.htm",
+          "bytes": 10640001,
+          "on_disk": []
+        },
+        "filing_before": 94658466.0,
+        "filing_now": 180536768.0,
+        "verdict": "right"
+      },
+      {
+        "number": 17,
+        "key": "MDR",
+        "value": -0.9061803815102117,
+        "before_period_end": "2018-04-20",
+        "period_end": "2019-04-25",
+        "report_now": {
+          "accession": "0001564590-19-013491",
+          "form": "10-Q",
+          "filed": "2019-04-29",
+          "as_filed": 181658808.0,
+          "main_document": "mdr-10q_20190331.htm",
+          "bytes": 18158198,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001564590-18-008803",
+          "form": "10-Q",
+          "filed": "2018-04-24",
+          "as_filed": 285899713.0,
+          "main_document": "mdr-10q_20180331.htm",
+          "bytes": 11119452,
+          "on_disk": []
+        },
+        "filing_before": 95299904.0,
+        "filing_now": 179799904.0,
+        "verdict": "right"
+      },
+      {
+        "number": 18,
+        "key": "SYNH",
+        "value": -0.8997001936439988,
+        "before_period_end": "2017-05-03",
+        "period_end": "2018-05-01",
+        "report_now": {
+          "accession": "0001610950-18-000019",
+          "form": "10-Q",
+          "filed": "2018-05-09",
+          "as_filed": 102781233.0,
+          "main_document": "q12018form10-qdocument.htm",
+          "bytes": 8604413,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001610950-17-000021",
+          "form": "10-Q",
+          "filed": "2017-05-10",
+          "as_filed": 54103923.0,
+          "main_document": "q12017form10-qdocument.htm",
+          "bytes": 4701600,
+          "on_disk": []
+        },
+        "filing_before": 54103923.0,
+        "filing_now": 102781233.0,
+        "verdict": "right"
+      },
+      {
+        "number": 19,
+        "key": "SYNH",
+        "value": -0.8988551738360948,
+        "before_period_end": "2017-07-20",
+        "period_end": "2018-07-26",
+        "report_now": {
+          "accession": "0001610950-18-000030",
+          "form": "10-Q",
+          "filed": "2018-08-02",
+          "as_filed": 102882326.0,
+          "main_document": "q2_2018form10-qdocument.htm",
+          "bytes": 14667199,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001610950-17-000037",
+          "form": "10-Q",
+          "filed": "2017-07-27",
+          "as_filed": 54181239.0,
+          "main_document": "q22017form10-qdocument.htm",
+          "bytes": 5469255,
+          "on_disk": []
+        },
+        "filing_before": 54181239.0,
+        "filing_now": 102882326.0,
+        "verdict": "right"
+      },
+      {
+        "number": 20,
+        "key": "ETRN",
+        "value": -0.8859198534862426,
+        "before_period_end": "2020-04-30",
+        "period_end": "2021-04-30",
+        "report_now": {
+          "accession": "0001747009-21-000011",
+          "form": "10-Q",
+          "filed": "2021-05-04",
+          "as_filed": 432498000.0,
+          "main_document": "etrn-20210331.htm",
+          "bytes": 7729641,
+          "on_disk": []
+        },
+        "report_before": {
+          "accession": "0001747009-20-000010",
+          "form": "10-Q",
+          "filed": "2020-05-14",
+          "as_filed": 229330000.0,
+          "main_document": "etrn331202010q.htm",
+          "bytes": 10122798,
+          "on_disk": []
+        },
+        "filing_before": 229330000.0,
+        "filing_now": 432498000.0,
+        "verdict": "right"
+      }
+    ]
+  }
+}
