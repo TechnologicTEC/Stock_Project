@@ -1,41 +1,41 @@
 index,number,key,filing_before,filing_now,documents,what_they_say
-sp500,1,CTRA,,,,No document of the company on disk
-sp500,2,WAB,,,,No document of the company on disk
-sp500,3,WAB,,,,No document of the company on disk
-sp500,4,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
-sp500,5,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
-sp500,6,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
-sp500,7,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
-sp500,8,WAB,,,,No document of the company on disk
-sp500,9,OKE,,,,The one document on disk is an 8-K of September 2023: it gives no count near either day
-sp500,10,OKE,,,,The one document on disk is an 8-K of September 2023: it gives no count near either day
+sp500,1,CTRA,399664181,795595177,0000858470-21-000049; 0000858470-22-000032,"Both covers: 399,664,181 shares outstanding as of July 28, 2021, and 795,595,177 as of August 2, 2022. The second report: additional shares were issued ""as consideration in the Merger"", with Cimarex; how many was not found in it"
+sp500,2,WAB,96613310,191711224,0001628280-19-002095; 0001628280-20-002098,"Both covers: 96,613,310 issued and outstanding as of February 20, 2019, and 191,711,224 as of February 14, 2020. The second: 46,763,975 shares issued to the holders of GE common stock and 19,018,207 to GE in the merger of February 25, 2019, and preferred stock that converts"
+sp500,3,WAB,96614946,191682482,0001628280-18-013088; 0001628280-19-013038,"Both covers: 96,614,946 at October 24, 2018, and 191,682,482 as of October 25, 2019. The merger of number 2"
+sp500,4,LUMN,548812063,1078846346,0000018926-17-000023; 0000018926-18-000020,"Both covers: 548,812,063 outstanding on April 27, 2017, and 1,078,846,346 on May 4, 2018. The annual report for 2017: 517.3 million shares issued to acquire Level 3"
+sp500,5,LUMN,549609275,1080123279,0000018926-17-000055; 0000018926-18-000023,"Both covers: 549,609,275 outstanding on July 27, 2017, and 1,080,123,279 on August 3, 2018. The acquisition of number 4"
+sp500,6,LUMN,546575404,1069861684,0000018926-17-000013; 0000018926-18-000012,"Both covers: 546,575,404 outstanding on February 16, 2017, and 1,069,861,684 on February 16, 2018. The acquisition of number 4"
+sp500,7,LUMN,546690239,1069003333,0000018926-16-000070; 0000018926-17-000074,"Both covers: 546,690,239 outstanding on October 27, 2016, and 1,069,003,333 on November 2, 2017. The acquisition of number 4"
+sp500,8,WAB,96386379,188155130,0001628280-18-009841; 0001628280-19-009750,"Both covers: 96,386,379 at July 25, 2018, and 188,155,130 as of July 29, 2019. The merger of number 2"
+sp500,9,OKE,210909327,411076188,0001039684-17-000045; 0001039684-18-000034,"Both covers: 210,909,327 outstanding on April 24, 2017, and 411,076,188 on April 23, 2018. The annual report for 2017: 168.9 million shares issued for the units of ONEOK Partners. The second: 21.9 million sold to the public in January 2018"
+sp500,10,OKE,210757806,410634227,0001039684-17-000019; 0001039684-18-000021,"Both covers: 210,757,806 outstanding on February 21, 2017, and 410,634,227 on February 22, 2018. The two issues of number 9"
 sp500,11,LIN,287907000,551055000,0001707925-18-000033; 0001628280-19-003050,"One end and the shares issued between. The 10-Q's cover: at October 31, 2018, 551,054,569 ordinary shares were outstanding. The 10-K, in thousands: 263,148 issued in exchange for Linde AG, 287,907 Praxair shares outstanding at merger date, 551,055 in all. The first figure is 551,055 less 263,148. Shares issued in a merger are right"
-sp500,12,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
-sp500,13,FIS,,,,No document of the company on disk
-sp500,14,FIS,,,,No document of the company on disk
-sp500,15,LHX,,,,No document of the company on disk
-sp500,16,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
-sp500,17,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
-sp500,18,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
-sp500,19,LHX,,,,No document of the company on disk
-sp500,20,FIS,,,,No document of the company on disk
-sp400,1,WBS,,,,No document of the company on disk
+sp500,12,GPN,156678101,299243280,0001123360-19-000022; 0001123360-20-000028,"Both covers: 156,678,101 outstanding as of July 25, 2019, and 299,243,280 as of July 26, 2020. The annual report for 2019: 0.8101 of a share given for each share of TSYS in the merger; how many in all was not found in it"
+sp500,13,FIS,323630424,617833816,0001136893-19-000024; 0001136893-20-000111,"Both covers: 323,630,424 outstanding as of April 29, 2019, and 617,833,816 as of May 6, 2020. The annual report for 2019: Worldpay's holders received approximately 289 million shares"
+sp500,14,FIS,322920584,616321624,0001136893-19-000008; 0001136893-20-000032,"Both covers: 322,920,584 as of February 19, 2019, and 616,321,624 as of February 19, 2020. The acquisition of number 13"
+sp500,15,LHX,117322936,223280849,0000202058-18-000063; 0000202058-19-000090,"Both covers: 117,322,936 as of August 24, 2018, and 223,280,849 as of August 16, 2019. The second: each L3 share became 1.30 shares in the merger. The next report: approximately 104 million were issued"
+sp500,16,GPN,157182370,299105721,0001123360-19-000016; 0001123360-20-000020,"Both covers: 157,182,370 outstanding as of April 30, 2019, and 299,105,721 as of May 1, 2020. The merger of number 12"
+sp500,17,GPN,157603304,299627279,0001123360-19-000008; 0001123360-20-000009,"Both covers: 157,603,304 outstanding at February 19, 2019, and 299,627,279 at February 19, 2020. The merger of number 12"
+sp500,18,GPN,158212663,300548018,0001123360-18-000042; 0001123360-19-000034,"Both covers: 158,212,663 outstanding as of October 28, 2018, and 300,548,018 as of October 27, 2019. The merger of number 12"
+sp500,19,LHX,117658904,221064649,0000202058-18-000106; 0000202058-19-000103,"Both covers: 117,658,904 as of October 19, 2018, and 221,064,649 as of October 25, 2019. The second: approximately 104 million shares were issued to L3's shareholders"
+sp500,20,FIS,327488268,614600305,0001136893-18-000058; 0001136893-19-000192,"Both covers: 327,488,268 outstanding as of October 29, 2018, and 614,600,305 as of November 4, 2019. The acquisition of number 13"
+sp400,1,WBS,90289817,179590244,0000801337-21-000011; 0000801337-22-000011,"Both covers: 90,289,817 outstanding as of February 19, 2021, and 179,590,244 at February 18, 2022. The report of May 2022: each share of Sterling became 0.4630 of a share in the merger; how many in all was not found in it"
 sp400,2,PR,297060000,570078934,0001658566-23-000079,"Both ends, from one 10-Q, on the basis of shares issued. Statement of equity: 297,060 thousand of Class A at June 30, 2022 and none of Class C. Balance sheet at June 30, 2023: 325,446,375 of Class A issued and 244,632,559 of Class C. Shares issued in a merger are right"
-sp400,3,MODG,,,,No document of the company on disk
-sp400,4,MODG,,,,No document of the company on disk
-sp400,5,WBS,,,,No document of the company on disk
-sp400,6,MODG,,,,No document of the company on disk
-sp400,7,MODG,,,,No document of the company on disk
-sp400,8,MODG,,,,No document of the company on disk
-sp400,9,SYNH,,,,No document of the company on disk
-sp400,10,WBS,,,,No document of the company on disk
-sp400,11,SYNH,,,,No document of the company on disk
-sp400,12,WBS,,,,No document of the company on disk
-sp400,13,WBS,,,,No document of the company on disk
+sp400,3,MODG,94179547,186013802,0000837465-20-000016; 0000837465-21-000009,"Both covers: 94,179,547 outstanding as of September 30, 2020, and 186,013,802 as of September 30, 2021. The annual report for 2021: approximately 89,776,000 shares issued in the merger with Topgolf"
+sp400,4,MODG,94163544,185936881,0000837465-20-000014; 0000837465-21-000007,"Both covers: 94,163,544 outstanding as of June 30, 2020, and 185,936,881 as of June 30, 2021. The merger of number 3"
+sp400,5,WBS,90420187,178099467,0000801337-21-000019; 0000801337-22-000031,"Both covers: 90,420,187 outstanding as of April 30, 2021, and 178,099,467 at April 29, 2022. The merger of number 1"
+sp400,6,MODG,94241747,185187055,0000837465-21-000003; 0000837465-22-000005,"Both covers: 94,241,747 outstanding as of January 31, 2021, and 185,187,055 as of January 31, 2022. The merger of number 3"
+sp400,7,MODG,94107978,184671923,0000837465-20-000010; 0000837465-21-000005,"Both covers: 94,107,978 outstanding as of March 31, 2020, and 184,671,923 as of March 31, 2021. The merger of number 3"
+sp400,8,MODG,94241747,185187055,0000837465-21-000003; 0000837465-22-000005,"Both covers, each 31 days after the count's day, as number 6. The value is made from the balance sheet's shares issued, 95,648,648 and 186,171,615, which the report of March 2022 gives as ""issued and outstanding"". The merger of number 3"
+sp400,9,SYNH,53579958,104219471,0001610950-16-000060; 0001610950-17-000059,"Both balance sheets: 53,579,958 issued and outstanding at September 30, 2016, and 104,219,471 at September 30, 2017. The annual report for 2017: inVentiv's stock became 49,297,022 shares in the merger of August 1, 2017"
+sp400,10,WBS,90592291,175833610,0000801337-21-000026; 0000801337-22-000040,"Both covers: 90,592,291 outstanding as of July 30, 2021, and 175,833,610 at July 29, 2022. The merger of number 1"
+sp400,11,SYNH,54001001,104584053,0001610950-17-000005; 0001610950-18-000006,"Both covers: approximately 54,001,001 outstanding as of February 21, 2017, and 104,584,053 as of February 21, 2018. The merger of number 9"
+sp400,12,WBS,90584000,174008000,0000801337-22-000011; 0000801337-23-000013,"Both reports, in thousands: 90,584 common shares issued and outstanding at the end of 2021, and 174,008 at the end of 2022. The merger of number 1"
+sp400,13,WBS,90588670,174009423,0000801337-21-000035; 0000801337-22-000046,"Both covers: 90,588,670 outstanding at October 29, 2021, and 174,009,423 at October 28, 2022. The merger of number 1"
 sp400,14,MDR,95299904,179799904,0001193125-18-148800; 0001193125-18-160205,"One end and what changed it. The first 8-K: 285,899,713 shares outstanding on April 4, 2018 (47 days from the count's day), then one for three on May 9, 2018. The second: about 84.5 million issued in the combination, May 10, 2018. 285,899,713 / 3 + 84.5 million. Nothing on disk says what was issued after May 2018. Shares issued in a merger are right"
-sp400,15,MDR,,,0001193125-18-148800; 0001193125-18-160205,"The nearest count on disk, of April 4, 2018, is 156 days from the first count's day, and none is near the second's"
-sp400,16,MDR,,,0001193125-18-148800; 0001193125-18-160205,"The nearest count on disk, of April 4, 2018, is 257 days from the first count's day, and none is within 75 days of the second's"
+sp400,15,MDR,94669587,180584114,0001564590-17-020633; 0001564590-18-025634,"Both covers: 284,008,760 outstanding at October 30, 2017, which is 94,669,587 after the one for three of May 9, 2018, and 180,584,114 at October 26, 2018. The second: 84.5 million shares issued to CB&I's holders in the combination"
+sp400,16,MDR,94658466,180536768,0001564590-17-013890; 0001564590-18-018118,"Both covers: 283,975,398 outstanding at July 21, 2017, which is 94,658,466 after the one for three of May 9, 2018, and 180,536,768 at July 27, 2018. The combination of number 15"
 sp400,17,MDR,95299904,179799904,0001193125-18-148800; 0001193125-18-160205,"One end and what changed it, as number 14: April 4, 2018 is 16 days from the first count's day. Nothing on disk says what was issued after May 2018"
-sp400,18,SYNH,,,,No document of the company on disk
-sp400,19,SYNH,,,,No document of the company on disk
-sp400,20,ETRN,,,,No document of the company on disk
+sp400,18,SYNH,54103923,102781233,0001610950-17-000021; 0001610950-18-000019,"Both covers: approximately 54,103,923 outstanding as of May 3, 2017, and 102,781,233 as of May 1, 2018. The merger of number 9"
+sp400,19,SYNH,54181239,102882326,0001610950-17-000037; 0001610950-18-000030,"Both covers: approximately 54,181,239 outstanding as of July 20, 2017, and 102,882,326 as of July 26, 2018. The merger of number 9"
+sp400,20,ETRN,229330000,432498000,0001747009-20-000010; 0001747009-21-000011,"Both covers, in thousands: 229,330 outstanding as of April 30, 2020, and 432,498 as of April 30, 2021. The second: the merger with EQM closed on June 17, 2020; how many shares it took was not found in it"

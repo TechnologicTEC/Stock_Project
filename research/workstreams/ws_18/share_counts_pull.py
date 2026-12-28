@@ -2,7 +2,7 @@
 this session makes both pulls as the lead.
 
 WHAT IS ASKED FOR, 109 calls in all, one for each report, its main document by its address:
-    the 69 of research/requests/ws_18_share_count_reports.md    results/share_counts_check.json, "missing" (ruling F12)
+    the 69 of research/requests/ws_18_share_count_reports.md    results/share_counts_check_run1.json, "missing" (ruling F12)
     the 40 the second check lacks                               results/share_counts_second_lacks.json, "missing" (ruling F13: at most 40)
 Nothing else: no index page, no list, no data file, no other company.
 
@@ -36,7 +36,7 @@ def _json(name: str) -> dict:
 def asked() -> list[dict]:
     """The reports in the order they are asked: the request's 69 by index, key and filing day, then the second check's as its list has them."""
     out: dict = {}
-    for name, missing in (("share_counts_draw", _json("share_counts_check.json")["missing"]), ("share_counts_second_draw", _json("share_counts_second_lacks.json")["missing"])):
+    for name, missing in (("share_counts_draw", _json("share_counts_check_run1.json")["missing"]), ("share_counts_second_draw", _json("share_counts_second_lacks.json")["missing"])):
         whose: dict = {}
         for index in first.INDEXES:
             for row in _json(f"{name}_{index}.json")["drawn"]:
