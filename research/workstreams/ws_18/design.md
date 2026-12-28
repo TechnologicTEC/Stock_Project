@@ -8,6 +8,9 @@ repository, and is named.
 Each statement is one of three kinds. **Source**: what a paper, the list or a file says. **Worked out**:
 arithmetic done here. **Chosen**: a choice no source settles, listed again in Section 9.
 
+**Note, 29 Dec 2026: WS18-NSI is dropped, before registration, by rulings F15 and F17.** Its definition had gained a condition that day, and neither version of it does what the ruling asks. Section 12 says when, why and what was
+measured. What the sections below say of three entries was written when there were three; Section 6's drafts are of the two that are left and of their combination. No return had been read.
+
 ## Bottom line
 
 1. **All three ideas can be defined from a source that was read, and all three are Tier A.** Chen and
@@ -73,6 +76,8 @@ These lines are part of each definition.
 - **A higher value is the one predicted to do better.** The predicted sign is +1.
 
 ## 3. WS18-NSI: little net share issuance over a year
+
+(Note, 29 Dec 2026: dropped, by rulings F15 and F17. The definition gained the condition of Section 12 that day, before any return was read, and is not registered. This section is kept as it was written.)
 
 **The main paper.** Pontiff and Woodgate (2008): the change in the log of shares outstanding over a year, the count adjusted for
 splits. They use counts six months old "to be conservative", since the vendor's dates were uncertain. **The list**: `ShareIss1Y`,
@@ -278,70 +283,13 @@ leans the other way.) The planning note marked this idea "close: no"; this desig
 date, itself, and the places marked `<...>` from Section 8's measures, and changes nothing else. All four go in one commit. (If an entry is dropped before then, it is
 left out, and WS18-ALL loses its name from `combines` and the words that speak of it, and gains the line on banks at the end of this section.)
 
+(Note, 29 Dec 2026: WS18-NSI's draft is taken out by rulings F15 and F17, and WS18-ALL is changed as this section says: its name, the words that speak of it, and the line on banks. The draft as it was is in git, at `a7e0807`. No return had been read.)
+
 ```yaml
 workstream: ws-18
 registered_on: <the day>
 registered_by: <the session that registers it>
 questions:
-  - id: WS18-NSI
-    name: Little net share issuance over a year
-    hypothesis: >
-      The companies of an index whose share count fell most, or grew least, over the
-      last year do better over the next 21 trading days than those whose count grew
-      most. The reason given is that companies sell shares when the price is high and
-      buy them back when it is low, and that prices are slow to follow.
-    definition: >
-      -(count now - count a year before) / count a year before. Both counts are of one
-      filed item: shares_cover_page where it has both, else shares_engine_tag where it
-      has both, else blank. The count now is the newest that describes a day no more
-      than 200 days before the as-of day; the one before describes the day 364 days
-      earlier, within nine days; each is as first filed. Both are on the as-of day's
-      share basis by the lab's list of share splits, stock dividends among them. Shares
-      issued in a merger count. Blank where the count before describes a day before 4
-      January 2016, the first day of the lab's list of splits; where either count is
-      zero; or where the count now is more than twice, or less than half, the one before.
-      No other item is then tried. SIC code 6798 (property trusts) has no value; banks and insurers are kept;
-      the code is today's, applied to the past, and a name with no code is kept.
-      Nothing is read as zero.
-    tier: A
-    reference: >
-      Pontiff and Woodgate (2008), Share Issuance and Cross-sectional Returns, Journal
-      of Finance 63(2). In Chen and Zimmermann's Open Source Asset Pricing it is the
-      clear predictor ShareIss1Y, "Share issuance (1 year)". Their code is this formula
-      on the vendor's monthly count, from eighteen to six months ago. This is the same
-      formula and span on the counts the company files, by the day they became public:
-      only how soon it is read differs, so it keeps the rating (project decision, 24 Dec
-      2026). The list's sample has no property trusts, and neither has this.
-    prior_evidence: >
-      For: Hou, Xue and Zhang (2020) 0.64% a month, t 4.47, the low end over the high,
-      value weights, 1967 to 2016; 0.86, t 4.77, in the first paper's years. Fama and
-      French (2008) find it in big stocks too, slope -1.71, t -5.28. Both leave out
-      financial companies, which are kept here but for property trusts. Against:
-      Pontiff and Woodgate find nothing before 1970; the poor returns are in the top
-      fifth of issuers alone; no source has a figure among large stocks after 2016; the
-      two figures of Hou, Xue and Zhang leave about 0.17 a month for the years outside
-      the first paper's, an IC of about 0.006. No row already seen reads a share count.
-      Median monthly rank correlation with every row already seen, by index: <from the
-      measure; each under 0.50 in size, or the ruling given>. Coverage: <by index and
-      year>. Of the twenty values farthest from zero, held to the filings before
-      registration: <how many could be held to one, at least fifteen, and how many are
-      wrong, by index>.
-    predicted_sign: 1
-    rough_size: 0.01
-    horizon: 21 trading days
-    test_plan: >
-      One run of the harness in the S&P 500, its files committed, then one in the S&P
-      400, its files committed, on the 101 months of discovery and validation, of which
-      about 87 have values, from about March 2017 on. Against it: the S&P 500's headline does not clear both bars at 5%; the mean IC is on the
-      wrong side in discovery or in validation; the incremental IC is on the wrong side;
-      the S&P 400's headline is on the wrong side. "Not shown" is the likeliest result:
-      at a true IC of 0.01 it clears its bars about 8% of the time.
-    reason_for_one_index: none
-    noise_seed: 18000001
-    status: pre-registered
-    n_variants_tried: 1
-    result: not run
-
   - id: WS18-RDM
     name: Research spending over market value
     hypothesis: >
@@ -458,11 +406,11 @@ questions:
 
   - id: WS18-ALL
     name: the equal-weight combination of this workstream's entries
-    combines: [WS18-NSI, WS18-RDM, WS18-OCFP]
+    combines: [WS18-RDM, WS18-OCFP]
     hypothesis: >
-      The companies of an index that rank high on average over the three entries do
+      The companies of an index that rank high on average over the two entries do
       better over the next 21 trading days than those that rank low. Each is a different
-      sign that a company is cheap for what it does with its cash: it buys back shares, it
+      sign that a company is cheap for what it does with its cash: it
       spends on research that lowers its profit, or it takes in much cash for its price.
       They are expected to rank the stocks unlike each other, so the noise of one should
       partly cancel that of another, if the entries are real.
@@ -479,17 +427,16 @@ questions:
     tier: B
     reference: none
     prior_evidence: >
-      None of its own. Against: a name needs two of the three, so almost no financial
-      company has a value (only a bank or insurer that files research spending). For the
-      two in three that file no research spending it is the average of two entries and not
-      of three. Until about March 2017 WS18-NSI has no value, so only the companies that
-      file research spending have one here. If research spending is the only one that is
+      None of its own. Against: a name needs one of the two, so almost no financial
+      company has a value (only a bank or insurer that files research spending, and it has
+      one from that alone). For the two in three that file no research spending it is one
+      entry and not the average of two. If research spending is the only one that is
       real, most names carry none of it.
     predicted_sign: 1
     rough_size: 0.015
     horizon: 21 trading days
     test_plan: >
-      Run last, after both runs of all three, one run in the S&P 500 and then one in the
+      Run last, after both runs of the two, one run in the S&P 500 and then one in the
       S&P 400, on the months with a value. Against it: the S&P 500's headline does not
       clear both bars at 0.5%; the S&P 400's does not clear both at 5%; the mean IC is on
       the wrong side in discovery or in validation; the incremental IC is on the wrong
@@ -641,6 +588,8 @@ day's. **What remains**: the SIC code is today's; the lab's lists of splits, of 
 
 (Note, 28 Dec 2026: one thing waits now. The second check of the share counts, ruling F13, found four of the S&P 500's ten largest falls in the count wrong, where two are allowed. The hand-over has them.)
 
+(Note, 29 Dec 2026: that is ruled on, by F15 to F17. WS18-NSI is dropped: Section 12.)
+
 **Nothing now.** The one question, whether WS18-OCFP may be registered, was answered on 27 Dec 2026 by ruling F6.
 
 Three things found before registration could still bring one: WS18-NSI or WS18-RDM at 0.50 or more with a row already seen (F10); more than five of the twenty share counts wrong in either index (F9); and fewer than fifteen of them that can be held to a
@@ -666,3 +615,30 @@ points was checked here against its source.
 
 **Found here while checking**: until about March 2017 the combination can rank only the companies that file research spending (Section 6).
 **Not checked by the review**: Desai and others' panels, which it had no text of; the two papers named in Section 9 as not opened; how many member months point 1 touches, which needs the data.
+
+## 12. The condition of ruling F15, and why WS18-NSI is dropped (29 Dec 2026)
+
+**When and why the condition was added**: on 29 Dec 2026, by ruling F15, because the second check of the share counts had found four of the S&P 500's ten largest falls wrong. Each of the value's two counts was to be borne out by the average share count
+of the report that first gave it, up to 1.15 times apart. **No return had been read, for this entry or any other of the workstream.** The rule for both versions is the text of `count_averages.py`, committed at `cbde938` and `c7cdd05`, before either was measured.
+
+**What was measured** (`results/count_averages_sixty.json`, on the sixty values already held to filings)
+
+| | Of the five wrong, kept | Of the fifty-five right, kept |
+|---|---|---|
+| Version 1 | 1: FFIN | 35 |
+| Version 2, a count also stands where a deal with an S-4 was completed | 1: FFIN | 48 |
+
+- **Neither blanks all five, so by F15 the entry is dropped.** By F2 it is not replaced, and by F17 the work goes on with the other two. The 1.15 was not moved and no other repair was made. The second check was not made again, since F16 asks for it with the version chosen and there is none.
+- **Why FFIN is kept.** Its report of 30 April 2019 had already restated for a two for one split that took effect on 4 June. It did so for the count (135,702,134) and for the average (135,494,254) alike, so the report bears its own count out. The fault is in what comes after: the lab
+  puts that split in once more, since it took effect after the report was filed. An average from the same report cannot show it.
+- **The reading that this turns on**, written before anything was measured: the count is taken as filed, and the average as the report gives it, with only a split in effect by the count's day put in. The ruling does not say what is done where the report's average already holds a split that
+  was not in effect by then. Nothing was taken out of an average. Were such a split taken out, FFIN's average would be about 67.7 million and the value would be blank. That was not measured, on the sixty or on anything else.
+- The right values lost. Version 1: LUMN twice, OKE, FIS twice, LHX and GPN twice in the S&P 500; WBS twice, PR, MODG, SYNH twice, MDR twice, HTZ, AZTA, VVV and TRN in the S&P 400. Version 2 loses seven of these: PR, SYNH twice, HTZ, AZTA, VVV and TRN. Two of the sixty have a count whose report
+  gives no average (LIN and DVN), and it stands.
+- Of all the entry's values, version 1 would blank 2.30% in the S&P 500 and 3.19% in the S&P 400, and version 2 1.26% and 1.96%, under the 10% that would have stopped the work (`results/count_averages_blanks_*.json`, with the years and the signs).
+
+**What it changes in the combination, WS18-ALL**
+- It is of two. Half of two is one, so a name needs one rank alone. Most names have only WS18-OCFP's, and their value is half of that rank. A bank or insurer has one only where it files research spending.
+- The part of Section 6 on its first year being another universe no longer holds: both entries start in February 2016.
+- The expected size in the draft, 0.015, was worked out for three. The same arithmetic for two gives 0.0135. The draft is changed only as Section 6 says, so it keeps 0.015. It decides nothing in a run.
+- The program's count of tests becomes 65 with these three, and not 66.
