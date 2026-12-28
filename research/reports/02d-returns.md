@@ -456,3 +456,145 @@ As in B.5: levels read from the closes, entries to May 2024, no return of a hold
 - The holds these rulings changed are Starwood's, Pfizer's and Realty Income's. Each is worth more than the lab said, by 8.4% at most.
 - **Momentum** changed in 36 more member months of the S&P 500: 11 each of Aimco, Pfizer and Realty Income, and 3 of Starwood. With part B's it is 179, and 231 in the S&P 400.
 - None of the new ones was entered from June 2024 on.
+
+# Part D: the tables made from the prices put right
+
+Written on 28 Dec 2026, from 6:08pm NZ (from the clock), by rulings L1 to L4 (`research/LOG.md`, 28 Dec 2026, word for word). Parts A to C stay as they were written. No entry and no gate was run, nothing was joined to a signal and no call was
+made. `tests/research/test_report_02d_d.py` holds the tables below to the result files.
+
+## D.1 Bottom line
+
+- **The seventh build of the universe table is in use.** 115 of its 119,347 rows changed, all of names the rulings give, and it passes its four checks.
+- **The control table is made again.** 412 of its 91,353 rows changed in a control, nearly all in momentum. Every changed row has a named cause.
+- **The bound says that nine verdicts could still change.** None is shown to have changed. Six of the nine are there because how far a feature itself moved is not known, and is taken as far as it could be. The other three turn on the returns alone.
+- **So nothing was run again and nothing was pushed** (ruling L4). Whether the entries are run again is open (D.6).
+- **The 2021 to 2026 baseline hardly moves**: the S&P 500's score stays at +0.0275 (t 1.81), and the S&P 400's goes from +0.0203 to +0.0205 (t 1.49 to 1.51). Neither clears its bar of 2.00.
+
+## D.2 The seventh build
+
+| Index | Name | Cause | Months | In the test window | The new share count over the old |
+|---|---|---|---|---|---|
+| sp500 | AIV | returns | 3 | 3 | 1.03 |
+| sp500 | CPAY | count | 4 | 4 | 0.72 |
+| sp500 | DLTR | count | 3 | 3 | 1.14 |
+| sp500 | JBHT | count | 3 | 3 | 1.26 |
+| sp500 | PCG | count | 50 | 19 | 0.80 to 0.82 |
+| sp400 | AA | count | 3 | 0 | Blank |
+| sp400 | CBSH | returns | 23 | 19 | 1.05 |
+| sp400 | GNW | count | 3 | 3 | 0.85 |
+| sp400 | GXO | count | 3 | 3 | 0.66 |
+| sp400 | PR | count | 9 | 3 | Blank |
+| sp400 | RGA | count | 3 | 3 | Blank |
+| sp400 | TR | returns | 8 | 8 | 1.03 |
+
+- **"Count"** is a count ruled for the month: the same report's balance sheet, or none (rulings J, O and L2). **"Returns"** is a stock dividend or a reverse split put right in parts B and C.
+- **MDC, CHTR and DWDP were allowed to change and did not**: no row of theirs differs.
+- Each ruled count was looked up again in the very report the ruling names, and all are there. The rows were made three times over, with one more thing put right each time, and each changed row was put down to the last.
+- **The average check** now lists one month alone, Caesars' of October 2020, which a ruling leaves as it is.
+- Before any of this, `main` was merged and every key day was held to part C's save: of 3,256,220, none differs.
+
+## D.3 The control table
+
+| Index | Rows | Changed at all | Changed in a control | In momentum | In valuation |
+|---|---|---|---|---|---|
+| S&P 500 | 50,953 | 660 | 187 | 186 | 3 |
+| S&P 400 | 40,400 | 571 | 225 | 225 | 0 |
+
+- **The causes**: 1,221 rows by a ruled day of the returns and 10 by UAA's closes. None needed the third cause, a market cap changed. Growth and profitability did not move in any row.
+- The rest moved only in the engine's own valuation, which the table keeps beside the controls and no run reads as one.
+- How it was shown: each of the 34 names was scored again on the old price tables, which gave back the old rows, and then with the fixes put in one at a time, which gave the new ones.
+- The old table and its result are kept as `control_table_run1`. The recorded runs name the old table by its hash, and none of them was touched.
+
+## D.4 The bound
+
+How far the mean IC and the t of each recorded entry could move, at 21 trading days. "By at most" is the bound on the mean. "From the returns" is the part of it that comes from the returns really moved, counted place by place. The rest is a feature's own
+move, which is not known and is taken as end to end. "Could change" is held to both bars.
+
+**S&P 500**
+
+| Entry | Mean IC | By at most | From the returns | t | The t could be | Could change |
+|---|---|---|---|---|---|---|
+| WS06-BOLL | +0.0144 | 0.0069 | 0.0013 | +0.98 | +0.47 to +1.59 | No |
+| WS06-GOLDEN | +0.0038 | 0.0271 | 0.0011 | +0.16 | -1.21 to +1.61 | No |
+| WS06-HIGH52 | +0.0089 | 0.0311 | 0.0008 | +0.35 | -1.02 to +1.85 | No |
+| WS06-INDMOM | +0.0164 | 0.4936 | 0.0017 | +0.95 | Any | Yes |
+| WS06-LOWIVOL | +0.0122 | 0.0068 | 0.0013 | +0.71 | +0.29 to +1.20 | No |
+| WS06-LOWVOL | +0.0126 | 0.0311 | 0.0008 | +0.45 | -0.78 to +1.84 | No |
+| WS06-MACD | +0.0037 | 0.0159 | 0.0013 | +0.22 | -0.85 to +1.36 | No |
+| WS06-RESMOM | -0.0083 | 0.0801 | 0.0009 | -0.32 | -5.85 to +4.75 | Yes |
+| WS06-REV1M | +0.0152 | 0.0069 | 0.0013 | +0.85 | +0.43 to +1.34 | No |
+| WS06-REVIND | +0.0122 | 0.1414 | 0.0017 | +0.92 | Any | Yes |
+| WS06-RSI | +0.0123 | 0.0159 | 0.0013 | +0.74 | -0.25 to +1.99 | No |
+| WS06-SEASON | -0.0195 | 0.0311 | 0.0008 | -1.21 | -4.28 to +0.98 | Yes |
+| WS06-STEADY | +0.0054 | 0.0311 | 0.0008 | +0.27 | -1.60 to +2.27 | No |
+| WS02-ACCR | -0.0150 | 0.0077 | 0.0077 | -1.43 | -2.64 to -0.59 | Yes |
+| WS02-ALL | +0.0041 | 0.0027 | 0.0027 | +0.51 | +0.16 to +0.93 | No |
+| WS02-CFOA | +0.0178 | 0.0021 | 0.0021 | +1.44 | +1.21 to +1.68 | No |
+| WS02-DGPA | -0.0136 | 0.0047 | 0.0047 | -1.23 | -1.88 to -0.72 | No |
+| WS02-GPA | -0.0020 | 0.0043 | 0.0043 | -0.14 | -0.50 to +0.19 | No |
+| WS02-INVCH | +0.0017 | 0.0032 | 0.0032 | +0.15 | -0.15 to +0.47 | No |
+| WS02-NOA | +0.0142 | 0.0030 | 0.0030 | +1.83 | +1.30 to +2.49 | Yes |
+| WS02-PACC | -0.0045 | 0.0022 | 0.0022 | -0.42 | -0.65 to -0.20 | No |
+| known_null | +0.0021 | 0.0013 | 0.0013 | +0.45 | +0.16 to +0.78 | No |
+| known_null_2 | +0.0053 | 0.0013 | 0.0013 | +1.03 | +0.73 to +1.38 | No |
+| P1-KNOWN-NULL-3 | +0.0116 | 0.0013 | 0.0013 | +2.80 | +2.29 to +3.41 | Yes |
+| P1-KNOWN-NULL-4 | -0.0035 | 0.0013 | 0.0013 | -0.79 | -1.18 to -0.47 | No |
+| WS00-H2016 | -0.0066 | 0.0304 | 0.0015 | -0.44 | -3.50 to +2.25 | Yes |
+
+**S&P 400.** Only the 2016 to 2021 test has a verdict here. For the others the last column says whether the t could cross both bars, which decides nothing.
+
+| Entry | Mean IC | By at most | From the returns | t | The t could be | Could change |
+|---|---|---|---|---|---|---|
+| WS06-BOLL | +0.0046 | 0.0086 | 0.0017 | +0.40 | -0.40 to +1.30 | No |
+| WS06-GOLDEN | -0.0020 | 0.0408 | 0.0018 | -0.10 | -2.99 to +2.71 | Yes |
+| WS06-HIGH52 | +0.0086 | 0.0472 | 0.0019 | +0.38 | -2.22 to +3.21 | Yes |
+| WS06-INDMOM | +0.0036 | 0.5153 | 0.0024 | +0.24 | Any | Yes |
+| WS06-LOWIVOL | +0.0168 | 0.0086 | 0.0017 | +1.03 | +0.47 to +1.69 | No |
+| WS06-LOWVOL | +0.0132 | 0.0472 | 0.0019 | +0.56 | -1.85 to +3.29 | Yes |
+| WS06-MACD | +0.0043 | 0.0224 | 0.0017 | +0.34 | -1.81 to +2.66 | Yes |
+| WS06-RESMOM | +0.0096 | 0.0954 | 0.0017 | +0.51 | -13.39 to +16.38 | Yes |
+| WS06-REV1M | +0.0052 | 0.0086 | 0.0017 | +0.35 | -0.26 to +1.03 | No |
+| WS06-REVIND | +0.0000 | 0.1494 | 0.0024 | +0.00 | Any | Yes |
+| WS06-RSI | +0.0020 | 0.0224 | 0.0017 | +0.15 | -2.00 to +2.38 | Yes |
+| WS06-SEASON | -0.0275 | 0.0472 | 0.0019 | -2.09 | -9.50 to +2.50 | Yes |
+| WS06-STEADY | +0.0063 | 0.0472 | 0.0019 | +0.36 | -3.38 to +4.41 | Yes |
+| WS02-ACCR | -0.0053 | 0.0093 | 0.0093 | -0.46 | -1.54 to +0.42 | No |
+| WS02-ALL | -0.0064 | 0.0038 | 0.0038 | -0.66 | -1.15 to -0.25 | No |
+| WS02-CFOA | +0.0087 | 0.0031 | 0.0031 | +0.84 | +0.51 to +1.22 | No |
+| WS02-DGPA | -0.0230 | 0.0054 | 0.0054 | -2.32 | -3.28 to -1.58 | Yes |
+| WS02-GPA | -0.0083 | 0.0050 | 0.0050 | -0.64 | -1.12 to -0.23 | No |
+| WS02-INVCH | +0.0049 | 0.0046 | 0.0046 | +0.42 | +0.02 to +0.90 | No |
+| WS02-NOA | +0.0040 | 0.0045 | 0.0045 | +0.43 | -0.07 to +1.04 | No |
+| WS02-PACC | -0.0031 | 0.0032 | 0.0032 | -0.32 | -0.71 to +0.01 | No |
+| known_null | -0.0012 | 0.0017 | 0.0017 | -0.27 | -0.71 to +0.12 | No |
+| known_null_2 | -0.0012 | 0.0017 | 0.0017 | -0.24 | -0.64 to +0.12 | No |
+| P1-KNOWN-NULL-3 | +0.0043 | 0.0017 | 0.0017 | +0.86 | +0.48 to +1.31 | No |
+| P1-KNOWN-NULL-4 | +0.0056 | 0.0017 | 0.0017 | +1.15 | +0.74 to +1.65 | No |
+| WS00-H2016 | -0.0192 | 0.0383 | 0.0017 | -1.34 | -6.22 to +2.06 | Yes |
+
+- **How to read "could change".** It is the worst case. Every unknown move is taken as far as it could go, all of them the same way in every month, with the noise bar at its lowest. How far a rerun would really move is not known, and this is not a sign that an entry works.
+- **The three that turn on the returns alone** are WS02-ACCR, WS02-NOA and P1-KNOWN-NULL-3. ACCR's mean is on the wrong side of what was predicted, and stays there at both ends. P1-KNOWN-NULL-3 is the noise that cleared its bar: its verdict could only
+  go back to "not shown". **NOA is the one entry whose mean is on the predicted side at both ends and whose t could reach a bar on the returns alone**, and only with its noise bar about 1.06 lower.
+- **The returns really moved** in 29, 72, 137 and 261 member holds of the S&P 500 at 21, 63, 126 and 252 trading days, and in 23, 63, 113 and 241 of the S&P 400. The middle one passed 69, 64, 42 and 34 names, and 82, 50, 35 and 28.
+- **47 of the 57 days reach a feature.** On the other ten only cash was put right, and the closes a feature reads did not change.
+- **The 2016 to 2021 test is not run again, whatever this shows.** Its result stands as recorded.
+
+## D.5 The 2021 to 2026 baseline
+
+| | S&P 500: mean IC, t | S&P 400: mean IC, t |
+|---|---|---|
+| The latest baseline | +0.0275, 1.81 | +0.0203, 1.49 |
+| The ruled price rows taken out in a copy | +0.0275, 1.81 | +0.0203, 1.49 |
+| With them in | +0.0275, 1.81 | +0.0205, 1.51 |
+
+- **With the rows taken out**: 2,902 of 2,905 values equal the latest baseline's. The other three are the commit, the pin and whether the run is on it.
+- **With them in**: a month's IC moved in 19 of the S&P 500's 60 months and 57 of the S&P 400's 59, and each is a month that a ruled day of a member reaches. Commerce's dividend of every December reaches nearly every month of the S&P 400.
+- **The factors**: the largest move of a mean is 0.0002, profitability's in the S&P 400 (+0.0072 to +0.0074). No factor clears its bar, before or after.
+- **Not in it**: the rows of ZD, ENOV and VYX whose momentum looks back over their day keep their saved scores, since they are Phase 0's past members. With those rows left out the S&P 400's figure is +0.0202 (t 1.50).
+
+## D.6 What is open, and what is still a limit
+
+1. **Open: are the 21 entries of WS-06 and WS-02 run again?** Ruling 5 (25 Dec 2026, `RULES.md`) says that if anything is, all 21 are, once each in both indexes, whatever they showed, with the old reports kept, as a correction of data and not a new test.
+2. **A limit**: a narrower bound would need each feature's own value before and after the fixes. That is no return and no IC, but it is a new step.
+3. **The known limits of the share counts**: Garmin's to January 2020, Caesars' of October 2020, GameStop's and Repligen's of autumn 2026, and PG&E's of July to September 2023.
+4. **From part C, unchanged**: Occidental, GameStop and Park stay out by name, Kellogg and W. P. Carey stay at Alpaca's amount, and momentum shows a cash dividend as a fall.

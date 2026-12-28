@@ -2796,3 +2796,54 @@ On arrival: `lead/returns` at `e54a914` with a clean working copy, pull request 
 > L3. The old control table and its result are renamed and kept. Every changed row of the new one has a named cause: a ruled day of the returns, UAA's closes, or a market cap changed since 12 Dec 2026. One without a cause stops the work.
 > L4. The bound takes the 57 ruled days and UAA, with the lab's return before and after each fix, and counts the places really moved. Where a feature's own move is not known, it is taken as end to end, as before. If any verdict could still change, write the result, run no entry again, and stop before any push.
 > L5. The watchlist's one rule. An entry of WS-06, WS-02 or WS-18 goes on the watchlist only if all of these hold, read from its recorded reports: it was not promoted; its mean IC is on the predicted side in discovery, in validation, in the incremental row and in the S&P 400; and its S&P 500 headline t is at or above the one-sided 5% value of Student's t at its own months. Being on it gives no second run, no place in the score, the site or a bot, and no claim. It names what to look at first if the search opens again. The rule was written when the 21 results of WS-06 and WS-02 were known and those of WS-18 were not, and that is said beside it. It is applied once, in the closing report, and not here.
+
+## 2026-12-28 · Lead · THE RETURNS, PART B, SECOND HALF: the tables are made again and pass; the bound says nine verdicts could still change. STOPPED before any push, by ruling L4 (first commit 5:09pm, written from 6:12pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `6485faf` rulings L1 to L5. `9ba9a94` `main` at `a90b8ed` merged in, both sides of the log and the changelog kept in date order. `f2ed7af` the seventh build's code and rules. `a07d861` the seventh build in use, and the control table's rule. `826f737` the control table made again, and the
+  bound's rule. `288dfef` the bound, and the baseline's two rules. `0f8b77f` the baseline with the ruled rows taken out, and the wrapper of the second run put right.
+- The commit that holds this line: the baseline with the ruled rows in, report 02d's Part D, the README, the hand-over, this entry, the changelog.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- Every key day after the merge, held to part C's save: 3,256,220 on each side, 0 differ (`returns_d_same.json`).
+- The seventh build (`market_caps_seventh_changes.json`, `market_caps_check_*_build7.json`): 115 of 119,347 rows changed, 81 by the ruled counts and 34 by the returns (CBSH 23, TR 8, AIV 3). 15 market caps are now blank and none is new. MDC, CHTR and DWDP were allowed and have no changed row. The four checks
+  pass. The average check lists Caesars' one month and nothing else.
+- The control table (`phase-1/results/control_table.json`, `returns_d_controls.json`): 91,353 rows, 1,231 changed, 412 of them in a control (411 in momentum, 3 in valuation). 1,221 are put down to a ruled day and 10 to UAA's closes; none is without a cause.
+- The bound (`returns_d_bound.json`): could still change, in the S&P 500, WS06-INDMOM, WS06-RESMOM, WS06-REVIND, WS06-SEASON, WS02-ACCR, WS02-NOA, P1-KNOWN-NULL-3 and the 2016 to 2021 test; in the S&P 400, the 2016 to 2021 test. ACCR, NOA and the known null turn on the returns alone. The member holds whose
+  return differs: 29, 72, 137 and 261 in the S&P 500 and 23, 63, 113 and 241 in the S&P 400.
+- The baseline (`returns_baseline_compare.json`): with the ruled rows taken out in a copy, 2,902 of 2,905 values equal the latest one's, the other three the ones its rule names. With them in: S&P 500 +0.0275 (t 1.81) as before, S&P 400 +0.0203 to +0.0205 (t 1.49 to 1.51). 19 and 57 months moved, each reached by a ruled
+  day of a member.
+
+**Readings made, to be known**
+- In the bound, a day reaches a feature only where the split-adjusted closes changed: 47 of the 57 days. On the other ten only cash was put right, and those closes are the same. So for those ten a feature's own move is known, and is none.
+- In the baseline with the ruled rows in, its script was told of the ruled days it does not look for by itself. ZD, ENOV and VYX are Phase 0's past members, so their rows keep their saved scores, and a last table leaves them out.
+- Garmin's 37 months, Caesars' one, GameStop's three and Repligen's two stay as they are, by rulings J and O.
+
+**Failed, or not as it should be**
+- **The baseline's second run stopped with an error at its first try** (6:03pm), before any figure was made: the side "as it was" was handed today's split list with an older set of factors. Its log is kept as `_run1`. That side was put right and committed, and the run made again. No rule was changed.
+- One commit was refused by the hook (1 failed, 4,956 passed, 210.28 s): `test_the_saved_skill_has_a_skills_front_matter_and_is_short_enough_to_be_read_whole` (test_evaluate_factor_skill.py). The same test had failed in the run just before it, and the commit was tried all the same, by a slip in the command.
+- Three times were first written up to two minutes ahead of the clock (the changelog's, the hand-over's and Part D's). The clock's test caught the first before the commit, and all three were put right.
+- The first command for the merge was refused by the guard against here-documents, since it searched for the marks of a conflict. Nothing had been merged.
+- Not seen to fail first: the tests of `returns_d_same.py` and of report 02d's Part D, written with or after what they test. The two settable names added last to the baseline's script have no test of their own.
+- The script of the control table scores the names in four groups an index now, to take three minutes and not eight. The 90,122 rows that did not change show that the grouping changes nothing.
+
+**The hook's times** (all NZ, 28 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `6485faf` | 5:09pm, 5:10pm | 321 | 71.61 |
+| `9ba9a94` | 5:11pm, 5:15pm | 4,918 | 224.62 |
+| `f2ed7af` | 5:20pm, 5:24pm | 4,948 | 213.33 |
+| Refused | 5:38pm, 5:42pm | 4,956, 1 failed | 210.28 |
+| `a07d861` | 5:42pm, 5:45pm | 4,957 | 214.24 |
+| `826f737` | 5:52pm, 5:55pm | 4,961 | 179.62 |
+| `288dfef` | 5:59pm, 6:02pm | 4,972 | 190.87 |
+| `0f8b77f` | 6:04pm, 6:07pm | 4,138 | 165.66 |
+
+All but the first also skipped 3. All are under the five-minute line.
+
+**Not done**
+- No entry and no gate was run, nothing was joined to a signal, and no call was made to SEC or Alpaca. **Nothing is pushed and no pull request is open**: a verdict could still change. Every commit and message on the branch, the review's among them, was searched for what `RULES.md` keeps out (6:11pm), and nothing was found.
+
+**Waiting on a decision**
+- Whether the 21 entries of WS-06 and WS-02 are run again, once each in both indexes (ruling 5 of 25 Dec 2026). WS-18 may start once this branch is on `main`.

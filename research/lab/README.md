@@ -53,7 +53,8 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 | `registry.py` | The registry check: each registry file's shape, the noise seed's rules, and the program's count of tests |
 | `run_settings.py` | A run's settings for either index: its months, members, loader, sectors and market caps |
 | `feature_tables.py` | The two tables the lab gives a feature ready made, each held to its hash: SIC codes, and SPY's closes |
-| `controls.py` | The four controls a feature's incremental IC is measured beyond, read from the control table held to its hash |
+| `controls.py` | The four controls a feature's incremental IC is measured beyond, read from the control table held to its hash (made again on 28 Dec 2026, after the returns were put right; the one of 12 Dec is kept as `control_table_run1`) |
+| `ruled_counts.py` | The share counts ruled for 81 named member months, each held to the report it stands in |
 | `stats.py` | The statistics of Section 6.2 |
 | `placebo.py` | The noise bar: the \|t\| that a share of noise features are beyond, on the same names, months and returns |
 | `spy.py` | SPY's total-return closes, for the figure "over SPY" |
@@ -276,7 +277,7 @@ engine's tag on 689 (66 of them ruled), the quarter's average on 5,645, Berkshir
   What is left, each a known limit: SW (16 May 2016) is not settled, so
   nothing is scaled and no return crosses the day; SunPower (November 2026)
   is pending; a count restated before a split takes effect is scaled a
-  second time (3 name-months, all Aimco's in 2019, by 3%); the 23 spin-offs whose listed factor is over 1
+  second time (the 3 name-months known, Aimco's of 2019, are put right by ruling FF); the 23 spin-offs whose listed factor is over 1
   keep Alpaca's own adjustment, which has not been compared with the
   engine's; one Silgan dividend, ex on the day of the split the series
   lacks, is understated by about 0.14%. A company number's counts can also

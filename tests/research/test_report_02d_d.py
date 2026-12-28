@@ -1,0 +1,106 @@
+"""Report 02d, part D: its tables and the figures of its words are held to the result files, figure by figure."""
+from __future__ import annotations
+
+import json
+import math
+from pathlib import Path
+
+import pytest
+
+REPO = Path(__file__).resolve().parents[2]
+RESULTS = REPO / "research" / "workstreams" / "phase_2" / "results"
+PART = (REPO / "research" / "reports" / "02d-returns.md").read_text(encoding="utf-8").partition("\n# Part D")[2]
+WORDS = " ".join(PART.split())
+
+
+def result(name: str) -> dict:
+    return json.loads((RESULTS / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def tables(heading: str) -> list[list[list[str]]]:
+    """Every table under a heading, without its head."""
+    out, some = [], []
+    for line in (PART.partition(f"\n## {heading}")[2].partition("\n## ")[0] + "\n").splitlines() + [""]:
+        if line.startswith("|"):
+            some.append([cell.strip() for cell in line.strip().strip("|").split("|")])
+        elif some:
+            out.append(some[2:])
+            some = []
+    return out
+
+
+def test_the_seventh_build_name_by_name():
+    from research.workstreams.phase_2 import market_caps_seventh_changes as seventh
+
+    found = result("market_caps_seventh_changes")
+    want = []
+    for name, one in sorted(found["by_name"].items(), key=lambda item: (item[0].split()[0] != "sp500", item[0])):
+        low, high = (f"{ratio:.2f}" for ratio in one["shares_new_over_old"])
+        blank = one["what"] == {"no market cap now": one["months"]}
+        want.append([*name.split(), "returns" if one["put_down_to"] == [seventh.BY_RETURNS] else "count", str(one["months"]), str(one["in_the_test_window"]), "Blank" if blank else low if low == high else f"{low} to {high}"])
+    assert tables("D.2")[0] == want and found["passes"] and found["changed"] == 115 and "115 of its 119,347 rows" in WORDS and found["rows"] == 119347
+
+
+@pytest.mark.parametrize("name", ["rebuild", "average", "close", "filings"])
+def test_the_four_checks_passed_on_the_table_in_use(name):
+    assert result(f"market_caps_check_{name}_build7")["passes"]
+    assert {index: one["sha256"] for index, one in result("feature_tables")["sic_codes"].items()} == result("market_caps_seventh_changes")["hashes"]["after"]
+    assert result("market_caps_check_average_build7")["found"]["known to be wrong, for the seventh build"]["by_name"] == {"CZR": 1}
+
+
+def test_the_control_table():
+    found = result("returns_d_controls")
+    for row, index in zip(tables("D.3")[0], ("sp500", "sp400")):
+        one = found["indexes"][index]
+        assert [int(cell.replace(",", "")) for cell in row[1:]] == [one["rows"], one["changed"], one["changed_in_a_control"], one["momentum"], one["valuation"]]
+        assert one["growth"] == one["profitability"] == 0
+    assert found["passes"] and found["without_a_cause"] == [] and found["causes"] == {"a ruled day of the returns": 1221, "UAA's closes": 10} and len(found["by_name"]) == 34
+    assert "1,221 rows by a ruled day" in WORDS and "10 by UAA's closes" in WORDS and "412 of its 91,353 rows" in WORDS and sum(one["changed_in_a_control"] for one in found["indexes"].values()) == 412
+
+
+@pytest.mark.parametrize("at, index", [(0, "sp500"), (1, "sp400")])
+def test_the_bound_entry_by_entry(at, index):
+    entries = result("returns_d_bound")["indexes"][index]["entries"]
+    rows = {row[0]: row[1:] for row in tables("D.4")[at]}
+    assert list(rows) == list(entries)
+    for name, row in rows.items():
+        head = entries[name]["headline_21"]
+        low, high = head["t_lowest"], head["t_highest"]
+        reach = "Any" if math.isinf(float(low)) else f"{low:+.2f} to {high:+.2f}"
+        assert row == [f"{head['mean_ic']:+.4f}", f"{head['the_mean_moves_by_at_most']:.4f}", f"{head['of_it_from_the_returns']:.4f}", f"{head['t']:+.2f}", reach, "Yes" if head["the_verdict_could_change"] else "No"], name
+
+
+def test_the_words_of_the_bound():
+    found = result("returns_d_bound")
+    could = found["a_verdict_could_still_change"]
+    assert sum(map(len, could.values())) == 9 and "nine verdicts could still change" in WORDS and could["sp400"] == ["WS00-H2016"]
+    entries = found["indexes"]["sp500"]["entries"]
+    alone = {name for name in could["sp500"] if entries[name]["headline_21"]["of_it_from_the_features_unknown_moves"] < 1e-12}
+    assert alone == {"WS02-ACCR", "WS02-NOA", "P1-KNOWN-NULL-3"}
+    noa, accr = entries["WS02-NOA"]["headline_21"], entries["WS02-ACCR"]["headline_21"]
+    assert noa["t_lowest"] > 0 and not noa["its_side_could_change"] and round(noa["the_noise_bar_moves_by_at_most"], 2) == 1.06 and accr["t_highest"] < 0 and not accr["its_side_could_change"]
+    assert found["days_put_right"] == 57 and found["days_that_reach_a_feature"] == 47
+    for index, holds, places in (("sp500", "29, 72, 137 and 261", "69, 64, 42 and 34"), ("sp400", "23, 63, 113 and 241", "82, 50, 35 and 28")):
+        moved = list(found["indexes"][index]["member_holds_whose_return_differs"].values())
+        for text, figures in ((holds, [one["holds"] for one in moved]), (places, [math.floor(one["middle_places"] + 0.5) for one in moved])):
+            assert [int(word) for word in text.replace(" and", ",").split(", ")] == figures and text in WORDS
+
+
+def test_the_baseline():
+    found = result("returns_baseline_compare")
+    first, second = found["rule_1"], found["rule_2"]
+    assert found["passes"] and (first["equal"], first["leaves"]) == (2902, 2905) and second["moved_and_no_ruled_day"] == []
+    both = [second["tables"][f"{index} with_the_returns_too"] for index in ("sp500", "sp400")]
+    rows = tables("D.5")[0]
+    for at, row in ((0, rows[1]), (1, rows[2])):
+        assert row[1:] == [f"{one['figures']['composite']['mean_ic'][at]:+.4f}, {one['figures']['composite']['t'][at]:.2f}" for one in both]
+    assert rows[0][1:] == rows[1][1:] and [one["months_moved_in_all"] for one in both] == [19, 57] and "19 of the S&P 500's 60 months and 57 of the S&P 400's 59" in WORDS
+    largest = max(abs(one["figures"][factor]["mean_ic"][1] - one["figures"][factor]["mean_ic"][0]) for one in both for factor in ("valuation", "growth", "profitability", "momentum"))
+    assert round(largest, 4) == 0.0002 and all(abs(one["figures"][factor]["t"][1]) < one["figures"][factor]["bar"] for one in both for factor in one["figures"])
+    left = second["tables"]["sp400 with_a_past_members_rows_that_were_not_re_scored_left_out_too"]["figures"]["composite"]
+    assert f"{left['mean_ic'][1]:+.4f} (t {left['t'][1]:.2f})" in WORDS
+
+
+def test_no_key_day_differed_after_main_came_in():
+    found = result("returns_d_same")
+    assert found["passes"] and found["key_days"] == [3256220, 3256220] and "of 3,256,220, none differs" in WORDS

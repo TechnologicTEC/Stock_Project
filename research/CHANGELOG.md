@@ -10832,3 +10832,22 @@ Written from 5:09pm NZ, from the clock. **The rulings** (project decisions, 28 D
 > L3. The old control table and its result are renamed and kept. Every changed row of the new one has a named cause: a ruled day of the returns, UAA's closes, or a market cap changed since 12 Dec 2026. One without a cause stops the work.
 > L4. The bound takes the 57 ruled days and UAA, with the lab's return before and after each fix, and counts the places really moved. Where a feature's own move is not known, it is taken as end to end, as before. If any verdict could still change, write the result, run no entry again, and stop before any push.
 > L5. The watchlist's one rule. An entry of WS-06, WS-02 or WS-18 goes on the watchlist only if all of these hold, read from its recorded reports: it was not promoted; its mean IC is on the predicted side in discovery, in validation, in the incremental row and in the S&P 400; and its S&P 500 headline t is at or above the one-sided 5% value of Student's t at its own months. Being on it gives no second run, no place in the score, the site or a bot, and no claim. It names what to look at first if the search opens again. The rule was written when the 21 results of WS-06 and WS-02 were known and those of WS-18 were not, and that is said beside it. It is applied once, in the closing report, and not here.
+
+## 2026-12-28 (evening: THE RETURNS, PART B, SECOND HALF: rulings L1 to L4 carried out; stopped before any push)
+
+Written from 6:12pm NZ, from the clock. The figures are in the log's entry of the same evening and in report 02d, Part D.
+
+| What changed | Where | Why |
+|---|---|---|
+| The universe table is the seventh build | the data folder's `universe_<index>.parquet`; the sixth is kept as `_build6`; `phase_2/results/feature_tables.json` | Rulings J, O, L1 and L2, and the splits put right with the returns |
+| A share count can be ruled for named months | `research/lab/ruled_counts.py`, `market_cap.py`, `universe.py`; `phase_2/market_cap_count_rulings.csv` | Rulings J, O and L2: 81 months of nine names, each count held to the report it stands in |
+| The record of the tables' hashes holds the rows that lose or gain a market cap to the ones the row-by-row comparison names | `phase_2/feature_tables_record.py`, `market_caps_seventh_changes.py` | Ruling L1. The sixth build's rule was two totals, 720 and 6 |
+| The average check looks at ruling O's two names too | `phase_2/market_caps_checks.py`, `market_caps_known_wrong_by_o.csv` | The average alone does not flag them |
+| The control table is made again, and the one of 12 Dec is kept as `control_table_run1` | `phase-1/control_table.py`, `phase_2/returns_d_controls.py` | Ruling L3. The names are scored in groups; how a name is scored is the same |
+| The bound counts the places really moved | `phase_2/returns_d_bound.py` | Ruling L4. `market_caps_ic_bound.py` and its results stay as they were |
+| The baseline's script can be told of more ruled days | `phase-1/spin_off_days_baseline_effect.py`, `phase_2/baseline_returns_rerun.py` | Empty, the three new names change nothing: the run with the ruled rows taken out shows it |
+| The words of the README, the `evaluate-factor` skill and its approved copy, and the limit a report prints | `research/lab/README.md`, the skill, `feature_tables.py` | They follow the new table's own count |
+
+**Hand-over**: rulings I to L and N, FF, HH and X, the eight names and ruling L's list are taken out, since they are carried out. They stand word for word in `archive/market-caps-handoff.md`, in the log and in this file (26 and 27 Dec 2026).
+
+**Not changed**: any price, any recorded entry or its report, the 2016 to 2021 test, any rule after its run.
