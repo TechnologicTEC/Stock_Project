@@ -1,0 +1,82 @@
+{
+  "what_it_is": "\nTHREE FAULTS PLANTED, TO SHOW THAT THE CHECKS ON THE PRICES SEE EACH (the owner, 26 Dec 2026): \"Plant one missed hand-out, one event taken out twice and one stock\ndividend read as cash.\" Each is planted in COPIES of the lab's own tables, in a folder that is thrown away; the lab's doors then read the copies, for the one key, and the\nchecks' own functions are asked. Beside the three, the same key with nothing planted must pass every one: a check that refuses everything proves nothing.\n\n  a missed hand-out            Yum, 1 Nov 2016: its row is taken out of spin_offs_in_no_list.csv\n  an event taken out twice     Pentair, 1 May 2018: the engine's factor for nVent is squared\n  a stock dividend as cash     Commerce Bancshares, 30 Nov 2016: its split row is taken out, and 1.05 dollars are taken out with the quarter's 0.225\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_b_plants\n",
+  "run": {
+    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "plants": {
+    "a missed hand-out": {
+      "key": "YUM",
+      "day": "2016-11-01",
+      "nothing_planted": {
+        "the_labs_day": 0.007,
+        "the_gap": 0.0,
+        "returns_events": true,
+        "returns_opposite": true,
+        "every_key": true
+      },
+      "planted": {
+        "the_labs_day": -0.2967,
+        "the_gap": -0.3036,
+        "returns_events": false,
+        "returns_opposite": true,
+        "every_key": false
+      },
+      "seen_by": [
+        "returns_events",
+        "every_key"
+      ]
+    },
+    "an event taken out twice": {
+      "key": "PNR",
+      "day": "2018-05-01",
+      "nothing_planted": {
+        "the_labs_day": 0.0039,
+        "the_gap": 0.0,
+        "returns_events": true,
+        "returns_opposite": true,
+        "every_key": true
+      },
+      "planted": {
+        "the_labs_day": 0.5127,
+        "the_gap": 0.5089,
+        "returns_events": false,
+        "returns_opposite": false,
+        "every_key": false
+      },
+      "seen_by": [
+        "returns_events",
+        "returns_opposite",
+        "every_key"
+      ]
+    },
+    "a stock dividend read as cash": {
+      "key": "CBSH",
+      "day": "2016-11-30",
+      "nothing_planted": {
+        "the_labs_day": 0.0049,
+        "the_gap": 0.0001,
+        "returns_events": true,
+        "returns_opposite": true,
+        "every_key": true
+      },
+      "planted": {
+        "the_labs_day": -0.0252,
+        "the_gap": -0.03,
+        "returns_events": false,
+        "returns_opposite": true,
+        "every_key": false
+      },
+      "seen_by": [
+        "returns_events",
+        "every_key"
+      ]
+    }
+  }
+}

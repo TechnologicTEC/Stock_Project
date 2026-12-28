@@ -47,6 +47,16 @@ SHOWN BESIDE, NO PASS MARK:
     WS00-H2016 is run, read as a result, or varied: its scores file is read
     for the bucket and the four scores only.
 
+MADE AGAIN ON 28 DEC 2026, ONCE (ruling L3), after the prices of the returns
+and Under Armour's closes were put right. The table and the result of 12 Dec
+are renamed first and kept (control_table_run1; set_aside). What a name is scored by and
+what must hold are the same. ONE THING IS DIFFERENT: the names of an index are
+scored in PARTS groups, each a process of its own, since a name's scores do
+not depend on which others are scored beside it. The rows are put back in
+month and key order. That grouping changes nothing is shown by the rows that
+have not moved, and every row that has moved is given a cause:
+research/workstreams/phase_2/returns_d_controls.py.
+
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/control_table.py
 """
 from __future__ import annotations
@@ -110,42 +120,75 @@ def by_year(table: pd.DataFrame) -> dict:
     return out
 
 
-def every_twelfth(say):
-    """A `said` for controls.score that passes on one month's line in twelve: the screen gets counts, not a table."""
-    seen = []
+PARTS, WORKERS = 4, 6                             # groups of names an index; processes at once
 
-    def said(text: str) -> None:
-        seen.append(text)
-        if len(seen) % 12 == 0:
-            say(text)
-    return said
+
+def group_of(members: dict, part: int, parts: int) -> dict:
+    """The members of each month in one of `parts` groups of names: every name in one group and in every month it is a member."""
+    chosen = set(sorted({key for keys in members.values() for key in keys})[part::parts])
+    return {label: [key for key in keys if key in chosen] for label, keys in members.items()}
+
+
+def in_order(rows: list) -> pd.DataFrame:
+    """An index's groups as one table, in month and key order, as they were scored in one process."""
+    return pd.concat(rows, ignore_index=True).sort_values(["month", "key"], kind="mergesort", ignore_index=True)
+
+
+def scored_group(job: tuple) -> pd.DataFrame:
+    """One group of an index's names, every month: a job for a process of its own, which makes no call."""
+    from research.lab0 import guard
+
+    index, part = job
+    with pull.no_network():
+        guard.use_scratch(paths.scratch_db())
+        settings = run_settings.for_index(index)
+        settings.members = group_of(settings.members, part, PARTS)
+        source = settings.scoring_source()
+        rows = controls.score(settings.panel(settings.months_in(), source=source), profile_source=settings.profile_rule.source)
+        guard.assert_scratch(paths.scratch_db())
+    return rows
+
+
+def set_aside(table: Path, out: Path) -> None:
+    """The table and the result of 12 Dec 2026 under their new names, <name>_run1. The result's copy is committed before the run, and the result is
+    taken away only where that copy is the same byte for byte; the table is moved only where it is the file its result names. A table already set
+    aside stops the run: it is made again once."""
+    import json
+
+    kept_table, kept_out = table.with_name(f"{table.stem}_run1{table.suffix}"), out.with_name(f"{out.stem}_run1{out.suffix}")
+    if kept_table.exists():
+        raise SystemExit(f"STOP: {kept_table.name} is already there: the control table has been made again. Nothing is scored.")
+    if not table.is_file() or not out.is_file() or not kept_out.is_file() or kept_out.read_bytes() != out.read_bytes():
+        raise SystemExit(f"STOP: {table.name}, {out.name} and its copy {kept_out.name} must be there, and the copy must be the same. Nothing is moved.")
+    if controls.file_hash(table) != json.loads(out.read_text(encoding="utf-8"))["table"]["sha256"]:
+        raise SystemExit(f"STOP: {table.name} is not the file {out.name} names. Nothing is moved.")
+    table.rename(kept_table)
+    out.unlink()
 
 
 def main() -> int:
     import json
     import time
+    from concurrent.futures import ProcessPoolExecutor
 
     from research.lab import engine_pin
     from research.lab0 import guard
 
     commit = working_copy.require_clean(REPO)
     guard.use_scratch(paths.scratch_db())
-    if OUT.exists() or controls.table_path().exists():
-        print(f"STOP: the control table has been made: {OUT.name} or {controls.table_path().name} is already there. Nothing is scored again.")
-        return 1
-    started = time.time()
-    out = {"run": engine_pin.stamp(), "commit": commit, "rule": "this script's docstring, committed before the run",
+    started, stamp = time.time(), engine_pin.stamp()
+    set_aside(controls.table_path(), OUT)
+    out = {"run": stamp, "commit": commit, "rule": "this script's docstring, committed before the run",
            "what_this_is": "the four existing factors' scores for every member month of discovery and validation, both indexes; "
                            "no return is read and no IC is computed",
            "market_cap": controls.MARKET_CAP, "indexes": {}, "table": None}
-    frames = []
+    frames, jobs = [], [(index, part) for index in run_settings.INDEXES for part in range(PARTS)]
+    with ProcessPoolExecutor(WORKERS) as pool:
+        groups = dict(zip(jobs, pool.map(scored_group, jobs)))
     for index in run_settings.INDEXES:
-        began = time.time()
         settings = run_settings.for_index(index)
         months = settings.months_in()
-        source = settings.scoring_source()
-        rows = controls.score(settings.panel(months, source=source), profile_source=settings.profile_rule.source,
-                              said=every_twelfth(lambda text: print(f"   {text} | {round((time.time() - started) / 60, 1)} min", flush=True)))
+        rows = in_order([groups[(index, part)] for part in range(PARTS)])
         wanted = {(month.label, key) for month in months for key in settings.members[month.label]}
         found = list(zip(rows["month"], rows["key"]))
         every_member_month = len(found) == len(set(found)) and set(found) == wanted
@@ -156,12 +199,10 @@ def main() -> int:
             "a_every_member_month_has_one_row": {"passes": every_member_month, "member_months": len(wanted), "rows": len(found)},
             "b_the_profile_rule_is_stage_1s": compared,
             "by_year": by_year(rows),
-            "profile_source_of_the_scored_rows": {str(name): int(count) for name, count in scored["profile_source"].value_counts().items()},
-            "seconds": round(time.time() - began, 1)}
+            "profile_source_of_the_scored_rows": {str(name): int(count) for name, count in scored["profile_source"].value_counts().items()}}
         frames.append(rows)
         print(f"   {index}: {len(rows)} rows, {len(scored)} scored | every member month has one row: {every_member_month} | the profile "
-              f"rule is stage 1's: {compared['passes']} ({compared['keys_scored_in_both']} keys in both) | {out['indexes'][index]['seconds']} s",
-              flush=True)
+              f"rule is stage 1's: {compared['passes']} ({compared['keys_scored_in_both']} keys in both)", flush=True)
     table = controls.with_commit(frames, commit)
     out["summary"] = controls.summary(table)
     out["passes"] = all(one["a_every_member_month_has_one_row"]["passes"] and one["b_the_profile_rule_is_stage_1s"]["passes"]

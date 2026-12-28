@@ -60,7 +60,8 @@ SPLIT_LIKE_WITHIN = 0.10                      # the lead's figure for the list p
 _ROUNDING = 1e-9
 
 
-PRICE_SERIES = ("as is", "spin-off factor", "remove", "no return across", "gone")       # or "split <ratio>[ and spin-off factor]"
+MOMENTUM_ALONE = "remove for momentum alone"
+PRICE_SERIES = ("as is", "spin-off factor", "remove", MOMENTUM_ALONE, "no return across", "gone")       # or "split <ratio>[ and spin-off factor]"
 
 
 def _ratio(text: str) -> float:
@@ -153,6 +154,10 @@ def for_price_series(fixes: list[dict], listed: list[tuple[date, float]], spin_o
       "split S and spin-off factor"  f x 1 / S (the split's own share ratio in) x the engine's factor
       "split S"                    1 / S, and f too where the series holds a factor on the day
       "remove"                     f, and nothing put in
+      "remove for momentum alone"  the same, for the split-adjusted closes only (the owner, 27 Dec 2026, ruling FF: shares paid that a
+                                   reverse split of the same day cancels). The day in the fully adjusted closes is ruled in
+                                   days_as_ruled.csv, which puts back all the file takes out: the price door applies this kind to
+                                   the split-adjusted closes and holds the day to a row there
       "no return across"           1: no close changes; `no_return_across` says that the stretch before the
                                    day ends there and no return may cross it
       "gone"                       1: no close changes; the stretch before the day ends there as it ends at
@@ -187,7 +192,7 @@ def for_price_series(fixes: list[dict], listed: list[tuple[date, float]], spin_o
         split, _, rest = kind.partition(" and ")
         if split.startswith("split "):
             multiplier /= _ratio(split[len("split "):])
-        elif split not in ("spin-off factor", "remove") or rest:
+        elif split not in ("spin-off factor", "remove", MOMENTUM_ALONE) or rest:
             raise ValueError(f"the price-series fix {kind!r} of {day} is not one this door knows")
         if "spin-off factor" in (split, rest):
             if day not in spin_off_factors:

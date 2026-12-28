@@ -1,0 +1,58 @@
+key,day,ruling,how,new_shares,cash,in_table
+YUM,2016-11-01,Q,handed out,1,,spin_offs_in_no_list.csv
+CTXS,2017-02-01,Q,handed out,1,,spin_offs_in_no_list.csv
+ASH,2017-05-15,Q,handed out,1,,spin_offs_in_no_list.csv
+PNR,2018-05-01,Q,handed out,1,,spin_offs_in_no_list.csv
+DWDP,2019-06-03,Q,handed out,1/3,,split_list_fixes.csv
+KAR,2019-06-28,Q,handed out,1,,spin_offs_in_no_list.csv
+SNX,2020-12-01,Q,handed out,1,,spin_offs_in_no_list.csv
+XPO,2021-08-02,Q,handed out,1,,spin_offs_in_no_list.csv
+ZD,2021-10-08,Q,handed out,1,,spin_offs_in_no_list.csv
+ENOV,2022-04-05,Q,handed out,1/3,,split_list_fixes.csv
+VYX,2023-10-17,Q,handed out,1,,spin_offs_in_no_list.csv
+WYN,2018-06-01,R,handed out,1,,spin_offs_in_no_list.csv
+TNL,2018-06-01,R,handed out,1,,spin_offs_in_no_list.csv
+JCI,2016-10-31,R,handed out,1,,spin_offs_in_no_list.csv
+BIIB,2017-02-02,R,handed out,1,,spin_offs_in_no_list.csv
+KLXI,2018-09-17,R,handed out,1,,spin_offs_in_no_list.csv
+SPWR,2020-08-27,R,handed out,1,,spin_offs_in_no_list.csv
+MRK,2021-06-03,R,handed out,1,,spin_offs_in_no_list.csv
+IP,2021-10-01,R,handed out,1,,spin_offs_in_no_list.csv
+IBM,2021-11-04,R,handed out,1,,spin_offs_in_no_list.csv
+ZBH,2022-03-01,R,handed out,1,,spin_offs_in_no_list.csv
+BDX,2022-04-01,R,handed out,1,,spin_offs_in_no_list.csv
+FNF,2022-12-01,R,handed out,1,,spin_offs_in_no_list.csv
+FBIN,2022-12-15,R,handed out,1,,spin_offs_in_no_list.csv
+JEF,2023-01-17,R,handed out,1,,spin_offs_in_no_list.csv
+LEN,2017-11-09,R,handed out,1,,spin_offs_in_no_list.csv
+TT,2020-03-02,T,handed out,1,,split_list_fixes.csv
+CBSH,2016-11-30,Q,once,1.05,0.225,split_list_fixes.csv
+CBSH,2017-11-29,Q,once,1.05,0.225,split_list_fixes.csv
+CBSH,2018-11-29,Q,once,1.05,0.235,split_list_fixes.csv
+CBSH,2019-12-02,Q,once,1.05,0.26,split_list_fixes.csv
+CBSH,2020-12-01,Q,once,1.05,0.27,split_list_fixes.csv and days_as_ruled.csv
+CBSH,2021-12-01,Q,once,1.05,0.2625,split_list_fixes.csv and days_as_ruled.csv
+CBSH,2022-12-01,Q,once,1.05,0.265,split_list_fixes.csv and days_as_ruled.csv
+CBSH,2023-12-01,Q,once,1.05,0.27,split_list_fixes.csv and days_as_ruled.csv
+CBSH,2024-12-03,Q,once,1.05,0.27,split_list_fixes.csv and days_as_ruled.csv
+CBSH,2025-12-02,Q,once,1.05,0.275,split_list_fixes.csv and days_as_ruled.csv
+TR,2016-03-04,Q,once,1.03,0.09,split_list_fixes.csv
+TR,2017-03-03,Q,once,1.03,0.09,split_list_fixes.csv
+TR,2018-03-05,Q,once,1.03,0.09,split_list_fixes.csv
+TR,2019-03-04,Q,once,1.03,0.09,split_list_fixes.csv
+MDC,2016-12-02,Q,once,1.05,,split_list_fixes.csv
+CHTR,2016-05-18,AA,once,0.9042,,split_list_fixes.csv
+WTW,2021-12-30,S,once,1,0.80,days_as_ruled.csv
+CHRD,2022-07-01,S,once,1,15,days_as_ruled.csv
+HR,2022-07-21,S,once,1,4.82,days_as_ruled.csv
+VC,2016-01-25,U,holder,1,43.40,days_as_ruled.csv
+MLI,2017-03-10,U,holder,1,8,days_as_ruled.csv
+DPS,2018-07-10,U,holder,1,103.75,days_as_ruled.csv
+KDP,2018-07-10,U,holder,1,103.75,days_as_ruled.csv
+GEN,2020-02-03,U,holder,1,12,days_as_ruled.csv
+AIV,2020-11-03,U and BB,holder,1,8.20,days_as_ruled.csv
+AIV,2019-02-21,AA and BB,holder,1/1.03119,2.02/1.03119,days_as_ruled.csv
+BRBR,2022-03-11,AA,holder,1,2.97,days_as_ruled.csv
+PFE,2020-11-17,CC and GG,handed out,1,,spin_offs_in_no_list.csv
+HOT,2016-05-13,CC and GG,handed out,1,,spin_offs_in_no_list.csv
+O,2021-11-15,CC and GG,handed out,1,,spin_offs_in_no_list.csv

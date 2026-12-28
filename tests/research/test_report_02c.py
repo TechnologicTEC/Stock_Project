@@ -109,11 +109,12 @@ def test_the_changed_rows_in_all():
 
 
 @pytest.mark.parametrize("name", ["rebuild", "close", "average", "filings"])
-def test_the_four_checks_passed_on_the_table_now_in_use(name):
+def test_the_four_checks_passed_on_the_sixth_build(name):
+    """The table in use since 28 Dec 2026 is the seventh (report 02d, Part D): this report's is the sixth, whose record is feature_tables_run2."""
     assert _file(f"market_caps_check_{name}_build6_run3")["passes"]
     from research.workstreams.phase_2 import market_caps_checks as checks
 
-    assert {index: one["sha256"] for index, one in _file("feature_tables")["sic_codes"].items()} == checks.SIXTH_BUILD
+    assert {index: one["sha256"] for index, one in _file("feature_tables_run2")["sic_codes"].items()} == checks.SIXTH_BUILD
 
 
 @pytest.mark.parametrize("starts, label", [("Every month", "every month"), ("In the test window", "in the test window")])

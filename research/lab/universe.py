@@ -78,7 +78,7 @@ def price_on(bars: list[tuple], as_of: date) -> dict:
 def row(*, key: str, universe: str, month: str, as_of: date, cik: str | None, sic, industry: str | None,
         counts: dict | None, bars: list[tuple], splits: list[tuple], class_ruling: str | None = None,
         class_count: dict | None = None, plausible: tuple[float, float] | None = market_cap.PLAUSIBLE, deals: dict | None = None,
-        rulings: frozenset = market_cap.RULINGS) -> dict:
+        rulings: frozenset = market_cap.RULINGS, ruled: dict | None = None) -> dict:
     """One member's row for one month.
 
     counts         research.lab.market_cap.accepted_counts of the month's company, walked with this
@@ -89,13 +89,14 @@ def row(*, key: str, universe: str, month: str, as_of: date, cik: str | None, si
     class_count    research.lab.share_classes.count_on's answer for the month
     plausible      the plausibility check's range; None leaves it off (only to measure the check)
     deals          the month's company's deals and S-4s (research.lab.deals.on_disk)
-    rulings        the rulings of 25 Dec 2026 that hold (research.lab.market_cap.RULINGS)"""
+    rulings        the rulings of 25 Dec 2026 and after that hold (research.lab.market_cap.RULINGS)
+    ruled          research.lab.ruled_counts.on's answer for the month, or None"""
     price = price_on(bars, as_of)
     if price["price_stale"]:
         cap = {"market_cap": None, "why": f"the price is over {MAX_PRICE_AGE_DAYS} days old"}
     else:
         cap = market_cap.v1_on_day(counts=counts, as_of=as_of, raw_close=price["close"], splits=splits,
-                                   class_ruling=class_ruling, class_count=class_count, plausible=plausible, deals=deals, rulings=rulings)
+                                   class_ruling=class_ruling, class_count=class_count, plausible=plausible, deals=deals, rulings=rulings, ruled=ruled)
     return {"date": as_of, "month": month, "cik": cik, "ticker": key, "universe": universe, "in_universe": True,
             "sector": sectors.bucket_for_sic(sic) if cik else None, "sic": str(sic) if sic is not None else None,
             "industry": industry,

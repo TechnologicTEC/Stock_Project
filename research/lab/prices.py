@@ -61,6 +61,7 @@ class Files:
     no_list: Path | None = None             # spin_offs_in_no_list.csv: spin-offs the price files' lists do not hold (None: no such fix)
     dividends_of_others: Path | None = None  # dividends_of_another_company.csv: days the series takes out another company's dividend
     dividends_filed: Path | None = None      # dividends_at_the_filed_amount.csv: dividends listed at another amount than the filing's
+    days_ruled: Path | None = None           # days_as_ruled.csv: single days put right as ruled on 26 Dec 2026 (None: no such fix)
 
 
 def default_files() -> Files:
@@ -68,7 +69,12 @@ def default_files() -> Files:
     return Files(first=paths.raw("alpaca", "phase1_2016"), earlier=paths.raw("alpaca", "phase1_2016_earlier"),
                  rulings=_LISTS / "series_rulings.csv", pieces=_LISTS / "price_pieces.csv",
                  fixes=default_fixes(), spin_off_factors=default_spin_off_factors(), dividends_twice=default_dividends_twice(),
-                 no_list=default_no_list(), dividends_of_others=default_dividends_of_others(), dividends_filed=default_dividends_filed())
+                 no_list=default_no_list(), dividends_of_others=default_dividends_of_others(), dividends_filed=default_dividends_filed(), days_ruled=default_days_ruled())
+
+
+def default_days_ruled() -> Path:
+    """The table of single days put right as ruled on report 02d (the owner, 26 Dec 2026: rulings Q, S, U, AA and BB)."""
+    return _LISTS.parent / "phase_2" / "days_as_ruled.csv"
 
 
 def default_dividends_filed() -> Path:
@@ -122,11 +128,19 @@ def default_spin_off_factors() -> tuple[Path, ...]:
     The seventh and eighth (12 Dec 2026; the owner: "The nine Alpaca calls: go"): the first closes of 3 more new listings
     (Loyalty Ventures, Constellation Energy, Veralto), and the closes on the day of 5 companies that already traded
     and were handed out (Wabtec on GE's day of 25 February 2019; BellRing, Warner Bros. Discovery, Nextracker and
-    Waters). Applied by no_list_changes."""
+    Waters). Applied by no_list_changes.
+
+    The ninth (26 Dec 2026, rulings Q, R and T on report 02d): the closes on the day of the hand-outs the files miss altogether, and Trane's. Applied by
+    no_list_changes, and by the table of fixes where a reverse split came the same day (DWDP, ENOV) or the day is listed (TT).
+
+    The tenth (27 Dec 2026, rulings CC and GG), named before the ninth here, whose place at the end the review's scripts rely on: the
+    hand-outs that stayed out of part B and went in after the last six calls. Applied by no_list_changes."""
     return (_LISTS / "results" / "spin_off_first_closes.json", _LISTS / "results" / "spin_off_as_is_first_closes.json",
             _LISTS / "results" / "spin_off_closes_by_rule.json", _LISTS / "results" / "spin_off_closes_by_changed_rule.json",
             _LISTS / "results" / "spin_off_no_list_first_closes.json", _LISTS / "results" / "big_steps_first_closes.json",
-            _LISTS / "results" / "seven_first_closes.json", _LISTS / "results" / "seven_closes_on_the_day.json")
+            _LISTS / "results" / "seven_first_closes.json", _LISTS / "results" / "seven_closes_on_the_day.json",
+            _LISTS.parent / "phase_2" / "results" / "returns_cc_first_closes.json",
+            _LISTS.parent / "phase_2" / "results" / "returns_b_first_closes.json")
 
 
 @lru_cache(maxsize=4)
@@ -159,7 +173,8 @@ def price_changes(key: str, files: Files) -> list[dict]:
     stretches_for applies it to the fully adjusted closes, for returns. ANYTHING ELSE THAT READS A NAME'S
     ADJUSTED CLOSES (the split-adjusted closes the engine reads for momentum) MUST APPLY THE SAME, from
     here: a spin-off that the price file lists as a one-for-four split shows a fall of three quarters
-    that never happened."""
+    that never happened. The one kind that is for the split-adjusted closes and not for the fully adjusted
+    ones is "remove for momentum alone" (ruling FF, 27 Dec 2026): stretches_for sees to it."""
     from research.lab import split_lists
 
     rows = [row for row in _fixes_for(key, files) if row["price_series"] != "as is"]
@@ -193,7 +208,9 @@ def dividend_changes(key: str, files: Files) -> list[dict]:
     error, not a silence."""
     if files.dividends_twice is None:
         return []
-    rows = [row for row in _twice(files.dividends_twice).get(key, []) if row["fix"]]
+    later = {row["day"] for row in _ruled_days(files.days_ruled).get(key, [])} if files.days_ruled is not None else set()
+    # a day ruled again on 26 Dec 2026 takes that ruling in the place of this one (Aimco, 3 November 2020): ruled_day_changes puts back all the file carries
+    rows = [row for row in _twice(files.dividends_twice).get(key, []) if row["fix"] and row["day"] not in later]
     if not rows:
         return []
     from research.lab import double_dividends
@@ -311,6 +328,48 @@ def filed_amount_changes(key: str, files: Files) -> list[dict]:
                              f"{held:.6f}")
         out.append({"day": day, "multiplier": filed_dividends.multiplier(step["close_as_traded_the_day_before"], row["filed_rate"], the_step=held),
                     "listed_rate": row["listed_rate"], "filed_rate": row["filed_rate"], "why": row["why"]})
+    return out
+
+
+@lru_cache(maxsize=4)
+def _ruled_days(path: Path) -> dict:
+    from research.lab import days_as_ruled
+
+    return days_as_ruled.read_table(path)
+
+
+def ruled_day_changes(key: str, files: Files) -> list[dict]:
+    """A SINGLE DAY PUT RIGHT AS RULED (the owner, 26 Dec 2026; research.lab.days_as_ruled): a dividend the series carries at another amount is taken out once, and a
+    day whose holder got new shares or a large dividend gets the holder's return. What the table does to one name's FULLY ADJUSTED closes: [{"day", "multiplier",
+    "kind", "ruling", "why"}], oldest first. `multiplier` is for the closes BEFORE the day (fixed_closes): it puts back all the file takes out that day and takes out
+    what is ruled. [] with no table or no row for the name.
+
+    ONLY THE FULLY ADJUSTED CLOSES (returns), as the other dividend doors. A split ruled for the same day (a stock dividend) comes on top, through price_changes.
+
+    A row must find the series as it was made on: the step the table's, and the day one of the name's own traded days with an own bar before it. ONE DAY, ONE RULING: a
+    day that is also in the table of another company's dividends, of the filed amounts or of the spin-offs in no list is an error. A row of the table of dividends listed
+    twice is older, and gives way (dividend_changes)."""
+    if files.days_ruled is None:
+        return []
+    rows = _ruled_days(files.days_ruled).get(key, [])
+    if not rows:
+        return []
+    from research.lab import days_as_ruled
+
+    ruled_too = {row["day"] for path, read in ((files.dividends_of_others, _others), (files.dividends_filed, _filed), (files.no_list, _no_list)) if path is not None for row in read(path).get(key, [])}
+    out = []
+    for row in rows:
+        day = row["day"]
+        if day in ruled_too:
+            raise ValueError(f"{key} {day}: the day is in the table of days as ruled and in another table that changes the same closes")
+        step = series_step(key, day, files)
+        if step is None:
+            raise ValueError(f"{key} {day}: a day as ruled is not one of the name's own traded days, or has no own bar before it")
+        held = step["fully_adjusted_step"]
+        if abs(held / row["the_series_step"] - 1.0) > STEP_WITHIN:
+            raise ValueError(f"{key} {day}: the table's row was made on a step of {row['the_series_step']}; the fully adjusted file holds {held:.6f}")
+        multiplier = days_as_ruled.multiplier(row, close_before=step["close_as_traded_the_day_before"], close=step["close_as_traded_on_the_day"], the_step=held)
+        out.append({"day": day, "multiplier": multiplier, "kind": row["kind"], "ruling": row["ruling"], "why": row["why"]})
     return out
 
 
@@ -507,6 +566,8 @@ def stretches_for(key: str, files: Files, *, adjusted: str = "all") -> list[dict
                momentum and for the price in its market cap (research.lab.loader). The rulings, the
                pieces, the gap rule and the price-series door are the same for both: a listed factor
                sits in both files."""
+    from research.lab import split_lists
+
     if adjusted not in ADJUSTED:
         raise ValueError(f"the door hands out {' or '.join(ADJUSTED)} closes, not {adjusted!r}")
     folder = {"first": files.first, "earlier": files.earlier}
@@ -539,6 +600,10 @@ def stretches_for(key: str, files: Files, *, adjusted: str = "all") -> list[dict
         if holder is None:
             raise ValueError(f"{key}: a ruling on the split lists is dated {change['day']}, which is not one of the name's own traded days")
         piece = own[holder]["piece"]
+        if kind == "all" and change["kind"] == split_lists.MOMENTUM_ALONE:       # the holder's day in these closes is days_as_ruled.csv's (ruled_day_changes, below)
+            if change["day"] not in {row["day"] for row in ruled_day_changes(key, files)}:
+                raise ValueError(f"{key} {change['day']}: a factor taken out for momentum alone, and days_as_ruled.csv has no row for the day: the fully adjusted closes would keep it")
+            continue
         adjusted[piece] = fixed_closes(adjusted[piece], [change])
         if change["kind"] in CUTS:
             own[holder:holder + 1] = _cut(own[holder], change)
@@ -569,6 +634,12 @@ def stretches_for(key: str, files: Files, *, adjusted: str = "all") -> list[dict
             if piece is None:
                 raise ValueError(f"{key}: a dividend ruled to take its filed amount is dated {change['day']}, which is not in one of the "
                                  "name's stretches")
+            adjusted[piece] = fixed_closes(adjusted[piece], [change])
+        # A single day put right as ruled on 26 Dec 2026 (ruled_day_changes), in the fully adjusted closes only, and in the file that holds the day.
+        for change in ruled_day_changes(key, files):
+            piece = next((stretch["piece"] for stretch in own if change["day"] in stretch["days"]), None)
+            if piece is None:
+                raise ValueError(f"{key}: a day as ruled is dated {change['day']}, which is not in one of the name's stretches")
             adjusted[piece] = fixed_closes(adjusted[piece], [change])
     out = []
     for i, stretch in enumerate(own):

@@ -36,10 +36,14 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
   show the measurement. Don't assume figures; the owner will ask where they came from.
 - **Commands the owner runs are PowerShell**, one per code block, placed before any
   question that ends your turn.
-- **Commit only when the owner asks, and never push.** He pushes to GitHub and deploys
-  himself. Since 22 Dec 2026 (research Phase 2 on) work reaches `main` by pull
-  request, merged with a merge commit, never squashed: one pull request for each
-  finished piece of work. He opens and merges every pull request.
+- **Commit only when the owner asks, and never push, but for a research session.**
+  He pushes to GitHub and deploys himself. Since 22 Dec 2026 (research Phase 2 on)
+  work reaches `main` by pull request, merged with a merge commit, never squashed:
+  one pull request for each finished piece of work. Since 26 Dec 2026 a research
+  session may push its own finished branch and open one pull request, once every
+  commit and message on it is searched (`research/RULES.md`, "Who pushes"). It
+  never merges, never pushes to `main` or to the Space, never uses `--force` or
+  `--tags`, and never skips a hook. The owner decides every merge.
 - **No Claude attribution in git.** No `Co-Authored-By: Claude` trailer in commit
   messages, and no "Generated with Claude Code" line in pull requests, tags,
   releases or issues. This overrides any default attribution setting.

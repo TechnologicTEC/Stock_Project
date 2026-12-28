@@ -1,0 +1,65 @@
+{
+  "what_it_is": "\nTWO THINGS MEASURED AND LEFT, on the files on disk, for part B of the returns (26 Dec 2026). No call, no change.\n\n  ruling V    \"Kellogg, MDU and W. P. Carey are measured on the files on disk, and put right only if they are over 1 point off.\" The lab's day carries Alpaca's own amount.\n              Where the new company's close is on disk, a holder's day is worked out from it and the typed rate. Where it is not, what is said is how far that close would have\n              to be from the price Alpaca's amount implies for the day to be 1 point off\n  other keys  FBHS, Fortune Brands' key until 14 Dec 2022, has bars across the day of FBIN's ruling and lacks it: what of its own it touches\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_b_own_amount\n",
+  "run": {
+    "repo_commit": "88aed3c41428945c56d56321cc777329db4e2786",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "spin_offs": [
+    {
+      "key": "K",
+      "day": "2023-10-02",
+      "new_company": "KLG",
+      "typed_rate": 0.25,
+      "its_close_on_disk": null,
+      "the_labs_day": -0.0548,
+      "the_vendors_price_of_one_new_share": 15.8692,
+      "one_point_is_this_much_of_a_new_share": 2.3804
+    },
+    {
+      "key": "MDU",
+      "day": "2023-06-01",
+      "new_company": "KNF",
+      "typed_rate": 0.25,
+      "its_close_on_disk": 35.02,
+      "the_labs_day": -0.0168,
+      "the_vendors_price_of_one_new_share": 36.6508,
+      "one_point_is_this_much_of_a_new_share": 1.1672,
+      "a_holders_day": -0.0255,
+      "gap": 0.0087,
+      "over_one_point": false
+    },
+    {
+      "key": "WPC",
+      "day": "2023-11-02",
+      "new_company": "NLOP",
+      "typed_rate": 0.066666667,
+      "its_close_on_disk": null,
+      "the_labs_day": 0.043,
+      "the_vendors_price_of_one_new_share": 17.1178,
+      "one_point_is_this_much_of_a_new_share": 8.1375
+    }
+  ],
+  "FBHS": {
+    "sp500": {
+      "member_months": 0,
+      "last": null
+    },
+    "sp400": {
+      "member_months": 6,
+      "last": "2016-06",
+      "holds": {
+        "21": 0,
+        "63": 0,
+        "126": 0,
+        "252": 0
+      },
+      "features": {}
+    }
+  }
+}

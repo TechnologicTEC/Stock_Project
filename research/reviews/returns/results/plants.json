@@ -1,0 +1,469 @@
+{
+  "what_it_is": "\nTHE REVIEW OF THE RETURNS FIXES, STEP 6: FAULTS PLANTED THAT PART B DID NOT TRY (method.md, committed before this was written). Each is planted in COPIES of the\nlab's tables in a folder that is thrown away. The lab's doors and its checks' own functions then read the copies, for the one key. First the same key with\nnothing planted. A plant is SEEN by a check when the check says something of it that it does not say of the control; it is MISSED when none does.\n\nWHAT IS ASKED, for the one key (as the lab's own returns_b_plants.py asks, and more):\n  the door           the price door's own error, where it refuses the copies\n  returns_events     the ruled days that are not as a holder's day is (still_wrong)\n  returns_opposite   what it calls each day of the key on which something is taken out and a table names it (what_of): \"TWICE OR ANOTHER AMOUNT\" is its alarm\n  every_key          the comparison with `before`, held to the ruled rows (held): a day changed that none names, a ruled day not changed, one not as ruled\nand, shown and held by no check: the lab's day, what momentum reads and the share-count factor on the day.\n\nWHAT WAS DONE OTHER THAN AS THE METHOD SAYS (said, not hidden):\n  - returns_same_company is not asked: it compares the keys of one company, and no plant here is on a key that has another.\n  - the pull's own check of a first close is not asked: it reads the answers saved by the pull, and a plant in the result file does not touch them. Nothing\n    runs it again after the pull, so it cannot see a close changed afterwards. That is said as a finding, not tested.\n  - RUN AGAIN, with two plants added after the first run was read (its result is kept as plants_run1.json). The first run's three forms of the wrong day were\n    all stopped by the door, and only because the copy kept the step measured on the right day (0.9999) where the wrong day's is 1.0000: a row really made on\n    the wrong day would carry that day's step. So a fourth form writes the step the file holds on the wrong day. And the door refuses a split row that scales\n    a price and no count, so \"a stock dividend in the price and not in the share count\" could not be planted that way: a second form puts the new shares in\n    the table of days as ruled and leaves the split row out, which the door allows. The first eleven are run again unchanged.\n  - RUN A THIRD TIME, with one more plant (the second run is kept as plants_run2.json). The fourth form of the wrong day was seen, by 0.17 points over the\n    events check's line of half a point, and for a reason of the plant alone: its factor was left on the closes of the right day. A pull really made for the\n    wrong day would hold that day's closes of both companies. The fifth form writes those. The first thirteen are run again unchanged.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.returns.plants\n",
+  "plants": [
+    {
+      "plant": "the wrong day: in the fix table alone",
+      "key": "PNR",
+      "the_control_passes": true,
+      "seen_by": [
+        "the_door",
+        "returns_events",
+        "returns_opposite",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2018-05-01": {
+          "the_labs_day": 1.0038644470868014,
+          "momentum": 1.0038644470868012,
+          "a_share_count": 1.0
+        },
+        "2018-05-02": {
+          "the_labs_day": 1.0134109311740889,
+          "momentum": 1.0133868808567603,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2018-05-01": null,
+        "2018-05-02": null
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": "PNR 2018-05-02: the ruling was made on a step of 0.9999; the fully adjusted file",
+        "returns_events": null,
+        "returns_opposite": null,
+        "every_key": null
+      }
+    },
+    {
+      "plant": "the wrong day: in the fix table and the file of closes",
+      "key": "PNR",
+      "the_control_passes": true,
+      "seen_by": [
+        "the_door",
+        "returns_events",
+        "returns_opposite",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2018-05-01": {
+          "the_labs_day": 1.0038644470868014,
+          "momentum": 1.0038644470868012,
+          "a_share_count": 1.0
+        },
+        "2018-05-02": {
+          "the_labs_day": 1.0134109311740889,
+          "momentum": 1.0133868808567603,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2018-05-01": null,
+        "2018-05-02": null
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": "PNR 2018-05-02: the ruling was made on a step of 0.9999; the fully adjusted file",
+        "returns_events": null,
+        "returns_opposite": null,
+        "every_key": null
+      }
+    },
+    {
+      "plant": "the wrong day: in every table, the ruled rows too",
+      "key": "PNR",
+      "the_control_passes": true,
+      "seen_by": [
+        "the_door",
+        "returns_events",
+        "returns_opposite",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2018-05-01": {
+          "the_labs_day": 1.0038644470868014,
+          "momentum": 1.0038644470868012,
+          "a_share_count": 1.0
+        },
+        "2018-05-02": {
+          "the_labs_day": 1.0134109311740889,
+          "momentum": 1.0133868808567603,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2018-05-01": null,
+        "2018-05-02": null
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": "PNR 2018-05-02: the ruling was made on a step of 0.9999; the fully adjusted file",
+        "returns_events": null,
+        "returns_opposite": null,
+        "every_key": null
+      }
+    },
+    {
+      "plant": "a wrong ratio, far off (ZD, one for one): in the factor alone",
+      "key": "ZD",
+      "the_control_passes": true,
+      "seen_by": [
+        "returns_events",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2021-10-08": {
+          "the_labs_day": 0.9502006907495565,
+          "momentum": 0.9502006907495565,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2021-10-08": {
+          "the_labs_day": 1.253010361243349,
+          "momentum": 1.253010361243349,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [
+          "ZD 2021-10-08"
+        ],
+        "returns_opposite": {},
+        "every_key": {
+          "changed_and_not_as_ruled": [
+            "('ZD', datetime.date(2021, 10, 8))"
+          ]
+        }
+      }
+    },
+    {
+      "plant": "a wrong ratio, far off (ZD, one for one): in the terms and the factor",
+      "key": "ZD",
+      "the_control_passes": true,
+      "seen_by": [],
+      "missed": true,
+      "nothing_planted": {
+        "2021-10-08": {
+          "the_labs_day": 0.9502006907495565,
+          "momentum": 0.9502006907495565,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2021-10-08": {
+          "the_labs_day": 1.253010361243349,
+          "momentum": 1.253010361243349,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [],
+        "returns_opposite": {},
+        "every_key": {}
+      }
+    },
+    {
+      "plant": "a wrong ratio, near (JCI, one for eleven): in the factor alone",
+      "key": "JCI",
+      "the_control_passes": true,
+      "seen_by": [
+        "returns_events",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2016-10-31": {
+          "the_labs_day": 1.0253884826325412,
+          "momentum": 1.0253884826325412,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2016-10-31": {
+          "the_labs_day": 1.0159340202758849,
+          "momentum": 1.015934020275885,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [
+          "JCI 2016-10-31"
+        ],
+        "returns_opposite": {},
+        "every_key": {
+          "changed_and_not_as_ruled": [
+            "('JCI', datetime.date(2016, 10, 31))"
+          ]
+        }
+      }
+    },
+    {
+      "plant": "a wrong ratio, near (JCI, one for eleven): in the terms and the factor",
+      "key": "JCI",
+      "the_control_passes": true,
+      "seen_by": [],
+      "missed": true,
+      "nothing_planted": {
+        "2016-10-31": {
+          "the_labs_day": 1.0253884826325412,
+          "momentum": 1.0253884826325412,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2016-10-31": {
+          "the_labs_day": 1.0159340202758849,
+          "momentum": 1.015934020275885,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [],
+        "returns_opposite": {},
+        "every_key": {}
+      }
+    },
+    {
+      "plant": "a stock dividend in the price and not in the share count",
+      "key": "CBSH",
+      "the_control_passes": true,
+      "seen_by": [
+        "the_door",
+        "returns_events",
+        "returns_opposite",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2016-11-30": {
+          "the_labs_day": 1.0048703573931324,
+          "momentum": 1.0008782608695652,
+          "a_share_count": 1.05
+        }
+      },
+      "planted": {
+        "2016-11-30": null
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": "ValueError: a ruling takes the factor of 2016-11-30 out of a split list that holds no event on that day",
+        "returns_events": null,
+        "returns_opposite": null,
+        "every_key": null
+      }
+    },
+    {
+      "plant": "a stock dividend in the share count and not in the price",
+      "key": "CBSH",
+      "the_control_passes": true,
+      "seen_by": [
+        "returns_events",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2016-11-30": {
+          "the_labs_day": 1.0048703573931324,
+          "momentum": 1.0008782608695652,
+          "a_share_count": 1.05
+        }
+      },
+      "planted": {
+        "2016-11-30": {
+          "the_labs_day": 0.9570193879934594,
+          "momentum": 0.9532173913043477,
+          "a_share_count": 1.05
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [
+          "CBSH 2016-11-30"
+        ],
+        "returns_opposite": {},
+        "every_key": {
+          "changed_and_not_as_ruled": [
+            "('CBSH', datetime.date(2016, 11, 30))"
+          ]
+        }
+      }
+    },
+    {
+      "plant": "a wrong company's close, far off (KAR's own for IAA's)",
+      "key": "KAR",
+      "the_control_passes": true,
+      "seen_by": [],
+      "missed": true,
+      "nothing_planted": {
+        "2019-06-28": {
+          "the_labs_day": 1.027384020618557,
+          "momentum": 1.0273840206185567,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2019-06-28": {
+          "the_labs_day": 0.8054123711340206,
+          "momentum": 0.8054123711340206,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [],
+        "returns_opposite": {},
+        "every_key": {}
+      }
+    },
+    {
+      "plant": "a wrong company's close, near (4 dollars under Embecta's)",
+      "key": "BDX",
+      "the_control_passes": true,
+      "seen_by": [],
+      "missed": true,
+      "nothing_planted": {
+        "2022-04-01": {
+          "the_labs_day": 1.0097744360902254,
+          "momentum": 1.0097744360902257,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2022-04-01": {
+          "the_labs_day": 1.006766917293233,
+          "momentum": 1.006766917293233,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [],
+        "returns_opposite": {},
+        "every_key": {}
+      }
+    },
+    {
+      "plant": "the wrong day: a row made on the wrong day, with that day's step, in every table",
+      "key": "PNR",
+      "the_control_passes": true,
+      "seen_by": [
+        "returns_events",
+        "every_key"
+      ],
+      "missed": false,
+      "nothing_planted": {
+        "2018-05-01": {
+          "the_labs_day": 1.0038644470868014,
+          "momentum": 1.0038644470868012,
+          "a_share_count": 1.0
+        },
+        "2018-05-02": {
+          "the_labs_day": 1.0134109311740889,
+          "momentum": 1.0133868808567603,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2018-05-01": {
+          "the_labs_day": 0.6661048373504129,
+          "momentum": 0.6661712247324614,
+          "a_share_count": 1.0
+        },
+        "2018-05-02": {
+          "the_labs_day": 1.5270894674936546,
+          "momentum": 1.5270894674936544,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [
+          "PNR 2018-05-02"
+        ],
+        "returns_opposite": {},
+        "every_key": {
+          "changed_and_not_as_ruled": [
+            "('PNR', datetime.date(2018, 5, 2))"
+          ]
+        }
+      }
+    },
+    {
+      "plant": "a stock dividend in the returns alone: new shares in the table of days as ruled and no split row",
+      "key": "CBSH",
+      "the_control_passes": true,
+      "seen_by": [],
+      "missed": true,
+      "nothing_planted": {
+        "2016-11-30": {
+          "the_labs_day": 1.0048703573931324,
+          "momentum": 1.0008782608695652,
+          "a_share_count": 1.05
+        }
+      },
+      "planted": {
+        "2016-11-30": {
+          "the_labs_day": 1.0047913043478263,
+          "momentum": 0.9532173913043477,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [],
+        "returns_opposite": {},
+        "every_key": {}
+      }
+    },
+    {
+      "plant": "the wrong day: a row made on the wrong day, with that day's step and both closes of that day, in every table",
+      "key": "PNR",
+      "the_control_passes": true,
+      "seen_by": [],
+      "missed": true,
+      "nothing_planted": {
+        "2018-05-01": {
+          "the_labs_day": 1.0038644470868014,
+          "momentum": 1.0038644470868012,
+          "a_share_count": 1.0
+        },
+        "2018-05-02": {
+          "the_labs_day": 1.0134109311740889,
+          "momentum": 1.0133868808567603,
+          "a_share_count": 1.0
+        }
+      },
+      "planted": {
+        "2018-05-01": {
+          "the_labs_day": 0.6661048373504129,
+          "momentum": 0.6661712247324613,
+          "a_share_count": 1.0
+        },
+        "2018-05-02": {
+          "the_labs_day": 1.5211958946898707,
+          "momentum": 1.521195894689871,
+          "a_share_count": 1.0
+        }
+      },
+      "what_each_said_of_the_plant": {
+        "the_door": null,
+        "returns_events": [],
+        "returns_opposite": {},
+        "every_key": {}
+      }
+    }
+  ],
+  "missed": [
+    "a wrong ratio, far off (ZD, one for one): in the terms and the factor",
+    "a wrong ratio, near (JCI, one for eleven): in the terms and the factor",
+    "a wrong company's close, far off (KAR's own for IAA's)",
+    "a wrong company's close, near (4 dollars under Embecta's)",
+    "a stock dividend in the returns alone: new shares in the table of days as ruled and no split row",
+    "the wrong day: a row made on the wrong day, with that day's step and both closes of that day, in every table"
+  ]
+}

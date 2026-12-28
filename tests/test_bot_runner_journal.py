@@ -225,25 +225,24 @@ def test_the_runner_places_a_buy_the_cash_covers_beyond_the_cushion(recorded):
     assert float(client.submitted[0].notional) == pytest.approx(2_526.59)
 
 
-def test_a_buy_that_would_spend_more_than_half_the_cushion_waits_and_says_why(recorded):
-    """$2,600 of cash covers the $2,526.59 — but only by spending $426.59 of the
-    $500 cushion. Buys may dip into half of it (risk.CUSHION_BUYS_MAY_USE, the owner
-    3 Nov 2026); the other $250 stays for a sale that opens lower than planned.
-    Refused, and the journal names the cushion rather than implying the money
-    isn't there."""
+def test_a_buy_that_would_leave_under_one_percent_waits_and_says_why(recorded):
+    """$2,600 of cash covers the $2,526.59, but would leave $73.41 of a $10,000
+    account. With no sale in the run a buy may use the whole cushion, and at least
+    1% ($100) stays (risk.MIN_CASH_LEFT, the owner, 26 Dec 2026). Refused, and the
+    journal says what is held back rather than implying the money isn't there."""
     client = _account_with(2_600.00)
     targets = [Target(ticker="AMD", notional=2_526.59, reason="conviction")]
     _run(recorded, dry_run=False, targets=targets, client=client)
     assert client.submitted == []
     row = next(r for r in recorded if r.get("blocked_by") == risk.INSUFFICIENT_CASH)
-    assert "$2,350.00 available" in row["reason"]
-    assert "$250.00 more is held back as the cash cushion" in row["reason"]
+    assert "$2,500.00 available" in row["reason"]
+    assert "$100.00 more is held back as the cash cushion" in row["reason"]
 
 
-def test_a_buy_that_dips_into_less_than_half_the_cushion_goes_through(recorded):
-    """$2,800 of cash: the buy spends $226.59 of the $500 cushion — inside the
-    half buys may use — and leaves $273.41, never below zero."""
-    client = _account_with(2_800.00)
+def test_a_buy_with_no_sale_beside_it_may_use_most_of_the_cushion(recorded):
+    """$2,650 of cash: the buy spends $376.59 of the $500 cushion, more than the
+    half it could use before 26 Dec 2026, and leaves $123.41, over 1%."""
+    client = _account_with(2_650.00)
     targets = [Target(ticker="AMD", notional=2_526.59, reason="conviction")]
     _run(recorded, dry_run=False, targets=targets, client=client)
     assert [getattr(o, "symbol", None) for o in client.submitted] == ["AMD"]
@@ -283,6 +282,31 @@ def test_a_queued_buy_is_not_spent_twice_by_the_next_run(recorded):
     assert client.submitted == []
     blocked = {r["ticker"]: r["blocked_by"] for r in recorded if r.get("blocked_by")}
     assert blocked == {"META": risk.PENDING_ORDER, "AMZN": risk.INSUFFICIENT_CASH}
+
+
+def test_one_percent_must_be_left_after_a_buy_still_waiting_to_fill(recorded):
+    """BE ($1,000) was queued by an earlier run and hasn't filled, so the $2,100 of
+    cash still counts it. MU fits the $1,100 that is really free, and leaves $100,
+    exactly 1%. With $1 less it is refused: the queued buy is spent money."""
+    class _Queued:
+        symbol = "BE"
+        side = type("Side", (), {"value": "buy"})()
+        notional = "1000.00"
+
+    targets = [Target(ticker="BE", notional=1_000.0, reason="queued"),
+               Target(ticker="MU", notional=1_000.0, reason="next in line")]
+    client = _account_with(2_100.00)
+    client._open_orders = [_Queued()]
+    _run(recorded, dry_run=False, targets=targets, client=client)
+    assert [o.symbol for o in client.submitted] == ["MU"]
+
+    recorded.clear()
+    client = _account_with(2_099.00)
+    client._open_orders = [_Queued()]
+    _run(recorded, dry_run=False, targets=targets, client=client)
+    assert client.submitted == []
+    blocked = {r["ticker"]: r["blocked_by"] for r in recorded if r.get("blocked_by")}
+    assert blocked == {"BE": risk.PENDING_ORDER, "MU": risk.INSUFFICIENT_CASH}
 
 
 def test_a_dry_run_shows_the_refusal_without_reaching_the_broker(recorded):

@@ -72,6 +72,21 @@ research/workstreams/phase_2/market_caps_table_changes.py. The build stops if
 a company's filing list, or a page of it a month needs, is not on disk. One
 index a process, to take about a minute.
 
+THE SEVENTH BUILD (28 Dec 2026; written before it is run). It is made to a NEW
+FILE (universe_<index>_build7.parquet) and the sixth is kept. What changes, by
+rulings J, O, L1 and L2, and nothing else:
+  counts      in the 81 member months of market_cap_count_rulings.csv the same
+              report's balance sheet count is used (CPAY, GXO, JBHT, PCG, GNW,
+              DLTR), or there is no market cap (RGA, PR, AA)
+              (research/lab/ruled_counts.py). The build stops if a row of that
+              table does not open exactly its months
+  splits      the share counts of CBSH, TR, MDC, CHTR, DWDP and AIV follow the
+              stock dividends, the exchange and the reverse splits put right
+              with the returns (split_list_fixes.csv, 26 and 27 Dec 2026)
+No price moves, so `close` and `adv_dollar` may not differ in any row. Whether
+that is all is held row by row by
+research/workstreams/phase_2/market_caps_seventh_changes.py.
+
 INPUTS, each already on disk (no call is made):
   members   the lab's monthly membership tables
   company   research.lab.company_numbers.number_for, with predecessors.csv
@@ -81,14 +96,14 @@ INPUTS, each already on disk (no call is made):
             (research.lab.prices.own_bars, own_splits)
   counts    the company's SEC facts file (research.lab.market_cap.counts_from,
             accepted_counts); share_class_rulings.csv, visa_as_converted.csv
-            and berkshire_class_b_terms.csv
+            and berkshire_class_b_terms.csv; market_cap_count_rulings.csv
 
 A PRICE LEVEL on a day is read, for every month back to January 2016. No
 price change, no return and no score: the pre-September-2021 lock is about
 returns and is not touched.
 
-WRITES research/data/panels/phase1/universe_<index>_build6.parquet (refused if
-the file is already there) and results/build_universe_6.json: rows in, rows out,
+WRITES research/data/panels/phase1/universe_<index>_build7.parquet (refused if
+the file is already there) and results/build_universe_7.json: rows in, rows out,
 what is missing by year and by sector (PROGRAM.md principle 7), where each
 share count came from, every name the plausibility check took a market cap
 from, and, for the 73 names, how the average sits against the ordinary count
@@ -113,12 +128,12 @@ from datetime import date, timedelta  # noqa: E402
 import pandas as pd  # noqa: E402
 
 from research.lab import company_numbers as numbers  # noqa: E402
-from research.lab import deals, engine_pin, market_cap, paths, prices, results, share_classes, universe  # noqa: E402
+from research.lab import deals, engine_pin, market_cap, paths, prices, results, ruled_counts, share_classes, universe  # noqa: E402
 from research.lab import share_count_candidates as rules  # noqa: E402
 from research.lab0 import edgar_raw, guard  # noqa: E402
 
 HERE = cover.HERE
-OUT = HERE / "results" / "build_universe_6.json"
+OUT = HERE / "results" / "build_universe_7.json"
 DEALS_REACH = timedelta(days=share_classes.AVERAGE_MAX_AGE_DAYS + deals.WITHIN)       # from the oldest count there can be back to its S-4
 NOT_KNOWN = "sector not known"
 BANDS = ("within 2%", "between 2% and 10%", "between 10% and 2x", "beyond 2x")
@@ -139,6 +154,7 @@ def frames(plausible=market_cap.PLAUSIBLE, *, holds: frozenset = market_cap.RULI
     rulings = share_classes.read_rulings(class_rulings or HERE / "share_class_rulings.csv")
     from_reports = {"visa": share_classes.read_as_converted(HERE / "visa_as_converted.csv"),
                     "berkshire": share_classes.read_class_b_terms(HERE / "berkshire_class_b_terms.csv")}
+    counts_ruled = ruled_counts.read()
     today, _ = cover.company_numbers()
     earlier = numbers.read_earlier([HERE / "predecessors.csv", HERE / "earlier_numbers.csv"])
     files = files or prices.default_files()
@@ -200,7 +216,8 @@ def frames(plausible=market_cap.PLAUSIBLE, *, holds: frozenset = market_cap.RULI
             row = universe.row(key=key, universe=index, month=item.month, as_of=as_of, cik=cik,
                                sic=filing_index.get("sic") or None, industry=filing_index.get("sicDescription") or None,
                                counts=counts, bars=bars_of[key], splits=splits_of[key], class_ruling=ruling, class_count=class_count,
-                               plausible=plausible, deals=deals_of.get(cik), rulings=holds)
+                               plausible=plausible, deals=deals_of.get(cik), rulings=holds,
+                               ruled=ruled_counts.on(counts_ruled, index=index, key=key, as_of=as_of, cik=cik, companyfacts=facts))
             rows.append(row)
             if ruling is not None:
                 mine = by_ruling.setdefault(ruling, Counter())
@@ -248,7 +265,7 @@ def together(noted: list[dict]) -> dict:
 
 
 def main() -> int:
-    paths_of = {index: paths.panels("phase1", f"universe_{index}_build6.parquet") for index in cover.INDEXES}
+    paths_of = {index: paths.panels("phase1", f"universe_{index}_build7.parquet") for index in cover.INDEXES}
     for path in (OUT, *paths_of.values()):
         if path.is_file():
             raise results.ResultExistsError(f"{path} is already there. Nothing is written over: move it aside first.")
@@ -258,6 +275,9 @@ def main() -> int:
     tables, noted = {index: frame for one, _ in got_of for index, frame in one.items()}, together([one for _, one in got_of])
     if noted["page_missing"]:
         raise SystemExit(f"{len(noted['page_missing'])} member months need a filing list, or a page of one, that is not on disk. Nothing is written. First: {noted['page_missing'][:5]}")
+    not_opened = ruled_counts.not_opened(ruled_counts.read(), [(index, row.ticker, row.date) for index, frame in tables.items() for row in frame.itertuples()])
+    if not_opened:
+        raise SystemExit(f"the table of ruled counts does not open the months it says. Nothing is written: {not_opened}")
     report = {"run": engine_pin.stamp(), "market_cap_version": market_cap.VERSION, "acceptance_rule": market_cap.ACCEPTANCE_RULE,
               "shell_under_shares": market_cap.SHELL_UNDER, "plausible_dollars": list(market_cap.PLAUSIBLE),
               "average_max_age_days": share_classes.AVERAGE_MAX_AGE_DAYS,

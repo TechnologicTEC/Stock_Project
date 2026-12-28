@@ -1,0 +1,83 @@
+{
+  "rule": "What changed in engine/ between the pin (975364f) and main after pull request 15, and whether the lab reaches any of it (the owner, 27 Dec 2026).\n\nTHE TWO SEARCHES OF 22 DEC 2026, as they are (phase-1/audit2/engine_change_reach.py and engine_change_reach_links.py), on the two engine trees named below, each\nwith a new result file. Read their docstrings for how they search and what they cannot see.\n\nA THIRD PART, which those two lack, in a file of its own:\n  the lists    engine/data's two files are not code, so the searches do not read them: the names each gained and lost, and which files under research/lab can read\n               them (research.lab.rule_scan.reads_the_sites_lists; none should, since the lab has its own copy)\n  the scripts  the searches start at research/lab and research/lab0. This one names every module under research/ that imports a changed engine module, however far\n               down, with the chain. It follows whole modules, so it over-counts: a module named here need not call what changed\n\n    python research/workstreams/phase_2/engine_change_reach_28_dec.py\n",
+  "old_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+  "new_engine_tree": "403f7325f99b6344da2c9d42b1da165e32e178b1",
+  "files_that_differ": [
+    "bot/executor.py",
+    "bot/risk.py",
+    "data/sp400.txt",
+    "data/sp500.txt"
+  ],
+  "files_that_are_neither_code_nor_a_list": [],
+  "lists": {
+    "data/sp400.txt": {
+      "names_before": 400,
+      "names_after": 400,
+      "gained": [
+        "CHYM",
+        "HZN",
+        "LTH",
+        "PAYC",
+        "RIG",
+        "SSNC",
+        "TGTX"
+      ],
+      "lost": [
+        "BKH",
+        "KBR",
+        "NWE",
+        "ROIV",
+        "SN",
+        "VAL",
+        "WHR"
+      ]
+    },
+    "data/sp500.txt": {
+      "names_before": 503,
+      "names_after": 503,
+      "gained": [
+        "LNG",
+        "RKT",
+        "ROIV",
+        "SN"
+      ],
+      "lost": [
+        "AES",
+        "ARE",
+        "MOS",
+        "TECH"
+      ]
+    }
+  },
+  "files_in_research_lab_that_can_read_the_sites_lists": {},
+  "modules_in_research_lab_that_import_changed_code": {},
+  "modules_under_research_that_import_changed_code": {
+    "research.lab0.bot_sim": [
+      "research.lab0.bot_sim",
+      "engine.bot.executor"
+    ],
+    "research.workstreams.ws-00.bot_decision_check": [
+      "research.workstreams.ws-00.bot_decision_check",
+      "engine.bot.executor"
+    ],
+    "research.workstreams.ws-00.bot_path_check": [
+      "research.workstreams.ws-00.bot_path_check",
+      "engine.bot.executor"
+    ],
+    "research.workstreams.ws-00.bt_creator": [
+      "research.workstreams.ws-00.bt_creator",
+      "engine.bot.strategies",
+      "engine.bot.executor"
+    ],
+    "research.workstreams.ws-00.bt_golden_cross": [
+      "research.workstreams.ws-00.bt_golden_cross",
+      "engine.bot.strategies",
+      "engine.bot.executor"
+    ],
+    "research.workstreams.ws-00.bt_score_bots": [
+      "research.workstreams.ws-00.bt_score_bots",
+      "engine.bot.strategies",
+      "engine.bot.executor"
+    ]
+  }
+}

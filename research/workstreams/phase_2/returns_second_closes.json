@@ -1,0 +1,29 @@
+{
+ "what_it_is": "Closes as traded, read from the Alpaca price files on disk by the independent second reader: the parent's close on the last trading day before the day, its close on the day, and the handed company's close on the day.",
+ "each": [
+  {
+   "key": "PFE",
+   "day": "2020-11-17",
+   "close_before": 37.33,
+   "close": 36.04,
+   "symbol": "VTRS",
+   "handed_close": 16.34
+  },
+  {
+   "key": "HOT",
+   "day": "2016-05-13",
+   "close_before": 80.89,
+   "close": 74.12,
+   "symbol": "ILG",
+   "handed_close": 14.47
+  },
+  {
+   "key": "O",
+   "day": "2021-11-15",
+   "close_before": 72.74,
+   "close": 71.14,
+   "symbol": "ONL",
+   "handed_close": 21.3
+  }
+ ]
+}

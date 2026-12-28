@@ -114,6 +114,11 @@ WHAT_THIS_IS = ("the 2021-26 baseline from Phase 0's saved panels, with the rows
 # Keys that are Phase 0's past members and whose rows are therefore NOT re-scored here (this script reads a current
 # member's inputs only): their rows whose momentum looks back over a day are LEFT OUT in a last table, and said.
 PAST_MEMBERS_NOT_RE_SCORED: tuple = ()
+# TWO MORE NAMES MADE SETTABLE ON 28 DEC 2026, for phase_2/baseline_returns_rerun.py, which measures what the days ruled on the returns do. Empty, as they
+# are here, they change nothing: the run with the ruled rows taken out shows it, value for value.
+MORE_DAYS: dict = {}                         # {key: {day: what the closes before it are multiplied by, or None where only the returns changed}}
+MORE_PAST_NOT_RE_SCORED: tuple = ()          # more of Phase 0's past members, treated as those above
+MORE_AS_IT_WAS: dict = {}                    # more of the price door's tables as they stood, for the door "without" (part 2's column beside, never a figure)
 
 
 def same(a, b) -> bool:
@@ -182,13 +187,17 @@ def main() -> int:
     spin_days = {key: sorted(row["day"] for row in rows if row["price_series"] == "spin-off factor" and row["day"] >= FROM)
                  for key, rows in no_list.items()}
     spin_days = {key: found for key, found in spin_days.items() if found}
+    for key, more in MORE_DAYS.items():
+        added = {day for day, scale in more.items() if scale is not None}
+        if added:
+            spin_days[key] = sorted(added | set(spin_days.get(key, [])))
     look_back = timedelta(days=screener.MOMENTUM_LOOKBACK_DAYS)
     wanted: dict[str, set] = {}
     for frame in panels.values():
         for row in frame[frame["key"].isin(spin_days)][["key", "date"]].drop_duplicates().itertuples():
             if any(day <= row.date < day + look_back for day in spin_days[row.key]):
                 wanted.setdefault(row.key, set()).add(row.date)
-    not_re_scored = {key: sorted(wanted.pop(key)) for key in list(wanted) if key in PAST_MEMBERS_NOT_RE_SCORED}
+    not_re_scored = {key: sorted(wanted.pop(key)) for key in list(wanted) if key in (*PAST_MEMBERS_NOT_RE_SCORED, *MORE_PAST_NOT_RE_SCORED)}
     in_the_past = sorted(key for key in wanted if key in past)
     if in_the_past:
         print(f"STOP: {in_the_past} are Phase 0's past members; this script reads a current member's inputs only. Nothing is measured.")
@@ -204,10 +213,11 @@ def main() -> int:
             raise RuntimeError(f"{key}: no bars in the scratch store")
         bars = bars.copy()
         for day in scaled_before:
-            before = [d < day for d in bars.index]
+            before, more = [d < day for d in bars.index], MORE_DAYS.get(key, {}).get(day)
+            scale = engine[key][day] if more is None else more
             for column in ("open", "high", "low", "close"):
                 if column in bars.columns:
-                    bars.loc[before, column] = bars.loc[before, column].astype(float) * engine[key][day]
+                    bars.loc[before, column] = bars.loc[before, column].astype(float) * scale
         return rebuild.NameData(key=key, ticker=key, pit=edgar_raw.pit_from_file(facts), prices=bars,
                                 profile=sectors.profile_inputs([key], profile_rows).get(key))
 
@@ -250,10 +260,12 @@ def main() -> int:
         lines = files.no_list.read_text(encoding="utf-8").splitlines()
         as_it_was.write_text("\n".join(lines[:1 + ROWS_BEFORE_TONIGHT]) + "\n", encoding="utf-8", newline="\n")
         without = dataclasses.replace(files, dividends_of_others=None, no_list=as_it_was,
-                                      spin_off_factors=tuple(files.spin_off_factors)[:FILES_BEFORE_TONIGHT])
+                                      spin_off_factors=tuple(files.spin_off_factors)[:FILES_BEFORE_TONIGHT], **MORE_AS_IT_WAS)
         changed_days = {key: [day for day in found if day != DT_MIDSTREAM[1] or key != DT_MIDSTREAM[0]] for key, found in spin_days.items()}
         for key, rows in whose_dividends.read_table(files.dividends_of_others).items():
             changed_days.setdefault(key, []).extend(row["day"] for row in rows)
+        for key, more in MORE_DAYS.items():
+            changed_days.setdefault(key, []).extend(day for day in more if day not in changed_days[key])
         changed_days = {key: sorted(found) for key, found in changed_days.items() if found}
         stretches: dict[tuple, list] = {}
 

@@ -1,0 +1,58 @@
+{
+  "what_it_is": "\nTHE SEC CALLS OF THE RETURNS SESSION (the owner, 26 Dec 2026). NOTHING IS DECIDED HERE: it saves, and says what it saved.\n\n  events    10 filings: the 8-K, with item 2.01, of each candidate day of report 02c, Section 5: YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, KAR and TNL (WYN's is TNL's)\n  permian   3 filings: the 10-Qs whose cover counts are in use in Permian's 8 months (rulings N and P)\n  pge       2 filings: the 10-Q of 27 Oct 2022, the first of ruling J's months, and the 10-Q of 27 Jul 2023, whose cover is 506 million over and not 477.7\n  indexes   SEC's list of every filing by form, one file a quarter, compressed: 2014 to today, 52 quarters. A Form 10-12B comes before the hand-out, most often by\n            months, so the first two years are there for the events of early 2016. NO MORE THAN 60 CALLS\n\nEach set is run after its own dry run, which counts with the function that fetches. 0.11 s apart, through the engine's own client. A file already saved is\nnever asked for again. No price is read, and no call is made to any other source.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<data> RESEARCH_ENV_FILE=<main .env>\n    python -m research.workstreams.phase_2.returns_filings events|permian|pge|indexes [--dry-run]\n",
+  "run": {
+    "repo_commit": "97c88158ff52605420a3afc82dd100263ac24ef2",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "asked_for": "events",
+  "calls": 10,
+  "allowed": 10,
+  "saved": [
+    {
+      "file": "CIK0001041061_0001041061-16-000097_form8k11316.htm",
+      "bytes": 39263
+    },
+    {
+      "file": "CIK0000877890_0001193125-17-031807_d261814d8k.htm",
+      "bytes": 18340
+    },
+    {
+      "file": "CIK0000077360_0000077360-18-000018_pentairproformafinancials-.htm",
+      "bytes": 43719
+    },
+    {
+      "file": "CIK0001674862_0001674862-17-000033_form8k.htm",
+      "bytes": 34100
+    },
+    {
+      "file": "CIK0001177394_0001564590-20-055926_snx-8k_20201130.htm",
+      "bytes": 47396
+    },
+    {
+      "file": "CIK0001166003_0001628280-21-015382_xpo-20210730.htm",
+      "bytes": 55986
+    },
+    {
+      "file": "CIK0001084048_0001193125-21-294838_d218119d8k.htm",
+      "bytes": 68657
+    },
+    {
+      "file": "CIK0000070866_0001193125-23-257806_d569776d8k.htm",
+      "bytes": 136170
+    },
+    {
+      "file": "CIK0001395942_0001140361-19-011966_nc10002893x1_8k.htm",
+      "bytes": 31080
+    },
+    {
+      "file": "CIK0001361658_0001104659-18-037246_a18-14563_18k.htm",
+      "bytes": 47543
+    }
+  ]
+}

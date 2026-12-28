@@ -10676,6 +10676,137 @@ filing that would settle them." Rulings I to L are in `HANDOFF.md`.
 
 **Not changed**: any price, count, list or rule the table is made with.
 
+## 2026-12-26 (evening: WHO PUSHES, rulings O and P, and part A of the returns, measured only)
+
+**The rulings** (the owner, 26 Dec 2026)
+- Who pushes: "When a piece of work is finished and every ruling on it is carried out, its session may push its own branch and open one pull request with a title and description." Before that every commit and message is searched. "A session never merges,
+  never pushes to main or to the Space, never uses --force or --tags, never skips a hook, and adds no attribution. The owner decides every merge."
+- O and P, on ruling L's list, are in `HANDOFF.md` word for word.
+
+| What changed | Where | Why |
+|---|---|---|
+| Who pushes | `RULES.md`, `PROGRAM.md` Sections 9, 9A and 11.2, `HANDOFF.md`; held by `test_the_words.py` | The ruling |
+| The method of part A, before any result | `phase_2/returns_method.md` | `RULES.md` |
+| 67 filings and indexes saved | `raw/edgar_phase1/filings_read`, `form_indexes` (new) | The approved calls |
+| 51 missing events, 10 at another amount, 1 that did not happen | `phase_2/returns_events.csv`, `results/returns_events.json` | Report 02d |
+| PG&E's extra shares are its own; Permian's covers count both classes | `phase_2/returns_said.csv`, report 02d Section 7 | Rulings J and P |
+| The hand-over names `market_caps_...` as the latest baseline | `HANDOFF.md` | It still named the one before |
+
+**Readings settled by the lead, for the owner to strike**
+- A workstream's branch counts as finished when the lead has checked it and added its last commit: no push before that.
+- A stock dividend is "confirmed" where the company's own past figures are filed again at exactly its ratio, though no sentence is cited.
+- An event whose terms a filing gives as expected (Johnson Controls) is "likely" until the report of the day is read.
+
+**Added to the method after it was committed**: the search for small stock dividends and exchanges, its two later readings, and the look at large cash dividends. Each is said where it is.
+
+**Not changed**: any price, list of prices, share count, table or result. `CLAUDE.md` still says a session never pushes: in a research session `RULES.md` wins, and it was not named in the ruling.
+
+## 2026-12-26 (night: THE RETURNS, PART B, FIRST HALF: rulings Q to BB, recorded before any is carried out)
+
+**The rulings** (the owner, 26 Dec 2026, on report 02d; Z, AA and BB came with the session that carries them out):
+
+> Q. The confirmed events go in: hand-outs with the engine's factor as ruled on 8 Dec, and stock dividends as splits, in the prices and in the share counts. Where Alpaca lists a stock dividend's multiplier as dollars, that row comes out. Tootsie Roll's $1.03 of 2020 to 2025, and the ten that touch nothing, are known limits.
+> R. The likely ones: go for the SEC filings after a dry run, up to 25 calls, Trane's among them. An event goes in only if a filing gives its terms and its day. Any other stays out and is named. Then go for the first closes at Alpaca after a dry run, up to 30 calls with the second answers, between noon and midnight NZ. Over either limit, stop.
+> S. HR, WTW and CHRD: the dividend the company paid is taken out once, and nothing else. The company's own filing shows the amount.
+> T. TT: the ruling of 8 Dec is replaced if the filing gives the whole rate. If not, it stands.
+> U. Large cash dividends: where the lab's day is over a holder's by more than 1 point, the day gets the holder's return: the close plus the dividend, over the close before. That is VC, MLI, DPS, KDP, GEN and AIV, and HR if it still qualifies. Below 1 point is a known limit.
+> V. Of the 16 spin-offs at Alpaca's own amount: Kellogg, MDU and W. P. Carey are measured on the files on disk, and put right only if they are over 1 point off. The 13 from June 2024 on go on the Phase 3 list, to be settled before the lockbox is opened.
+> W. The 969 unread reports are a known limit. The review of this work reads a sample.
+> X. Part B is in two halves. The first is the calls, the fixes and the checks on the prices, then stop. The seventh build, the control table, the bound and the baseline wait until the lab has its own copy of the stock lists and the engine pin has moved, on main. This branch does not merge main before that.
+> Y. CLAUDE.md is brought in line with the new rule on who pushes, in a commit of its own.
+> Z. Ruling R's limit at SEC is 30 calls. That covers HR's filing, one with Aimco's final amount, and any second try.
+> AA. Charter, BellRing and Aimco of February 2019 go in at what a holder of one old share received, in the same form as ruling U: what the holder has at the close, in new shares and cash, over the close before. Charter's share counts are put on the new basis from that day. Aimco goes in only on a final amount from a filing. If none gives it, it stays out and is named.
+> BB. For Aimco in February 2019 and November 2020, check whether a reverse split came with the dividend, and whether the lab carries it. The two are put right together, or not at all.
+
+And: "The pull's own check of a first close is run on the 14 closes already on disk too. One that fails is read, never let through."
+
+**What was done by them** (written from 8:36pm NZ, from the clock; figures and reasons in report 02d, Part B)
+
+| What changed | Where | Why |
+|---|---|---|
+| `CLAUDE.md` says a research session may push its own finished branch | `CLAUDE.md`, `test_the_words.py` | Y |
+| 30 filings saved whole, their sentences quoted, each event decided | `phase_2/returns_b_said.csv`, `returns_b_decided.csv` | R, S, T, Z |
+| 26 answers at Alpaca, and the pull's check on 29 closes | `results/returns_b_first_closes.json` | R |
+| 24 hand-outs take the engine's factor, in both kinds of closes | `phase-1/spin_offs_in_no_list.csv` | Q, R |
+| 15 stock dividends, Charter's exchange, DWDP and Enovis; Trane from "as is" to the engine's factor | `phase-1/split_list_fixes.csv` | Q, T, AA |
+| 17 single days: a dividend once, or a holder's day | `phase_2/days_as_ruled.csv`, `lab/days_as_ruled.py`, `lab/prices.py` | Q, S, U, AA, BB |
+| The 13 spin-offs from June 2024 on, by name | `registry/ws-00.yaml`, `phase_3_list` | V |
+| The four checks know the new table; `returns_events` names a ruled day that is still wrong | `phase_2/returns_*.py`; earlier results `_run1` | The session's prompt |
+
+**Readings settled by the lead, for the owner to strike**
+- An event's day is the day named where it began at 12:01 a.m. or the new shares traded "regular way"; the next trading day where it was completed on a day; and by the exchange's rule from the record day for a dividend.
+- Where the filing's day and the close do not agree (Starwood), or the filing's day and the vendor's do not (Pfizer), the filing does not give the day, and the event stays out.
+- Lennar's is a stock dividend of another class. It adds no share of the class held, so it goes in as a hand-out and scales no count.
+- Aimco's 2.02 a share is on the shares after its reverse split, by the cash and shares its report gives.
+- Rulings S and Q take a dividend out once in the vendor's own way, so Chord's day stays 0.3 points over a holder's.
+- The later ruling on Aimco's day of 2020 takes the place of the older one in the code. The older table is not touched.
+- FBHS is left, as HLS and OAS are: nothing of its reads across the day.
+
+**Not changed**: any price file as pulled, any other row of an older table, any recorded entry, the universe table, the control table.
+
+## 2026-12-26 (night: THE RETURNS: ruling CC on what stayed out, recorded and not carried out)
+
+Written from 8:46pm NZ, from the clock. **The ruling** (the owner, 26 Dec 2026):
+
+> CC. A later session makes at most 3 calls at SEC (Pfizer, Starwood, Occidental) and 3 at Alpaca (Orion again, and the first closes of WK Kellogg and Net Lease Office), after a dry run of each.
+> Pfizer, Starwood and Occidental go in only if a filing gives both the terms and the first day without the hand-out. A fall in the price does not settle the day.
+> Realty Income goes in if Alpaca's second answer and a later copy of SEC's list both give ONL to Orion; an out-of-date copy then does not count.
+> Kellogg and W. P. Carey follow ruling V once measured.
+> Whatever fails stays out as a known limit, by name, with no further calls. GameStop and Park stay out.
+> These calls wait until the fixes have been checked by a separate session.
+
+**Not changed**: anything but the records. No call was made.
+
+## 2026-12-26 (night: THE RETURNS, THE FIXES CHECKED by a separate session; nothing fixed)
+
+**What**: a review of report 02d's Part B on branch `lead/returns-review`, from `dff0b92`: `research/reports/02d-returns-review.md`, with its method, scripts and results in
+`research/reviews/returns/` and four test files (`tests/research/test_review_returns_*.py`).
+
+**Why**: ruling CC: "These calls wait until the fixes have been checked by a separate session." Ruling W: "The review of this work reads a sample."
+
+**Found** (each figure in `research/reviews/returns/results/`)
+- The 54 days hold: terms and days (`own_terms.csv`), first closes (`own_closes.json`), the lab's days (`lab_days.json`), every key (`every_key_changed.json`,
+  `every_key_same_again_before.json`, `every_key_same_again_after.json`).
+- 0 missed hand-outs in 40 of the 969 unread reports (`sample_draw.json`, `sample_read.csv`; 40 tries in `sample_calls/`).
+- Fault 1: 6 of 14 planted faults pass every check (`plants.json`). Fault 2: Aimco's dividends are in the returns and not in momentum's closes or the share count.
+  Fault 3: three claims of report 02d. Fault 4: "before" was saved 9 seconds before its script's commit, and is right all the same.
+
+**Not changed**: any price, list, rule, table or check of the lab's, and report 02d. In the data folder, 40 filings were added under
+`raw/edgar_phase1/filings_read/returns_review/` and nothing else was touched.
+
+## 2026-12-27 (morning: THE RETURNS: rulings EE to HH on the review, recorded before any is carried out)
+
+Written from 9:51am NZ, from the clock. **The rulings** (the owner, 27 Dec 2026; the letters DD are skipped, since they are a ticker):
+
+> EE. Fault 1: the review's own_terms.csv and own_closes.json become a standing second reading. A test holds every ruled term, day and close to it, and holds momentum's day and the share count on each ruled day to what its kind of event should do. The review's files are not edited. An event added later gets its own second reading, in a new file, made from the filing by a subagent that is not shown the first reading.
+> FF. Fault 2: for Aimco in February 2019, the shares paid and the reverse split cancel, so neither shows in momentum's closes or in the share count. The cash part still shows in momentum, as every cash dividend does. The day's return does not change. November 2020 is a known limit, by name, with its size. This settles ruling BB.
+> GG. A day stands where a filing gives the day of completion without the hour, the next trading day is the vendor's day, and the close fell on it. The eight days in the review stand on that. Where the three disagree, the event stays out. For Pfizer and Starwood this replaces ruling CC's sentence on the day; Occidental still needs its terms from a filing.
+> HH. Fault 3 is corrected in report 02d by a dated note, with the old words kept. Mueller's debentures are named as general knowledge, not read in a filing, and its day stands. Fault 4 is noted. The unread reports stay a known limit, with the review's figures.
+
+## 2026-12-27 (afternoon: THE RETURNS: the review settled, by rulings EE to HH, and ruling CC's six calls)
+
+Written from 12:25pm NZ, from the clock. Approved by the owner in rulings CC and EE to HH, above and on 26 Dec 2026.
+
+**Changed in how the lab reads a price**
+- Aimco, 21 Feb 2019 (ruling FF): its reverse split comes out of momentum's closes and out of the share count. A new kind of row in `phase-1/split_list_fixes.csv` does it, "remove for momentum alone" (`research/lab/split_lists.py`, `prices.py`). It is refused where the
+  day has no row in `days_as_ruled.csv` that gives its return.
+- Three hand-outs go in with the engine's factor, in `phase-1/spin_offs_in_no_list.csv`: Starwood (13 May 2016) and Pfizer (17 Nov 2020) by ruling GG, and Realty Income (15 Nov 2021) by rulings CC and GG. Their closes: `phase_2/results/returns_cc_first_closes.json`.
+
+**New: a standing check**
+- `phase_2/returns_second_reading.py` (ruling EE) holds every ruled term, day and close to a second reading, and momentum and the share count to what each kind of event does. The part that reads the tables is a test in the hook. A test also refuses its result once a table it read has changed.
+
+**Readings made, to be known**
+- Ruling GG on Pfizer: one of its reports gives no hour and the other gives 12:01 a.m. on the 16th. The first was followed, with the vendor's day and the close; the second is said in report 02d, C.4.
+- Starwood's day rests on its press release's own words, and not on a day of completion.
+- "A later copy" of SEC's list (ruling CC) was read as one within 45 days after the day, as the pull reads them. That was written before Alpaca was asked.
+- Kellogg and W. P. Carey were measured at the rates of Alpaca's typed list, as ruling V measured MDU.
+
+**Report 02d**: a dated note at the top of Part B corrects its three claims (ruling HH), the old words kept, and Part C is added.
+
+**Hand-over**: rulings Q to W and Y to CC are taken out of it, since they are carried out. They stand word for word in this file and in the log, 26 Dec 2026.
+
+**Not changed**: any price file as pulled, the review's files, the universe table, the control table, any recorded entry. The day's return for Aimco is the same.
+
 ## 2026-12-27 (WHICH WORKSTREAM NEXT: a planning note, its method and its figures; nothing decided)
 
 **Why**: the owner asked which workstream, if any, should come next, with the chance of a clear result worked out as report 02a does. No ruling was given or needed: the note decides nothing.
@@ -10692,3 +10823,66 @@ filing that would settle them." Rulings I to L are in `HANDOFF.md`.
 - Section 6 is not changed and no change to it is proposed. Two options would need Section 6.3 changed, and the note names them.
 
 **Not changed**: any bar, rule, registry file, lab code or data. `HANDOFF.md` is not touched: the newest is on `lead/returns`.
+
+## 2026-12-28 (THE LAB'S OWN COPY OF THE STOCK LISTS, AND THE ENGINE PIN)
+
+**The owner's word** (27 Dec 2026): the lab reads its own copy of the two lists, as at `cbb3b65`, and a changed copy is refused. The pin moves to the engine as it stands on `main` after pull request 15, if the baseline's only differences are the allowed ones.
+
+| What changed | Where | Why |
+|---|---|---|
+| The sector rule for a past member with no profile counts the names on the lab's copy of the lists, and not on the site's | `research/lab/stock_lists.py`, `stock_lists_17_nov_2026/`, `profiles.py` | The site's lists follow the index, so a refresh could move a sector of 2016 |
+| A test fails if a file under `research/` that is not a named record can read the site's lists | `research/lab/rule_scan.py`, `tests/research/test_lab_rule_scan.py` | The same |
+| The engine pin: `975364f5` to `403f7325` | `research/lab/engine_pin.py` | Pull requests 15 and 16 changed `engine/`; the baseline's rule passed (`phase_2/results/stock_lists_baseline_compare.json`) |
+
+**Readings settled by the lead, for the owner to strike**
+- The four fields the baseline may differ in must differ, and each must hold the value written down before the run.
+- 44 files that can read the site's lists are records of past runs, named one by one in the scan's test. `research/lab0/bot_sim.py` is one of them.
+
+**Not changed**: any sector, figure, table, price or entry.
+
+## 2026-12-28 (THE RETURNS, PART B, SECOND HALF: rulings L1 to L5, recorded before any is carried out)
+
+Written from 5:09pm NZ, from the clock. **The rulings** (project decisions, 28 Dec 2026):
+
+> L1. The seventh build may change these names alone. By rulings J and O: CPAY, GXO, JBHT, PCG, RGA, PR, AA, GNW and DLTR, in the months listed. By the returns: CBSH, TR, MDC, CHTR, DWDP and AIV. The script that records the tables' hashes gets a new rule: the counts that move are the ones the row-by-row comparison explains by name, and nothing else. Any other changed row stops the build.
+> L2. Permian's blank months stay blank, as ruling J says. The full count was read in a report of May 2024, which nobody had in February.
+> L3. The old control table and its result are renamed and kept. Every changed row of the new one has a named cause: a ruled day of the returns, UAA's closes, or a market cap changed since 12 Dec 2026. One without a cause stops the work.
+> L4. The bound takes the 57 ruled days and UAA, with the lab's return before and after each fix, and counts the places really moved. Where a feature's own move is not known, it is taken as end to end, as before. If any verdict could still change, write the result, run no entry again, and stop before any push.
+> L5. The watchlist's one rule. An entry of WS-06, WS-02 or WS-18 goes on the watchlist only if all of these hold, read from its recorded reports: it was not promoted; its mean IC is on the predicted side in discovery, in validation, in the incremental row and in the S&P 400; and its S&P 500 headline t is at or above the one-sided 5% value of Student's t at its own months. Being on it gives no second run, no place in the score, the site or a bot, and no claim. It names what to look at first if the search opens again. The rule was written when the 21 results of WS-06 and WS-02 were known and those of WS-18 were not, and that is said beside it. It is applied once, in the closing report, and not here.
+
+## 2026-12-28 (evening: THE RETURNS, PART B, SECOND HALF: rulings L1 to L4 carried out; stopped before any push)
+
+Written from 6:12pm NZ, from the clock. The figures are in the log's entry of the same evening and in report 02d, Part D.
+
+| What changed | Where | Why |
+|---|---|---|
+| The universe table is the seventh build | the data folder's `universe_<index>.parquet`; the sixth is kept as `_build6`; `phase_2/results/feature_tables.json` | Rulings J, O, L1 and L2, and the splits put right with the returns |
+| A share count can be ruled for named months | `research/lab/ruled_counts.py`, `market_cap.py`, `universe.py`; `phase_2/market_cap_count_rulings.csv` | Rulings J, O and L2: 81 months of nine names, each count held to the report it stands in |
+| The record of the tables' hashes holds the rows that lose or gain a market cap to the ones the row-by-row comparison names | `phase_2/feature_tables_record.py`, `market_caps_seventh_changes.py` | Ruling L1. The sixth build's rule was two totals, 720 and 6 |
+| The average check looks at ruling O's two names too | `phase_2/market_caps_checks.py`, `market_caps_known_wrong_by_o.csv` | The average alone does not flag them |
+| The control table is made again, and the one of 12 Dec is kept as `control_table_run1` | `phase-1/control_table.py`, `phase_2/returns_d_controls.py` | Ruling L3. The names are scored in groups; how a name is scored is the same |
+| The bound counts the places really moved | `phase_2/returns_d_bound.py` | Ruling L4. `market_caps_ic_bound.py` and its results stay as they were |
+| The baseline's script can be told of more ruled days | `phase-1/spin_off_days_baseline_effect.py`, `phase_2/baseline_returns_rerun.py` | Empty, the three new names change nothing: the run with the ruled rows taken out shows it |
+| The words of the README, the `evaluate-factor` skill and its approved copy, and the limit a report prints | `research/lab/README.md`, the skill, `feature_tables.py` | They follow the new table's own count |
+
+**Hand-over**: rulings I to L and N, FF, HH and X, the eight names and ruling L's list are taken out, since they are carried out. They stand word for word in `archive/market-caps-handoff.md`, in the log and in this file (26 and 27 Dec 2026).
+
+**Not changed**: any price, any recorded entry or its report, the 2016 to 2021 test, any rule after its run.
+
+## 2026-12-28 (night: THE RETURNS: ruling L6, the recorded results stand and no entry is run again)
+
+Written from 8:46pm NZ, from the clock, before any file is changed for it. **The ruling** (project decision, 28 Dec 2026). It settles what ruling 5 of 25 Dec 2026 left open, and the figures it gives were checked against the result files first (the log's entry of the same night).
+
+> L6. The 21 entries of WS-06 and WS-02 stand as recorded, and none is run again for the returns or the market caps. The bound of 28 Dec 2026 is a worst case: it says nine verdicts could change, and shows none that did. The reasons: the same fixes left the 2021 to 2026 baseline at +0.0275 in the S&P 500 and moved it by 0.0002 in the S&P 400; the 2016 to 2021 test and the known null are not run again in any case; and promotion also asks for the FDR step, where a lone entry among 66 tests needs a t of about 3.26 and WS02-NOA could reach 2.49 at most. For INDMOM, RESMOM, REVIND and SEASON the bound settles nothing, and that is a known limit. The closing report gives the nine by name and says "could have changed in the worst case", never "could not have changed". The FDR step and ruling L5 read the recorded figures. The closing report also names each entry whose range of t in the bound crosses L5's line, WS02-NOA and WS02-CFOA among them.
+
+**What changed for it, and with it** (from 8:48pm NZ)
+
+| What changed | Where | Why |
+|---|---|---|
+| Two sentences on the bound are put right, with a dated note | report 02d, D.4 | NOA's t of up to 2.49 is above both of its bars as they stand (1.98 and 2.25); 1.06 is the most its noise bar could itself move. And the one entry that had cleared is held to the noise bar at its highest, not its lowest |
+| The open item is closed, and the four entries the bound settles nothing for are named as a limit | report 02d, D.1 and D.6; the hand-over's known limits | Ruling L6 |
+| What the closing report must do is one list | the hand-over, "The lead's open list" | Rulings L5 and L6 |
+
+**Hand-over**: the open decision, the steps left on this branch, and rulings O and P are taken out. O and P stood word for word nowhere else, so they are now in the log's entry of the same night.
+
+**Not changed**: any table, any recorded entry or its report, any result file, any price, any rule.

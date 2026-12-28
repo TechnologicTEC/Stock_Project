@@ -1,0 +1,41 @@
+# Step 1: what was searched for in each saved filing. label ;; accession ;; pattern ;; pattern
+YUM ;; 0001041061-16-000097 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|ex.distribution|began trading|begin trading|now an independent ;; 12:01 a\.m\.|11:59 p\.m\.|completed the Distribution
+CTXS ;; 0001193125-17-031807 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the (spin|Distribution|Merger)
+ASH ;; 0001674862-17-000033 ;; for (each|every) [^.]{0,60}share|received [0-9.]+ shares ;; regular.way|when.issued|ex.distribution|began trading ;; completed its|12:01 a\.m\.|11:59 p\.m\.|5:00 p\.m\.
+PNR ;; 0000077360-18-000018 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|ex.distribution ;; 12:01 a\.m\.|11:59 p\.m\.|completed the (separation|distribution)
+DWDP ;; 0001193125-19-163322 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|ex.distribution|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|reverse stock split
+DWDP2 ;; 0001666700-19-000056 ;; reverse stock split ;; for (each|every) [^.]{0,60}share
+KAR ;; 0001140361-19-011966 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.
+SNX ;; 0001564590-20-055926 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.
+XPO ;; 0001628280-21-015382 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.
+ZD ;; 0001193125-21-294838 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the Distribution
+ENOV ;; 0001193125-22-100359 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|reverse stock split
+VYX ;; 0001193125-23-257806 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|commenced trading ;; 12:01 a\.m\.|11:59 p\.m\.|5:00 p\.m\.
+BRBR ;; 0001193125-22-072132 ;; right to receive ;; began trading|begin trading|commenced trading|regular.way ;; effective time|Effective Time|was completed|consummat
+WYN ;; 0001104659-18-037818 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.
+JCI ;; 0001104659-16-153134 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.
+BIIB ;; 0000875045-17-000007 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the
+KLXI ;; 0001104659-18-057602 ;; received 0\.4|for (each|every) [^.]{0,60}share ;; regular.way|when.issued|commenced trading|began trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the
+SPWR ;; 0001193125-20-231907 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading|commence trading ;; 12:01 a\.m\.|11:59 p\.m\.|Distribution Date
+MRK ;; 0001193125-21-180657 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|distribution was made
+IP ;; 0001193125-21-288895 ;; for (each|every) [^.]{0,60}share|for every eleven ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the
+IBM ;; 0001558370-21-014643 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the
+O ;; 0000726728-22-000046 ;; for every ten shares ;; we distributed the outstanding shares|regular.way
+ZBH ;; 0001193125-22-061356 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the
+BDX ;; 0001193125-22-097657 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.
+FNF ;; 0001331875-22-000100 ;; for (each|every) [^.]{0,60}share|for every 1000 ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.
+FBIN ;; 0001193125-22-306146 ;; for (each|every) [^.]{0,60}share ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|5:00 p\.m\.
+JEF ;; 0001193125-23-008896 ;; for (each|every) [^.]{0,60}Share|8\.49668 ;; regular.way|when.issued|began trading|begin trading ;; 12:01 a\.m\.|11:59 p\.m\.|completed the
+LEN ;; 0001193125-17-325037 ;; stock dividend ;; holders of record|record date ;; ex.dividend|payable on
+TT ;; 0001466258-20-000117 ;; \.8824 ;; Distribution Date ;; regular.way|when.issued|began trading
+CHTR ;; 0001193125-16-596195 ;; 0\.9042 ;; began trading|commenced trading|begin trading|ceased trading ;; completion of the|was completed|consummat
+MDC ;; 0001437749-17-001467 ;; stock dividend ;; shareholders of record|record date
+CHRD ;; 0001193125-22-189506 ;; special dividend ;; of record|record date ;; ex.dividend|due.bill|begin trading|began trading
+HR ;; 0001193125-22-202185 ;; Special Dividend|special dividend ;; of record|record date ;; ex.dividend|due.bill|payable|was paid
+AIV19a ;; 0000922864-19-000024 ;; special dividend ;; reverse (stock )?split
+AIV19b ;; 0000922864-19-000005 ;; special dividend ;; reverse stock split ;; of record|ex.dividend
+AIV19c ;; 0000922864-19-000009 ;; 1-for-|1\.03119 ;; special dividend
+AIV19d ;; 0000922864-19-000003 ;; special dividend ;; per share
+AIV20a ;; 0001193125-20-274940 ;; special dividend ;; of record|ex.dividend|payable ;; reverse stock split
+AIV20b ;; 0001193125-20-303645 ;; 1-for-|1\.23821 ;; special dividend ;; per share
+GEN ;; 0000849399-20-000002 ;; special dividend ;; \$12\.00|12\.00 per share ;; of record|ex.dividend|payable

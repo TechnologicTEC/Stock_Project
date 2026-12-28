@@ -417,7 +417,7 @@ Which features to add, drop or change in the screener and bots, with expected ef
 ## 9. Orchestration rules for multi-session work
 
 - **Lead session** (use the strongest model available, for example Claude Fable 5.2 for design, synthesis and red-team work) owns `research/PROGRAM.md`, `research/lab/`, the compiled registry, the protocol, the lockbox, and the check of every branch before it is merged.
-- **How work reaches `main`** (Delta, 22 Dec 2026): from Phase 2 on, work reaches `main` by pull request, merged with a merge commit, never squashed. One pull request for each finished piece of work. Delta does every push, opens every pull request and merges it. Every commit on a branch becomes public with it: `research/RULES.md`, "Where the work happens", says what no commit may hold.
+- **How work reaches `main`** (Delta, 22 Dec 2026): from Phase 2 on, work reaches `main` by pull request, merged with a merge commit, never squashed. One pull request for each finished piece of work. When a piece of work is finished and every ruling on it is carried out, its session may push its own branch and open one pull request (Delta, 26 Dec 2026; until then he did both); Delta decides every merge. Every commit on a branch becomes public with it: `research/RULES.md`, "Where the work happens", says what no commit may hold.
 - **Workstream sessions** each get a git worktree and branch (`research/ws-XX-<name>`). **Where a workstream writes: this is the one list** (Delta, 14 Dec 2026, his ruling on report 01a, 6.5; `XX` is the workstream's two digits, and the folders use an underscore so that they import):
   - `research/lab/features/ws_XX/`: its features;
   - `research/workstreams/ws_XX/`: its scripts, tables and results, with its own `HANDOFF.md` and `LOG.md`, and its notes on papers in `literature/` (the lead moves them to `research/literature/` at its merge: Delta, 20 Dec 2026);
@@ -446,7 +446,7 @@ Which features to add, drop or change in the screener and bots, with expected ef
 
 These are installed on Delta's account. At the start of every session, read the session's own list of tools and skills to confirm what it can actually see (`/mcp` is a command a person types). If a connector is missing in Claude Code, say so and fall back to the platform's own API clients. If a skill is missing from the list, read its file: `evaluate-factor` is `.claude/skills/evaluate-factor/SKILL.md`. Don't guess at tool names.
 
-**Off for now (Delta, 14 Dec 2026, his ruling on report 01a, 6.14): Exa and GitHub.** A session does not use `exa:search`, `exa:exa-agent`, the Exa connector or the GitHub plugin or connector, even where one is still offered. **Pull requests are Delta's** (22 Dec 2026; until then there were none): work reaches `main` by pull request, and he pushes, opens and merges each one himself, so no session needs the GitHub tools for it (Section 9, `research/RULES.md`). The lines below that name them stand as written and are read with this one. **Supabase too** (Delta, 20 Dec 2026): no session of the research program uses the Supabase connector or plugin, even where one is offered. Production is read only as `research/RULES.md` says.
+**Off for now (Delta, 14 Dec 2026, his ruling on report 01a, 6.14): Exa and GitHub.** A session does not use `exa:search`, `exa:exa-agent`, the Exa connector or the GitHub plugin or connector, even where one is still offered. **A session opens its own pull request with the `gh` command** (Delta, 26 Dec 2026, on who pushes; Section 9, `research/RULES.md`), so it needs no GitHub plugin or connector for it. **Every merge is Delta's.** The lines below that name them stand as written and are read with this one. **Supabase too** (Delta, 20 Dec 2026): no session of the research program uses the Supabase connector or plugin, even where one is offered. Production is read only as `research/RULES.md` says.
 
 ### 9A.1 Skills by phase
 
@@ -589,7 +589,8 @@ Read these now:
 Work in a git worktree on branch research/ws-XX-<name>, started from main after
 the Phase 1 merge, in the main folder's .claude/worktrees/. Write only inside
 the paths Section 9 lists for a workstream (its one list), with your two digits
-for XX. Do not push.
+for XX. Do not push before the lead has checked the finished branch and added
+its last commit (research/RULES.md, "Who pushes").
 
 Three rules of the lab, in short:
 - BOTH BARS. A figure clears the bar only if its |t| is above the exact

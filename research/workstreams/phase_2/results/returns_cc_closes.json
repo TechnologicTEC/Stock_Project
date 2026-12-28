@@ -1,0 +1,164 @@
+{
+  "what_it_is": "\nTHE LAST SIX CALLS OF THE RETURNS (the owner's rulings CC, 26 Dec 2026, and GG, 27 Dec 2026). At most 3 at SEC and 3 at Alpaca, after a dry run of each, counted apart from\nthe 30 and the 26 of part B and from the review's 40. NOTHING IS DECIDED FROM A FILING HERE, and nothing is applied to a price.\n\n  sec       three filings, each whole as sent, its exhibits too: Pfizer's report of 16 Nov 2020, Starwood's of 12 May 2016 and Occidental's of 27 Jul 2020\n  alpaca    three answers, read only, bars as traded: Orion's second (30 days before the day to 14 after, asked as of 14 after), and the first closes of WK Kellogg and of Net\n            Lease Office (to 7 days after, asked as of 7 after). Noon to midnight NZ. As the earlier pulls asked\n  judge     no call: what the three answers give, by the rules below, written before any was seen. Written to results/returns_cc_closes.json\n\nEVERY TRY IS WRITTEN DOWN BEFORE IT IS MADE (tries.json beside what it saves), so one that fails is spent. Each is made once: no further calls (ruling CC).\n\nTHE RULES\n  Orion (Realty Income, 15 Nov 2021)   ruling CC: \"goes in if Alpaca's second answer and a later copy of SEC's list both give ONL to Orion; an out-of-date copy then does not\n      count.\" The second answer must be one series with the first, with no traded bar over 20 trading days before the day and a traded bar on it. A later copy is one dated\n      after the day; those within 45 days of it are read, as the pull reads them, there must be one, and every one must give ONL to Orion's number\n  WK Kellogg (K, 2 Oct 2023) and Net Lease Office (WPC, 2 Nov 2023)   the pull's own check from 2021 (spin_off_rules.a_new_listing with SEC's dated copies). Then ruling V: put\n      right only if the lab's day is over 1 point off a holder's, by the typed rate\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<data> [RESEARCH_ENV_FILE=<main .env>]\n    python -m research.workstreams.phase_2.returns_cc_calls sec|alpaca|judge [--dry-run]\n",
+  "run": {
+    "repo_commit": "82fa0fb191bc126019c362edc187f490191bab6e",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "tries": [
+    {
+      "what": "ONL second",
+      "at": "2026-12-26T23:01:12+00:00"
+    },
+    {
+      "what": "KLG first",
+      "at": "2026-12-26T23:01:14+00:00"
+    },
+    {
+      "what": "NLOP first",
+      "at": "2026-12-26T23:01:14+00:00"
+    }
+  ],
+  "each": [
+    {
+      "key": "O",
+      "day": "2021-11-15",
+      "symbol": "ONL",
+      "new_company": "Orion Office",
+      "typed_rate": 0.1,
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 21.3,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-11-15",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2021-11-15",
+          "to": "2021-11-22",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 21.3,
+          "volume": 22773130.0,
+          "open": 22.15,
+          "traded": true
+        },
+        "later_copies": {
+          "2021-12-01": "0001873923"
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-11-12",
+        "close_as_traded_the_day_before": 72.74,
+        "close_as_traded_on_the_day": 71.14,
+        "fully_adjusted_step": 1.0001273124779433,
+        "split_adjusted_step": 1.0
+      },
+      "measured": {
+        "the_labs_day": -0.021872,
+        "a_holders_day": 0.007286,
+        "gap": -0.029158,
+        "over_one_point": true
+      }
+    },
+    {
+      "key": "K",
+      "day": "2023-10-02",
+      "symbol": "KLG",
+      "new_company": "WK Kellogg",
+      "typed_rate": 0.25,
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 13.35,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2023-10-02",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001959348 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 13.35,
+          "volume": 19934458.0,
+          "open": 13.8,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2023-09-29",
+        "close_as_traded_the_day_before": 59.51,
+        "close_as_traded_on_the_day": 52.5,
+        "fully_adjusted_step": 1.0714279446195825,
+        "split_adjusted_step": 1.0
+      },
+      "measured": {
+        "the_labs_day": -0.054781,
+        "a_holders_day": -0.061712,
+        "gap": 0.006931,
+        "over_one_point": false
+      }
+    },
+    {
+      "key": "WPC",
+      "day": "2023-11-02",
+      "symbol": "NLOP",
+      "new_company": "Net Lease Office",
+      "typed_rate": 0.06666666666666667,
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 10.47,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2023-11-02",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001952976 under the symbol (3 of 3 copies)",
+        "bar": {
+          "close": 10.47,
+          "volume": 3165439.0,
+          "open": 12.51,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2023-11-01",
+        "close_as_traded_the_day_before": 54.25,
+        "close_as_traded_on_the_day": 55.39,
+        "fully_adjusted_step": 1.0214876573800662,
+        "split_adjusted_step": 1.0
+      },
+      "measured": {
+        "the_labs_day": 0.042953,
+        "a_holders_day": 0.03388,
+        "gap": 0.009073,
+        "over_one_point": false
+      }
+    }
+  ]
+}

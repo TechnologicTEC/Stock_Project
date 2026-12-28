@@ -290,12 +290,12 @@ def test_ruling_e_lets_under_armours_dollar_volume_move_on_30_dec_2016_and_nothi
     assert changes.not_allowed(row("UAA", "2017-01-31"), ["adv_dollar"]) == changes.not_allowed(row("UA", "2016-12-30"), ["adv_dollar"]) == ["adv_dollar"]
 
 
-def test_ruling_m_the_market_cap_counts_move_by_exactly_720_blanks_and_6_new_figures():
-    def of(blanked, new):
-        return {"rows_the_same": True, "sectors_the_same": True, "blanked": blanked, "new": new}
-
-    assert record.as_ruled([of(400, 6), of(320, 0)]) and not record.as_ruled([of(400, 6), of(321, 0)]) and not record.as_ruled([of(400, 5), of(320, 0)])
-    assert not record.as_ruled([{**of(400, 6), "sectors_the_same": False}, of(320, 0)]) and not record.as_ruled([{**of(400, 6), "rows_the_same": False}, of(320, 0)])
+def test_ruling_m_the_sixth_builds_market_cap_counts_moved_by_exactly_720_blanks_and_6_new_figures():
+    """The rule itself went with the sixth build (ruling L1 has the seventh's): its record still says what moved."""
+    path = record.BEFORE if record.BEFORE.is_file() else record.BEFORE.with_name("feature_tables.json")
+    moved = [one["moved_from_the_fifth_build"] for one in json.loads(path.read_text(encoding="utf-8"))["sic_codes"].values()]
+    assert (sum(one["blanked"] for one in moved), sum(one["new"] for one in moved)) == (720, 6)
+    assert all(one["rows_the_same"] and one["sectors_the_same"] for one in moved)
 
 
 def test_the_moves_are_counted_row_by_row():
@@ -303,7 +303,7 @@ def test_the_moves_are_counted_row_by_row():
 
     before = pd.DataFrame({"date": ["d"] * 4, "ticker": list("ABCD"), "sic": ["1", "2", "3", None], "sector": ["x", "y", "z", None], "market_cap": [1.0, 2.0, None, None]})
     after = before.assign(market_cap=[1.5, None, 3.0, None])
-    assert record.moves(before, after) == {"rows_the_same": True, "sectors_the_same": True, "blanked": 1, "new": 1}
+    assert record.moves(before, after) == {"rows_the_same": True, "sectors_the_same": True, "blanked": ["B d"], "new": ["C d"]}
     assert record.moves(before, after.assign(sic=["1", "2", "9", None]))["sectors_the_same"] is False
     assert record.moves(before, after.iloc[:3])["rows_the_same"] is False
 
