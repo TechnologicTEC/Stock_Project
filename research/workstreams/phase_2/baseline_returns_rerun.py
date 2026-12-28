@@ -12,6 +12,10 @@ before either is run (28 Dec 2026). baseline_returns_compare.py has the rule eac
 BESIDE EACH RESULT, each month's IC of every table, for the composite and the four factors (returns_<which>_monthly.json): the function that makes a table is wrapped, and what it gives is
 not changed.
 
+RUN AGAIN, `with` ALONE (28 Dec 2026, 6:04pm NZ on). Its first run stopped with an error before any figure was made (returns_with_runlog_..._run1.json): the door "as it was" was handed today's
+split list, which asks for a factor (Enovis, 5 Apr 2022) that the files of that morning do not hold. That side is now handed the split list of BEFORE too. It gives a column beside each row, and
+no figure of a table. No rule is changed.
+
 It is baseline_stock_lists_rerun.py's way, on part 3's own runner. No call, on the lab's scratch database; the existing score's returns alone, and no new feature's.
 
     (in a fresh worktree at the commit) RESEARCH_DATA_ROOT=<the data folder>
@@ -75,9 +79,9 @@ def main(argv: list[str], runner) -> int:
 
     base.first.table = table
     with tempfile.TemporaryDirectory() as folder:
+        for name in ("split_list_fixes.csv", "spin_offs_in_no_list.csv"):
+            (Path(folder) / name).write_bytes(subprocess.run(["git", "show", f"{BEFORE}:research/workstreams/phase-1/{name}"], capture_output=True, check=True).stdout)
         if which == "without":
-            for name in ("split_list_fixes.csv", "spin_offs_in_no_list.csv"):
-                (Path(folder) / name).write_bytes(subprocess.run(["git", "show", f"{BEFORE}:research/workstreams/phase-1/{name}"], capture_output=True, check=True).stdout)
             prices.default_files = lambda: dataclasses.replace(own_files(), fixes=Path(folder) / "split_list_fixes.csv", no_list=Path(folder) / "spin_offs_in_no_list.csv", days_ruled=None)
         else:
             changes = json.loads((HERE / "results" / "returns_b_every_key_cc.json").read_text(encoding="utf-8"))["each"]
@@ -85,6 +89,7 @@ def main(argv: list[str], runner) -> int:
             base.MORE_DAYS = more_days(changes, looked_for, screener.MOMENTUM_LOOKBACK_DAYS)
             with open(HERE.parent / "ws-00" / "past_members.csv", encoding="utf-8", newline="") as handle:
                 past = {row["key"] for row in csv.DictReader(handle) if row["status"] == "ok"}
+            base.MORE_AS_IT_WAS = {"fixes": Path(folder) / "split_list_fixes.csv", "days_ruled": None}
             base.MORE_PAST_NOT_RE_SCORED = tuple(sorted(past & {one["key"] for one in changes}))
             print("more days:", {key: {str(day): scale for day, scale in some.items()} for key, some in base.MORE_DAYS.items()}, "| past members:", base.MORE_PAST_NOT_RE_SCORED)
         code = runner.main([NAME])

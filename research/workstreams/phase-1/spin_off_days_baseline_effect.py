@@ -118,6 +118,7 @@ PAST_MEMBERS_NOT_RE_SCORED: tuple = ()
 # are here, they change nothing: the run with the ruled rows taken out shows it, value for value.
 MORE_DAYS: dict = {}                         # {key: {day: what the closes before it are multiplied by, or None where only the returns changed}}
 MORE_PAST_NOT_RE_SCORED: tuple = ()          # more of Phase 0's past members, treated as those above
+MORE_AS_IT_WAS: dict = {}                    # more of the price door's tables as they stood, for the door "without" (part 2's column beside, never a figure)
 
 
 def same(a, b) -> bool:
@@ -259,7 +260,7 @@ def main() -> int:
         lines = files.no_list.read_text(encoding="utf-8").splitlines()
         as_it_was.write_text("\n".join(lines[:1 + ROWS_BEFORE_TONIGHT]) + "\n", encoding="utf-8", newline="\n")
         without = dataclasses.replace(files, dividends_of_others=None, no_list=as_it_was,
-                                      spin_off_factors=tuple(files.spin_off_factors)[:FILES_BEFORE_TONIGHT])
+                                      spin_off_factors=tuple(files.spin_off_factors)[:FILES_BEFORE_TONIGHT], **MORE_AS_IT_WAS)
         changed_days = {key: [day for day in found if day != DT_MIDSTREAM[1] or key != DT_MIDSTREAM[0]] for key, found in spin_days.items()}
         for key, rows in whose_dividends.read_table(files.dividends_of_others).items():
             changed_days.setdefault(key, []).extend(row["day"] for row in rows)
