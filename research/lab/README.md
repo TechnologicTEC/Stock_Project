@@ -34,6 +34,8 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 | `membership.py` | Who was in each index each month, back to January 2016 |
 | `company_numbers.py` | A name's SEC company number, and which company it was in a given month |
 | `sectors.py` | SEC industry code to sector: the lab's one sector source |
+| `profiles.py` | The sector the existing score reads: a name's own profile, or the lab's rule where it has none |
+| `stock_lists.py` | The lab's own copy of the S&P 500 and 400 lists (`stock_lists_17_nov_2026/`), held to its hashes; `profiles.py`'s rule counts its names. The site's lists follow the index, and a scan refuses any code here that reads them |
 | `series.py`, `prices.py` | One price series a name, built from its pieces, rulings and the gap rule |
 | `split_lists.py`, and `prices.share_splits`, `prices.price_changes` | The rulings on the split lists (the owner, 7 Dec 2026): what scales a share count, and what is done to a name's adjusted closes. Two doors, one table (`split_list_fixes.csv`) |
 | `returns.py` | The one door for forward returns |

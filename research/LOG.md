@@ -2755,6 +2755,38 @@ Each also skipped 3. All are under the five-minute line.
 **Waiting on the owner**
 - Nothing in this work. The second half waits for the lab's own copy of the stock lists and the moved engine pin, both on `main`.
 
+## 2026-12-28 · Lead · THE LAB HAS ITS OWN COPY OF THE STOCK LISTS, AND THE ENGINE PIN HAS MOVED to main after pull request 15; no sector and no figure changed (part 1 on 27 Dec; part 2 from 11:22am, written from 11:57am NZ, from the clock)
+
+**Done** (branch `lead/stock-lists-and-pin`; the hook's line for each commit)
+- `d8d2dd4` the copy, the sector rule reading it, and the scan for the site's lists, each test seen to fail first. 4,715 passed, 3 skipped, 208 s.
+- `33a40cb` the sector comparison's rule. 4,720 passed, 3 skipped, 188 s. `fb6966e` its one run. 3,886 passed, 3 skipped, 155 s.
+- `6298db3` `main` at `48050fa` merged in, held open so that the hook ran on it. 4,720 passed, 3 skipped, 431 s.
+- `4b2a067` what changed in `engine/` since the pin, and what the lab reaches of it. 4,724 passed, 3 skipped, 415 s.
+- `2bfbbf2` the baseline's rule. 4,737 passed, 3 skipped, 249 s. `706290f` its one run. 3,903 passed, 3 skipped, 195 s.
+- `267997b` the pin moved to `403f7325`, on the owner's word of 27 Dec. 4,737 passed, 3 skipped, 243 s.
+- The commit that holds this line: the README, the hand-over's one section, this entry, the changelog.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- In `research/lab` one file read the site's lists, `profiles.py`. It can change a result: the sector a name is scored on in the control table. 44 records of past runs can read them too and are left as they are.
+- Sectors (`stock_lists_sectors.json`): 66,547 member months of the S&P 500 and 52,800 of the S&P 400, 0 differ from `cbb3b65`. On the site's new lists 48 would: Granite (GVA), S&P 400, January 2016 to December 2019, General to Industrials / Materials.
+  Its industry code's votes stood 2 to 2, and KBR's went with KBR. Nothing else turned up.
+- The engine (`engine_change_reach_28_dec*.json`): `cushion_for`, `least_cash_to_leave` and `MIN_CASH_LEFT` in the bots' code, 11 names gained and 11 lost over the two lists. Nothing in `research/lab` reaches any of it.
+- The baseline (`stock_lists_baseline_compare.json`): 2,901 of 2,905 values equal. The four that differ are the four the rule names, each with the value it wrote down before the run. The run took 24 s.
+- The data folder: 13,882 files, listed by size and time before and after each run, none changed.
+
+**Failed, or not as it should be**
+- **The hook took 431 s and then 415 s, over the line of five minutes with one session.** No other test run was going. The PC was on battery, and just after the first its processor ran at 49% of its base speed. The next two, on the same battery or as it was plugged in,
+  took 249 s and 195 s, so the battery may not be all of it. To be brought to the owner.
+- `research/lab0/bot_sim.py` calls the cash rule that changed. It is not edited, and only Phase 0's scripts use it. Run again, they would not give the results on file.
+- One of the search's five controls, `spinoffs.py:factor`, is not reached. Nor was it on 22 Dec: the lab names it in its notes and never calls it. The other four are reached.
+- A draft outside the repository was once changed by a shell command and not the file tools.
+
+**Not done**
+- No entry, no gate and no bound was run, no table was made, and no call was made. The whole suite was not run here, only the research tests: GitHub runs it on the pull request.
+
+**Waiting on the owner**
+- The merge of this branch's pull request. Then the second half of the returns, which waited for the lists and the pin.
+
 ## 2026-12-28 · Lead · THE RETURNS, PART B, SECOND HALF: rulings L1 to L5, recorded before any is carried out (written from 5:09pm NZ, from the clock)
 
 On arrival: `lead/returns` at `e54a914` with a clean working copy, pull request 17 merged on `main` (`a90b8ed`), and no other program using the data folder. The rulings (project decisions, 28 Dec 2026):

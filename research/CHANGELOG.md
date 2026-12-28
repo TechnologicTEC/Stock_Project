@@ -10807,6 +10807,22 @@ Written from 12:25pm NZ, from the clock. Approved by the owner in rulings CC and
 
 **Not changed**: any price file as pulled, the review's files, the universe table, the control table, any recorded entry. The day's return for Aimco is the same.
 
+## 2026-12-28 (THE LAB'S OWN COPY OF THE STOCK LISTS, AND THE ENGINE PIN)
+
+**The owner's word** (27 Dec 2026): the lab reads its own copy of the two lists, as at `cbb3b65`, and a changed copy is refused. The pin moves to the engine as it stands on `main` after pull request 15, if the baseline's only differences are the allowed ones.
+
+| What changed | Where | Why |
+|---|---|---|
+| The sector rule for a past member with no profile counts the names on the lab's copy of the lists, and not on the site's | `research/lab/stock_lists.py`, `stock_lists_17_nov_2026/`, `profiles.py` | The site's lists follow the index, so a refresh could move a sector of 2016 |
+| A test fails if a file under `research/` that is not a named record can read the site's lists | `research/lab/rule_scan.py`, `tests/research/test_lab_rule_scan.py` | The same |
+| The engine pin: `975364f5` to `403f7325` | `research/lab/engine_pin.py` | Pull requests 15 and 16 changed `engine/`; the baseline's rule passed (`phase_2/results/stock_lists_baseline_compare.json`) |
+
+**Readings settled by the lead, for the owner to strike**
+- The four fields the baseline may differ in must differ, and each must hold the value written down before the run.
+- 44 files that can read the site's lists are records of past runs, named one by one in the scan's test. `research/lab0/bot_sim.py` is one of them.
+
+**Not changed**: any sector, figure, table, price or entry.
+
 ## 2026-12-28 (THE RETURNS, PART B, SECOND HALF: rulings L1 to L5, recorded before any is carried out)
 
 Written from 5:09pm NZ, from the clock. **The rulings** (project decisions, 28 Dec 2026):

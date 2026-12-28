@@ -36,6 +36,28 @@
 #                        Alpaca carried the shares over to TXCP; left as TCBI, its
 #                        price goes stale and the 1 Dec rebalance would have sold
 #                        it as "no longer listed".
+#
+# Refreshed 2026-12-26, from S&P's announcements of 13 Nov, 23 Nov, 4 Dec and 16 Dec
+# 2026. The names coming in are active and tradable at Alpaca, with bars back to 2023
+# (CHYM to June 2025, when it listed); their CIKs are from a saved copy of SEC's ticker
+# list (SEC refused the live one):
+#   out  BKH -> HZN      Black Hills renamed Bright Horizon Energy 16 Nov, same CUSIP
+#                        and SEC CIK (1130464); Alpaca's HZN bars run back past the
+#                        rename. Left as BKH, a company still in the index was missing
+#                        from the leaderboard from the 28 Nov screen on
+#   out  NWE -> CHYM     NorthWestern Energy merged into HZN (0.98 HZN a share, 13 Nov);
+#                        Chime Financial took its seat 18 Nov (SEC CIK 1795586)
+#   out  VAL -> RIG      Valaris bought by Transocean (15.235 RIG a share), which took
+#                        its seat 1 Dec (SEC CIK 1451505)
+#   out  SN -> PAYC      SharkNinja moved up to the S&P 500 on 2 Dec; Paycom took its
+#                        seat (SEC CIK 1590955)
+#   out  ROIV -> LTH     Roivant moved up to the S&P 500 on 21 Dec; Life Time took its
+#                        seat (SEC CIK 1869198)
+#   out  WHR -> TGTX     quarterly rebalance, 21 Dec: Whirlpool still trades, now in the
+#                        S&P SmallCap 600; TG Therapeutics in (SEC CIK 1001316)
+#   out  KBR -> SSNC     22 Dec: KBR still trades, now in the SmallCap 600, ahead of its
+#                        spin-off; SS&C in (SEC CIK 1402436). Wikipedia still said KBR
+# No bot held any of them.
 AA
 AAL
 AAON
@@ -84,7 +106,6 @@ BHF
 BILL
 BIO
 BJ
-BKH
 BMRN
 BRKR
 BROS
@@ -113,6 +134,7 @@ CHE
 CHH
 CHRD
 CHWY
+CHYM
 CLF
 CLH
 CMC
@@ -221,6 +243,7 @@ HRB
 HUBS
 HWC
 HXL
+HZN
 IBOC
 IDA
 IDCC
@@ -234,7 +257,6 @@ JEF
 JHX
 JLL
 KBH
-KBR
 KD
 KEX
 KNF
@@ -255,6 +277,7 @@ LOPE
 LPX
 LSCC
 LSTR
+LTH
 M
 MANH
 MAT
@@ -288,7 +311,6 @@ NOVT
 NTNX
 NVST
 NVT
-NWE
 NXST
 NXT
 NYT
@@ -308,6 +330,7 @@ OVV
 OZK
 PAG
 PATH
+PAYC
 PB
 PBF
 PCTY
@@ -335,10 +358,10 @@ RGA
 RGEN
 RGLD
 RH
+RIG
 RLI
 RMBS
 RNR
-ROIV
 RPM
 RRC
 RRX
@@ -364,7 +387,6 @@ SLGN
 SLM
 SMG
 SMTC
-SN
 SNX
 SOLS
 SON
@@ -372,6 +394,7 @@ SPXC
 SR
 SSB
 SSD
+SSNC
 ST
 STAG
 STRL
@@ -380,6 +403,7 @@ SUI
 SWX
 SYNA
 TEX
+TGTX
 THC
 THG
 THO
@@ -404,7 +428,6 @@ UMBF
 UNM
 USFD
 UTHR
-VAL
 VC
 VFC
 VIAV
@@ -421,7 +444,6 @@ WCC
 WEX
 WFRD
 WH
-WHR
 WING
 WLK
 WMG

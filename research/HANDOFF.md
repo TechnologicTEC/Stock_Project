@@ -131,6 +131,21 @@ results: `research/reports/02b-filed-figures.md`. The rules in words: `research/
 - **The second reader's author must stay blind**: whoever extends it has not opened the lab's code for the rules, and is told which files are barred.
 - **Worktree `.claude/worktrees/filed-figures-review` holds data that git does not.** Do not remove or clean it without the owner's word.
 
+## The lab's own copy of the stock lists, and the engine pin moved (28 Dec 2026, branch `lead/stock-lists-and-pin`)
+
+**This section replaces two lines under "Standing notes": which baseline is the latest, and when the pin last moved.**
+
+- **The pin is `403f7325`**, `engine/` as `main` has it after pull requests 15 and 16. What changed since `975364f`: the bots' cash rule and the site's two stock lists. Nothing in `research/lab` reaches either
+  (`phase_2/results/engine_change_reach_28_dec*.json`). A branch made before it is off the pin until it merges `main`.
+- **The latest baseline is `stock_lists_...`**, at `2bfbbf2` (`baseline_stock_lists_rerun.py` and its compare): 2,901 of 2,905 values equal, the other four the commit and the engine's three fields. It ran just before the pin moved, so
+  it says it is off the pin. The next one is expected to differ from it in `run/pinned_engine_tree` and `run/on_pinned_engine` too: its rule names them.
+- **The lab reads its own copy of the S&P 500 and 400 lists**, `research/lab/stock_lists_17_nov_2026/`, through `research/lab/stock_lists.py`: as at `cbb3b65`, held to their hashes, a changed copy refused. Only the sector rule (`profiles.py`) uses it: which
+  sector a past member with no profile is scored on, in the control table. **A refresh of the site's lists no longer reaches the lab**, and the copy is changed only on the owner's word.
+- **Measured** (`phase_2/results/stock_lists_sectors.json`): all 119,347 member months have the sector they had at `cbb3b65`. The site's new lists would have moved one name, Granite (GVA), in 48 months of the S&P 400, 2016 to 2019.
+- **A scan refuses a new reader of the site's lists** (`rule_scan.reads_the_sites_lists`), by any import, function or file name. 44 files are named in its test as records of past runs and stay as they are. It cannot see a script started by its path.
+- **Two records to know of before they are run again.** `phase-1/membership_2016.py` made the membership tables from the site's lists: it is brought to the lab's copy first. `research/lab0/bot_sim.py`, Phase 0's bot simulation, now runs the new cash rule, so its results would
+  not be those on file.
+
 ## Gate 1, and the workstreams closed so far
 
 **GATE 1 PASSED on 22 Dec 2026.** His words (registry `phase-1.yaml`,

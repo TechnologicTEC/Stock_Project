@@ -57,7 +57,7 @@ class Rule:
 
     past            {key: its row of past_members.csv} (cik, sec_title, log_name, ticker), the rows with status "ok"
     new             {key: its row of new_members.csv} (cik, sec_name, log_name, ticker)
-    todays          the tickers of today's two lists
+    todays          the tickers of the lab's two lists of today's names (research.lab.stock_lists)
     live            {ticker: company number} from SEC's current ticker file
     profile_rows    the platform's saved `profile:<TICKER>` rows
     filing_index    filing_index(cik) -> the company's SEC filing index ({} where none is held): sic, sicDescription, name
@@ -125,10 +125,10 @@ def _rows_of(path: Path) -> list[dict]:
 
 def lab_rule() -> Rule:
     """The rule on the lab's own files: the platform's profiles of the snapshot, SEC's current ticker file, the filing
-    indexes of both pulls, the Finnhub files held for past members, the lab's two tables of members, and today's two
-    lists (engine.universe). A file that is not there is an error, never "no profile"."""
-    from engine import universe
-    from research.lab import paths
+    indexes of both pulls, the Finnhub files held for past members, the lab's two tables of members, and the lab's own
+    copy of the two lists (research.lab.stock_lists: the site's as they were on 17 Nov 2026, not as they are today). A
+    file that is not there is an error, never "no profile"."""
+    from research.lab import paths, stock_lists
     from research.lab0 import edgar_raw, manifest, past_prices
 
     listing = json.loads(paths.must_exist(paths.raw("edgar", "company_tickers.json")).read_text(encoding="utf-8"))
@@ -151,6 +151,6 @@ def lab_rule() -> Rule:
         path = paths.raw("finnhub", "past_members") / f"{past_prices.file_stem(key)}.json"
         return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
 
-    todays = sorted(set(universe.tickers("sp500")) | set(universe.tickers("sp400")))
+    todays = sorted(set(stock_lists.tickers("sp500")) | set(stock_lists.tickers("sp400")))
     return Rule(past=past, new=new, todays=todays, live=dict(edgar_raw.ticker_map(listing)), profile_rows=profile_rows,
                 filing_index=filing_index, finnhub_held=finnhub_held)

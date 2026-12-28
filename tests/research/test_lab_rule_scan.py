@@ -380,6 +380,81 @@ def test_no_file_under_the_workstreams_of_the_working_copy_names_the_freeze():
     assert rule_scan.names_the_freeze(REPO) == []
 
 
+# --- the site's lists of today's members (project decision, 27 Dec 2026) -----------------------------------------------------
+# The lab reads its own copy (research.lab.stock_lists). The site refreshes its lists whenever the index changes, and through the
+# sector rule a refresh would reach a company's score in 2016. So nothing under research/ reads them, by any route, but the
+# records of past runs: Phase 0's and Phase 1's scripts, left as they ran. Run again, one of them would read the lists of that
+# day; it is brought in line first and comes off the list. 44, copied from the scan's own output on 27 Dec 2026: 20 of Phase 1,
+# 23 of Phase 0, and Phase 0's simulated broker, which runs the bots' own code and which Phase 0's scripts alone use. Some only import a
+# script that reads them; the scan says which.
+READS_THE_SITES_LISTS_AS_THEY_RAN = _named("phase-1", """
+    audit/part3_rows_moved cuts_one_row gate_checks gate_returns_touched_by_the_dividend_fix identity_cuts_effect membership_2016
+    p1c4_faster_path p1g10_tier_b_bar p1g1_inputs_both_ways p1g7_real_returns_4000 p1g7_second_run p1g8_placebo_bar p1g9_row_bars
+    prod_store_before_listing prod_store_first_days prod_yahoo_spans_read run_settings_check sector_sources wrapped_match_phase0
+    ws00_h2016_run""") | _named("ws-00", """
+    bot_decision_check bot_path_check bt_creator bt_golden_cross bt_score_bots build_return_panel check_splits_against_alpaca cold_pull
+    gate1_loop_equality gate2b_fresh_rebuild lean_check membership_stage1 past_members_identity pull_split_bars pull_submissions
+    s1_split_test setup_scratch splice_effect step4_panel_tests step4_rescored_tests survivorship_column_c survivorship_stage2
+    survivorship_stage34""") | {"research/lab0/bot_sim.py"}
+
+SITE = {"engine/__init__.py": "", "engine/data/sp500.txt": "AAA\n",
+        "engine/universe.py": "def tickers(index):\n    return ()\n",
+        "engine/screener.py": ("def score(x):\n    return x\n\ndef key(name):\n    from engine import universe as lists\n    return lists.tickers(name)\n\n"
+                               "def board(name):\n    return key(name)\n"),
+        "engine/projections.py": "from engine import screener\n\ndef project(name):\n    return screener.board(name)\n\ndef plain():\n    return 1\n",
+        "research/__init__.py": "", "research/lab/__init__.py": "", "research/lab/clean.py": "from engine import screener\n\ndef ask():\n    return screener.score(1)\n"}
+IN_THE_LAB = "research/lab/asks.py"
+
+
+@pytest.mark.parametrize("text", ["from engine import universe\n", "def ask():\n    from engine import universe as u\n    return u.tickers('sp500')\n",
+                                  "import engine.universe\n", "from engine.universe import tickers\n",
+                                  "import importlib\nfound = importlib.import_module('engine.universe')\n",
+                                  "from pathlib import Path\nfound = Path('engine/data/sp500.txt').read_text()\n",
+                                  "from pathlib import Path\nDATA = Path('.') / 'engine' / 'data'\n",
+                                  "from pathlib import Path\nDATA = Path('.').joinpath('engine', 'data')\n",
+                                  "found = open('sp400.txt')\n",
+                                  "from engine import screener\n\ndef ask():\n    return screener.key('sp500')\n",
+                                  "from engine.screener import board\n",
+                                  "import engine.projections\n\ndef ask():\n    return engine.projections.project('sp500')\n"],
+                         ids=["from engine import", "inside a function", "import engine.universe", "a name of it", "importlib", "the file by its path",
+                              "the folder, joined", "the folder, joinpath", "the file by its name", "through the screener", "two calls down", "two modules down"])
+def test_a_file_that_reads_the_sites_lists_by_any_route_is_named(tmp_path, text):
+    assert list(rule_scan.reads_the_sites_lists(_tree(tmp_path, {**SITE, IN_THE_LAB: text}))) == [IN_THE_LAB]
+
+
+def test_a_script_that_reads_them_through_another_is_named_with_it(tmp_path):
+    files = {**SITE, "research/workstreams/phase-1/checks.py": "from engine import universe\n", SCRIPT: "import checks\n" + MAIN}
+
+    got = rule_scan.reads_the_sites_lists(_tree(tmp_path, files))
+
+    assert got[SCRIPT] == ["through research/workstreams/phase-1/checks.py"] and set(got) == {SCRIPT, "research/workstreams/phase-1/checks.py"}
+
+
+@pytest.mark.parametrize("text", ['"""It says engine.universe and engine/data/sp500.txt in its words alone."""\n',
+                                  "from engine import projections\n\ndef ask():\n    return projections.plain()\n",
+                                  "SOURCE = 'engine/data_sources/edgar.py'\n", "INDEX = 'sp500'\n",
+                                  "from research.lab import universe\n\ndef ask():\n    return universe.rows()\n"],
+                         ids=["the docstring", "another function of the module", "engine/data_sources", "the index's name", "the lab's universe table"])
+def test_a_file_that_does_not_read_the_sites_lists_is_not_named(tmp_path, text):
+    files = {**SITE, "research/lab/universe.py": "def rows():\n    return []\n", IN_THE_LAB: text}
+
+    assert rule_scan.reads_the_sites_lists(_tree(tmp_path, files)) == {}
+
+
+def test_nothing_in_the_lab_reads_the_sites_lists():
+    in_the_lab = {name: how for name, how in rule_scan.reads_the_sites_lists(REPO).items() if name.startswith("research/lab/")}
+    assert in_the_lab == {}, "The lab reads its own copy, research.lab.stock_lists."
+
+
+def test_nothing_under_research_reads_the_sites_lists_but_the_records_as_they_ran():
+    got = set(rule_scan.reads_the_sites_lists(REPO))
+
+    new = sorted(got - READS_THE_SITES_LISTS_AS_THEY_RAN)
+    assert not new, f"{len(new)} file(s) read the site's lists: {new}. Read research.lab.stock_lists; do not add the file to the list."
+    gone = sorted(READS_THE_SITES_LISTS_AS_THEY_RAN - got)
+    assert not gone, f"no longer named, so take them off the list: {gone}"
+
+
 @pytest.mark.parametrize("scan, as_they_ran", [("result_writes", WRITES_INTO_RESULTS_AS_THEY_RAN), ("without_a_start", WITHOUT_A_START_AS_THEY_RAN),
                                                ("dry_runs_with_the_network", DRY_RUNS_AS_THEY_RAN),
                                                ("asks_for_bars_outside_no_network", ASKS_FOR_BARS_AS_THEY_RAN)])

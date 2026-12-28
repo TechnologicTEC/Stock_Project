@@ -33,7 +33,14 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 SNAPSHOT = Path(__file__).resolve().parent / "engine_sector_snapshot.json"
 
-# `git rev-parse HEAD:engine` on 23 Dec 2026. Last commit touching engine/: 953466b.
+# `git rev-parse origin/main:engine` on 28 Dec 2026, after pull requests 15 and 16. Last commit
+# touching engine/: 48050fa, the merge of pull request 15.
+# MOVED ON 28 DEC 2026 ON THE OWNER'S WORD OF 27 DEC, from 975364f5 (23 Dec 2026, last commit
+# 953466b). The bots' cash rule and the site's two stock lists changed. Its evidence: the
+# 2021-26 baseline run at 2bfbbf2 on this engine, every figure as on the old one
+# (phase_2/results/stock_lists_baseline_compare.json), and a search that nothing in
+# research/lab reaches what changed (phase_2/results/engine_change_reach_28_dec*.json). The
+# lab reads its own copy of the lists (stock_lists.py). research/lab0/bot_sim.py calls the cash rule.
 # MOVED ON 23 DEC 2026 ON THE OWNER'S WORD, from a438fc0a (22 Dec 2026). Only comments
 # changed. Its evidence: the 2021-26 baseline run at 953466b, every figure as on the old
 # one (phase_2/results/engine_words_23_dec_compare.json), and the engine's files parsed
@@ -44,7 +51,7 @@ SNAPSHOT = Path(__file__).resolve().parent / "engine_sector_snapshot.json"
 # lab reaches none of the code that changed (audit2/results/engine_change_reach_links.json).
 # IT MOVES ONLY ON HIS WORD. When a change to engine/ reaches `main`, the lead runs
 # the baseline and compares it first. No workstream moves it.
-PINNED_ENGINE_TREE = "975364f597707249bfc24e90b3e765cb16a8a561"
+PINNED_ENGINE_TREE = "403f7325f99b6344da2c9d42b1da165e32e178b1"
 
 
 class EngineChanged(RuntimeError):
