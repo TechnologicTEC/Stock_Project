@@ -1,0 +1,2867 @@
+{
+  "what_it_is": "\nWHAT THE SEVENTH BUILD OF THE UNIVERSE TABLE CHANGES, row by row, each row put down to one cause (ruling L1, 28 Dec 2026: \"The seventh build may change these names\nalone. ... Any other changed row stops the build.\"). The rule is this text, committed before the table is made. NO RETURN IS READ and no call is made.\n\n  1 the rows        the sixth build and the seventh have the same rows (index, day and key)\n  2 the columns     no column differs in any row but those of the market cap (market_caps_table_changes.CAP_COLUMNS). A number within 1e-12 of the other, as a share of it, is\n                    the same\n  3 the cause       the changed names' rows are made again three times: with the split list of before the returns were put right (BEFORE) and no ruled count, which must give the\n                    sixth build's rows; with today's split list; and with the ruled counts too, which must give the seventh's. A row is put down to the LAST that changed it\n  4 the names       a row put down to the returns is one of RETURNS_NAMES. A row put down to the ruled counts is a month of market_cap_count_rulings.csv, and every month of\n                    that table is such a row\nPASSES where all four hold. The rows that lose a market cap and those that gain one are named: the record of the tables' hashes (feature_tables_record.py) is held to them.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_seventh_changes <sixth> <seventh>\nwhere the two are the endings of the files: \"\" for the table in use, and build7 while the new one is not in use yet\n",
+  "run": {
+    "repo_commit": "f2ed7af35f09f7fa3609903159c4859b5e13a871",
+    "engine_tree": "403f7325f99b6344da2c9d42b1da165e32e178b1",
+    "engine_last_commit": "48050fac274f200c382840f1c4a8d60f07d96930",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "403f7325f99b6344da2c9d42b1da165e32e178b1",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rows": 119347,
+  "changed": 115,
+  "changed_in_the_test_window": 71,
+  "hashes": {
+    "before": {
+      "sp500": "dc8c674437e1bcf93e27d3d84045d232c9ce79a3b74249b35246346c5eea3980",
+      "sp400": "7612f111958fa9437194f209790bb24de28f2e9fbb6b32ee55596a02f6d1a797"
+    },
+    "after": {
+      "sp500": "7c14a143569fce316b1cfe377898f90b785df8072ab1958471846e4b72bb0652",
+      "sp400": "e385cdf0d0a5b8c0344dda41c816129fcdf7180d7ec05f843dfe2247aa63ea17"
+    }
+  },
+  "passes": true,
+  "against_the_rule": [],
+  "ruled_and_not_changed": [],
+  "blanked": [
+    [
+      "sp400",
+      "AA",
+      "2024-08-30"
+    ],
+    [
+      "sp400",
+      "AA",
+      "2024-09-30"
+    ],
+    [
+      "sp400",
+      "AA",
+      "2024-10-31"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2024-02-29"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2024-03-28"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2024-04-30"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2025-02-28"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2025-03-31"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2025-04-30"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2026-02-27"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2026-03-31"
+    ],
+    [
+      "sp400",
+      "PR",
+      "2026-04-30"
+    ],
+    [
+      "sp400",
+      "RGA",
+      "2020-05-29"
+    ],
+    [
+      "sp400",
+      "RGA",
+      "2020-06-30"
+    ],
+    [
+      "sp400",
+      "RGA",
+      "2020-07-31"
+    ]
+  ],
+  "new": [],
+  "rows_that_should_have_changed_and_did_not": [],
+  "put_down_to": {
+    "rulings J, O and L2: the count ruled for the month": 81,
+    "the returns: a split put right": 34
+  },
+  "columns_changed": {
+    "market_cap": 114,
+    "no_market_cap_why": 15,
+    "market_cap_unchecked": 100,
+    "shares": 100,
+    "share_count_source": 66,
+    "share_count_how": 66,
+    "share_count_on": 66,
+    "share_count_age_days": 66
+  },
+  "by_name": {
+    "sp400 AA": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 3,
+      "in_the_test_window": 0,
+      "first": "2024-08-30",
+      "last": "2024-10-31",
+      "what": {
+        "no market cap now": 3
+      },
+      "shares_new_over_old": [
+        1.0,
+        1.0
+      ]
+    },
+    "sp400 CBSH": {
+      "put_down_to": [
+        "the returns: a split put right"
+      ],
+      "months": 23,
+      "in_the_test_window": 19,
+      "first": "2016-11-30",
+      "last": "2026-01-30",
+      "what": {
+        "another market cap": 22,
+        "the same market cap: another column moved": 1
+      },
+      "shares_new_over_old": [
+        1.05,
+        1.05
+      ]
+    },
+    "sp400 GNW": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 3,
+      "in_the_test_window": 3,
+      "first": "2020-08-31",
+      "last": "2020-10-30",
+      "what": {
+        "another market cap": 3
+      },
+      "shares_new_over_old": [
+        0.85184,
+        0.85184
+      ]
+    },
+    "sp400 GXO": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 3,
+      "in_the_test_window": 3,
+      "first": "2023-05-31",
+      "last": "2023-07-31",
+      "what": {
+        "another market cap": 3
+      },
+      "shares_new_over_old": [
+        0.65658,
+        0.65658
+      ]
+    },
+    "sp400 PR": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 9,
+      "in_the_test_window": 3,
+      "first": "2024-02-29",
+      "last": "2026-04-30",
+      "what": {
+        "no market cap now": 9
+      },
+      "shares_new_over_old": [
+        1.0,
+        1.0
+      ]
+    },
+    "sp400 RGA": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 3,
+      "in_the_test_window": 3,
+      "first": "2020-05-29",
+      "last": "2020-07-31",
+      "what": {
+        "no market cap now": 3
+      },
+      "shares_new_over_old": [
+        1.0,
+        1.0
+      ]
+    },
+    "sp400 TR": {
+      "put_down_to": [
+        "the returns: a split put right"
+      ],
+      "months": 8,
+      "in_the_test_window": 8,
+      "first": "2016-03-31",
+      "last": "2019-04-30",
+      "what": {
+        "another market cap": 8
+      },
+      "shares_new_over_old": [
+        1.03,
+        1.03
+      ]
+    },
+    "sp500 AIV": {
+      "put_down_to": [
+        "the returns: a split put right"
+      ],
+      "months": 3,
+      "in_the_test_window": 3,
+      "first": "2019-02-28",
+      "last": "2019-04-30",
+      "what": {
+        "another market cap": 3
+      },
+      "shares_new_over_old": [
+        1.03127,
+        1.03127
+      ]
+    },
+    "sp500 CPAY": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 4,
+      "in_the_test_window": 4,
+      "first": "2018-11-30",
+      "last": "2019-02-28",
+      "what": {
+        "another market cap": 4
+      },
+      "shares_new_over_old": [
+        0.72159,
+        0.72159
+      ]
+    },
+    "sp500 DLTR": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 3,
+      "in_the_test_window": 3,
+      "first": "2016-03-31",
+      "last": "2016-05-31",
+      "what": {
+        "another market cap": 3
+      },
+      "shares_new_over_old": [
+        1.14195,
+        1.14195
+      ]
+    },
+    "sp500 JBHT": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 3,
+      "in_the_test_window": 3,
+      "first": "2021-02-26",
+      "last": "2021-04-30",
+      "what": {
+        "another market cap": 3
+      },
+      "shares_new_over_old": [
+        1.26294,
+        1.26294
+      ]
+    },
+    "sp500 PCG": {
+      "put_down_to": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "months": 50,
+      "in_the_test_window": 19,
+      "first": "2022-10-31",
+      "last": "2026-11-30",
+      "what": {
+        "another market cap": 50
+      },
+      "shares_new_over_old": [
+        0.80296,
+        0.82174
+      ]
+    }
+  },
+  "every_changed_row": [
+    {
+      "index": "sp400",
+      "as_of": "2024-08-30",
+      "key": "AA",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 5763865984.8,
+      "after": null,
+      "shares_before": 179559688.0,
+      "shares_after": 179559688.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2024-09-30",
+      "key": "AA",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 6927412763.04,
+      "after": null,
+      "shares_before": 179559688.0,
+      "shares_after": 179559688.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2024-10-31",
+      "key": "AA",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 7198547891.920001,
+      "after": null,
+      "shares_before": 179559688.0,
+      "shares_after": 179559688.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2016-11-30",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 5294215851.12,
+      "after": 5558926643.676001,
+      "shares_before": 96592152.0,
+      "shares_after": 101421759.60000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2016-12-30",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 5583992307.12,
+      "after": 5863191922.476001,
+      "shares_before": 96592152.0,
+      "shares_after": 101421759.60000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2017-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 5460354352.56,
+      "after": 5733372070.188001,
+      "shares_before": 96592152.0,
+      "shares_after": 101421759.60000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2017-11-30",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 5754444832.88,
+      "after": 6042167074.524,
+      "shares_before": 101632724.0,
+      "shares_after": 106714360.2,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2017-12-29",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 5675171308.160001,
+      "after": 5958929873.568001,
+      "shares_before": 101632724.0,
+      "shares_after": 106714360.2,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2018-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 5946530681.24,
+      "after": 6243857215.302,
+      "shares_before": 101632724.0,
+      "shares_after": 106714360.2,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2018-11-30",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 6694462217.64,
+      "after": 7029185328.522001,
+      "shares_before": 106227582.0,
+      "shares_after": 111538961.10000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2018-12-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 5988048797.34,
+      "after": 6287451237.207,
+      "shares_before": 106227582.0,
+      "shares_after": 111538961.10000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2019-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 6352409403.599999,
+      "after": 6670029873.780001,
+      "shares_before": 106227582.0,
+      "shares_after": 111538961.10000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2019-12-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7290947877.34,
+      "after": 7655495271.207001,
+      "shares_before": 107314511.0,
+      "shares_after": 112680236.55000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7260899814.259999,
+      "after": 7623944804.973001,
+      "shares_before": 107314511.0,
+      "shares_after": 112680236.55000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-12-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7328452363.200001,
+      "after": 7694874981.360002,
+      "shares_before": 111544176.0,
+      "shares_after": 117121384.80000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2021-01-29",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7456728165.599999,
+      "after": 7829564573.88,
+      "shares_before": 111544176.0,
+      "shares_after": 117121384.80000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2021-12-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7985621486.079999,
+      "after": 8384902560.384,
+      "shares_before": 116171392.0,
+      "shares_after": 121979961.60000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2022-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 8005370622.719999,
+      "after": 8405639153.856,
+      "shares_before": 116171392.0,
+      "shares_after": 121979961.60000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2022-12-30",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 8124329439.9,
+      "after": 8530545911.8949995,
+      "shares_before": 119352570.0,
+      "shares_after": 125320198.5,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2023-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7944107059.2,
+      "after": 8341312412.16,
+      "shares_before": 119352570.0,
+      "shares_after": 125320198.5,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2023-12-29",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 6638244351.969999,
+      "after": 6970156569.5685,
+      "shares_before": 124288417.0,
+      "shares_after": 130502837.85000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2024-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 6477912294.04,
+      "after": 6801807908.742001,
+      "shares_before": 124288417.0,
+      "shares_after": 130502837.85000001,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2024-12-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7989858142.02,
+      "after": 8389351049.121,
+      "shares_before": 128227542.0,
+      "shares_after": 134638919.1,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2025-01-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 8565599805.599999,
+      "after": 8993879795.88,
+      "shares_before": 128227542.0,
+      "shares_after": 134638919.1,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2025-12-31",
+      "key": "CBSH",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 6930584717.580001,
+      "after": 7277113953.459001,
+      "shares_before": 132414687.0,
+      "shares_after": 139035421.35,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2026-01-30",
+      "key": "CBSH",
+      "columns": [
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "the same market cap: another column moved",
+      "before": null,
+      "after": null,
+      "shares_before": 132414687.0,
+      "shares_after": 139035421.35,
+      "why_none": "a deal was completed after the day the count describes, within 24 months of an S-4"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-08-31",
+      "key": "GNW",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 1793912939.14,
+      "after": 1528120000.0,
+      "shares_before": 594010907.0,
+      "shares_after": 506000000.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-09-30",
+      "key": "GNW",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 1989936538.45,
+      "after": 1695100000.0,
+      "shares_before": 594010907.0,
+      "shares_after": 506000000.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-10-30",
+      "key": "GNW",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 2334462864.51,
+      "after": 1988580000.0,
+      "shares_before": 594010907.0,
+      "shares_after": 506000000.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2023-05-31",
+      "key": "GXO",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 10125569279.04,
+      "after": 6648272880.0,
+      "shares_before": 181072412.0,
+      "shares_after": 118889000.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2023-06-30",
+      "key": "GXO",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 11374968921.84,
+      "after": 7468606980.0,
+      "shares_before": 181072412.0,
+      "shares_after": 118889000.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2023-07-31",
+      "key": "GXO",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 12144526672.839998,
+      "after": 7973885229.999999,
+      "shares_before": 181072412.0,
+      "shares_after": 118889000.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2024-02-29",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 8414688634.4800005,
+      "after": null,
+      "shares_before": 540789758.0,
+      "shares_after": 540789758.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2024-03-28",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 9550347126.28,
+      "after": null,
+      "shares_before": 540789758.0,
+      "shares_after": 540789758.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2024-04-30",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 9058228446.5,
+      "after": null,
+      "shares_before": 540789758.0,
+      "shares_after": 540789758.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2025-02-28",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 9916176815.38,
+      "after": null,
+      "shares_before": 703774082.0,
+      "shares_after": 703774082.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2025-03-31",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 9747271035.699999,
+      "after": null,
+      "shares_before": 703774082.0,
+      "shares_after": 703774082.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2025-04-30",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 8304534167.6,
+      "after": null,
+      "shares_before": 703774082.0,
+      "shares_after": 703774082.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2026-02-27",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 13749441838.9,
+      "after": null,
+      "shares_before": 751746410.0,
+      "shares_after": 751746410.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2026-03-31",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 16027233461.2,
+      "after": null,
+      "shares_before": 751746410.0,
+      "shares_after": 751746410.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2026-04-30",
+      "key": "PR",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 16252757384.2,
+      "after": null,
+      "shares_before": 751746410.0,
+      "shares_after": 751746410.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-05-29",
+      "key": "RGA",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 7181751538.5,
+      "after": null,
+      "shares_before": 79137758.0,
+      "shares_after": 79137758.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-06-30",
+      "key": "RGA",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 6207565737.5199995,
+      "after": null,
+      "shares_before": 79137758.0,
+      "shares_after": 79137758.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2020-07-31",
+      "key": "RGA",
+      "columns": [
+        "market_cap",
+        "no_market_cap_why"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "no market cap now",
+      "before": 6746493869.5,
+      "after": null,
+      "shares_before": 79137758.0,
+      "shares_after": 79137758.0,
+      "why_none": "the count in use is ruled wrong for the month, and no right one was known on the day"
+    },
+    {
+      "index": "sp400",
+      "as_of": "2016-03-31",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 2143813579.9999998,
+      "after": 2208127987.3999996,
+      "shares_before": 61357000.0,
+      "shares_after": 63197710.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2016-04-29",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 2186763480.0,
+      "after": 2252366384.4,
+      "shares_before": 61357000.0,
+      "shares_after": 63197710.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2017-03-31",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 2322198900.0,
+      "after": 2391864867.0,
+      "shares_before": 62174000.0,
+      "shares_after": 64039220.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2017-04-28",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 2322198900.0,
+      "after": 2391864867.0,
+      "shares_before": 62174000.0,
+      "shares_after": 64039220.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2018-03-29",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 1854937700.0,
+      "after": 1910585831.0,
+      "shares_before": 62986000.0,
+      "shares_after": 64875580.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2018-04-30",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 1798250300.0,
+      "after": 1852197809.0,
+      "shares_before": 62986000.0,
+      "shares_after": 64875580.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2019-03-29",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 2389132200.0,
+      "after": 2460806166.0,
+      "shares_before": 64155000.0,
+      "shares_after": 66079650.0,
+      "why_none": null
+    },
+    {
+      "index": "sp400",
+      "as_of": "2019-04-30",
+      "key": "TR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 2491138650.0,
+      "after": 2565872809.5,
+      "shares_before": 64155000.0,
+      "shares_after": 66079650.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2019-02-28",
+      "key": "AIV",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7058451722.28365,
+      "after": 7279150520.88,
+      "shares_before": 144256115.31337932,
+      "shares_after": 148766616.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2019-03-29",
+      "key": "AIV",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7254640039.109846,
+      "after": 7481473118.64,
+      "shares_before": 144256115.31337932,
+      "shares_after": 148766616.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2019-04-30",
+      "key": "AIV",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares"
+      ],
+      "put_down_to": "the returns: a split put right",
+      "touched_by": [
+        "the returns: a split put right"
+      ],
+      "what": "another market cap",
+      "before": 7120481851.868403,
+      "after": 7343120165.76,
+      "shares_before": 144256115.31337932,
+      "shares_after": 148766616.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2018-11-30",
+      "key": "CPAY",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 23759341625.600002,
+      "after": 17144617192.4,
+      "shares_before": 122850784.0,
+      "shares_after": 88648486.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2018-12-31",
+      "key": "CPAY",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 22815847604.48,
+      "after": 16463796819.92,
+      "shares_before": 122850784.0,
+      "shares_after": 88648486.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2019-01-31",
+      "key": "CPAY",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 24792516719.04,
+      "after": 17890150959.66,
+      "shares_before": 122850784.0,
+      "shares_after": 88648486.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2019-02-28",
+      "key": "CPAY",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 28658630891.52,
+      "after": 20679918814.08,
+      "shares_before": 122850784.0,
+      "shares_after": 88648486.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2016-03-31",
+      "key": "DLTR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 16966958385.439999,
+      "after": 19375467711.879997,
+      "shares_before": 205759864.0,
+      "shares_after": 234968078.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2016-04-29",
+      "key": "DLTR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 16401118759.439999,
+      "after": 18729305497.379997,
+      "shares_before": 205759864.0,
+      "shares_after": 234968078.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2016-05-31",
+      "key": "DLTR",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 18629498086.56,
+      "after": 21274009782.120003,
+      "shares_before": 205759864.0,
+      "shares_after": 234968078.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2021-02-26",
+      "key": "JBHT",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 12286717689.52,
+      "after": 15517350694.28,
+      "shares_before": 83657096.0,
+      "shares_after": 105653644.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2021-03-31",
+      "key": "JBHT",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 14060248124.72,
+      "after": 17757207947.079998,
+      "shares_before": 83657096.0,
+      "shares_after": 105653644.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2021-04-30",
+      "key": "JBHT",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 14281102858.16,
+      "after": 18036133567.24,
+      "shares_before": 83657096.0,
+      "shares_after": 105653644.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2022-10-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 36809074067.75,
+      "after": 29676362269.05,
+      "shares_before": 2465443675.0,
+      "shares_after": 1987700085.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2022-11-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 38707465697.5,
+      "after": 31206891334.5,
+      "shares_before": 2465443675.0,
+      "shares_after": 1987700085.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2022-12-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 40088114155.50001,
+      "after": 32320003382.100002,
+      "shares_before": 2465443675.0,
+      "shares_after": 1987700085.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-01-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 39200554432.5,
+      "after": 31604431351.5,
+      "shares_before": 2465443675.0,
+      "shares_after": 1987700085.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-02-28",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 38522175020.56,
+      "after": 31049200887.76,
+      "shares_before": 2466208388.0,
+      "shares_after": 1987784948.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-03-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 39878589633.96001,
+      "after": 32142482609.160004,
+      "shares_before": 2466208388.0,
+      "shares_after": 1987784948.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-04-28",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 42196825518.68,
+      "after": 34011000460.28,
+      "shares_before": 2466208388.0,
+      "shares_after": 1987784948.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-05-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 41901462612.240005,
+      "after": 33808412966.020004,
+      "shares_before": 2473521996.0,
+      "shares_after": 1995774083.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-06-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 42742460090.880005,
+      "after": 34486976154.240005,
+      "shares_before": 2473521996.0,
+      "shares_after": 1995774083.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-07-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 45239824582.08,
+      "after": 36325585014.99,
+      "shares_before": 2568984928.0,
+      "shares_after": 2062781659.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-08-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 41874454326.4,
+      "after": 33623341041.7,
+      "shares_before": 2568984928.0,
+      "shares_after": 2062781659.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-09-29",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 41437726888.64,
+      "after": 33272668159.67,
+      "shares_before": 2568984928.0,
+      "shares_after": 2062781659.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-10-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 42563403867.3,
+      "after": 34776183350.3,
+      "shares_before": 2611251771.0,
+      "shares_after": 2133508181.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-11-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 44835192908.07001,
+      "after": 36632335467.770004,
+      "shares_before": 2611251771.0,
+      "shares_after": 2133508181.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2023-12-29",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 47080869431.130005,
+      "after": 38467152503.43,
+      "shares_before": 2611251771.0,
+      "shares_after": 2133508181.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-01-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 44051817376.770004,
+      "after": 35992283013.47,
+      "shares_before": 2611251771.0,
+      "shares_after": 2133508181.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-02-29",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 43583709655.54,
+      "after": 35609746581.020004,
+      "shares_before": 2611366666.0,
+      "shares_after": 2133597758.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-03-28",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 43766505322.16,
+      "after": 35759098424.08,
+      "shares_before": 2611366666.0,
+      "shares_after": 2133597758.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-04-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 44740973151.56,
+      "after": 36566743061.08,
+      "shares_before": 2614901996.0,
+      "shares_after": 2137156228.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-05-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 48480283005.84,
+      "after": 39622876467.119995,
+      "shares_before": 2614901996.0,
+      "shares_after": 2137156228.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-06-28",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 45656188850.16,
+      "after": 37314747740.880005,
+      "shares_before": 2614901996.0,
+      "shares_after": 2137156228.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-07-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 47727486724.0,
+      "after": 39008651478.75,
+      "shares_before": 2615204752.0,
+      "shares_after": 2137460355.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-08-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 51519533614.4,
+      "after": 42107968993.5,
+      "shares_before": 2615204752.0,
+      "shares_after": 2137460355.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-09-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 51702597947.04,
+      "after": 42257591218.35,
+      "shares_before": 2615204752.0,
+      "shares_after": 2137460355.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-10-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 52879440085.439995,
+      "after": 43219448378.1,
+      "shares_before": 2615204752.0,
+      "shares_after": 2137460355.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-11-29",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 56568689043.71999,
+      "after": 46235095192.02,
+      "shares_before": 2615288444.0,
+      "shares_after": 2137544854.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2024-12-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 52776520799.92,
+      "after": 43135655153.72,
+      "shares_before": 2615288444.0,
+      "shares_after": 2137544854.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-01-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 40929264148.6,
+      "after": 33452576965.100002,
+      "shares_before": 2615288444.0,
+      "shares_after": 2137544854.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-02-28",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 43649375156.26,
+      "after": 35842991578.24,
+      "shares_before": 2671320389.0,
+      "shares_after": 2193573536.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-03-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 45893284283.02,
+      "after": 37685593348.479996,
+      "shares_before": 2671320389.0,
+      "shares_after": 2193573536.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-04-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 44198080521.56,
+      "after": 36305756414.76,
+      "shares_before": 2675428603.0,
+      "shares_after": 2197685013.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-05-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 45161234818.64,
+      "after": 37096923019.439995,
+      "shares_before": 2675428603.0,
+      "shares_after": 2197685013.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-06-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 37295474725.82,
+      "after": 30635729081.219997,
+      "shares_before": 2675428603.0,
+      "shares_after": 2197685013.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-07-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 37511645507.84,
+      "after": 30813680376.04,
+      "shares_before": 2675580992.0,
+      "shares_after": 2197837402.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-08-29",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 40882877557.759995,
+      "after": 33582955502.559998,
+      "shares_before": 2675580992.0,
+      "shares_after": 2197837402.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-09-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 40347761359.36,
+      "after": 33143388022.16,
+      "shares_before": 2675580992.0,
+      "shares_after": 2197837402.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-10-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 42703438079.4,
+      "after": 35077484935.92,
+      "shares_before": 2675654015.0,
+      "shares_after": 2197837402.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-11-28",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 43131542721.8,
+      "after": 35429138920.240005,
+      "shares_before": 2675654015.0,
+      "shares_after": 2197837402.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2025-12-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 42997760021.05,
+      "after": 35319247050.14,
+      "shares_before": 2675654015.0,
+      "shares_after": 2197837402.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-01-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 41258584911.3,
+      "after": 33890652738.84,
+      "shares_before": 2675654015.0,
+      "shares_after": 2197837402.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-02-27",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 50838519336.0,
+      "after": 41760914606.0,
+      "shares_before": 2675711544.0,
+      "shares_after": 2197942874.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-03-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 47012251828.08,
+      "after": 38617856296.18,
+      "shares_before": 2675711544.0,
+      "shares_after": 2197942874.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-04-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 44541073445.16,
+      "after": 36600974979.36,
+      "shares_before": 2679968318.0,
+      "shares_after": 2202224728.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-05-29",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 43790682316.12,
+      "after": 35984352055.52,
+      "shares_before": 2679968318.0,
+      "shares_after": 2202224728.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-06-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 45077067108.76,
+      "after": 37041419924.96,
+      "shares_before": 2679968318.0,
+      "shares_after": 2202224728.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-07-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 46580320420.479996,
+      "after": 38277133697.88,
+      "shares_before": 2680110496.0,
+      "shares_after": 2202366726.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-08-31",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 35565066281.92,
+      "after": 29225406454.02,
+      "shares_before": 2680110496.0,
+      "shares_after": 2202366726.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-09-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 32831353576.0,
+      "after": 26978992393.5,
+      "shares_before": 2680110496.0,
+      "shares_after": 2202366726.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-10-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 35323856337.28,
+      "after": 29027193448.68,
+      "shares_before": 2680110496.0,
+      "shares_after": 2202366726.0,
+      "why_none": null
+    },
+    {
+      "index": "sp500",
+      "as_of": "2026-11-30",
+      "key": "PCG",
+      "columns": [
+        "market_cap",
+        "market_cap_unchecked",
+        "shares",
+        "share_count_source",
+        "share_count_how",
+        "share_count_on",
+        "share_count_age_days"
+      ],
+      "put_down_to": "rulings J, O and L2: the count ruled for the month",
+      "touched_by": [
+        "rulings J, O and L2: the count ruled for the month"
+      ],
+      "what": "another market cap",
+      "before": 38379182302.72,
+      "after": 31537891516.32,
+      "shares_before": 2680110496.0,
+      "shares_after": 2202366726.0,
+      "why_none": null
+    }
+  ]
+}

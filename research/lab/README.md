@@ -68,13 +68,14 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 `research/data/panels/phase1/universe_sp500.parquet` and
 `universe_sp400.parquet`, built by
 `research/workstreams/phase-1/build_universe.py` from `universe.py`'s rules
-on 25 Dec 2026 (the SIXTH build, in use since 26 Dec; the first five are kept
-beside it as `_build1` to `_build5` and must not be used). One
+on 28 Dec 2026 (the SEVENTH build, in use since that day; the first six are kept
+beside it as `_build1` to `_build6` and must not be used). One
 row for each index member each month from January 2016: 66,547 and 52,800
-rows, rows in equal to rows out. Beside the fifth, of 11 Dec, it has 952
-changed rows, each put down to one ruling of 25 Dec 2026: 720 lost their
-market cap and 6 gained one (`phase_2/results/market_caps_table_changes_run2.json`,
-report 02c). A table made again passes the four checks of
+rows, rows in equal to rows out. Beside the sixth, of 25 Dec, it has 115
+changed rows, all in the market cap's columns: 81 by a ruled count (15 of
+them now blank) and 34 by a stock dividend or reverse split put right with
+the returns (`phase_2/results/market_caps_seventh_changes.json`, report 02d,
+Part D). A table made again passes the four checks of
 `phase_2/market_caps_checks.py` before it is used.
 
 | Column | What it is |
@@ -141,6 +142,12 @@ measured before it was adopted; the measurements are in
    An amendment's value replaces the first from the day it is filed.
    Transition reports (10-KT, 10-QT) are read, for share counts only. A count
    dated after its own filing day is not read.
+6. **The counts ruled for named months** (rulings J, O and L2, 26 and 28 Dec
+   2026; `ruled_counts.py`, `phase_2/market_cap_count_rulings.csv`). In 66
+   member months of CPAY, GXO, JBHT, PCG, GNW and DLTR the cover counts shares
+   that are not outstanding, or is out of line, and the same report's balance
+   sheet count is used. In 15 of RGA, PR and AA no right count was known on the
+   day, so there is no market cap. Each count is held to the report it stands in.
 
 There is no general fallback to the average: it was within 2% of a real
 count on 87.51% of name-dates, against the 90% the owner asked for.
@@ -148,10 +155,11 @@ count on 87.51% of name-dates, against the 90% the owner asked for.
 ### How much it covers
 
 Every figure here is the table's in use
-(`phase_2/results/market_caps_table_facts.json`, 26 Dec 2026). Of the 117,901
-name-months that have a price, **3,426 have no market cap: 2.9%** (S&P 500
-2.6%, S&P 400 3.3%). 358 names have at least one such month. The fifth build
-had 2,712: the rulings of 25 Dec 2026 took 720 away and gave 6.
+(`phase_2/results/market_caps_table_facts.json`, 28 Dec 2026). Of the 117,901
+name-months that have a price, **3,441 have no market cap: 2.9%** (S&P 500
+2.6%, S&P 400 3.4%). 359 names have at least one such month. The fifth build
+had 2,712: the rulings of 25 Dec 2026 took 720 away and gave 6, and those on
+named months took 15 more.
 
 | Why | Name-months |
 |---|---|
@@ -164,6 +172,7 @@ had 2,712: the rulings of 25 Dec 2026 took 720 away and gave 6.
 | A newer count waits for the next filing to repeat it | 80 |
 | The newest count is pending and the last accepted one is over 200 days old | 57 |
 | Outside $0.2 billion to $20 trillion | 56 |
+| The count is ruled wrong for the month, and no right one was known on the day | 15 |
 | The price is over 14 days old | 2 |
 
 By sector, of the name-months with a price:
@@ -172,9 +181,9 @@ By sector, of the name-months with a price:
 |---|---|---|---|
 | Telecom / Media | 487 | 3,052 | 16.0% |
 | Retail / Consumer | 763 | 18,852 | 4.0% |
-| Energy | 207 | 5,636 | 3.7% |
-| Banks / Financials | 518 | 16,089 | 3.2% |
-| Industrials / Materials | 509 | 26,115 | 1.9% |
+| Energy | 216 | 5,636 | 3.8% |
+| Banks / Financials | 521 | 16,089 | 3.2% |
+| Industrials / Materials | 512 | 26,115 | 2.0% |
 | Real Estate / REITs | 163 | 8,561 | 1.9% |
 | Technology / Software | 231 | 15,256 | 1.5% |
 | General | 75 | 5,568 | 1.3% |
@@ -187,8 +196,8 @@ By sector, of the name-months with a price:
 Among them: Tyson, Constellation Brands, Stifel, Dish, Discovery, Dillard's,
 Erie, Greif, Coca-Cola Consolidated, Warner Music, TKO.
 
-Where each count in use came from: the cover page on 107,935 name-months, the
-engine's tag on 635, the quarter's average on 5,645, Berkshire's reports on
+Where each count in use came from: the cover page on 107,866 name-months, the
+engine's tag on 689 (66 of them ruled), the quarter's average on 5,645, Berkshire's reports on
 131, Visa's on 129. None rests on a last accepted count any more.
 
 ### Limits of version 1. Read these before using it
@@ -216,10 +225,12 @@ engine's tag on 635, the quarter's average on 5,645, Berkshire's reports on
   one name-month in eleven years (SunEdison, April 2016, 171 million
   dollars). The smallest market cap left in the table is 218 million. A
   member that falls under the line is not a random company.
-- **76 member months of eight names are known to be wrong, or older than a
-  deal or a sale of shares** (CPAY, GXO, JBHT, RGA, PCG, PR, AA, CZR; 36 of them in the test window;
-  `phase_2/market_caps_known_wrong.csv`). The seventh build puts them right,
-  but for Caesars' one month.
+- **What is known and left as it is.** Caesars' count of 30 Oct 2020 is from
+  before a sale of shares (one month, 23% too small). Garmin's cover gives the
+  shares issued, 4% to 10% too many, to January 2020. GameStop's (Sep to Nov
+  2026) and Repligen's (Oct and Nov 2026) are 12% and 13% over their balance
+  sheets, and nothing on disk says which is right. PG&E's of July to September 2023 is
+  1.4% under the cover less its own shares. (Reports 02c and 02d.)
 - **A cover page can count other shares than the report's own balance sheet.**
   Measured on 26 Dec 2026: of 108,651 member months on a cover count 69,812
   can be compared, and 1,251 differ by over 10%. The cover looks right in
@@ -227,7 +238,7 @@ engine's tag on 635, the quarter's average on 5,645, Berkshire's reports on
   difference under 10% is a known limit, and so is a cover with no balance
   sheet count to set beside it (38,839).
 - **A deal with no S-4 leaves the old count in use** until the next one is
-  filed (Alcoa, 2024), and so does an S-4 the lab's lists do not hold under
+  filed (as Alcoa's was in 2024, now ruled blank), and so does an S-4 the lab's lists do not hold under
   that company number (Pinnacle, January and February 2026).
 - **A split's factor is not exact** (issue 9 of the review): it is the middle
   of a ratio of prices kept to the cent, 3.000512 for a three-for-one. It

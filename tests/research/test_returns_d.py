@@ -1,7 +1,8 @@
-"""The second half of the returns (28 Dec 2026): every key day held to part B's last save."""
+"""The second half of the returns (28 Dec 2026): every key day held to part B's last save, and the control table made again."""
 import pandas as pd
 import pytest
 
+from research.workstreams.phase_2 import returns_d_controls as controls_again
 from research.workstreams.phase_2 import returns_d_same as same_days
 
 
@@ -26,3 +27,46 @@ def test_a_figure_gone_and_a_day_gone_are_differences():
     assert not same_days.holds(same_days.same(days(), days(returns=None)))
     got = same_days.same(days(), days().iloc[:1])
     assert got["on_one_side_alone"] == 1 and not same_days.holds(got)
+
+
+# --- the control table made again: every changed row has a named cause (ruling L3) ------------------------------------
+
+def scores(**changes):
+    return {"status": "scored", "sector_bucket": "Energy", "valuation": 50.0, "growth": 25.0, "profitability": 75.0, "momentum": 10.0, "valuation_engine": 50.0, **changes}
+
+
+OLD = scores()
+
+
+def test_what_moved_is_every_column_but_rounding_and_a_blank_on_both_sides():
+    assert controls_again.moved(OLD, scores(momentum=10.0 + 1e-12)) == []
+    assert controls_again.moved(OLD, scores(momentum=11.0, status="no_score")) == ["status", "momentum"]
+    assert controls_again.moved(scores(growth=None), scores(growth=float("nan"))) == [] and controls_again.moved(OLD, scores(growth=None)) == ["growth"]
+
+
+def put(states, new, key="YUM", cap_changed=False):
+    return controls_again.cause(key=key, old=OLD, new=new, states=states, ruled_keys={"YUM"}, cap_changed=cap_changed)
+
+
+NEW = scores(momentum=12.0)
+
+
+def test_a_row_is_put_down_to_the_step_that_changed_it():
+    assert put([OLD, OLD, NEW], NEW) == controls_again.RULED_DAY
+    assert put([OLD, NEW, NEW], NEW, key="UAA") == controls_again.UAAS
+
+
+def test_a_row_the_steps_do_not_give_back_has_no_cause():
+    other = scores(growth=99.0)
+    assert put([OLD, OLD, OLD], NEW) is None                                 # nothing the lab changed makes the new row
+    assert put([other, other, NEW], NEW) is None                             # the old row is not what the old tables give
+    assert put([OLD, OLD, NEW], NEW, key="XYZ") is None                      # no day of this key was ruled
+    assert put([OLD, NEW, NEW], NEW, key="YUM") is None                      # UAA's closes are UAA's
+
+
+def test_a_market_cap_changed_since_12_dec_explains_the_valuation_alone():
+    cheaper = scores(valuation=60.0)
+    assert put([cheaper] * 3, cheaper, key="XYZ", cap_changed=True) == controls_again.MARKET_CAP
+    assert put([cheaper] * 3, cheaper, key="XYZ", cap_changed=False) is None
+    both = scores(valuation=60.0, momentum=11.0)
+    assert put([both] * 3, both, key="XYZ", cap_changed=True) is None

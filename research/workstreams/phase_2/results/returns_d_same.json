@@ -1,0 +1,29 @@
+{
+  "what_it_is": "\nEVERY KEY AND DAY AFTER main CAME IN, HELD TO PART B'S LAST SAVE (28 Dec 2026). The lab saved as `merged` (returns_b_every_key save merged), at the merge of main with the\nlab's own copy of the stock lists and the moved engine pin, beside `cc`, the lab as rulings EE to HH left it.\n\nTHE RULE, written before the comparison is run: NOTHING MAY DIFFER. The same keys, the same days of each, and in each of the three figures (the day in the returns, the day in\nmomentum's closes, what the day does to a share count) the very same number, with no allowance for rounding: the same code on the same files gives the same bytes. A figure\nmissing on both sides is the same. Anything else is written out and the work stops there.\n\nNo call is made. Each figure is a level on two days that follow each other.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_d_same\n",
+  "run": {
+    "repo_commit": "f2ed7af35f09f7fa3609903159c4859b5e13a871",
+    "engine_tree": "403f7325f99b6344da2c9d42b1da165e32e178b1",
+    "engine_last_commit": "48050fac274f200c382840f1c4a8d60f07d96930",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "403f7325f99b6344da2c9d42b1da165e32e178b1",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "key_days": [
+    3256220,
+    3256220
+  ],
+  "keys": [
+    1416,
+    1416
+  ],
+  "on_one_side_alone": 0,
+  "differ": {
+    "returns": 0,
+    "momentum": 0,
+    "count": 0
+  },
+  "first": [],
+  "passes": true
+}

@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-from research.lab import feature_tables
+from research.lab import feature_tables, ruled_counts
 from research.workstreams.phase_2 import market_caps_table_facts as facts
 
 REPO = Path(__file__).resolve().parents[2]
@@ -61,7 +61,7 @@ def words(relative):
 
 def test_the_readme_gives_the_figures_of_the_table_in_use():
     both, readme = result()["both"]["the_table"], words("research/lab/README.md")
-    assert "the SIXTH build" in readme and "FOURTH build" not in readme
+    assert "the SEVENTH build" in readme and "SIXTH build" not in readme
     for figure in (both["with_a_price"], both["with_a_price_and_no_market_cap"], *both["why_none_where_there_is_a_price"].values(), *both["counts_in_use_by_source"].values()):
         assert f"{figure:,}" in readme, figure
     for sector, one in both["by_sector_with_a_price"].items():
@@ -76,6 +76,7 @@ def test_the_skill_and_the_limit_a_report_prints_say_what_a_value_entry_must_kno
     telecom = found["sp500"]["handed"]["by_sector_after_the_first_month"]["Telecom / Media"]
     assert f"{telecom['none'] / telecom['of']:.1%}" in skill
     for text in (skill, limit):
-        assert "200 days" in text and "280 days" in text and "76 member months" in text and "31 Oct 2016" in text and "S-4" in text
+        assert "200 days" in text and "280 days" in text and "81 member months" in text and "31 Oct 2016" in text and "S-4" in text
+        assert "known to be wrong" not in text and all(key in text for key in {row["key"] for row in ruled_counts.read()} | {"CZR", "GRMN", "GME", "RGEN"})
     assert "filed.market_cap_counts(view)" in skill and "4pm New York" in skill
     assert "blank to August 2016" not in limit

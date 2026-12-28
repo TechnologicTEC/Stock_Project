@@ -3,7 +3,9 @@
 is loaded without being run; nothing here reads a return or a real score."""
 from __future__ import annotations
 
+import hashlib
 import importlib.util
+import json
 from pathlib import Path
 
 import pandas as pd
@@ -46,6 +48,48 @@ def test_the_script_writes_the_labs_own_table_and_result_and_nothing_else(script
     assert "settings.months_in()" in code and "settings.scoring_source()" in code      # the months a run is handed, and the profile rule
     for never in ("returns.", "harness.evaluate", "ws00_h2016_run", "stats."):
         assert never not in code, never                                               # no return, no IC, and the run script of WS00-H2016 is not imported
+
+
+def test_every_name_is_scored_in_one_group_alone_and_the_rows_come_back_in_order(script):
+    members = {"2016-02": ["D", "A", "C"], "2016-03": ["B", "C", "E"]}
+    groups = [script.group_of(members, part, 3) for part in range(3)]
+    for label, keys in members.items():
+        assert sorted(key for group in groups for key in group[label]) == sorted(keys)
+    names = [{key for keys in group.values() for key in keys} for group in groups]
+    assert not (names[0] & names[1] or names[0] & names[2] or names[1] & names[2])
+    rows = [pd.DataFrame([{"month": label, "key": key} for label, keys in group.items() for key in keys]) for group in groups]
+    assert list(script.in_order(rows).itertuples(index=False, name=None)) == [("2016-02", "A"), ("2016-02", "C"), ("2016-02", "D"), ("2016-03", "B"), ("2016-03", "C"), ("2016-03", "E")]
+
+
+def _pair(tmp_path, *, body=b"the table", named=None, copy=None):
+    table, out = tmp_path / "control_table.parquet", tmp_path / "control_table.json"
+    table.write_bytes(body)
+    out.write_text(json.dumps({"table": {"sha256": named or hashlib.sha256(body).hexdigest()}}), encoding="utf-8")
+    (tmp_path / "control_table_run1.json").write_bytes(copy or out.read_bytes())
+    return table, out
+
+
+def test_the_old_table_is_set_aside_under_its_new_name_and_nothing_is_lost(script, tmp_path):
+    table, out = _pair(tmp_path)
+    script.set_aside(table, out)
+    assert not table.exists() and not out.exists()
+    assert (tmp_path / "control_table_run1.parquet").read_bytes() == b"the table" and (tmp_path / "control_table_run1.json").is_file()
+
+
+@pytest.mark.parametrize("wrong", [{"named": "ab" * 32}, {"copy": b"another result"}])
+def test_a_table_that_is_not_the_one_its_result_names_or_a_result_with_no_true_copy_is_not_moved(script, tmp_path, wrong):
+    table, out = _pair(tmp_path, **wrong)
+    with pytest.raises(SystemExit):
+        script.set_aside(table, out)
+    assert table.is_file() and out.is_file()
+
+
+def test_a_table_set_aside_before_is_not_written_over(script, tmp_path):
+    table, out = _pair(tmp_path)
+    (tmp_path / "control_table_run1.parquet").write_bytes(b"the first")
+    with pytest.raises(SystemExit):
+        script.set_aside(table, out)
+    assert (tmp_path / "control_table_run1.parquet").read_bytes() == b"the first" and table.is_file() and out.is_file()
 
 
 def test_the_same_sector_bucket_for_every_key_in_both_files_passes(script):
