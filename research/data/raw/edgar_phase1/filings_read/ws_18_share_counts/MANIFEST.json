@@ -1,0 +1,776 @@
+{
+  "source": "SEC EDGAR, quarterly and annual reports read for the check of the share counts (research/workstreams/ws_18/share_counts_pull.py)",
+  "pulled_at": "2026-12-28T09:24:10.661524+00:00",
+  "files": [
+    {
+      "file": "CIK0000018926_0000018926-16-000070_ctl2016093010q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1823062,
+      "sha256": "f56a086427862b042f49ee89171d12470553eddcc3495de9fb0be7ce63aa95fe"
+    },
+    {
+      "file": "CIK0000018926_0000018926-17-000013_ctl2016123110k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3293865,
+      "sha256": "bc4a8548e202daa91539aacd4ab5aeffaa24cf620a31e5bc2da9d629b723f2f2"
+    },
+    {
+      "file": "CIK0000018926_0000018926-17-000023_ctl2017033110q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1350487,
+      "sha256": "9c183618101958dea933ea29558c6990a46227b95991d339ac4c87915c15e138"
+    },
+    {
+      "file": "CIK0000018926_0000018926-17-000055_ctl2017063010q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1829557,
+      "sha256": "14625cfadc562bb1cf0f08ae75a1d7f03b7f25fd2f40e88f1a5eec860211a22e"
+    },
+    {
+      "file": "CIK0000018926_0000018926-17-000074_ctl2017093010q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1936019,
+      "sha256": "98d516a667d68a913187d10bba02deb2c43a85d90891105fc5a4cfd78ae94f48"
+    },
+    {
+      "file": "CIK0000018926_0000018926-18-000012_ctl2017123110k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3425329,
+      "sha256": "ad77e21c53d852042e928aa37608a2fbe16cd05b8d6730517dd894618eb9df0e"
+    },
+    {
+      "file": "CIK0000018926_0000018926-18-000020_ctl2018033110q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1387483,
+      "sha256": "738df3dd818fc2fe6539562399bb710ee00e56bab09f13e781478a5fddb0885f"
+    },
+    {
+      "file": "CIK0000018926_0000018926-18-000023_ctl2018063010q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1734833,
+      "sha256": "e761066fa6d27e10caf5396bbc25e95f39897e68c6346f65f076f53f71f56c43"
+    },
+    {
+      "file": "CIK0000036029_0001193125-19-129375_d719938d10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1022406,
+      "sha256": "b789d857060bf8422bb159ea450e20adee6f3e6594554bec61fdc6d4461c6e68"
+    },
+    {
+      "file": "CIK0000036029_0001193125-20-118546_d794396d10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3647542,
+      "sha256": "c5d2be409917ed2c670303877de52fb5797c43ff1db223421c1b3e984c6b8103"
+    },
+    {
+      "file": "CIK0000099780_0000099780-21-000012_trn-20201231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4012655,
+      "sha256": "136d64fff89711d3320c5bf2d05ad5342db2253dfb98a1f1b494acb83123193a"
+    },
+    {
+      "file": "CIK0000099780_0000099780-22-000013_trn-20211231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4387130,
+      "sha256": "06429b28f751eb2e5801e69c226c308bda7cddba809494c650892cdf7c77dfa5"
+    },
+    {
+      "file": "CIK0000202058_0000202058-18-000063_hrs629201810-k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3395866,
+      "sha256": "5275e805509cbe67fd595aca502f64b027a7daeedf0f1affcefde9b58bdeef24"
+    },
+    {
+      "file": "CIK0000202058_0000202058-18-000106_hrsq1fy1910-q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1222143,
+      "sha256": "70659f98048e8c9a56156b3fc80ddc953e60f9546427c6445e72f3790261d3a6"
+    },
+    {
+      "file": "CIK0000202058_0000202058-19-000090_hrs628201910-k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 5224266,
+      "sha256": "6c1745657f154a1c737385224966cf1f2554c2f0b470dc6edf7c94e7d6889799"
+    },
+    {
+      "file": "CIK0000202058_0000202058-19-000103_l3harris927201910-qstub.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2319540,
+      "sha256": "0f239af340498725744f11f2384d8ccbff7f770188ca0f4671f94c55115476bd"
+    },
+    {
+      "file": "CIK0000350698_0000350698-21-000090_an-20210331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1952387,
+      "sha256": "cee1bf8050ca106a0ce3ff883620d5cbbe64490ed836d9e14d0e7c20a93ec73f"
+    },
+    {
+      "file": "CIK0000350698_0000350698-22-000083_an-20220331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1881438,
+      "sha256": "647ad77b6d55be7ecb09514baea5b1c6d9b2f068534e406b25eb3297f7a080fe"
+    },
+    {
+      "file": "CIK0000708819_0001564590-17-013890_mdr-10q_20170630.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2770731,
+      "sha256": "6f8a15500fea462fb9b2b884d91a4bc5644228cbe51934011ea997e146107fab"
+    },
+    {
+      "file": "CIK0000708819_0001564590-17-020633_mdr-10q_20170930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2592832,
+      "sha256": "5b0200670e7f94751c05de0a3eaa360c4e5128306e9e0c8884ea6d3f04b917af"
+    },
+    {
+      "file": "CIK0000708819_0001564590-18-018118_mdr-10q_20180630.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3940515,
+      "sha256": "6219d7608e3963550d5bfdf769f2e15fa092c5924bb64a7b4dfb5766f5d64597"
+    },
+    {
+      "file": "CIK0000708819_0001564590-18-025634_mdr-10q_20180930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4637062,
+      "sha256": "276e717af51c48b7baca6651b05d3c5754388c9775b5b9d0a79e50b27d07ed95"
+    },
+    {
+      "file": "CIK0000723612_0000723612-21-000031_car-20210331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1429746,
+      "sha256": "3110611d30783207b268236050e4f350fa52a08d53324221338ba531ec4d7fdb"
+    },
+    {
+      "file": "CIK0000723612_0000723612-22-000029_car-20220331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1514715,
+      "sha256": "ea207f66af41704e03be2653af8eed0e3ea65ff08148b4a77bd616b7b46a6b0d"
+    },
+    {
+      "file": "CIK0000728535_0001437749-20-004119_jbht20191231_10k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1747587,
+      "sha256": "56791275e2bcf4ddbdbb5715865807db807b3ded0b3203a86743fee8c2e899d6"
+    },
+    {
+      "file": "CIK0000728535_0001437749-21-003667_jbht20201231_10k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1748810,
+      "sha256": "5fc77247d6980b060cd89418b9d7ddc1ff9f4a0edb2e1de18509fc95262594e0"
+    },
+    {
+      "file": "CIK0000801337_0000801337-21-000011_wbs-20201231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 6985182,
+      "sha256": "50a3fa4cbe2f1d2bd399f2662ca2345e83df8459ced9e44dbaa051e4d64c7a31"
+    },
+    {
+      "file": "CIK0000801337_0000801337-21-000019_wbs-20210331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4532022,
+      "sha256": "be223b833b947961564c1da7cf9ab966dc73afbd75d39e427cd1e7363f8050cb"
+    },
+    {
+      "file": "CIK0000801337_0000801337-21-000026_wbs-20210630.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 5565648,
+      "sha256": "eb54906160e6296713050572274af6dded9db1160c6feac602529db727beec38"
+    },
+    {
+      "file": "CIK0000801337_0000801337-21-000035_wbs-20210930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 5606415,
+      "sha256": "0964e9c49db1c2d6a13fad1fddfa6ed49e3296f69b70fd8b032cb2f7c73959c5"
+    },
+    {
+      "file": "CIK0000801337_0000801337-22-000011_wbs-20211231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 6648424,
+      "sha256": "a2e19e1fa7dbed57e04a8ddf3d14570997f0cd7312d752ef03d7cb687235ee4c"
+    },
+    {
+      "file": "CIK0000801337_0000801337-22-000031_wbs-20220331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 5018330,
+      "sha256": "c3ef58552ab7d04de4a531e9fba9b8717a6f6e26237e1d7411fcf7cb74cdb138"
+    },
+    {
+      "file": "CIK0000801337_0000801337-22-000040_wbs-20220630.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 6083652,
+      "sha256": "a7ae9103db86343aeb0da9b38a80a126d3891acf52a84f9cb91280c4a165ab3c"
+    },
+    {
+      "file": "CIK0000801337_0000801337-22-000046_wbs-20220930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 6155479,
+      "sha256": "19bf97844abe5743204bb97eb66625fa30fc999174a7d5db52c7371f09a50ff5"
+    },
+    {
+      "file": "CIK0000801337_0000801337-23-000013_wbs-20221231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 7469212,
+      "sha256": "5143d0a3f83e583cb7a7bbb538d40c226d00d9cac41e5c7b616e70904691372c"
+    },
+    {
+      "file": "CIK0000832988_0001628280-16-019319_fy17q210-q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4098573,
+      "sha256": "292b682e9506e0a66f80d1d727f4e3c5ba7708a1478eba9ed11c73b9342d1858"
+    },
+    {
+      "file": "CIK0000832988_0001628280-17-008982_fy18q210-q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3972283,
+      "sha256": "e12c3d61df080aaf3c6bfac2ca2fc0bbe41226a4af9a1c62cf75d9719bc05f4c"
+    },
+    {
+      "file": "CIK0000837465_0000837465-20-000010_ely-2020331x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1901196,
+      "sha256": "8098aff8ff71226c5b024b1ac12e7d80e0c9224979fd40b6083e510ff046573e"
+    },
+    {
+      "file": "CIK0000837465_0000837465-20-000014_ely-2020630x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2767854,
+      "sha256": "46510934ac8ad9bbf7f91671b4748ab2c220529f78e39883253caac7c3f99c83"
+    },
+    {
+      "file": "CIK0000837465_0000837465-20-000016_ely-2020930x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2776307,
+      "sha256": "9bed903e33e8df3cae43894ab6957d1efd2f71bb046bbdfc41d9c09bd5c4331c"
+    },
+    {
+      "file": "CIK0000837465_0000837465-21-000003_ely-20201231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3775746,
+      "sha256": "5a3f28814b82dda9f83daf3c614d7a8f00d7fce7ac951ddf4b706741d1a8ee52"
+    },
+    {
+      "file": "CIK0000837465_0000837465-21-000005_ely-20210331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2511281,
+      "sha256": "4d48535256259020b5b44ce78894545bbbebeb0d04be26887063794bf968517b"
+    },
+    {
+      "file": "CIK0000837465_0000837465-21-000007_ely-20210630.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3182335,
+      "sha256": "525fb1678349ebfbea355152ba5c1bdfd411e9567ef5284ab8e08944ec6cfa88"
+    },
+    {
+      "file": "CIK0000837465_0000837465-21-000009_ely-20210930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3174683,
+      "sha256": "098762447097e8faeec68be51e84517e6b3a81eec6dd88d9d4bbf0e8f81c0e35"
+    },
+    {
+      "file": "CIK0000837465_0000837465-22-000005_ely-20211231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4226825,
+      "sha256": "e592446ddb5448fc61aba8448bd00cd25f8d878d0b2431b8169de0b5a7d16441"
+    },
+    {
+      "file": "CIK0000858470_0000858470-21-000049_cog-20210630.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1426831,
+      "sha256": "1d2fd076c9c29fccb9a3f9feb740eb7ec3ee3249d638bea37698f043d4ead21e"
+    },
+    {
+      "file": "CIK0000858470_0000858470-22-000032_cog-20220630.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2081984,
+      "sha256": "0f3165f17acc28870d98f871a7b131970d0f7c7d8ac6aa5a0ac25e2f97519f78"
+    },
+    {
+      "file": "CIK0000927066_0000927066-19-000060_dva-3311910q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3625491,
+      "sha256": "5e68e8bf0eb40a37264e411c8b70b8d672cb70767f0f7e5a812e845ee302bf08"
+    },
+    {
+      "file": "CIK0000927066_0000927066-20-000073_dva-3312010q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3102320,
+      "sha256": "96e93ccc480b2c3312d398b1c281c8ed7ee6f65f116f2f2f88b683260d67b2d8"
+    },
+    {
+      "file": "CIK0000933974_0001558370-22-018195_azta-20220930x10k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3704188,
+      "sha256": "68e6c8b8b075be4abb81407b64e31dd5f3f27209f5711f65d9c429d769bea0a2"
+    },
+    {
+      "file": "CIK0000933974_0001558370-23-019262_azta-20230930x10k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3726254,
+      "sha256": "9268bf4a2de42762e1e3f65d6f3298c4507d1dc129c4f9a483d3b0e8a70bd3d7"
+    },
+    {
+      "file": "CIK0000943452_0001628280-18-009841_wab-20180630x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1979185,
+      "sha256": "c3e8b8ead146c1588d1146fc16cd87766213c411609aab550306355314ec2c0e"
+    },
+    {
+      "file": "CIK0000943452_0001628280-18-013088_wab-20180930x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2017639,
+      "sha256": "3f37cc2a2d21bbf8724c87d5480de504a8c7d99a28aeab844677a253c8d1da10"
+    },
+    {
+      "file": "CIK0000943452_0001628280-19-002095_wab1231201810k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3738561,
+      "sha256": "8c693c96851c7110919580e2092238ff192b0bac033de2bcf29289f3c9619b75"
+    },
+    {
+      "file": "CIK0000943452_0001628280-19-009750_wab-20190630x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3006463,
+      "sha256": "93ae890f1510c5c6e06985f59a70865661304f652763c6bc49882f3bec2b1401"
+    },
+    {
+      "file": "CIK0000943452_0001628280-19-013038_wab-20190930x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2930199,
+      "sha256": "d529994d9cfe516bcbc425d04c14887a54b2bf448b76d0c87c960548d028af2c"
+    },
+    {
+      "file": "CIK0000943452_0001628280-20-002098_wab-20191231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 6339717,
+      "sha256": "0a0a398cdbad113822054f53b059ad873611ef4e225c08c2a4f2de139db024ea"
+    },
+    {
+      "file": "CIK0001012100_0001628280-17-011291_q3201710-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2716677,
+      "sha256": "c4e36399131105afc24eaeae85ab0a403a8454efb8638414e5c4cf5e213ad0a4"
+    },
+    {
+      "file": "CIK0001012100_0001628280-18-013405_q3201810-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2965964,
+      "sha256": "2db7e4ceaff4e032bff3046ec9ba50605032ac7b994ca78c8706d191dfb43fdb"
+    },
+    {
+      "file": "CIK0001039684_0001039684-17-000019_oke10-k2016.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4511941,
+      "sha256": "29fed6ab57b2723af65ebc7ba7b64f5b1c3f21014cb3adc67377da41be4ae7d5"
+    },
+    {
+      "file": "CIK0001039684_0001039684-17-000045_oke-2017331x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1884076,
+      "sha256": "547d47f4cf78c4404abb545983cbb8b3d7e482676e65f5f769faaf8a764b0130"
+    },
+    {
+      "file": "CIK0001039684_0001039684-18-000021_oke10-k2017.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 5347638,
+      "sha256": "88d07b920fa5fd4e7751f2f853056363c8152b61d22646fbb91743d7651ebc1a"
+    },
+    {
+      "file": "CIK0001039684_0001039684-18-000034_oke-2018331x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2687184,
+      "sha256": "ecec086dda47f74238bff80800c117fcb1f2ce928d1067518a4f696889659458"
+    },
+    {
+      "file": "CIK0001065088_0001065088-19-000020_ebay10-qq12019.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2207834,
+      "sha256": "50056994a756a4b3ad5481ec494e4c3526ce34321c42f2775806cbd97356861e"
+    },
+    {
+      "file": "CIK0001065088_0001065088-20-000018_ebay-20200331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2678286,
+      "sha256": "9a43841e675468c07635644f82ef8b272fc3c08a7fed50ba051b25c71a151803"
+    },
+    {
+      "file": "CIK0001090012_0001564590-18-010177_dvn-10q_20180331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4540923,
+      "sha256": "f17e598c5a732d7b9ec9410f26eccb9ada8edf39cb25750ec65a993ad0a0a2cc"
+    },
+    {
+      "file": "CIK0001090012_0001564590-19-014637_dvn-10q_20190331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 4668496,
+      "sha256": "b9db427814f801b5f4142b212b154ad24c475ca138b8d0f1c84d8ffe28ff003d"
+    },
+    {
+      "file": "CIK0001090872_0001090872-16-000070_a-04302016x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1810468,
+      "sha256": "749ec883a288ba40c4c6f6b820991c2cf94d1aec515f54927f438ab973b2a1ab"
+    },
+    {
+      "file": "CIK0001090872_0001090872-17-000008_a-04302017x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1665998,
+      "sha256": "4b6f822576e68eb5a4db7b1f1bae41ae5955627cccba6b8886b79122fb0a0d45"
+    },
+    {
+      "file": "CIK0001123360_0001123360-18-000042_gpn20180930-10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1291384,
+      "sha256": "1eff2a1f5ac8ac888001c4553faaabc5eb7c9d5a685bfb76d09805ffd801d952"
+    },
+    {
+      "file": "CIK0001123360_0001123360-19-000008_gpn20181231-10k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2841512,
+      "sha256": "94daa9eb45aa8e74892f81f0dc910ba0cdb2966f5602b9cfe537fee31eb508bc"
+    },
+    {
+      "file": "CIK0001123360_0001123360-19-000016_gpn20190331-10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1026217,
+      "sha256": "cb04834d06d2e1b45e671c5a4030465a7a25b6b4277fe876c79d380cf3fb56bc"
+    },
+    {
+      "file": "CIK0001123360_0001123360-19-000022_gpn20190630-10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2007065,
+      "sha256": "214056fdd00c82c5da6f0b6448f100edab5e71592af897a80afff77278d029ab"
+    },
+    {
+      "file": "CIK0001123360_0001123360-19-000034_gpn20190930-10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2380185,
+      "sha256": "7b1d338120a86ed75d81ba125f20e242795c76c8d79a453c5d5f75f52c59c05b"
+    },
+    {
+      "file": "CIK0001123360_0001123360-20-000009_gpn20191231-10k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3436622,
+      "sha256": "8fad4aca1db07135fc23c2252cafb31fc9fb8682b00f462b3b29ff72bef346fe"
+    },
+    {
+      "file": "CIK0001123360_0001123360-20-000020_gpn20200331-10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1421666,
+      "sha256": "79c4760c9c5d1b544433f767387570a84999fb96a72588eff0c8281a6f827b10"
+    },
+    {
+      "file": "CIK0001123360_0001123360-20-000028_gpn20200630-10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1988525,
+      "sha256": "bdee3d0d8b2dc9d8457ab5e8eb7836fb1fcdea766ba325d81113cdac2f486d04"
+    },
+    {
+      "file": "CIK0001136893_0001136893-18-000058_fis-10xq09x30x2018.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1845568,
+      "sha256": "2f94b35bc1998adbe9f3ffd315619a242cf0d67d11289889f62f732694f06ba2"
+    },
+    {
+      "file": "CIK0001136893_0001136893-19-000008_a10-k2018.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2710485,
+      "sha256": "6f79fad802ae429ff432cd00f9673658c122cce56e1f971e74c78a5971bb413d"
+    },
+    {
+      "file": "CIK0001136893_0001136893-19-000024_fis-10xq03x31x2019.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1213311,
+      "sha256": "6c64d9adc286ef3be3e3cf7cf54508c7e88998197272bbe694e01eb3cdd241dd"
+    },
+    {
+      "file": "CIK0001136893_0001136893-19-000192_fis-10xq09x30x2019.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2711864,
+      "sha256": "effc65c48f956ff6084afd894a8f53f566b159c6d61c8997a114a450cf271c87"
+    },
+    {
+      "file": "CIK0001136893_0001136893-20-000032_a10-k2019.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3951054,
+      "sha256": "60cae8f012238f29d4730b7af471b384a4e3675d5e79014917e1bbaff282049c"
+    },
+    {
+      "file": "CIK0001136893_0001136893-20-000111_fis-20200331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2018001,
+      "sha256": "1f06b1311ce77991a03807cdd936ee01015b993cf81400386bf9119c16002218"
+    },
+    {
+      "file": "CIK0001166003_0001166003-18-000055_xpo2018q210-q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1171115,
+      "sha256": "b712248b6a9dbef7aaa970fd3a25552707b0cea071c3bd34d25fd7e29ca7aecf"
+    },
+    {
+      "file": "CIK0001166003_0001166003-19-000041_xpo2019q210-q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2381831,
+      "sha256": "0c91b0a4611c49729c8f77f3fb13e7138887202547dc3dfe12d94bf0419ca258"
+    },
+    {
+      "file": "CIK0001175454_0001175454-18-000032_flt_10-qx09302018.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2145535,
+      "sha256": "c6c814e4dccf205053daaf0a473f941037c8556418e4f3682d0ee42aa3a0d546"
+    },
+    {
+      "file": "CIK0001175454_0001175454-19-000024_flt10-q09302019.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2774477,
+      "sha256": "ee577627a49278c5c8ef814a2778853f801d32f98e226f46774501aa18e552da"
+    },
+    {
+      "file": "CIK0001316835_0000950170-23-016998_bldr-20230331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1712685,
+      "sha256": "a86e2e5ca67565f97390fea5da94d797a875dd95d7bde1442bfa07806eb2c74f"
+    },
+    {
+      "file": "CIK0001316835_0001564590-22-019150_bldr-10q_20220331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1276740,
+      "sha256": "c4ec5f891f25a5bfc9605cb7cb9beb9bd0bb25544d8d34e346a20d23670578bd"
+    },
+    {
+      "file": "CIK0001434588_0001558370-21-005916_lope-20210331x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1179021,
+      "sha256": "3a1a1f250e56eb9fd847086bb4581878c70ca4094c027d31e447865cecf71ff5"
+    },
+    {
+      "file": "CIK0001434588_0001558370-22-007041_lope-20220331x10q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1046981,
+      "sha256": "ea5c17523f5f737ce77be136c29213066c4e3a2613175230cedabff5ec76742b"
+    },
+    {
+      "file": "CIK0001510295_0001510295-21-000127_mpc-20210930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2964937,
+      "sha256": "d0dd8ddd9c22a15106087008535267308ed5b9a5796fd283b487a9ab0dcccd49"
+    },
+    {
+      "file": "CIK0001510295_0001510295-22-000077_mpc-20220930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2928523,
+      "sha256": "345b435894fb48cb908d43e34c44695529072be62a8b5026d645fdb07002da7e"
+    },
+    {
+      "file": "CIK0001610950_0001610950-16-000060_q32016form10-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1155682,
+      "sha256": "cf21ec26cdb5dd10d7c6e3518aedc090394c8d2c1d5237da93d8a1b1761d0951"
+    },
+    {
+      "file": "CIK0001610950_0001610950-17-000005_a2016form10-k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2757768,
+      "sha256": "cb3c767e89b93d8ddd8d6e722bb7d4c3ecdf2b8949502b3230acffecf703a006"
+    },
+    {
+      "file": "CIK0001610950_0001610950-17-000021_q12017form10-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 770643,
+      "sha256": "47d3127c8857b10f63b7a64747ab7bd17983024922dd87fab15b2f03c1adc835"
+    },
+    {
+      "file": "CIK0001610950_0001610950-17-000037_q22017form10-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1113584,
+      "sha256": "e659c6385a692798f42e958bd83b22cbb0e33c59085d27194f5bb7f023e7b2ae"
+    },
+    {
+      "file": "CIK0001610950_0001610950-17-000059_q32017form10-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1916606,
+      "sha256": "9e97c4ada15ba8897341291dcc7daff8a6736ac1e1fea40c07c6a0f0c69d188e"
+    },
+    {
+      "file": "CIK0001610950_0001610950-18-000006_a2017form10-k.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3362416,
+      "sha256": "6dc94bd295b3aef252d09d88b4724226688d22b03e8814b57010d4b34ff87f8a"
+    },
+    {
+      "file": "CIK0001610950_0001610950-18-000019_q12018form10-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1305951,
+      "sha256": "261cb108333b42155dce888f092f180201dfcbcc5010c91fcc5822b924f6c15a"
+    },
+    {
+      "file": "CIK0001610950_0001610950-18-000030_q2_2018form10-qdocument.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1767932,
+      "sha256": "d16061680d96261f1ddaa61cab2d63813f1de2c6412cf0b6f2067b2226677091"
+    },
+    {
+      "file": "CIK0001657853_0001657853-22-000012_htz-20211231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 6533919,
+      "sha256": "09fcc24fcf4aa55f6217b60a66773703cb8d4dc40e52c93057b4a3f98b608b96"
+    },
+    {
+      "file": "CIK0001657853_0001657853-23-000039_htz-20221231.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 6036805,
+      "sha256": "44ec9a9707a6cb863f66b758e9d76eee716208bd92e8c133d69efef6bd2352b6"
+    },
+    {
+      "file": "CIK0001666700_0001666700-20-000053_dd-20200930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3338382,
+      "sha256": "da2112312fbfc3e1b0fdbcf7309f9b113209cc0ad9f939a4f4c4de99621de703"
+    },
+    {
+      "file": "CIK0001666700_0001666700-21-000068_dd-20210930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2975482,
+      "sha256": "5990a9ca490410def0882a9d958341ba22857119e7a6e889494a08960952d81f"
+    },
+    {
+      "file": "CIK0001674910_0001674910-22-000154_vvv-20220930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 3442285,
+      "sha256": "c7bab45cd8fd59481f2904346fa6f9ec465d79e433cc626ebe6d04d2b949ed5f"
+    },
+    {
+      "file": "CIK0001674910_0001674910-23-000125_vvv-20230930.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 2609359,
+      "sha256": "382abe1073f7284cd87d9386c917a3b609d578ed1072919598b6a21558467019"
+    },
+    {
+      "file": "CIK0001747009_0001747009-20-000010_etrn331202010q.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1965968,
+      "sha256": "b4bcee4b36de76cedad28bdd966b29afb993c74533909fac83976bbbb9155903"
+    },
+    {
+      "file": "CIK0001747009_0001747009-21-000011_etrn-20210331.htm",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1623278,
+      "sha256": "d2223224851448ef3ff0b8fd19d2c53d70f6f0feea5e71efc9e240f6f2d1b7fe"
+    },
+    {
+      "file": "tries.json",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 8940,
+      "sha256": "de12a5385119de46ea2e47dc19395e7645cb663350f66cf605f4ea6544223c11"
+    }
+  ]
+}

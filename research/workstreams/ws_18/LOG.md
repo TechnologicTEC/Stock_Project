@@ -114,3 +114,8 @@ On arrival: the working copy clean at `00792ff`, `main` still at `c975192`, whic
 - F12. The 69 reports of the request are pulled, one call each, 69 calls. The three readings written in share_counts.py before the draw stand.
 - F13. The forty values drawn are all companies that issued shares, so a second check looks at the other side. In each index, the ten largest values above zero of WS18-NSI that the definition leaves standing, one for each company, its largest. Equal values go by the key, then the month. They are held to filings by the same three readings. The rule is committed before the draw. The reports it lacks may be pulled without asking again, at most 40 calls. It counts only if at least eight of the ten in each index can be held to a filing. More than two wrong in either index: back for a ruling. It changes no definition, no line and no size rule, and does not replace the check of rulings F9 and F11.
 - F14. This session makes both pulls as the lead, on this branch, in commits of their own that hold only the pull's script, its tests, its manifest and its records. It is the one exception to the rule that a workstream does not pull.
+
+## 2026-12-28 · The pull of rulings F12 to F14 (10:22pm to 10:24pm NZ, from the clock)
+
+- The dry run counted 109 calls: the request's 69 and the second check's 40, none on both lists, 32 companies. The run made 109. **All 109 reports were saved whole, 321,145,134 bytes; none failed.** SEC only, 0.11 seconds apart, reading only the line that says who is asking.
+- The script: `share_counts_pull.py`, at `7987750`. The reports: `raw/edgar_phase1/filings_read/ws_18_share_counts/`, with `tries.json`; the manifest is in git under the same path. No figure of them goes into any table.
