@@ -1,0 +1,41 @@
+index,number,key,filing_before,filing_now,documents,what_they_say
+sp500,1,CTRA,,,,No document of the company on disk
+sp500,2,WAB,,,,No document of the company on disk
+sp500,3,WAB,,,,No document of the company on disk
+sp500,4,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
+sp500,5,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
+sp500,6,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
+sp500,7,LUMN,,,,The one document on disk is an 8-K of October 2022: it gives no count near either day
+sp500,8,WAB,,,,No document of the company on disk
+sp500,9,OKE,,,,The one document on disk is an 8-K of September 2023: it gives no count near either day
+sp500,10,OKE,,,,The one document on disk is an 8-K of September 2023: it gives no count near either day
+sp500,11,LIN,287907000,551055000,0001707925-18-000033; 0001628280-19-003050,"One end and the shares issued between. The 10-Q's cover: at October 31, 2018, 551,054,569 ordinary shares were outstanding. The 10-K, in thousands: 263,148 issued in exchange for Linde AG, 287,907 Praxair shares outstanding at merger date, 551,055 in all. The first figure is 551,055 less 263,148. Shares issued in a merger are right"
+sp500,12,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
+sp500,13,FIS,,,,No document of the company on disk
+sp500,14,FIS,,,,No document of the company on disk
+sp500,15,LHX,,,,No document of the company on disk
+sp500,16,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
+sp500,17,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
+sp500,18,GPN,,,,The two documents on disk are reports of January and July 2016: they give no count near either day
+sp500,19,LHX,,,,No document of the company on disk
+sp500,20,FIS,,,,No document of the company on disk
+sp400,1,WBS,,,,No document of the company on disk
+sp400,2,PR,297060000,570078934,0001658566-23-000079,"Both ends, from one 10-Q, on the basis of shares issued. Statement of equity: 297,060 thousand of Class A at June 30, 2022 and none of Class C. Balance sheet at June 30, 2023: 325,446,375 of Class A issued and 244,632,559 of Class C. Shares issued in a merger are right"
+sp400,3,MODG,,,,No document of the company on disk
+sp400,4,MODG,,,,No document of the company on disk
+sp400,5,WBS,,,,No document of the company on disk
+sp400,6,MODG,,,,No document of the company on disk
+sp400,7,MODG,,,,No document of the company on disk
+sp400,8,MODG,,,,No document of the company on disk
+sp400,9,SYNH,,,,No document of the company on disk
+sp400,10,WBS,,,,No document of the company on disk
+sp400,11,SYNH,,,,No document of the company on disk
+sp400,12,WBS,,,,No document of the company on disk
+sp400,13,WBS,,,,No document of the company on disk
+sp400,14,MDR,95299904,179799904,0001193125-18-148800; 0001193125-18-160205,"One end and what changed it. The first 8-K: 285,899,713 shares outstanding on April 4, 2018 (47 days from the count's day), then one for three on May 9, 2018. The second: about 84.5 million issued in the combination, May 10, 2018. 285,899,713 / 3 + 84.5 million. Nothing on disk says what was issued after May 2018. Shares issued in a merger are right"
+sp400,15,MDR,,,0001193125-18-148800; 0001193125-18-160205,"The nearest count on disk, of April 4, 2018, is 156 days from the first count's day, and none is near the second's"
+sp400,16,MDR,,,0001193125-18-148800; 0001193125-18-160205,"The nearest count on disk, of April 4, 2018, is 257 days from the first count's day, and none is within 75 days of the second's"
+sp400,17,MDR,95299904,179799904,0001193125-18-148800; 0001193125-18-160205,"One end and what changed it, as number 14: April 4, 2018 is 16 days from the first count's day. Nothing on disk says what was issued after May 2018"
+sp400,18,SYNH,,,,No document of the company on disk
+sp400,19,SYNH,,,,No document of the company on disk
+sp400,20,ETRN,,,,No document of the company on disk
