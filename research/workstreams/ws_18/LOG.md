@@ -228,3 +228,13 @@ Those of over 4,000 also skipped 3. All are under the five-minute line. This com
 **Not done**: the second check again (there is no version to make it with, so no report was pulled), and the registration. The program's count of tests is still 62. No feature was built, no entry or gate run, no return read, no IC worked out, no call made, nothing pushed.
 
 **Waiting on the owner**: a ruling on WS18-RDM.
+
+The hand-over's commit was `8c25fec`.
+
+## 2026-12-29 · Three more rulings, word for word, before anything is done under them (9:40am NZ, from the clock)
+
+On arrival: the working copy clean at `8c25fec`, `main` still at `c975192`, which the branch holds, and no other program using the data folder.
+
+- F18. WS18-RDM may be registered. It is 0.5104 alike with the site's valuation factor in the S&P 500 and 0.4561 in the S&P 400, where the line that brings an entry back for a ruling is 0.50. The definition is the paper's and was written before the figure was measured, every other row already seen is under 0.28, and the incremental row takes the valuation factor out. A clear result for it is always reported with the valuation factor's own rows beside it, with its incremental row, and with the words that the factor already leaned the same way. That holds in the registry entry, the findings report, the hand-over and any later summary.
+- F19. WS18-NSI stays dropped. The reading of ruling F15 that was committed before the measure stands, and no other repair is made. FFIN's fault, a later split already in a report's count and put in again by the lab, is a known limit of the filed share counts.
+- F20. The false-discovery step is over 65 tests: 62 and these three. Where ruling L6 says 66, it was written before WS18-NSI was dropped.
