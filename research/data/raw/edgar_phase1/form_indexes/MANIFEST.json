@@ -1,0 +1,370 @@
+{
+  "source": "SEC EDGAR, full-index, every filing of a quarter by form",
+  "pulled_at": "2026-12-26T05:44:53.319085+00:00",
+  "files": [
+    {
+      "file": "form_2014Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5258458,
+      "sha256": "e18179566e85ae8ea5cf2a85e81fc4bd5c905957026480edcced441cb16f0047"
+    },
+    {
+      "file": "form_2014Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4480295,
+      "sha256": "b5de373b284881e7f54703a5ebabb44e8a29c50ea0caf3f9660bae02e62e1caa"
+    },
+    {
+      "file": "form_2014Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3865916,
+      "sha256": "e5f625607bffe3337795a7851b1490b15c05b4ebc3921e7b528916d3d390b46c"
+    },
+    {
+      "file": "form_2014Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3964349,
+      "sha256": "705026bac2264264e6bbb08b07cd4da697324bdd2d7d5d79cd2678bb938c721b"
+    },
+    {
+      "file": "form_2015Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5356582,
+      "sha256": "75d2392adc13480f16ca4ce28f49f06aacf8ed9cc66d47d157e3fbda43f605e4"
+    },
+    {
+      "file": "form_2015Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4623570,
+      "sha256": "79a87b39347cdf84fe945b5ff889eb96a83efc24517d9b4abb2fd064fa71ee80"
+    },
+    {
+      "file": "form_2015Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3781554,
+      "sha256": "4ccdffde71b3cafa195966a2dce7b35b22559ea533cd5b9c3c394d390681c902"
+    },
+    {
+      "file": "form_2015Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3773865,
+      "sha256": "77b513e10746c53e20be78378040ae8cd4dd3412faee7c9df537d99660e7df4f"
+    },
+    {
+      "file": "form_2016Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5259963,
+      "sha256": "83b656551b2f60a1683adaea8814889baa8cbbd324b9e2ea919c0b91e8f350df"
+    },
+    {
+      "file": "form_2016Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4340525,
+      "sha256": "31bf0bef3964966bba70c0f52db018a35779f92e1e57a50c26671be471bd0f5f"
+    },
+    {
+      "file": "form_2016Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3668422,
+      "sha256": "193d292b54962de8d9cdf736605f8d12d2ae1f2cb1d41c53772dbc7bdda07f76"
+    },
+    {
+      "file": "form_2016Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3560830,
+      "sha256": "a012642a74e66e57399f5a3859f9ddeb7e11bbe1d18a846a3eda266f58a45182"
+    },
+    {
+      "file": "form_2017Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5178916,
+      "sha256": "3cf891981bf2f8d99acab46d04f5aa79b1a38767a8ff389797531d6df289db65"
+    },
+    {
+      "file": "form_2017Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4454382,
+      "sha256": "7419dc41133f6c724f31162969730a5c12cb8fbc609eed8ef532170cbf554f3f"
+    },
+    {
+      "file": "form_2017Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3595099,
+      "sha256": "372064d0db836336b4368b9ef486e4b86082e84aea28e3bed0e2181c5b70f97f"
+    },
+    {
+      "file": "form_2017Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3621075,
+      "sha256": "8755b9a6c9e6d7b6141888749b63d410f963eb2bafc7e0a99537a5689127ba46"
+    },
+    {
+      "file": "form_2018Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5023747,
+      "sha256": "116230f3f15894776e3ac669c72fab404dcff7cb6b2f332ec47c2c83ab89f0a0"
+    },
+    {
+      "file": "form_2018Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4311290,
+      "sha256": "72ead0c268689b4339afeabfb385e1053f392e0179553852675c747d9ccaabb9"
+    },
+    {
+      "file": "form_2018Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3496418,
+      "sha256": "19b887babe2f6e83fe4855972870ff21d108cf2fe88e848622f3d325c3d8084a"
+    },
+    {
+      "file": "form_2018Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3470598,
+      "sha256": "2305333039f6e752af100f757a0fdd494a451420261cafaac20e8c0a91ca882d"
+    },
+    {
+      "file": "form_2019Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4869291,
+      "sha256": "3cb7a330a8a9a39dc4902a40452052895698b53419b0ffcc065e2da06f3b8ddd"
+    },
+    {
+      "file": "form_2019Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4263741,
+      "sha256": "61da9ac32613f66495f6dce7f641f878e53ec1e01ae965f6dc18ce0dc89096bb"
+    },
+    {
+      "file": "form_2019Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3475895,
+      "sha256": "4847de0caa491adf2e30705a6211b10f1b04b22c75dfb0ae3da3508a142a7c5c"
+    },
+    {
+      "file": "form_2019Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3492937,
+      "sha256": "cc19bcbb851afe341a8c4f22d8a506cba63e338a88b4714eb3b0f7ebd27927f6"
+    },
+    {
+      "file": "form_2020Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5079824,
+      "sha256": "be5e383c8fbfdced89c3e1ce0d0119fd562ab8b79e611f427e2cbd1d51789037"
+    },
+    {
+      "file": "form_2020Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4343034,
+      "sha256": "ff625356fbf69f7784b68335c4e9d83f3f9a6552bd38d3df880a9e389e560b74"
+    },
+    {
+      "file": "form_2020Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3756079,
+      "sha256": "ad048c78c09a70891a6d712db88c23045327406232d27b1f72bc4070c3015084"
+    },
+    {
+      "file": "form_2020Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3884233,
+      "sha256": "22d4b0917a4b4a010f3a4cdff07d68b9b9075c55edf7a9c4d9053648a719c109"
+    },
+    {
+      "file": "form_2021Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5724270,
+      "sha256": "66f1988d78da0935b8bdebf24be704cad82d1a4d3db1aef08e804619f735f9f2"
+    },
+    {
+      "file": "form_2021Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4955265,
+      "sha256": "8826dc250012f5ad69dd027e7ffc0475f176a9f1c24d9bb0a01c6ccf1e3371ea"
+    },
+    {
+      "file": "form_2021Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4256023,
+      "sha256": "bd86aa55bebee2a75da07998ba39a90e1389d488a7e96c25633abf4f9c59bae1"
+    },
+    {
+      "file": "form_2021Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4293050,
+      "sha256": "f83a21719ebb26f554c3fb8d95b4a551034cd5e02a8fe0bcc463b740adcd1994"
+    },
+    {
+      "file": "form_2022Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5631857,
+      "sha256": "c1db560c0ab817f209a1e4e8221897c8cf0caf0ab8f021a98bf97d852f3334ae"
+    },
+    {
+      "file": "form_2022Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4781001,
+      "sha256": "411488f2c2a7bc9cbd85e236d9b395a9bae0f2adf79615904921c07860fbdbef"
+    },
+    {
+      "file": "form_2022Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3964576,
+      "sha256": "9f230efe263e9797b3ed6a67db2891f737f7ef60223dbe49e16214b51d9c6050"
+    },
+    {
+      "file": "form_2022Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 3801584,
+      "sha256": "762e64ede1e16edf4c6a23ceed4059a48fb9fbb06c780dd05653057bbbd4a31c"
+    },
+    {
+      "file": "form_2023Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5453497,
+      "sha256": "d513557873dd9014edef943f7a8d0a7b5dc9e3733a5d2f64a24a15d11b47959c"
+    },
+    {
+      "file": "form_2023Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5018275,
+      "sha256": "5d5aa0754d6c6304ad333fc71388230ce78c88d630efda4c1d63f877e79c6b71"
+    },
+    {
+      "file": "form_2023Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4134957,
+      "sha256": "daab75ab35121f9ef196698132e3489d20a627a9ef434cab96e1bc37943adef2"
+    },
+    {
+      "file": "form_2023Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4064237,
+      "sha256": "36cd28330a9b25305c4ba588d738c0ed87c202ba8f4bdea2b7e1f649ec49b557"
+    },
+    {
+      "file": "form_2024Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5687479,
+      "sha256": "e3fcb291493c1d7ff36d82a86b5d0fb255de450dd713cf78bb90c0bf5e065b58"
+    },
+    {
+      "file": "form_2024Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5072013,
+      "sha256": "9ac682ea7c190c877b5f9834e01a472d36b760b65a0868e2f93fc6ccf18909b6"
+    },
+    {
+      "file": "form_2024Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4445623,
+      "sha256": "67885ebb8d1ba6c70c5bdda700e0e11efe9bb96a539aeca5df1487378d7d9f17"
+    },
+    {
+      "file": "form_2024Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4475353,
+      "sha256": "8d91fecd552f62b541d778cafe42418c409c0d0b9d640184d93a3881989d2c62"
+    },
+    {
+      "file": "form_2025Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5299611,
+      "sha256": "b9a6dab51c1efd4b0d40a3b4ec955c31a3fbaaca6d141a8ed2ea69a6c0753ec2"
+    },
+    {
+      "file": "form_2025Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5285325,
+      "sha256": "d32ee1ffe6970bc6c20ac85f2ea05b015913092ad0757893c3e21e3b107513a3"
+    },
+    {
+      "file": "form_2025Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4688480,
+      "sha256": "29e4e1c5b88f5846e4e3ca1169e039df0cb5d2752ea9c9ed6a600677620a14d1"
+    },
+    {
+      "file": "form_2025Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4303902,
+      "sha256": "0122adb20c2c84d6287bdf3a4554bb7f775b704e185978554652e8fba81e7e88"
+    },
+    {
+      "file": "form_2026Q1.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5615353,
+      "sha256": "41e92a942645e604b25c75e12c8d0d55e192fd18c69df8de0e26d202d4561f8b"
+    },
+    {
+      "file": "form_2026Q2.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 5491968,
+      "sha256": "44fe80acc199988c7c546d46f3f608edff2e37a4b6c6d66683ef8221b1092081"
+    },
+    {
+      "file": "form_2026Q3.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4788787,
+      "sha256": "83a55d31badab17db571db8162301359fbd6ecf1027d35e10163087ddcae0446"
+    },
+    {
+      "file": "form_2026Q4.gz",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 4165463,
+      "sha256": "3e2974847a053173ee618a9b952c7b4be160d81c0e9c7a7e308fcf421a2a0641"
+    }
+  ]
+}

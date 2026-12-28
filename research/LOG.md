@@ -2569,6 +2569,192 @@ own choice of tests.
 **Waiting on the owner**
 - The push and the pull request. Then ruling L's list, in the returns session.
 
+## 2026-12-26 · Lead · THE RETURNS, PART A: 51 events the lab's prices miss, ten carried at a wrong amount and one that did not happen. Measured, nothing changed, stopped for rulings (first commit 6:25pm, written from 7:18pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `fa7cf7d` who pushes, in `RULES.md`, `PROGRAM.md` outside Section 6 and the hand-over. `0c5964c` rulings O and P.
+- `97c8815` the method of all seven steps, before any result. Then 67 calls at SEC, each set after its dry run: 10, 3, 2 and 52. None at Alpaca.
+- `542e6c9` the scripts and the tables read by hand. The recorded runs were made from it, but for the opposite's, made from `36011ba`.
+- The commit that holds this line: the results, report 02d and its test, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/returns_*.json`)
+- 64 rows: 51 missing (26 confirmed, 24 likely, 1 cannot be said), 10 at another amount, 1 that did not happen, 2 under another key. 45 cross a member hold: 41, 121, 235 and 479 holds at 21, 63, 126 and 252 days, to May 2024.
+- Of 63 events already right, the tag finds 35, item 2.01 54, Form 10-12B 50, none of the three 4.
+- The 43 days: 18 events, 25 real moves, IFF a real move.
+- PG&E's extra 477,743,590 shares are its own. Permian's covers count both classes: its 8 months stand.
+- Still to ask for: up to 25 filings at SEC and 15 first closes at Alpaca.
+
+**Failed, or not as it should be**
+- The approved filing for TNL and WYN is of another deal, so Wyndham's hand-out stays likely. One more call would settle it.
+- The method could not see a stock dividend, an exchange of shares, or a dividend part in shares. The search for them was added after the method was committed, and its first rule missed two known names and was widened. Both are said in the script and the report.
+- Most tests of part A's scripts were written after the code, and were not seen to fail first. The push rule's test was.
+- A shell command with a here-string was typed once and the hook refused it. Nothing ran.
+- The index result was written once from code not yet committed. It was deleted and made again from the commit.
+- The result of the opposite had copied the owner's name out of an older ruling table's notes. The search before the commit found it. It was never committed: it was deleted, the script now leaves the notes out, a test holds it to that,
+  and it was made again from the commit of that change. The same check found this entry's time one minute ahead of the clock.
+- That change's commit was refused once by the hook: it was sent without waiting for its new test, which failed (`test_a_result_takes_what_an_event_is_from_the_older_tables_and_not_their_notes`). The test read "December" as a dated note.
+
+**Not done**
+- Any change to a price, list, rule or table. No entry, gate, baseline or table was run. 969 reports of a completed deal beside a small fall are not read.
+
+**Waiting on the owner**
+- The eight questions of report 02d, Section 8. Nothing is pushed.
+
+## 2026-12-26 · Lead · THE RETURNS, PART B: the twelve rulings, recorded before any is carried out (written from 7:58pm NZ, from the clock)
+
+On arrival: the working copy clean at `4ceca9d`, rulings Q to Y in the hand-over. Q to Y answer report 02d; Z, AA and BB came with this session. The owner's words, 26 Dec 2026, evening:
+
+> Q. The confirmed events go in: hand-outs with the engine's factor as ruled on 8 Dec, and stock dividends as splits, in the prices and in the share counts. Where Alpaca lists a stock dividend's multiplier as dollars, that row comes out. Tootsie Roll's $1.03 of 2020 to 2025, and the ten that touch nothing, are known limits.
+> R. The likely ones: go for the SEC filings after a dry run, up to 25 calls, Trane's among them. An event goes in only if a filing gives its terms and its day. Any other stays out and is named. Then go for the first closes at Alpaca after a dry run, up to 30 calls with the second answers, between noon and midnight NZ. Over either limit, stop.
+> S. HR, WTW and CHRD: the dividend the company paid is taken out once, and nothing else. The company's own filing shows the amount.
+> T. TT: the ruling of 8 Dec is replaced if the filing gives the whole rate. If not, it stands.
+> U. Large cash dividends: where the lab's day is over a holder's by more than 1 point, the day gets the holder's return: the close plus the dividend, over the close before. That is VC, MLI, DPS, KDP, GEN and AIV, and HR if it still qualifies. Below 1 point is a known limit.
+> V. Of the 16 spin-offs at Alpaca's own amount: Kellogg, MDU and W. P. Carey are measured on the files on disk, and put right only if they are over 1 point off. The 13 from June 2024 on go on the Phase 3 list, to be settled before the lockbox is opened.
+> W. The 969 unread reports are a known limit. The review of this work reads a sample.
+> X. Part B is in two halves. The first is the calls, the fixes and the checks on the prices, then stop. The seventh build, the control table, the bound and the baseline wait until the lab has its own copy of the stock lists and the engine pin has moved, on main. This branch does not merge main before that.
+> Y. CLAUDE.md is brought in line with the new rule on who pushes, in a commit of its own.
+> Z. Ruling R's limit at SEC is 30 calls. That covers HR's filing, one with Aimco's final amount, and any second try.
+> AA. Charter, BellRing and Aimco of February 2019 go in at what a holder of one old share received, in the same form as ruling U: what the holder has at the close, in new shares and cash, over the close before. Charter's share counts are put on the new basis from that day. Aimco goes in only on a final amount from a filing. If none gives it, it stays out and is named.
+> BB. For Aimco in February 2019 and November 2020, check whether a reverse split came with the dividend, and whether the lab carries it. The two are put right together, or not at all.
+
+And: "The pull's own check of a first close is run on the 14 closes already on disk too. One that fails is read, never let through."
+
+## 2026-12-26 · Lead · THE RETURNS, PART B, FIRST HALF: 54 days of 41 keys put right, nothing else moved, six events stay out by name. Stopped, not pushed (first commit 7:59pm, written from 8:35pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `ad8f0b1` ruling Y, `CLAUDE.md`. `f7ca77d` the rulings, in the log and the changelog.
+- `7a36d54` 30 calls at SEC (27, then 3, each after its dry run) and what each filing says, before any price was changed.
+- `1748656` the first closes' script and the comparison of every key, before their runs. Then 26 calls at Alpaca (8:18pm NZ).
+- `12613bc` the fixes, tests first; the four checks taught the new rulings; their earlier results renamed `_run1`, since prices changed. The recorded runs were made from it.
+- `88aed3c` the results of the checks, the planted faults and the holds, and the Phase 3 list.
+- The commit that holds this line: report 02d's Part B, the measure of ruling V, the known limits and the hand-over.
+
+**Numbers** (`phase_2/results/returns_b_*.json`, `returns_events.json`, `returns_opposite.json`)
+- 3,256,220 key days compared: 54 changed, 54 ruled, each within 0.05 points of what was ruled. For momentum 43 of them, for a share count 17.
+- Holds changed to May 2024: 18, 56, 116 and 233 in the S&P 500, 23, 63, 113 and 241 in the S&P 400. The middle change is 4% to 7%, the largest 138%.
+- 28 of 29 first closes pass the pull's check. Three planted faults, each seen by at least two of the checks.
+- Stay out: Pfizer, Starwood, Realty Income, Occidental, GameStop, Park.
+
+**Failed, or not as it should be**
+- A commit of the records was refused by the hook: the new test for ruling Y was in the working copy and `CLAUDE.md` not yet changed (`test_a_session_pushes_its_own_finished_branch_and_never_merges`). It was committed after ruling Y.
+- The message of the fixes' commit said "48 keys" before anyone had counted. The commit was stopped while the hook ran, before it was made, and sent again with 41, counted.
+- `returns_b_filings.py` and the SEC calls were run before that script was committed. The calls are in its result files.
+- `returns_b_holds.py`, `returns_b_plants.py` and `returns_b_own_amount.py` were written before their tests, which were not seen to fail first.
+- FBHS lacks the MasterBrand row of FBIN: the same-company check found it once the later key had one. It touches nothing.
+- Kellogg and W. P. Carey cannot be measured on the files on disk, as ruling V asks: their new companies' closes are not there.
+
+**Not done**
+- No entry, gate, baseline, bound or table. The control table still holds the old momentum. Nothing is pushed.
+
+**Waiting on the owner**
+- Pfizer's, Starwood's and Occidental's days, one SEC report each, and whether an out-of-date copy of SEC's list counts against Realty Income's. The second half waits for the lab's own stock lists and the engine pin, on `main`.
+
+## 2026-12-26 · Lead · THE RETURNS: ruling CC on what stayed out, recorded and not carried out (written from 8:46pm NZ, from the clock)
+
+The owner's words, 26 Dec 2026, evening:
+
+> CC. A later session makes at most 3 calls at SEC (Pfizer, Starwood, Occidental) and 3 at Alpaca (Orion again, and the first closes of WK Kellogg and Net Lease Office), after a dry run of each.
+> Pfizer, Starwood and Occidental go in only if a filing gives both the terms and the first day without the hand-out. A fall in the price does not settle the day.
+> Realty Income goes in if Alpaca's second answer and a later copy of SEC's list both give ONL to Orion; an out-of-date copy then does not count.
+> Kellogg and W. P. Carey follow ruling V once measured.
+> Whatever fails stays out as a known limit, by name, with no further calls. GameStop and Park stay out.
+> These calls wait until the fixes have been checked by a separate session.
+
+No call was made and nothing else was changed. Next: a separate session checks the fixes.
+
+## 2026-12-26 · Review · THE RETURNS, THE FIXES CHECKED: the 54 days hold, the checks cannot see a wrong term, and Aimco is put right in the returns only. Stopped, not pushed (first commit 9:45pm, written from 10:48pm NZ, from the clock)
+
+**Done** (branch `lead/returns-review`, from `dff0b92`, which was `lead/returns`' last commit with a clean working copy; that worktree was not touched)
+- `4041ea6` the method, before any result. `cd91d4d` steps 1, 2 and 4, and the plants' script before its run. `a16af2e` the plants' first run kept, two plants added, the draw's
+  script. `d4d2643` the second run kept, one plant added, the draw and its dry run. `76eaa9d` the 40 reports fetched and read, and the plants' third run.
+- The commit that holds this line: report `02d-returns-review.md` and the records.
+
+**Numbers** (`research/reviews/returns/results/`)
+- 54 of 54 ruled terms and days as the filings or the vendor's lists have them; 26 of 26 first closes right; 54 of 54 days within 0.05 points of the reviewer's own.
+- "Before" made again from the tree of `1748656`: 0 of 3,256,220 rows differ. "After" from this tree: 0 differ. Before against after: 54 key days over one part in a billion, all
+  ruled; 20,697 more under 1 part in 10^15, all in the 41 ruled keys.
+- 969 unread reports: 40 drawn (seed 20261226), 40 calls at SEC in 40 tries of the 45 allowed, 0 missed hand-outs of 20 and of 20. 20 clean of 949 leave room for 130.
+- 14 plants: 6 missed by every check.
+
+**Failed, or not as it should be**
+- The method's first line says 9:38pm; the clock read 9:37pm when it was written.
+- The tests of `filing_words.py` were written with the code and not seen to fail first. One failed on its first run
+  (`test_a_snippet_is_the_words_around_each_match_and_the_same_words_are_shown_once`): the test's own expected words were miscounted, and it was corrected.
+- The plants were run three times. The first two results are kept (`plants_run1.json`, `plants_run2.json`), with why in the script: twice a plant was caught for a reason of
+  the plant and not of the fault.
+- **The hook's times**: 452 s (9:37pm to 9:45pm, 3,968 passed), 418 s (10:15pm to 10:21pm, 4,815 passed), 230 s (10:25pm to 10:29pm, 4,820 passed), 238 s (10:31pm to
+  10:35pm, 4,821 passed), 327 s (10:40pm to 10:45pm, 3,987 passed). Three are over the five-minute line with one session working. Nothing of this session's ran beside them.
+- The review's report has no test that holds its tables to the result files.
+
+**Not done**
+- B.5's member holds were not counted again; the lab's four checks were not run again in full; ruling CC's calls are not this session's. No entry, gate, baseline, bound or
+  table. No Alpaca call. Nothing is pushed.
+
+**Waiting on the owner**
+- A ruling on the review's fault 1 (a standing check of terms, days and closes against a second reading) and fault 2 (Aimco's shares: a split in momentum's closes and the
+  share count, or a known limit by name). Both before the seventh build. And the three claims of report 02d to correct.
+
+## 2026-12-27 · Lead · THE RETURNS: rulings EE to HH on the review of the fixes, recorded before any is carried out (written from 9:51am NZ, from the clock)
+
+On arrival: `lead/returns` at `dff0b92` with a clean working copy. The review came in by `git merge --ff-only`, to `238b0df`. The letters DD are skipped, since they are a ticker. The owner's words, 27 Dec 2026:
+
+> EE. Fault 1: the review's own_terms.csv and own_closes.json become a standing second reading. A test holds every ruled term, day and close to it, and holds momentum's day and the share count on each ruled day to what its kind of event should do. The review's files are not edited. An event added later gets its own second reading, in a new file, made from the filing by a subagent that is not shown the first reading.
+> FF. Fault 2: for Aimco in February 2019, the shares paid and the reverse split cancel, so neither shows in momentum's closes or in the share count. The cash part still shows in momentum, as every cash dividend does. The day's return does not change. November 2020 is a known limit, by name, with its size. This settles ruling BB.
+> GG. A day stands where a filing gives the day of completion without the hour, the next trading day is the vendor's day, and the close fell on it. The eight days in the review stand on that. Where the three disagree, the event stays out. For Pfizer and Starwood this replaces ruling CC's sentence on the day; Occidental still needs its terms from a filing.
+> HH. Fault 3 is corrected in report 02d by a dated note, with the old words kept. Mueller's debentures are named as general knowledge, not read in a filing, and its day stands. Fault 4 is noted. The unread reports stay a known limit, with the review's figures.
+
+## 2026-12-27 · Lead · THE RETURNS: the review settled, the last six calls made, and stopped (written from 12:25pm NZ, from the clock)
+
+**Done** (branch `lead/returns`, nothing pushed, `main` not merged)
+- `2abe3d6` the four rulings. `bfb9c9b` ruling EE: the second reading and the six faults. `af9362b` ruling FF: Aimco. `389d347` their runs from the commit, the script of the six calls and its dry runs. `0374b4e` the 3 SEC calls and what each filing says.
+  `82fa0fb` Pfizer and Starwood go in; DuPont. `44c7103` the 3 Alpaca calls, what they decide, and ruling HH's note in report 02d. `6337be7` Realty Income goes in. `26e4893` the comparison of every key day, the four checks and the holds. `6da7ae1` report 02d, Part C.
+- The commit that holds this line: the hand-over and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- 57 ruled days of 44 keys, all as the second reading has them (`returns_second_reading.json`). The review's six missed faults are each seen in both layers, each control passing (`returns_second_reading_plants.json`).
+- Aimco, 21 Feb 2019: the return +1.81% before and after; momentum's day -2.18% to +0.88%; the share count's factor 0.9697 to 1. Changed: 11 member months of momentum and 3 of the share count, where the review had estimated 2.
+- Calls: 3 at SEC in 3 tries and 3 at Alpaca in 3 tries (12:01pm NZ), none failed. In: Starwood, Pfizer, Realty Income. Out: Occidental, GameStop, Park. Kellogg is 0.69 points off and W. P. Carey 0.91, under ruling V's 1 point, so both stand.
+- 3,256,220 key days held to part B's: 4 changed, the 4 named (`returns_cc_compare.json`). Against the lab before part B: 57 changed, 57 ruled.
+- Member holds changed by these rulings: 3, 9, 17 and 29 at 21, 63, 126 and 252 trading days, all in the S&P 500, 8.4% at most. Months of momentum: 36, all in the S&P 500. With part B's: 262 and 241 holds of 252 days, 179 and 231 months.
+- DuPont: the universe table's count follows the exchange offer from the month as of 26 Feb 2021. The furthest off is 1.7%. Nothing to rule.
+
+**What speaks against a ruling's result**
+- Pfizer, 17 Nov 2020: one of its two reports gives an hour, 12:01 a.m. on 16 Nov, which alone would make the 16th the day. Ruling GG was followed on the other report, which gives none. No member hold and no window of momentum starts or ends between the two days.
+
+**Failed, or not as it should be**
+- The first try at the commit of ruling EE was refused by the hook (1 failed, 4,838 passed, 196.44 s): `test_no_script_under_the_workstreams_breaks_the_rule_but_the_records_as_they_ran` (test_lab_rule_scan.py). The script of the plants wrote under a throwaway folder named `results`. It writes elsewhere now.
+- The second reading and the plants were first run before their commit, the same slip as the review's fault 4. Those runs are kept as `_run1`, and both were run again from the commit with the same result.
+- The runs of the second reading that go with a new event (56 and 57 days) and of `returns_cc_first_closes.py` were made just before their commit: the hook's test wants the tables and the result in one commit.
+- Not seen to fail first: the tests of `returns_dupont.right_for`, `returns_cc_said`'s tables, `returns_aimco.changed_months` and `returns_cc_first_closes.going_in`. They were written with the code or after it.
+- One test had a wrong day of its own (3 Jan 2022 is 49 days after the day, past the rule's 45). The test was corrected, not the rule.
+- The second reader said it remembered Pfizer's day in a general way, so that reading was not fully blind.
+- In `returns_events.json` the list's own size for Aimco's day of 2019 is not to be read: since part B it adds the cash twice. The test of the ruled days in the same file is right. It was found now and is said in report 02d, C.7; the script is not changed.
+- `returns_part_a_carried.parquet` was deleted as asked. The checks made it again, so it is there, as the lab stands now.
+
+**The hook's times** (all NZ, 27 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `2abe3d6` | 9:52am, 9:55am | 3,987 | 218.62 |
+| Refused | 10:00am, 10:04am | 4,838, 1 failed | 196.44 |
+| `bfb9c9b` | 10:04am, 10:08am | 4,839 | 259.54 |
+| `af9362b` | 10:12am, 10:15am | 4,842 | 224.40 |
+| `389d347` | 10:18am, 10:21am | 4,851 | 197.33 |
+| `0374b4e` | 10:24am, 10:28am | 4,853 | 201.55 |
+| `82fa0fb` | 10:31am, 10:34am | 4,859 | 195.31 |
+| `44c7103` | 12:02pm, 12:05pm | 4,860 | 195.66 |
+| `6337be7` | 12:09pm, 12:12pm | 4,860 | 188.82 |
+| `26e4893` | 12:15pm, 12:18pm | 4,860 | 185.57 |
+| `6da7ae1` | 12:21pm, 12:25pm | 4,867 | 186.93 |
+
+Each also skipped 3. All are under the five-minute line.
+
+**Not done**
+- No entry, gate, baseline or bound was run and no table was made. The universe table still holds the old count for Aimco's 3 months, and the control table the old momentum. Nothing is pushed.
+
+**Waiting on the owner**
+- Nothing in this work. The second half waits for the lab's own copy of the stock lists and the moved engine pin, both on `main`.
+
 ## 2026-12-28 · Lead · THE LAB HAS ITS OWN COPY OF THE STOCK LISTS, AND THE ENGINE PIN HAS MOVED to main after pull request 15; no sector and no figure changed (part 1 on 27 Dec; part 2 from 11:22am, written from 11:57am NZ, from the clock)
 
 **Done** (branch `lead/stock-lists-and-pin`; the hook's line for each commit)
@@ -2600,3 +2786,113 @@ own choice of tests.
 
 **Waiting on the owner**
 - The merge of this branch's pull request. Then the second half of the returns, which waited for the lists and the pin.
+
+## 2026-12-28 · Lead · THE RETURNS, PART B, SECOND HALF: rulings L1 to L5, recorded before any is carried out (written from 5:09pm NZ, from the clock)
+
+On arrival: `lead/returns` at `e54a914` with a clean working copy, pull request 17 merged on `main` (`a90b8ed`), and no other program using the data folder. The rulings (project decisions, 28 Dec 2026):
+
+> L1. The seventh build may change these names alone. By rulings J and O: CPAY, GXO, JBHT, PCG, RGA, PR, AA, GNW and DLTR, in the months listed. By the returns: CBSH, TR, MDC, CHTR, DWDP and AIV. The script that records the tables' hashes gets a new rule: the counts that move are the ones the row-by-row comparison explains by name, and nothing else. Any other changed row stops the build.
+> L2. Permian's blank months stay blank, as ruling J says. The full count was read in a report of May 2024, which nobody had in February.
+> L3. The old control table and its result are renamed and kept. Every changed row of the new one has a named cause: a ruled day of the returns, UAA's closes, or a market cap changed since 12 Dec 2026. One without a cause stops the work.
+> L4. The bound takes the 57 ruled days and UAA, with the lab's return before and after each fix, and counts the places really moved. Where a feature's own move is not known, it is taken as end to end, as before. If any verdict could still change, write the result, run no entry again, and stop before any push.
+> L5. The watchlist's one rule. An entry of WS-06, WS-02 or WS-18 goes on the watchlist only if all of these hold, read from its recorded reports: it was not promoted; its mean IC is on the predicted side in discovery, in validation, in the incremental row and in the S&P 400; and its S&P 500 headline t is at or above the one-sided 5% value of Student's t at its own months. Being on it gives no second run, no place in the score, the site or a bot, and no claim. It names what to look at first if the search opens again. The rule was written when the 21 results of WS-06 and WS-02 were known and those of WS-18 were not, and that is said beside it. It is applied once, in the closing report, and not here.
+
+## 2026-12-28 · Lead · THE RETURNS, PART B, SECOND HALF: the tables are made again and pass; the bound says nine verdicts could still change. STOPPED before any push, by ruling L4 (first commit 5:09pm, written from 6:12pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `6485faf` rulings L1 to L5. `9ba9a94` `main` at `a90b8ed` merged in, both sides of the log and the changelog kept in date order. `f2ed7af` the seventh build's code and rules. `a07d861` the seventh build in use, and the control table's rule. `826f737` the control table made again, and the
+  bound's rule. `288dfef` the bound, and the baseline's two rules. `0f8b77f` the baseline with the ruled rows taken out, and the wrapper of the second run put right.
+- The commit that holds this line: the baseline with the ruled rows in, report 02d's Part D, the README, the hand-over, this entry, the changelog.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- Every key day after the merge, held to part C's save: 3,256,220 on each side, 0 differ (`returns_d_same.json`).
+- The seventh build (`market_caps_seventh_changes.json`, `market_caps_check_*_build7.json`): 115 of 119,347 rows changed, 81 by the ruled counts and 34 by the returns (CBSH 23, TR 8, AIV 3). 15 market caps are now blank and none is new. MDC, CHTR and DWDP were allowed and have no changed row. The four checks
+  pass. The average check lists Caesars' one month and nothing else.
+- The control table (`phase-1/results/control_table.json`, `returns_d_controls.json`): 91,353 rows, 1,231 changed, 412 of them in a control (411 in momentum, 3 in valuation). 1,221 are put down to a ruled day and 10 to UAA's closes; none is without a cause.
+- The bound (`returns_d_bound.json`): could still change, in the S&P 500, WS06-INDMOM, WS06-RESMOM, WS06-REVIND, WS06-SEASON, WS02-ACCR, WS02-NOA, P1-KNOWN-NULL-3 and the 2016 to 2021 test; in the S&P 400, the 2016 to 2021 test. ACCR, NOA and the known null turn on the returns alone. The member holds whose
+  return differs: 29, 72, 137 and 261 in the S&P 500 and 23, 63, 113 and 241 in the S&P 400.
+- The baseline (`returns_baseline_compare.json`): with the ruled rows taken out in a copy, 2,902 of 2,905 values equal the latest one's, the other three the ones its rule names. With them in: S&P 500 +0.0275 (t 1.81) as before, S&P 400 +0.0203 to +0.0205 (t 1.49 to 1.51). 19 and 57 months moved, each reached by a ruled
+  day of a member.
+
+**Readings made, to be known**
+- In the bound, a day reaches a feature only where the split-adjusted closes changed: 47 of the 57 days. On the other ten only cash was put right, and those closes are the same. So for those ten a feature's own move is known, and is none.
+- In the baseline with the ruled rows in, its script was told of the ruled days it does not look for by itself. ZD, ENOV and VYX are Phase 0's past members, so their rows keep their saved scores, and a last table leaves them out.
+- Garmin's 37 months, Caesars' one, GameStop's three and Repligen's two stay as they are, by rulings J and O.
+
+**Failed, or not as it should be**
+- **The baseline's second run stopped with an error at its first try** (6:03pm), before any figure was made: the side "as it was" was handed today's split list with an older set of factors. Its log is kept as `_run1`. That side was put right and committed, and the run made again. No rule was changed.
+- One commit was refused by the hook (1 failed, 4,956 passed, 210.28 s): `test_the_saved_skill_has_a_skills_front_matter_and_is_short_enough_to_be_read_whole` (test_evaluate_factor_skill.py). The same test had failed in the run just before it, and the commit was tried all the same, by a slip in the command.
+- Three times were first written up to two minutes ahead of the clock (the changelog's, the hand-over's and Part D's). The clock's test caught the first before the commit, and all three were put right.
+- The first command for the merge was refused by the guard against here-documents, since it searched for the marks of a conflict. Nothing had been merged.
+- Not seen to fail first: the tests of `returns_d_same.py` and of report 02d's Part D, written with or after what they test. The two settable names added last to the baseline's script have no test of their own.
+- The script of the control table scores the names in four groups an index now, to take three minutes and not eight. The 90,122 rows that did not change show that the grouping changes nothing.
+
+**The hook's times** (all NZ, 28 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `6485faf` | 5:09pm, 5:10pm | 321 | 71.61 |
+| `9ba9a94` | 5:11pm, 5:15pm | 4,918 | 224.62 |
+| `f2ed7af` | 5:20pm, 5:24pm | 4,948 | 213.33 |
+| Refused | 5:38pm, 5:42pm | 4,956, 1 failed | 210.28 |
+| `a07d861` | 5:42pm, 5:45pm | 4,957 | 214.24 |
+| `826f737` | 5:52pm, 5:55pm | 4,961 | 179.62 |
+| `288dfef` | 5:59pm, 6:02pm | 4,972 | 190.87 |
+| `0f8b77f` | 6:04pm, 6:07pm | 4,138 | 165.66 |
+
+All but the first also skipped 3. All are under the five-minute line.
+
+**Not done**
+- No entry and no gate was run, nothing was joined to a signal, and no call was made to SEC or Alpaca. **Nothing is pushed and no pull request is open**: a verdict could still change. Every commit and message on the branch, the review's among them, was searched for what `RULES.md` keeps out (6:11pm), and nothing was found.
+
+**Waiting on a decision**
+- Whether the 21 entries of WS-06 and WS-02 are run again, once each in both indexes (ruling 5 of 25 Dec 2026). WS-18 may start once this branch is on `main`.
+
+## 2026-12-28 · Lead · THE RETURNS: ruling L6, the recorded results stand and no entry is run again; recorded before any file is changed for it (written from 8:46pm NZ, from the clock)
+
+On arrival: `lead/returns` at `0281724` with a clean working copy, not on GitHub, and `main` still at `a90b8ed`, which the branch holds. The ruling (project decision, 28 Dec 2026):
+
+> L6. The 21 entries of WS-06 and WS-02 stand as recorded, and none is run again for the returns or the market caps. The bound of 28 Dec 2026 is a worst case: it says nine verdicts could change, and shows none that did. The reasons: the same fixes left the 2021 to 2026 baseline at +0.0275 in the S&P 500 and moved it by 0.0002 in the S&P 400; the 2016 to 2021 test and the known null are not run again in any case; and promotion also asks for the FDR step, where a lone entry among 66 tests needs a t of about 3.26 and WS02-NOA could reach 2.49 at most. For INDMOM, RESMOM, REVIND and SEASON the bound settles nothing, and that is a known limit. The closing report gives the nine by name and says "could have changed in the worst case", never "could not have changed". The FDR step and ruling L5 read the recorded figures. The closing report also names each entry whose range of t in the bound crosses L5's line, WS02-NOA and WS02-CFOA among them.
+
+**Its figures, checked against the result files before it was recorded** (`research/workstreams/phase_2/results/`)
+- +0.0275 before and after in the S&P 500, and +0.0203 to +0.0205 in the S&P 400: `returns_baseline_compare.json`, `rule_2/tables`, "with_the_returns_too", the composite's mean IC.
+- 3.26: Benjamini-Hochberg at 10% asks a lone entry among 66 for a p of 0.10 / 66, which at 101 months is a t of 3.262. The count is 62 now and WS-18's four to come. It is the least it could be, since the step also reads the noise share.
+- 2.49: `returns_d_bound.json`, WS02-NOA in the S&P 500, `t_highest` 2.493.
+- L5's line at 101 months is a t of 1.660. NOA's range is +1.30 to +2.49 and CFOA's +1.21 to +1.68, so both cross it.
+
+**Measured beside it, deciding nothing** (ruling L5 is not applied here)
+- In the S&P 500 seven more ranges cross L5's line, each at its own months: WS06-HIGH52, INDMOM, LOWVOL, RESMOM, REVIND, RSI and STEADY.
+- For SEASON the bound does say one thing: its t reaches +0.98 at most on the predicted side. Its verdict could change only on the side that was not predicted, as ACCR's could.
+
+## 2026-12-28 · Lead · THE RETURNS, FINISHED: ruling L6 recorded, report 02d put right, the hand-over closed; the branch is ready for its pull request (first commit 8:46pm, written from 8:54pm NZ, from the clock)
+
+**Done** (branch `lead/returns`)
+- `9e2af74` ruling L6. `56ef911` report 02d, D.4, two sentences put right with a dated note.
+- The commit that holds this line: D.1 and D.6 closed, the known limits, the hand-over and its title, this entry, the changelog.
+
+**What was wrong in report 02d, D.4**
+- It said NOA's t could reach a bar "only with its noise bar about 1.06 lower". The bars are 1.98 and 2.25 and the t could be 2.49, so it is above both as they stand. 1.06 is the most that its noise bar could itself move (`returns_d_bound.json`, `the_noise_bar_moves_by_at_most`, 1.056). The sentence stood nowhere else.
+- It said the noise bar was taken "at its lowest" for every entry. P1-KNOWN-NULL-3 is the one that had cleared, and it is held to the noise bar at its highest.
+- Every other sentence of D.1 and D.4 was held to the result file and stands. Checked for the first time: all nine could change with their bars as they stand, and six of them could not on the returns alone. Tests now hold both.
+
+**Moved here from the hand-over**, where they stood word for word and nowhere else. They are carried out (the owner, 26 Dec 2026, evening):
+
+> O. GNW and DLTR: the same report's balance sheet count, for the months listed. GRMN: a known limit, since it is under 10% once the thousands are taken out. GME and RGEN: left as they are, a known limit until a later report is on disk.
+> P. Permian's 8 months: the cover stands if the three reports show that it counts both classes. If not, they are blank.
+
+**The search before the push** (8:54pm): the 42 commits from `main` to `56ef911`, the review's among them, 148,328 lines of messages and added text, with the repository's own check and a second one for names, paths, session ids, usage figures and attribution. Nothing was found. The commit that holds this line is searched the same way before the push.
+
+**The hook's times** (all NZ, 28 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `9e2af74` | 8:46pm, 8:47pm | 341 | 54.47 |
+| `56ef911` | 8:48pm, 8:52pm | 4,986 | 214.02 |
+
+The second also skipped 3. Both are under the five-minute line.
+
+**Not done**
+- No entry and no gate was run, no table and no recorded result was changed, and no call was made to SEC or Alpaca.
+
+**Waiting on the owner**
+- The merge of this branch's pull request. WS-18 may start after it.

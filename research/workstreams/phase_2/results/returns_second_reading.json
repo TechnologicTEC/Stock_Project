@@ -1,0 +1,830 @@
+{
+  "what_it_is": "\nTHE STANDING SECOND READING OF THE RETURNS' RULED DAYS (the owner, 27 Dec 2026, ruling EE on the review of the returns fixes). The review's fault 1: the four checks hold the\nlab to its own tables, so a wrong day, ratio or close written into those tables passed all of them. Here each ruled day is held to a reading made apart from them.\n\nTHE SECOND READING (READINGS), a (key, day) in one of them only:\n  the review's   research/reviews/returns/own_terms.csv, with the closes in results/own_closes.json (the company handed out) and results/own_days.json (the key's own). Its\n                 files are not edited\n  later events   returns_second_terms.csv and returns_second_closes.json beside this file, in the same form: made from the filing by a reader who was not shown the first\n                 reading\n\nTWO LAYERS\n  differences    from the committed tables alone, so a test runs it in the hook: the same days on both sides; the new shares, the cash, the company handed out and its shares for\n                 one old share; every close; and what the tables the price door reads do on the day to momentum's closes, to a share count, and to the returns where\n                 days_as_ruled.csv rules them. It cannot see a factor the price files carry and no table names\n  wrong_days     what the lab hands out on the day, through its doors, from the price files: returns, momentum and count, each held to what the event's kind should do. The files\n                 are not in git, so this script writes results/returns_second_reading.json with the hashes of the tables it read; the test holds that result, and fails when\n                 a table has changed since\n\nWHAT EACH KIND SHOULD DO (by_its_kind), worked out from the second reading alone\n  handed out         a holder's day in returns and in momentum; no share count, but for a reverse split of the same day\n  a stock dividend, an exchange of shares     all three\n  cash               the returns alone: momentum still shows the fall, as with every cash dividend\n\nWhat it cannot see: a misreading both readers made, and an event neither knows of. No call is made, and nothing is joined to a signal.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_second_reading\n",
+  "run": {
+    "repo_commit": "44c7103ebfa5690dca35f632907d596159ce625a",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "tables": {
+    "returns_b_ruled.csv": "ad6a9429fa7e38b64ac65f9e5b7d2c9b3cf61543ff85ac7bb4ac80085eb8e7f7",
+    "returns_b_terms.csv": "373c2e98fb15b4df0ae1a4b0e6edae799ef817ea68ce20a8d8264bb7797f852e",
+    "returns_cc_first_closes.json": "5b3ee814c37b84f30b2362ca9f120cb3ecf630eecad7de91d0b77b767e255a34",
+    "returns_b_first_closes.json": "5e63f228ef6b06416fab3cf34281dc752ba968a3225b3b8b4216e45a0dae7355",
+    "split_list_fixes.csv": "ca6ff77442589765af4cb57ee3eed62ec7f9386fa68a43c3c47ec0e6e5512601",
+    "spin_offs_in_no_list.csv": "fc684784b2fa46993a08fd70917865701d0c7ed5d30f50e4b1d5d9e68c05fd0d",
+    "days_as_ruled.csv": "c82b391d68fe8ee1fa47ab00be668d79ed6aea394cfbaec18caad7d51e170605",
+    "own_terms.csv": "72831d6c84bc1d8a13cfb7383a542fcdca412d67f0fec5b9f197c16b7570ee8f",
+    "own_closes.json": "809ccafcead6d23a1c4de823478d5a73953369056a7b67a2e9dfae251ad07028",
+    "own_days.json": "7c83a39f44cca69ffe9c611c7628cb80bc9da1ca32156eebc3fcc564dad90aab",
+    "returns_second_terms.csv": "af0ac459d544c7822399b3944fe6cca1def97c2854daed1dff97558dff5e92a0",
+    "returns_second_closes.json": "69ab88fe7ed851b411f469316b536be6ca20cc426659fb28aaf96a877243616f"
+  },
+  "ruled_days": 57,
+  "differences": [],
+  "wrong_days": [],
+  "each": [
+    {
+      "key": "AIV",
+      "day": "2019-02-21",
+      "the_lab": {
+        "returns": 1.0180930826523775,
+        "momentum": 1.0088152522208407,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0180930826523775,
+        "momentum": 1.0087487283825025,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "AIV",
+      "day": "2020-11-03",
+      "the_lab": {
+        "returns": 1.0946450809464507,
+        "momentum": 0.8392147698060295,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0946450809464507,
+        "momentum": 0.8393524283935244,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "ASH",
+      "day": "2017-05-15",
+      "the_lab": {
+        "returns": 1.034603371498973,
+        "momentum": 1.034603371498973,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0346033714989733,
+        "momentum": 1.0346033714989733,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "BDX",
+      "day": "2022-04-01",
+      "the_lab": {
+        "returns": 1.0097744360902254,
+        "momentum": 1.0097744360902257,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0097744360902257,
+        "momentum": 1.0097744360902257,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "BIIB",
+      "day": "2017-02-02",
+      "the_lab": {
+        "returns": 1.0178565089282545,
+        "momentum": 1.0178565089282545,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0178565089282545,
+        "momentum": 1.0178565089282545,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "BRBR",
+      "day": "2022-03-11",
+      "the_lab": {
+        "returns": 1.0054864667154353,
+        "momentum": 0.8968544257498171,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0054864667154353,
+        "momentum": 0.8968544257498171,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2016-11-30",
+      "the_lab": {
+        "returns": 1.0048703573931324,
+        "momentum": 1.0008782608695652,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 1.0048101265822786,
+        "momentum": 1.0008782608695654,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2017-11-29",
+      "the_lab": {
+        "returns": 1.0323929299796057,
+        "momentum": 1.0283987656437512,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 1.0323810343343949,
+        "momentum": 1.0283987656437512,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2018-11-29",
+      "the_lab": {
+        "returns": 0.9872641509433958,
+        "momentum": 0.9836225105612554,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 0.9871224165341813,
+        "momentum": 0.9836225105612554,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2019-12-02",
+      "the_lab": {
+        "returns": 0.9994362698261039,
+        "momentum": 0.995487095330449,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 0.9993634865957767,
+        "momentum": 0.9954870953304491,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2020-12-01",
+      "the_lab": {
+        "returns": 1.0089206880803774,
+        "momentum": 1.0047907822922986,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 1.0089206880803776,
+        "momentum": 1.0047907822922983,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2021-12-01",
+      "the_lab": {
+        "returns": 0.9852597519324107,
+        "momentum": 0.9815544412607451,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 0.9852597519324107,
+        "momentum": 0.9815544412607451,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2022-12-01",
+      "the_lab": {
+        "returns": 0.9957805907172994,
+        "momentum": 0.9922584089695674,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 0.9957805907172996,
+        "momentum": 0.9922584089695675,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2023-12-01",
+      "the_lab": {
+        "returns": 1.033926441351889,
+        "momentum": 1.0284061696658098,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 1.0339264413518887,
+        "momentum": 1.0284061696658098,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2024-12-03",
+      "the_lab": {
+        "returns": 0.9904980790340286,
+        "momentum": 0.9868421052631576,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 0.9904980790340284,
+        "momentum": 0.9868421052631579,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CBSH",
+      "day": "2025-12-02",
+      "the_lab": {
+        "returns": 0.9796127247579531,
+        "momentum": 0.9746697247706423,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 0.9796127247579531,
+        "momentum": 0.9746697247706424,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "CHRD",
+      "day": "2022-07-01",
+      "the_lab": {
+        "returns": 1.0248476324425693,
+        "momentum": 0.898479243732018,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.024847632442569,
+        "momentum": 0.898479243732018,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "CHTR",
+      "day": "2016-05-18",
+      "the_lab": {
+        "returns": 1.011133566089693,
+        "momentum": 1.011133566089693,
+        "count": 0.9042
+      },
+      "by_its_kind": {
+        "returns": 1.0111335660896932,
+        "momentum": 1.0111335660896932,
+        "count": 0.9042
+      }
+    },
+    {
+      "key": "CTXS",
+      "day": "2017-02-01",
+      "the_lab": {
+        "returns": 0.9821098960478123,
+        "momentum": 0.9821098960478124,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9821098960478123,
+        "momentum": 0.9821098960478123,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "DPS",
+      "day": "2018-07-10",
+      "the_lab": {
+        "returns": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "the_lab": {
+        "returns": 1.1019513942849328,
+        "momentum": 1.1021188291830495,
+        "count": 0.3333333333333333
+      },
+      "by_its_kind": {
+        "returns": 1.1021188291830493,
+        "momentum": 1.1021188291830493,
+        "count": 0.3333333333333333
+      }
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "the_lab": {
+        "returns": 0.9842123229220003,
+        "momentum": 0.9842123229220003,
+        "count": 0.3333333333333333
+      },
+      "by_its_kind": {
+        "returns": 0.9842123229220003,
+        "momentum": 0.9842123229220003,
+        "count": 0.3333333333333333
+      }
+    },
+    {
+      "key": "FBIN",
+      "day": "2022-12-15",
+      "the_lab": {
+        "returns": 1.0552504038772212,
+        "momentum": 1.0552504038772212,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0552504038772212,
+        "momentum": 1.0552504038772212,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "FNF",
+      "day": "2022-12-01",
+      "the_lab": {
+        "returns": 0.9871367690782955,
+        "momentum": 0.9871367690782954,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9871367690782954,
+        "momentum": 0.9871367690782954,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "GEN",
+      "day": "2020-02-03",
+      "the_lab": {
+        "returns": 1.0256861365235748,
+        "momentum": 0.6034482758620688,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0256861365235748,
+        "momentum": 0.6034482758620688,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "HOT",
+      "day": "2016-05-13",
+      "the_lab": {
+        "returns": 0.993387600445049,
+        "momentum": 0.9933876004450489,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9933876004450489,
+        "momentum": 0.9933876004450489,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "HR",
+      "day": "2022-07-21",
+      "the_lab": {
+        "returns": 1.0057447681575706,
+        "momentum": 0.8396711202466598,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0057447681575709,
+        "momentum": 0.8396711202466598,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "IBM",
+      "day": "2021-11-04",
+      "the_lab": {
+        "returns": 0.9921025721702195,
+        "momentum": 0.9921025721702194,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9921025721702195,
+        "momentum": 0.9921025721702195,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "IP",
+      "day": "2021-10-01",
+      "the_lab": {
+        "returns": 1.006080114449213,
+        "momentum": 1.006080114449213,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.006080114449213,
+        "momentum": 1.006080114449213,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "JCI",
+      "day": "2016-10-31",
+      "the_lab": {
+        "returns": 1.0253884826325412,
+        "momentum": 1.0253884826325412,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0253884826325412,
+        "momentum": 1.0253884826325412,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "JEF",
+      "day": "2023-01-17",
+      "the_lab": {
+        "returns": 0.9887516582168309,
+        "momentum": 0.9887516582168309,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9887516582168308,
+        "momentum": 0.9887516582168308,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "KAR",
+      "day": "2019-06-28",
+      "the_lab": {
+        "returns": 1.027384020618557,
+        "momentum": 1.0273840206185567,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0273840206185567,
+        "momentum": 1.0273840206185567,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "KDP",
+      "day": "2018-07-10",
+      "the_lab": {
+        "returns": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0184376516254245,
+        "momentum": 0.17944363577551353,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "KLXI",
+      "day": "2018-09-17",
+      "the_lab": {
+        "returns": 1.011086956521739,
+        "momentum": 1.011086956521739,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.011086956521739,
+        "momentum": 1.011086956521739,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "LEN",
+      "day": "2017-11-09",
+      "the_lab": {
+        "returns": 1.023353825136612,
+        "momentum": 1.0233538251366119,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0233538251366119,
+        "momentum": 1.0233538251366119,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "MDC",
+      "day": "2016-12-02",
+      "the_lab": {
+        "returns": 1.0049540347293158,
+        "momentum": 1.0049830763444905,
+        "count": 1.05
+      },
+      "by_its_kind": {
+        "returns": 1.0049830763444905,
+        "momentum": 1.0049830763444905,
+        "count": 1.05
+      }
+    },
+    {
+      "key": "MLI",
+      "day": "2017-03-10",
+      "the_lab": {
+        "returns": 1.057796044181865,
+        "momentum": 0.852255214219665,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0577960441818648,
+        "momentum": 0.8522989982019008,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "MRK",
+      "day": "2021-06-03",
+      "the_lab": {
+        "returns": 1.022933965994464,
+        "momentum": 1.022933965994464,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.022933965994464,
+        "momentum": 1.022933965994464,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "O",
+      "day": "2021-11-15",
+      "the_lab": {
+        "returns": 1.0072862249106407,
+        "momentum": 1.0072862249106407,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0072862249106407,
+        "momentum": 1.0072862249106407,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "PFE",
+      "day": "2020-11-17",
+      "the_lab": {
+        "returns": 1.0197549118671312,
+        "momentum": 1.0197549118671312,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.019754911867131,
+        "momentum": 1.019754911867131,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "PNR",
+      "day": "2018-05-01",
+      "the_lab": {
+        "returns": 1.0038644470868014,
+        "momentum": 1.0038644470868012,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0038644470868012,
+        "momentum": 1.0038644470868012,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "SNX",
+      "day": "2020-12-01",
+      "the_lab": {
+        "returns": 1.1291871998003868,
+        "momentum": 1.1291871998003866,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.1291871998003866,
+        "momentum": 1.1291871998003866,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "SPWR",
+      "day": "2020-08-27",
+      "the_lab": {
+        "returns": 0.985315712187959,
+        "momentum": 0.9853284563606574,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9853157121879589,
+        "momentum": 0.9853157121879589,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "TNL",
+      "day": "2018-06-01",
+      "the_lab": {
+        "returns": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "TR",
+      "day": "2016-03-04",
+      "the_lab": {
+        "returns": 1.015818253343824,
+        "momentum": 1.0133382352941176,
+        "count": 1.03
+      },
+      "by_its_kind": {
+        "returns": 1.0160277204364496,
+        "momentum": 1.0133382352941178,
+        "count": 1.03
+      }
+    },
+    {
+      "key": "TR",
+      "day": "2017-03-03",
+      "the_lab": {
+        "returns": 0.9907684597393919,
+        "momentum": 0.9884363177805798,
+        "count": 1.03
+      },
+      "by_its_kind": {
+        "returns": 0.9906850353892822,
+        "momentum": 0.98843631778058,
+        "count": 1.03
+      }
+    },
+    {
+      "key": "TR",
+      "day": "2018-03-05",
+      "the_lab": {
+        "returns": 0.9808953488372092,
+        "momentum": 0.9782717872968981,
+        "count": 1.03
+      },
+      "by_its_kind": {
+        "returns": 0.980879739336493,
+        "momentum": 0.978271787296898,
+        "count": 1.03
+      }
+    },
+    {
+      "key": "TR",
+      "day": "2019-03-04",
+      "the_lab": {
+        "returns": 1.014513986013986,
+        "momentum": 1.0122270153680237,
+        "count": 1.03
+      },
+      "by_its_kind": {
+        "returns": 1.0146891891891892,
+        "momentum": 1.0122270153680237,
+        "count": 1.03
+      }
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "the_lab": {
+        "returns": 1.0035705249116416,
+        "momentum": 1.00350836949783,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0035083694978302,
+        "momentum": 1.0035083694978302,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "VC",
+      "day": "2016-01-25",
+      "the_lab": {
+        "returns": 1.0229762481822586,
+        "momentum": 0.6022297624818226,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0229762481822589,
+        "momentum": 0.6022297624818226,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "VYX",
+      "day": "2023-10-17",
+      "the_lab": {
+        "returns": 0.9915066469719351,
+        "momentum": 0.9915066469719351,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9915066469719351,
+        "momentum": 0.9915066469719351,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "WTW",
+      "day": "2021-12-30",
+      "the_lab": {
+        "returns": 0.9978538063375836,
+        "momentum": 0.9945057249507193,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9978538063375837,
+        "momentum": 0.9945057249507193,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "WYN",
+      "day": "2018-06-01",
+      "the_lab": {
+        "returns": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.015400221320546,
+        "momentum": 1.015400221320546,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "XPO",
+      "day": "2021-08-02",
+      "the_lab": {
+        "returns": 1.0600620087965966,
+        "momentum": 1.0600620087965966,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0600620087965968,
+        "momentum": 1.0600620087965968,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "YUM",
+      "day": "2016-11-01",
+      "the_lab": {
+        "returns": 1.0069541029207232,
+        "momentum": 1.0069541029207232,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 1.0069541029207232,
+        "momentum": 1.0069541029207232,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "ZBH",
+      "day": "2022-03-01",
+      "the_lab": {
+        "returns": 0.9960924600990645,
+        "momentum": 0.9960924600990644,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9960924600990644,
+        "momentum": 0.9960924600990644,
+        "count": 1.0
+      }
+    },
+    {
+      "key": "ZD",
+      "day": "2021-10-08",
+      "the_lab": {
+        "returns": 0.9502006907495565,
+        "momentum": 0.9502006907495565,
+        "count": 1.0
+      },
+      "by_its_kind": {
+        "returns": 0.9502006907495565,
+        "momentum": 0.9502006907495565,
+        "count": 1.0
+      }
+    }
+  ]
+}

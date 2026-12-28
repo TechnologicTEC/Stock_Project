@@ -17,7 +17,8 @@ own with a result of its own, so the four can run beside each other.
              filing that shows the lab's figure is right. A row opens exactly the months it says. THE MONTHS KNOWN TO BE WRONG (the owner's rulings I and J, 26 Dec 2026;
              market_caps_known_wrong.csv, 76 of eight names) are listed under a heading of their own, and never as read and right. They are listed on the sixth build alone, told
              by its hashes, where each must hold the very count that was listed. On any other table each must be what ruling J makes it, the balance sheet's count or blank,
-             and one that is still wrong fails the check; CZR's one month is left as it is and stays listed.
+             and one that is still wrong fails the check; CZR's one month is left as it is and stays listed. So must the 6 months ruling O put right
+             (market_caps_known_wrong_by_o.csv, Genworth and Dollar Tree; added 28 Dec 2026), which the average alone does not flag.
              PASSES where no flagged month is left beside those listed, every row fits, every known month is as it must be, and the plants are seen
   close      the close beside another pull of the same day (raw/alpaca/raw_and_split, Phase 0's, from 10 Nov 2020). PASSES where no close is more than 0.1%
              off. A name or a day with nothing beside it is counted, not passed
@@ -66,7 +67,7 @@ AVERAGE_READ, FILINGS_READ = HERE / "market_caps_average_read.csv", HERE / "mark
 MONTHS_OF_A_ROW = ("index", "key", "cik", "first_as_of", "last_as_of", "months")
 SHOWN_BY = ("cause", "form", "filed", "accession", "evidence")
 AVERAGE_FIELDS, FILINGS_FIELDS = (*MONTHS_OF_A_ROW, "ratio_from", "ratio_to", *SHOWN_BY), (*MONTHS_OF_A_ROW, *SHOWN_BY)
-KNOWN_WRONG = HERE / "market_caps_known_wrong.csv"
+KNOWN_WRONG, KNOWN_BY_O = HERE / "market_caps_known_wrong.csv", HERE / "market_caps_known_wrong_by_o.csv"
 KNOWN_FIELDS = (*MONTHS_OF_A_ROW, "wrong_count", "seventh_build", "form", "filed", "accession", "what_is_wrong")
 BLANK, AS_IT_IS, SAME_COUNT = "blank", "as it is", 0.001
 SIXTH_BUILD = {"sp500": "dc8c674437e1bcf93e27d3d84045d232c9ce79a3b74249b35246346c5eea3980", "sp400": "7612f111958fa9437194f209790bb24de28f2e9fbb6b32ee55596a02f6d1a797"}
@@ -378,7 +379,8 @@ def average(ending: str) -> tuple[bool, dict]:
         scale = [month for month in outside if another_scale(month)]
         flagged = [month for month in outside if not another_scale(month)]
         left, misfits = let_through(flagged, rows)
-        listed, not_as_ruled = known_wrong(places, read_rows(KNOWN_WRONG, KNOWN_FIELDS), sixth=is_the_sixth(hashes))
+        by_o = [] if is_the_sixth(hashes) else read_rows(KNOWN_BY_O, KNOWN_FIELDS)
+        listed, not_as_ruled = known_wrong(places, read_rows(KNOWN_WRONG, KNOWN_FIELDS) + by_o, sixth=is_the_sixth(hashes))
         known, not_read = {(one["index"], one["key"], one["as_of"]) for one in listed}, {id(one) for one in left}
         let = [one for one in flagged if id(one) not in not_read]
         left = [one for one in left if (one["index"], one["key"], one["as_of"]) not in known]

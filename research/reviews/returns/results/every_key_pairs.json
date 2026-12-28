@@ -1,0 +1,77 @@
+{
+  "what_it_is": "\nTHE REVIEW OF THE RETURNS FIXES, STEP 4: every key and day, compared by the reviewer's own code. No call, no return of a hold: each figure is a level on two days.\n\n  same <a> <b>      two files of (key, day, returns, momentum, count) held to each other value for value: the rows on one side only, and every row in which any of\n                    the three figures differs AT ALL (not only by more than one part in a billion), with the largest difference. A blank on both sides is the same\n  changed           returns_part_b_before against returns_part_b_after in the data folder's scratch: every row that differs at all, held to returns_b_ruled.csv; the\n                    rows that differ by less than one part in a billion are counted apart, since the lab's own comparison passes them over\n  plain             with no code of the lab's: for every key, the day in `before` against the ratio of the closes of the fully adjusted price file as the pull wrote\n                    it. A key with no ruling and one file must agree on every day\n  pairs             in `after`, every day on which a share count is scaled, beside what momentum's closes and the closes as traded do that day: a split in the\n                    count and not in the price, or the reverse\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.returns.every_key same|changed|plain|pairs ...\n",
+  "days_a_share_count_is_scaled": 177,
+  "of_them_with_the_same_factor_in_momentums_price_within_2_percent": 167,
+  "the_others": [
+    {
+      "key": "AA",
+      "day": "2016-10-06",
+      "count": 0.3333333333333333,
+      "in_momentums_price": null,
+      "the_same": false
+    },
+    {
+      "key": "DD",
+      "day": "2019-06-03",
+      "count": 0.3333333333333333,
+      "in_momentums_price": 0.44200613228208496,
+      "the_same": false
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-06-03",
+      "count": 0.3333333333333333,
+      "in_momentums_price": 0.442006132282085,
+      "the_same": false
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "count": 0.3333333333333333,
+      "in_momentums_price": 0.5456825171516442,
+      "the_same": false
+    },
+    {
+      "key": "EW",
+      "day": "2015-12-11",
+      "count": 2.0,
+      "in_momentums_price": null,
+      "the_same": false
+    },
+    {
+      "key": "GPN",
+      "day": "2015-11-02",
+      "count": 2.0,
+      "in_momentums_price": null,
+      "the_same": false
+    },
+    {
+      "key": "HLT",
+      "day": "2017-01-04",
+      "count": 0.3333333333333333,
+      "in_momentums_price": 0.481068187259989,
+      "the_same": false
+    },
+    {
+      "key": "ROST",
+      "day": "2015-06-11",
+      "count": 2.0,
+      "in_momentums_price": null,
+      "the_same": false
+    },
+    {
+      "key": "RRD",
+      "day": "2016-10-03",
+      "count": 0.3333333333333333,
+      "in_momentums_price": 0.6041229175416493,
+      "the_same": false
+    },
+    {
+      "key": "VAL",
+      "day": "2019-04-11",
+      "count": 0.25,
+      "in_momentums_price": 1.0308564231738035,
+      "the_same": false
+    }
+  ]
+}

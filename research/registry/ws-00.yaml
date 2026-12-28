@@ -2291,3 +2291,13 @@ phase_3_list:
     No code reads a Tier B entry's reason, registered before its run, for
     the S&P 400 (PROGRAM.md Section 6.4); it is read when an entry is put
     up for promotion.
+  thirteen_spin_offs_at_the_vendors_own_amount: >
+    Added 26 Dec 2026. The owner, 26 Dec 2026 (report 02d, ruling V): "The 13
+    from June 2024 on go on the Phase 3 list, to be settled before the
+    lockbox is opened." The lab's prices carry each at Alpaca's own amount,
+    and not at the engine's factor from cited terms and a first close.
+    ILMN 25 June 2024, MDU 1 November 2024, BERY 5 November 2024, LEN 21
+    January 2025, HON 30 October 2025, DD 3 November 2025 (DWDP too, the same
+    company), FNF 17 December 2025, CMCSA 5 January 2026, APTV 1 April 2026,
+    HON 29 June 2026, SPGI 1 July 2026, REZI 4 August 2026 and SKYD 14 October
+    2026 (research/workstreams/phase_2/results/returns_opposite.json).

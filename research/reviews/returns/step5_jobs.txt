@@ -1,0 +1,19 @@
+# Step 5, the second look: the reports whose words under item 2.01 the first search (sample.py read) did not show. label ;; accession ;; pattern
+VSCO22 ;; 0001193125-23-000224 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+K18 ;; 0001628280-18-013136 ;; Item\s+\d\.\d\d[^.]{0,90} ;; (acquisition|divestiture|disposition|sale of)[^.]{0,220}
+CYTK ;; 0001171843-22-000144 ;; Revenue Participation Right Purchase Agreement[^.]{0,260}
+NEOG ;; 0001140361-22-032001 ;; (completed|consummated|closed)[^.]{0,80}(acquisition|merger|sale|purchase|separation|spin-off|divestiture|transactions)[^.]{0,220}
+IESC ;; 0001493152-26-045939 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+GRMN ;; 0000950170-25-060551 ;; Item\s+\d\.\d\d[^.]{0,90} ;; (acquisition|divestiture|disposition|sale of)[^.]{0,220}
+CDE ;; 0001140361-25-004511 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|arrangement|divestiture)[^.]{0,200}
+RGEN ;; 0001193125-26-415015 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+CIVI ;; 0001104659-21-045679 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+VRT ;; 0001193125-21-315408 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+DRI ;; 0001193125-23-166574 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+FOXF ;; 0001424929-16-000094 ;; Item\s+\d\.\d\d[^.]{0,90} ;; (acquisition|divestiture|disposition|sale of)[^.]{0,220}
+TDC ;; 0000816761-21-000004 ;; Item\s+\d\.\d\d[^.]{0,90} ;; (acquisition|divestiture|disposition|sale of)[^.]{0,220}
+AVGO ;; 0001193125-16-446865 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture|transactions)[^.]{0,220} ;; converted into[^.]{0,200}
+KAR22 ;; 0001395942-22-000035 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+MSI ;; 0001193125-18-098438 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}
+MGM ;; 0001193125-21-285510 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture|transaction)[^.]{0,200}
+CACI ;; 0001564590-16-012268 ;; (completed|consummated|closed)[^.]{0,60}(acquisition|merger|sale|purchase|separation|spin-off|divestiture)[^.]{0,200}

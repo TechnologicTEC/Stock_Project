@@ -1,0 +1,65 @@
+key,day,group,class,what,symbol,rate,size_way,evidence,sec_calls,alpaca_close
+YUM,2016-11-01,missing,confirmed,Yum China handed out,YUMC,1,step,returns_said.csv,0,YUMC
+CTXS,2017-02-01,missing,confirmed,the GoTo business handed out and merged into LogMeIn the same day,LOGM,0.171844291,close,returns_said.csv,0,
+ASH,2017-05-15,missing,confirmed,Valvoline handed out,VVV,2.745338,close,returns_said.csv,0,
+PNR,2018-05-01,missing,confirmed,nVent handed out,NVT,1,close,returns_said.csv,0,
+WYN,2018-06-01,missing,likely,Wyndham Hotels handed out,WH,1,close,"tag, item 2.01, Form 10-12B, the fall. The approved 8-K is of another deal. 0001104659-18-037818 (4 Jun 2018) should give the terms; the rate is general knowledge",1,
+TNL,2018-06-01,missing,likely,Wyndham Hotels handed out (WYN's later key),WH,1,close,The same as WYN's,0,
+DWDP,2019-06-03,missing,confirmed,Corteva handed out with a one-for-three reverse split; ruled under DD,CTVA,0.333333333,close,returns_said.csv,0,
+KAR,2019-06-28,missing,confirmed,IAA handed out,IAA,1,close,returns_said.csv,0,
+SNX,2020-12-01,missing,confirmed,Concentrix handed out,CNXC,1,close,returns_said.csv,0,
+XPO,2021-08-02,missing,confirmed,GXO handed out,GXO,1,close,returns_said.csv,0,
+ZD,2021-10-08,missing,confirmed,Consensus handed out (80% of it),CCSI,0.333333333,step,returns_said.csv,0,CCSI
+ENOV,2022-04-05,missing,confirmed,ESAB handed out (90% of it); the reverse split the same day is carried,ESAB,0.333333333,close,returns_said.csv,0,
+VYX,2023-10-17,missing,confirmed,NCR Atleos handed out,NATL,0.5,step,returns_said.csv,0,NATL
+HOT,2016-05-13,missing,likely,the Vistana business handed out and merged into ILG,ILG,,step,"tag, item 2.01 (0001104659-16-121436), the fall",1,
+JCI,2016-10-31,missing,likely,Adient handed out,ADNT,0.1,close,"0001104659-16-143835 gives the rate and the day as expected; item 2.01, Form 10-12B, the fall",1,
+BIIB,2017-02-02,missing,likely,Bioverativ handed out,BIVV,0.5,close,"tag, item 2.01 (0000875045-17-000007), Form 10-12B, the fall. The rate is general knowledge",1,
+KLXI,2018-09-17,missing,likely,KLX Energy Services handed out,KLXE,,step,"item 2.01 (0001104659-18-057602), Form 10-12B, the fall",1,KLXE
+ALV,2018-07-02,missing,likely,Veoneer handed out,VNE,,step,"tag, Form 10-12B, the fall",1,VNE
+ENSG,2019-10-01,missing,likely,Pennant handed out,PNTG,,step,"item 2.01, Form 10-12B, the fall",1,PNTG
+SPWR,2020-08-27,missing,likely,Maxeon handed out,MAXN,0.125,step,"tag, item 2.01, Alpaca's typed list, the fall",1,MAXN
+PFE,2020-11-17,missing,likely,the Upjohn business handed out and merged into Viatris,VTRS,0.124079,close,"tag, item 2.01, Alpaca's typed list, the fall",1,
+MRK,2021-06-03,missing,likely,Organon handed out,OGN,0.1,close,"tag, item 2.01, Form 10-12B, the fall. The rate is general knowledge",1,
+IP,2021-10-01,missing,likely,Sylvamo handed out,SLVM,0.090909091,step,"tag, Form 10-12B, Alpaca's typed list, the fall",1,SLVM
+IBM,2021-11-04,missing,likely,Kyndryl handed out,KD,0.2,close,"tag, item 2.01, Form 10-12B, the fall. The rate is general knowledge",1,
+O,2021-11-15,missing,likely,Orion Office handed out,ONL,0.1,step,"tag, Form 10-12B, Alpaca's typed list, the fall",1,ONL
+ZBH,2022-03-01,missing,likely,ZimVie handed out,ZIMV,0.1,step,"tag, item 2.01, Form 10-12B, Alpaca's typed list. The fall is 0.8%: the size cannot be told from the day's noise",1,ZIMV
+BDX,2022-04-01,missing,likely,Embecta handed out,EMBC,0.2,step,"tag, Form 10-12B, Alpaca's typed list, the fall",1,EMBC
+LGND,2022-11-02,missing,likely,OmniAb handed out and merged the same day,OABI,4.90007,step,"item 2.01, Alpaca's typed list, the fall",1,OABI
+FNF,2022-12-01,missing,likely,F&G handed out (15% of it),FG,0.068,step,"Form 10-12B, Alpaca's typed list, the fall",1,FG
+FBIN,2022-12-15,missing,likely,MasterBrand handed out,MBC,1,step,"item 2.01, Form 10-12B, Alpaca's typed list, the fall",1,MBC
+JEF,2023-01-17,missing,likely,Vitesse Energy handed out,VTS,0.117668,step,"Form 10-12B, Alpaca's typed list, the fall",1,VTS
+GME,2025-10-03,missing,likely,warrants handed out,GME.WS,0.1,step,"Alpaca's typed list, the fall. The size holds the day's own news",1,GME.WS
+XRX,2026-02-09,missing,likely,warrants handed out,XRXDW,0.5,step,"Alpaca's typed list, the fall. The size holds the day's own news",1,XRXDW
+CHTR,2016-05-18,missing,confirmed,each old share exchanged for 0.9042 of a new one,,0.9042,ratio,"Four averages filed again at 0.9042 times; the item 2.01 report of that day (0001193125-16-596195) is not on disk",1,
+CBSH,2016-11-30,missing,confirmed,5% stock dividend,,1.05,ratio,Its dividends a share of the years before are filed again at 1/1.05,0,
+CBSH,2017-11-29,missing,confirmed,5% stock dividend,,1.05,ratio,Its dividends a share of the years before are filed again at 1/1.05,0,
+CBSH,2018-11-29,missing,confirmed,5% stock dividend,,1.05,ratio,Its dividends a share of the years before are filed again at 1/1.05,0,
+CBSH,2019-12-02,missing,confirmed,5% stock dividend,,1.05,ratio,Its dividends a share of the years before are filed again at 1/1.05,0,
+CBSH,2020-12-01,another amount,confirmed,5% stock dividend; carried as $1.05 in cash,,1.05,ratio,Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05,0,
+CBSH,2021-12-01,another amount,confirmed,5% stock dividend; carried as $1.05 in cash,,1.05,ratio,Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05,0,
+CBSH,2022-12-01,another amount,confirmed,5% stock dividend; carried as $1.05 in cash,,1.05,ratio,Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05,0,
+CBSH,2023-12-01,another amount,confirmed,5% stock dividend; carried as $1.05 in cash,,1.05,ratio,Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05,0,
+CBSH,2024-12-03,another amount,confirmed,5% stock dividend; carried as $1.05 in cash,,1.05,ratio,Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05,0,
+CBSH,2025-12-02,another amount,confirmed,5% stock dividend; carried as $1.05 in cash,,1.05,ratio,Filed again at 1/1.05; Alpaca's typed list has 1.05 and its cash list has $1.05,0,
+TR,2016-03-04,missing,confirmed,3% stock dividend,,1.03,ratio,Its averages are filed again at 1.03 times,0,
+TR,2017-03-03,missing,confirmed,3% stock dividend,,1.03,ratio,Its averages are filed again at 1.03 times,0,
+TR,2018-03-05,missing,confirmed,3% stock dividend,,1.03,ratio,Its averages are filed again at 1.03 times,0,
+TR,2019-03-04,missing,confirmed,3% stock dividend,,1.03,ratio,Its averages are filed again at 1.03 times,0,
+TR,2026-03-05,missing,confirmed,3% stock dividend,,1.03,ratio,returns_said.csv; Alpaca's typed list,0,
+MDC,2016-12-02,missing,confirmed,5% stock dividend,,1.05,ratio,Twelve averages filed again at 1.05 times; the day is the largest fall in that time and in no list,1,
+MDC,2017-12-04,missing,confirmed,8% stock dividend,,1.08,ratio,Twelve averages filed again at 1.08 times; the day is from the price,1,
+MDC,2019-02-13,missing,confirmed,8% stock dividend,,1.08,ratio,Twelve averages filed again at 1.08 times; the day is from the price,1,
+MDC,2021-03-02,another amount,confirmed,8% stock dividend; carried as $1.08 in cash,,1.08,ratio,Twelve averages filed again at 1.08 times; Alpaca's typed list,0,
+LEN,2017-11-09,missing,likely,one class B share for each 50 shares held,LEN.B,0.02,shares,"Eight averages filed again at 1.02006 times, between 10 Oct 2017 and 6 Jul 2018. That it was class B, and the day, are general knowledge. Class B trades lower, so it is worth under 2%",1,LEN.B
+AIV,2019-02-21,missing,confirmed,"a special dividend, part cash and part shares, on the day of a reverse split that is carried",,1.93,cash,"returns_said.csv. The first day without it is general knowledge: no list has the dividend",1,
+PK,2017-01-17,missing,likely,"a special dividend, part cash and part shares",,2.79,cash,"the tag DividendsStock ($441 million in the quarter) and the fall. The amount is general knowledge",1,
+BRBR,2022-03-11,missing,confirmed,each old share became one new one and $2.97 in cash,,2.97,cash,returns_said.csv,0,
+HR,2022-07-21,another amount,confirmed,a special dividend of $4.82 taken out twice,,4.82,cash,Alpaca's cash list has it once; the series carries $9.65,0,
+WTW,2021-12-30,did not happen,likely,something of $9.23 taken out beside a dividend of $0.80,,0,cash,No list and no filed dividend has it and the close did not fall,0,
+CHRD,2022-07-01,another amount,likely,a special dividend of $15.00 carried as $16.70,,15,cash,Alpaca's cash list has $15.00,1,
+TT,2020-03-02,another amount,confirmed,"the Industrial segment handed out and merged; left as it is by a ruling of 8 Dec 2026, since no filing read gives the whole rate",IR,0.8824,close,"A close of $32.80 at 0.8824 a share makes the holder's day +0.4% and the lab's is -11.4%. If the 0.8824 is not for each parent share, this is wrong",1,
+OXY,2020-08-03,missing,cannot be said,warrants handed out,OXY.WS,0.125,step,General knowledge alone,1,OXY.WS
+HLS,2022-07-01,other key,confirmed,Enhabit; ruled under EHC,EHAB,0.5,close,The ruling on EHC (spin_offs_in_no_list.csv),0,
+OAS,2022-07-01,other key,confirmed,a special dividend of $15.00; listed under CHRD,,15,cash,Alpaca's cash list under CHRD; two more of $3.00 and $2.94 in March and May 2022,0,

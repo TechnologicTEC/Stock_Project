@@ -1,0 +1,176 @@
+{
+  "what_it_is": "\nHOW MANY MEMBER HOLDS PART B OF THE RETURNS CHANGED, AND BY HOW MUCH (26 Dec 2026). A hold is a member month's, entered on its entry day, for 21, 63, 126 and 252 trading\ndays. It changes where a day put right lies after the entry and on or before the exit.\n\nBY HOW MUCH is read from the two sides saved by returns_b_every_key: the lab's day after over the lab's day before, multiplied over the days a hold crosses. It is how much\nmore, or less, the hold is worth at its end for each dollar it was said to be worth. NO RETURN OF A HOLD IS WORKED OUT, and nothing is joined to a signal. Entries from June\n2024 on, inside the lockbox, are counted and given no size. Beside them: the member months, to May 2024, whose momentum (closes 252 to 21 days back) reads across such a day.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_b_holds\n",
+  "run": {
+    "repo_commit": "12613bc9ebd424e46c5908aade6c4b1abcf2a05c",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "days_put_right": 54,
+  "keys": 41,
+  "last_entry_with_a_size": "2024-05-31",
+  "sp500": {
+    "names": 19,
+    "to_may_2024": {
+      "21": {
+        "holds": 18,
+        "worth_more": 14,
+        "worth_less": 4,
+        "median": 0.0708,
+        "largest": 0.5071,
+        "by_size": {
+          "over 1%": 18,
+          "over 5%": 11,
+          "over 10%": 6,
+          "over 25%": 3
+        },
+        "of_all_member_holds": 50953
+      },
+      "63": {
+        "holds": 56,
+        "worth_more": 42,
+        "worth_less": 14,
+        "median": 0.0564,
+        "largest": 1.2606,
+        "by_size": {
+          "over 1%": 56,
+          "over 5%": 32,
+          "over 10%": 20,
+          "over 25%": 12
+        },
+        "of_all_member_holds": 50953
+      },
+      "126": {
+        "holds": 116,
+        "worth_more": 87,
+        "worth_less": 29,
+        "median": 0.0564,
+        "largest": 1.2606,
+        "by_size": {
+          "over 1%": 116,
+          "over 5%": 69,
+          "over 10%": 45,
+          "over 25%": 28
+        },
+        "of_all_member_holds": 50953
+      },
+      "252": {
+        "holds": 233,
+        "worth_more": 173,
+        "worth_less": 60,
+        "median": 0.0564,
+        "largest": 1.2606,
+        "by_size": {
+          "over 1%": 233,
+          "over 5%": 139,
+          "over 10%": 91,
+          "over 25%": 57
+        },
+        "of_all_member_holds": 50953
+      }
+    },
+    "entered_from_june_2024": {
+      "21": 0,
+      "63": 0,
+      "126": 0,
+      "252": 0
+    },
+    "momentum_member_months": {
+      "holds": 143,
+      "worth_more": 135,
+      "worth_less": 8,
+      "median": 0.0851,
+      "largest": 0.5069,
+      "by_size": {
+        "over 1%": 143,
+        "over 5%": 98,
+        "over 10%": 57,
+        "over 25%": 34
+      }
+    }
+  },
+  "sp400": {
+    "names": 11,
+    "to_may_2024": {
+      "21": {
+        "holds": 23,
+        "worth_more": 23,
+        "worth_less": 0,
+        "median": 0.0442,
+        "largest": 1.3811,
+        "by_size": {
+          "over 1%": 23,
+          "over 5%": 10,
+          "over 10%": 7,
+          "over 25%": 5
+        },
+        "of_all_member_holds": 40400
+      },
+      "63": {
+        "holds": 63,
+        "worth_more": 63,
+        "worth_less": 0,
+        "median": 0.05,
+        "largest": 1.3811,
+        "by_size": {
+          "over 1%": 63,
+          "over 5%": 30,
+          "over 10%": 21,
+          "over 25%": 15
+        },
+        "of_all_member_holds": 40400
+      },
+      "126": {
+        "holds": 113,
+        "worth_more": 113,
+        "worth_less": 0,
+        "median": 0.05,
+        "largest": 1.3811,
+        "by_size": {
+          "over 1%": 113,
+          "over 5%": 57,
+          "over 10%": 41,
+          "over 25%": 29
+        },
+        "of_all_member_holds": 40400
+      },
+      "252": {
+        "holds": 241,
+        "worth_more": 241,
+        "worth_less": 0,
+        "median": 0.05,
+        "largest": 1.3811,
+        "by_size": {
+          "over 1%": 241,
+          "over 5%": 125,
+          "over 10%": 84,
+          "over 25%": 60
+        },
+        "of_all_member_holds": 40400
+      }
+    },
+    "entered_from_june_2024": {
+      "21": 4,
+      "63": 6,
+      "126": 12,
+      "252": 18
+    },
+    "momentum_member_months": {
+      "holds": 231,
+      "worth_more": 231,
+      "worth_less": 0,
+      "median": 0.05,
+      "largest": 1.5512,
+      "by_size": {
+        "over 1%": 231,
+        "over 5%": 151,
+        "over 10%": 90,
+        "over 25%": 68
+      }
+    }
+  }
+}

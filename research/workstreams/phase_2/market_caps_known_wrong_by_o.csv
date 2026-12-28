@@ -1,0 +1,3 @@
+index,key,cik,first_as_of,last_as_of,months,wrong_count,seventh_build,form,filed,accession,what_is_wrong
+sp400,GNW,0001276520,2020-08-31,2020-10-30,3,594010907,506000000,10-Q,2020-08-05,0001193125-20-210759,Ruling O: the cover gives the shares issued. The balance sheet of the same report has 506000000 on 30 Jun 2020
+sp500,DLTR,0000935703,2016-03-31,2016-05-31,3,205759864,234968078,10-K,2016-03-28,0000935703-16-000127,Ruling O: the covers beside it are 235 to 236 million. The balance sheet of the same report has 234968078 on 30 Jan 2016

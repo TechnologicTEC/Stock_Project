@@ -1,0 +1,208 @@
+{
+  "what_it_is": "\nTHE SIX FAULTS THE REVIEW PLANTED AND NO CHECK SAW (research/reviews/returns/results/plants.json, `missed`), PLANTED AGAIN AND PUT TO THE STANDING SECOND READING (the owner, 27\nDec 2026: \"in copies only. Each must now be seen, with an honest control passing beside each\"). Each is planted by the review's own code (plants.copies), in COPIES of the\nlab's tables in a folder that is thrown away. Both layers of returns_second_reading.py are asked: the tables, and the lab's days on the price files, read through the copies.\n\nTHE CONTROL beside each: the same tables copied the same way with nothing planted, and the lab's doors made to read those copies. It must say nothing of the key. A check that\nrefuses every copy proves nothing.\n\nNo call is made. A plant not seen by both layers, or a control that does not pass, stops the script with no result.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_second_reading_plants\n",
+  "run": {
+    "repo_commit": "2abe3d61e0a969ee6af2ad9241014fe532867187",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "plants": [
+    {
+      "plant": "a wrong ratio, far off (ZD, one for one): in the terms and the factor",
+      "key": "ZD",
+      "control": {
+        "the_tables": [],
+        "the_labs_days": [],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "planted": {
+        "the_tables": [
+          "ZD 2021-10-08: what is handed out for one old share 1.000000 and the second reading 0.333333",
+          "ZD 2021-10-08: momentum 1.253010 and the second reading 0.950201"
+        ],
+        "the_labs_days": [
+          "ZD 2021-10-08: returns 1.25301 where its kind gives 0.95020",
+          "ZD 2021-10-08: momentum 1.25301 where its kind gives 0.95020"
+        ],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "the_control_passes": true,
+      "seen_in": [
+        "the_tables",
+        "the_labs_days"
+      ],
+      "says_nothing_new_of_other_keys": true
+    },
+    {
+      "plant": "a wrong ratio, near (JCI, one for eleven): in the terms and the factor",
+      "key": "JCI",
+      "control": {
+        "the_tables": [],
+        "the_labs_days": [],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "planted": {
+        "the_tables": [
+          "JCI 2016-10-31: what is handed out for one old share 0.090909 and the second reading 0.1",
+          "JCI 2016-10-31: momentum 1.015934 and the second reading 1.025388"
+        ],
+        "the_labs_days": [
+          "JCI 2016-10-31: returns 1.01593 where its kind gives 1.02539",
+          "JCI 2016-10-31: momentum 1.01593 where its kind gives 1.02539"
+        ],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "the_control_passes": true,
+      "seen_in": [
+        "the_tables",
+        "the_labs_days"
+      ],
+      "says_nothing_new_of_other_keys": true
+    },
+    {
+      "plant": "a wrong company's close, far off (KAR's own for IAA's)",
+      "key": "KAR",
+      "control": {
+        "the_tables": [],
+        "the_labs_days": [],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "planted": {
+        "the_tables": [
+          "KAR 2019-06-28: the close of the company handed out 25.000000 and the second reading 38.78",
+          "KAR 2019-06-28: momentum 0.805412 and the second reading 1.027384"
+        ],
+        "the_labs_days": [
+          "KAR 2019-06-28: returns 0.80541 where its kind gives 1.02738",
+          "KAR 2019-06-28: momentum 0.80541 where its kind gives 1.02738"
+        ],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "the_control_passes": true,
+      "seen_in": [
+        "the_tables",
+        "the_labs_days"
+      ],
+      "says_nothing_new_of_other_keys": true
+    },
+    {
+      "plant": "a wrong company's close, near (4 dollars under Embecta's)",
+      "key": "BDX",
+      "control": {
+        "the_tables": [],
+        "the_labs_days": [],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "planted": {
+        "the_tables": [
+          "BDX 2022-04-01: the close of the company handed out 26.500000 and the second reading 30.5",
+          "BDX 2022-04-01: momentum 1.006767 and the second reading 1.009774"
+        ],
+        "the_labs_days": [
+          "BDX 2022-04-01: returns 1.00677 where its kind gives 1.00977",
+          "BDX 2022-04-01: momentum 1.00677 where its kind gives 1.00977"
+        ],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "the_control_passes": true,
+      "seen_in": [
+        "the_tables",
+        "the_labs_days"
+      ],
+      "says_nothing_new_of_other_keys": true
+    },
+    {
+      "plant": "a stock dividend in the returns alone: new shares in the table of days as ruled and no split row",
+      "key": "CBSH",
+      "control": {
+        "the_tables": [],
+        "the_labs_days": [],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "planted": {
+        "the_tables": [
+          "CBSH 2016-11-30: the returns 1.004791 and the second reading 1.00481",
+          "CBSH 2016-11-30: momentum 0.953217 and the second reading 1.000878",
+          "CBSH 2016-11-30: the share count 1.000000 and the second reading 1.05"
+        ],
+        "the_labs_days": [
+          "CBSH 2016-11-30: momentum 0.95322 where its kind gives 1.00088",
+          "CBSH 2016-11-30: count 1.00000 where its kind gives 1.05000"
+        ],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "the_control_passes": true,
+      "seen_in": [
+        "the_tables",
+        "the_labs_days"
+      ],
+      "says_nothing_new_of_other_keys": true
+    },
+    {
+      "plant": "the wrong day: a row made on the wrong day, with that day's step and both closes of that day, in every table",
+      "key": "PNR",
+      "control": {
+        "the_tables": [],
+        "the_labs_days": [],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "planted": {
+        "the_tables": [
+          "PNR 2018-05-01: read a second time, and not ruled on that day",
+          "PNR 2018-05-02: ruled, and nobody read it a second time"
+        ],
+        "the_labs_days": [
+          "PNR 2018-05-01: returns 0.66610 where its kind gives 1.00386",
+          "PNR 2018-05-01: momentum 0.66617 where its kind gives 1.00386"
+        ],
+        "lines_of_other_keys": [
+          "AIV 2019-02-21: momentum 1.008749 and the second reading 0.978238",
+          "AIV 2019-02-21: the share count 1.000000 and the second reading 0.969753"
+        ]
+      },
+      "the_control_passes": true,
+      "seen_in": [
+        "the_tables",
+        "the_labs_days"
+      ],
+      "says_nothing_new_of_other_keys": true
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "run": {
+    "repo_commit": "5518bb888807f8c9ba75baa8a366f921281e3e5b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "commit": "5518bb888807f8c9ba75baa8a366f921281e3e5b",
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the four existing factors' scores for every member month of discovery and validation, both indexes; no return is read and no IC is computed",
+  "market_cap": "phase0 fixed",
+  "indexes": {
+    "sp500": {
+      "months": {
+        "n": 101,
+        "first": "2016-01",
+        "last": "2024-05"
+      },
+      "a_every_member_month_has_one_row": {
+        "passes": true,
+        "member_months": 50953,
+        "rows": 50953
+      },
+      "b_the_profile_rule_is_stage_1s": {
+        "passes": true,
+        "keys_scored_in_both": 653,
+        "keys_with_another_sector_bucket": [],
+        "member_months_in_both_no_pass_mark": {
+          "member_months": 34000,
+          "first_month": "2016-01",
+          "last_month": "2021-08",
+          "differing": {
+            "valuation": 0,
+            "growth": 0,
+            "profitability": 0,
+            "momentum": 11
+          },
+          "member_months_with_any_difference": 11,
+          "keys_with_any_difference": [
+            "GE"
+          ]
+        }
+      },
+      "by_year": {
+        "2016": {
+          "member_months": 6056,
+          "with_all_four": 3496,
+          "share": 0.5772787318361955,
+          "months_with_no_name": 2
+        },
+        "2017": {
+          "member_months": 6060,
+          "with_all_four": 4191,
+          "share": 0.6915841584158415,
+          "months_with_no_name": 0
+        },
+        "2018": {
+          "member_months": 6060,
+          "with_all_four": 4240,
+          "share": 0.6996699669966997,
+          "months_with_no_name": 0
+        },
+        "2019": {
+          "member_months": 6060,
+          "with_all_four": 4314,
+          "share": 0.7118811881188118,
+          "months_with_no_name": 0
+        },
+        "2020": {
+          "member_months": 6060,
+          "with_all_four": 4382,
+          "share": 0.7231023102310231,
+          "months_with_no_name": 0
+        },
+        "2021": {
+          "member_months": 6060,
+          "with_all_four": 4495,
+          "share": 0.7417491749174917,
+          "months_with_no_name": 0
+        },
+        "2022": {
+          "member_months": 6046,
+          "with_all_four": 4555,
+          "share": 0.7533906715183593,
+          "months_with_no_name": 0
+        },
+        "2023": {
+          "member_months": 6036,
+          "with_all_four": 4618,
+          "share": 0.7650762094102055,
+          "months_with_no_name": 0
+        },
+        "2024": {
+          "member_months": 2515,
+          "with_all_four": 1944,
+          "share": 0.772962226640159,
+          "months_with_no_name": 0
+        }
+      },
+      "profile_source_of_the_scored_rows": {
+        "the platform's profile": 42361,
+        "the Finnhub industry held for a past member": 4760,
+        "Phase 0's fallback by SEC industry code": 3301
+      },
+      "seconds": 260.5
+    },
+    "sp400": {
+      "months": {
+        "n": 101,
+        "first": "2016-01",
+        "last": "2024-05"
+      },
+      "a_every_member_month_has_one_row": {
+        "passes": true,
+        "member_months": 40400,
+        "rows": 40400
+      },
+      "b_the_profile_rule_is_stage_1s": {
+        "passes": true,
+        "keys_scored_in_both": 756,
+        "keys_with_another_sector_bucket": [],
+        "member_months_in_both_no_pass_mark": {
+          "member_months": 26341,
+          "first_month": "2016-01",
+          "last_month": "2021-06",
+          "differing": {
+            "valuation": 0,
+            "growth": 0,
+            "profitability": 0,
+            "momentum": 0
+          },
+          "member_months_with_any_difference": 0,
+          "keys_with_any_difference": []
+        }
+      },
+      "by_year": {
+        "2016": {
+          "member_months": 4800,
+          "with_all_four": 2811,
+          "share": 0.585625,
+          "months_with_no_name": 2
+        },
+        "2017": {
+          "member_months": 4800,
+          "with_all_four": 3434,
+          "share": 0.7154166666666667,
+          "months_with_no_name": 0
+        },
+        "2018": {
+          "member_months": 4800,
+          "with_all_four": 3555,
+          "share": 0.740625,
+          "months_with_no_name": 0
+        },
+        "2019": {
+          "member_months": 4800,
+          "with_all_four": 3650,
+          "share": 0.7604166666666666,
+          "months_with_no_name": 0
+        },
+        "2020": {
+          "member_months": 4800,
+          "with_all_four": 3829,
+          "share": 0.7977083333333334,
+          "months_with_no_name": 0
+        },
+        "2021": {
+          "member_months": 4800,
+          "with_all_four": 3822,
+          "share": 0.79625,
+          "months_with_no_name": 0
+        },
+        "2022": {
+          "member_months": 4800,
+          "with_all_four": 3803,
+          "share": 0.7922916666666666,
+          "months_with_no_name": 0
+        },
+        "2023": {
+          "member_months": 4800,
+          "with_all_four": 3825,
+          "share": 0.796875,
+          "months_with_no_name": 0
+        },
+        "2024": {
+          "member_months": 2000,
+          "with_all_four": 1595,
+          "share": 0.7975,
+          "months_with_no_name": 0
+        }
+      },
+      "profile_source_of_the_scored_rows": {
+        "the platform's profile": 23358,
+        "the Finnhub industry held for a past member": 9650,
+        "Phase 0's fallback by SEC industry code": 7101
+      },
+      "seconds": 234.9
+    }
+  },
+  "table": {
+    "file": "control_table.parquet",
+    "rows": 91353,
+    "sha256": "ba8a24fbb85fc8225c019dab9fac46dd9ee75b585ff1acdb51c87c0623012b59",
+    "commit": "5518bb888807f8c9ba75baa8a366f921281e3e5b"
+  },
+  "summary": {
+    "sp500": {
+      "months": 101,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "member_months": 50953,
+      "with_a_value": {
+        "valuation": 37022,
+        "growth": 49951,
+        "profitability": 50169,
+        "momentum": 49420
+      },
+      "with_all_four": 36235,
+      "share_with_all_four": 0.7111455655211666,
+      "by_status": {
+        "scored": 50422,
+        "a second share class: never priced, not scored": 453,
+        "no_fundamentals": 67,
+        "no_score": 10,
+        "no sector profile": 1
+      },
+      "months_where_no_name_has_all_four": [
+        "2016-01",
+        "2016-02"
+      ]
+    },
+    "sp400": {
+      "months": 101,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "member_months": 40400,
+      "with_a_value": {
+        "valuation": 31050,
+        "growth": 39546,
+        "profitability": 39960,
+        "momentum": 39317
+      },
+      "with_all_four": 30324,
+      "share_with_all_four": 0.7505940594059406,
+      "by_status": {
+        "scored": 40109,
+        "no_fundamentals": 274,
+        "no_score": 17
+      },
+      "months_where_no_name_has_all_four": [
+        "2016-01",
+        "2016-02"
+      ]
+    }
+  },
+  "passes": true,
+  "seconds": 496.5
+}

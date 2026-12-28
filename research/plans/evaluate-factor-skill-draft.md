@@ -295,10 +295,10 @@ change it treats as blank. For a company's size use filed.market_caps, which the
 **The market caps.** The newer of two filed share counts, at most 200 days old, at the as-of day's close. 73 names with
 more than one class of share, and Carnival to 7 May 2026, use a quarter's AVERAGE, at most 280 days old: it can be 5%
 to 10% under all the classes together. GOOGL's is every class at GOOGL's price; GOOG has none. A blank is not a small
-company: after the first month 3.37% of member months have none in the S&P 500 (30.6% of Telecom / Media) and 3.34% in
+company: after the first month 3.37% of member months have none in the S&P 500 (30.6% of Telecom / Media) and 3.37% in
 the S&P 400, so give the coverage by sector. Blank too: while a new count waits for a second filing; a count from before
 a deal completed within 24 months of an S-4; JCI through 31 Oct 2016. A deal with no S-4 can leave an old count standing.
-76 member months of CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR are known to be wrong or out of date, 36 in the test window.
+81 member months go by a ruling: the balance sheet's count for CPAY, GXO, JBHT, PCG, GNW and DLTR, none for RGA, PR and AA. Known and left: GRMN's count is 4% to 10% too large to Jan 2020, CZR's is old on 30 Oct 2020, and GME's and RGEN's of autumn 2026 are not settled.
 A count filed on the as-of day is used even if it came after 4pm New York. More: research/lab/README.md.
 
 **A bank's revenue is before its interest cost.** Most come from the tag `Revenues`, which is larger than the "total

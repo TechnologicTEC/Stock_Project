@@ -1,0 +1,31 @@
+{
+  "script": "research/workstreams/phase-1/fixes_to_12_dec_baseline_effect.py",
+  "arguments": [],
+  "commit": "0f8b77ffb91750410085025fe04743092defe03a",
+  "started_nz": "2026-12-28 18:07:18",
+  "finished_nz": "2026-12-28 18:07:51",
+  "seconds": 33.1,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "returns_with_fixes_to_12_dec_baseline_effect.json (the script asked for fixes_to_12_dec_baseline_effect.json)"
+  ],
+  "printed": [
+    "part 1: 29 keys, 425 name-dates whose momentum looks back over a day | THE CHECK: 425 rows scored from Phase 0's inputs, 3825 values; that differ from the saved panel: 0",
+    "[part3] wrote returns_with_fixes_to_12_dec_baseline_effect.json in audit2's results folder (the script asked for fixes_to_12_dec_baseline_effect.json)",
+    "DT Midstream's rows: 11, from 2021-09-30 to 2022-07-29",
+    "part 2: rows whose hold contains a day {'sp500': 82, 'sp400': 29}, listed 0 | rows changed {'sp500': {'dt_midstream': {'rows': 11, 'true_member_rows': 11, 'momentum_changed': 10, 'composite_changed': 10}, 'every_spin_off_day_from_july_2021': {'rows': 257, 'true_member_rows': 244, 'momentum_changed': 213, 'composite_changed': 213}, 'returns_replaced': 82, 'rows_of_a_past_member_not_re_scored_and_left_out': {'ZD': {'rows': 0, 'true_member_rows': 0}, 'BFH': {'rows': 0, 'true_member_rows': 0}, 'ENOV': {'rows': 0, 'true_member_rows': 0}, 'VYX': {'rows': 0, 'true_member_rows': 0}}}, 'sp400': {'dt_midstream': {'rows': 0, 'true_member_rows': 0, 'momentum_changed': 0, 'composite_changed': 0}, 'every_spin_off_day_from_july_2021': {'rows': 184, 'true_member_rows': 162, 'momentum_changed': 156, 'composite_changed': 155}, 'returns_replaced': 29, 'rows_of_another_company_left_out': {'COR': {'rows': 4, 'true_member_rows': 4}, 'DOC': {'rows': 31, 'true_member_rows': 31}}, 'rows_of_a_past_member_not_re_scored_and_left_out': {'ZD': {'rows': 13, 'true_member_rows': 13}, 'BFH': {'rows': 12, 'true_member_rows': 12}, 'ENOV': {'rows': 13, 'true_member_rows': 13}, 'VYX': {'rows': 3, 'true_member_rows': 3}}}}",
+    "   sp500 saved_panel                                   composite +0.0274 (t 1.80, 60 months, bar 2.00) | valuation +0.0218 (t 1.17) | growth +0.0077 (t 0.48) | profitability -0.0023 (t -0.20) | momentum +0.0262 (t 0.94) | name-dates 29914",
+    "   sp500 with_dt_midstreams_rows_re_scored             composite +0.0274 (t 1.81, 60 months, bar 2.00) | valuation +0.0218 (t 1.17) | growth +0.0077 (t 0.48) | profitability -0.0023 (t -0.20) | momentum +0.0264 (t 0.94) | name-dates 29914",
+    "   sp500 with_every_spin_off_days_rows_re_scored_too   composite +0.0275 (t 1.81, 60 months, bar 2.00) | valuation +0.0218 (t 1.17) | growth +0.0077 (t 0.48) | profitability -0.0023 (t -0.20) | momentum +0.0269 (t 0.96) | name-dates 29914",
+    "   sp500 with_the_returns_too                          composite +0.0275 (t 1.81, 60 months, bar 2.00) | valuation +0.0219 (t 1.17) | growth +0.0077 (t 0.48) | profitability -0.0024 (t -0.21) | momentum +0.0268 (t 0.96) | name-dates 29914",
+    "   sp400 saved_panel                                   composite +0.0200 (t 1.47, 59 months, bar 2.00) | valuation +0.0230 (t 1.35) | growth -0.0004 (t -0.03) | profitability +0.0071 (t 0.64) | momentum +0.0121 (t 0.52) | name-dates 23337",
+    "   sp400 with_dt_midstreams_rows_re_scored             composite +0.0200 (t 1.47, 59 months, bar 2.00) | valuation +0.0230 (t 1.35) | growth -0.0004 (t -0.03) | profitability +0.0071 (t 0.64) | momentum +0.0121 (t 0.52) | name-dates 23337",
+    "   sp400 with_every_spin_off_days_rows_re_scored_too   composite +0.0202 (t 1.49, 59 months, bar 2.00) | valuation +0.0230 (t 1.35) | growth -0.0004 (t -0.03) | profitability +0.0071 (t 0.64) | momentum +0.0128 (t 0.55) | name-dates 23337",
+    "   sp400 with_the_returns_too                          composite +0.0205 (t 1.51, 59 months, bar 2.00) | valuation +0.0230 (t 1.35) | growth -0.0002 (t -0.01) | profitability +0.0074 (t 0.67) | momentum +0.0129 (t 0.55) | name-dates 23337",
+    "   sp400 with_the_rows_under_cor_and_doc_left_out_too  composite +0.0202 (t 1.50, 59 months, bar 2.00) | valuation +0.0226 (t 1.32) | growth -0.0003 (t -0.02) | profitability +0.0076 (t 0.69) | momentum +0.0127 (t 0.54) | name-dates 23302",
+    "   sp400 with_a_past_members_rows_that_were_not_re_scored_left_out_too composite +0.0202 (t 1.50, 59 months, bar 2.00) | valuation +0.0229 (t 1.34) | growth -0.0002 (t -0.02) | profitability +0.0077 (t 0.70) | momentum +0.0123 (t 0.53) | name-dates 23261",
+    "wrote fixes_to_12_dec_baseline_effect.json"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

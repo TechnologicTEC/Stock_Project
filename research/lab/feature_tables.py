@@ -89,8 +89,9 @@ FILED_FOR_LIMIT = ("a name with no company number that month has no row, and nor
 MARKET_CAP_LIMIT = ("it needs a close on the day, so January 2016, scored before the first bar, has none. Its share count is the newer of two "
                     "filed ones, at most 200 days old; for names with more than one class of share it is a quarter's average, at most 280 days old. It is "
                     "blank while a new count waits for a second filing, and on a count from before a deal completed within 24 months of an S-4. JCI's is "
-                    "blank through 31 Oct 2016. The share count is known to be wrong, or older than a deal or a sale of shares, in 76 member months of CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR, 36 "
-                    "of them in the test window (market_caps_known_wrong.csv)")
+                    "blank through 31 Oct 2016. In 81 member months it goes by a ruling (market_cap_count_rulings.csv): the balance sheet's count for CPAY, GXO, JBHT, PCG, GNW and DLTR, "
+                    "and none for RGA, PR and AA. Known and left: GRMN's count is 4% to 10% too large to January 2020, CZR's is older than a sale of shares on 30 Oct 2020, and GME's and RGEN's of "
+                    "autumn 2026 are not settled")
 SIC_LIMIT = ("the SIC code is today's, applied to the past (registry WS00-L1): no free dated source of codes was found, so how many names "
              "changed industry in the window is not known")
 SPY_LIMIT = ("SPY's closes are total-return closes: its dividends are in it, and a feature's own closes (split-adjusted) have none in them. An "

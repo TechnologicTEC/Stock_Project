@@ -1,0 +1,139 @@
+{
+  "what_it_is": "\nTHE ENGINE'S FACTOR FOR EACH HAND-OUT THAT GOES IN BY RULINGS CC AND GG (the owner, 26 and 27 Dec 2026), from closes already saved. No call is made and nothing is applied to\na series here. Closes on single days: no return.\n\nTHE EVENTS are the rows of returns_cc_decided.csv that go in and hand out a company, with their terms in returns_b_terms.csv. WHERE EACH CLOSE IS:\n  VTRS (Pfizer)          part B's pull asked it and its check passed (returns_b_first_closes.json); the event stayed out for its day\n  ILG (Starwood)         the lab's own price file, whose two answers were one series when they were pulled: a company that already traded\n  ONL (Realty Income)    returns_cc_closes.json, judged by ruling CC\nThe factor is the engine's (split_lists.spin_off_factor). A close whose check does not pass stops the script.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_cc_first_closes\n",
+  "run": {
+    "repo_commit": "44c7103ebfa5690dca35f632907d596159ce625a",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "events": 3,
+  "each": [
+    {
+      "key": "PFE",
+      "day": "2020-11-17",
+      "symbol": "VTRS",
+      "new_company": "Viatris",
+      "rate_after_the_day": "0.124079",
+      "goes_in": "yes",
+      "answers_from": "part B's pull (returns_b_first_closes.json)",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 16.34,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 3,
+          "first_bar": "2020-11-12",
+          "trading_days_before_the_listed_day": 3,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 9,
+          "from": "2020-11-12",
+          "to": "2020-11-24",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 16.34,
+          "volume": 72112076.0,
+          "open": 15.39,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2020-11-16",
+        "close_as_traded_the_day_before": 37.33,
+        "close_as_traded_on_the_day": 36.04,
+        "fully_adjusted_step": 1.0002720030968062,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9467405666994535
+    },
+    {
+      "key": "HOT",
+      "day": "2016-05-13",
+      "symbol": "ILG",
+      "new_company": "Interval Leisure Group",
+      "rate_after_the_day": "0.4309",
+      "goes_in": "yes",
+      "answers_from": "the lab's file, whose two answers were one series when they were pulled",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 14.47,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 14.47,
+          "volume": 24419847.0,
+          "open": null,
+          "traded": true
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2016-05-12",
+        "close_as_traded_the_day_before": 80.89,
+        "close_as_traded_on_the_day": 74.12,
+        "fully_adjusted_step": 1.0000414906947976,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9224054078045528
+    },
+    {
+      "key": "O",
+      "day": "2021-11-15",
+      "symbol": "ONL",
+      "new_company": "Orion Office",
+      "rate_after_the_day": "1/10",
+      "goes_in": "yes",
+      "answers_from": "the last calls, by ruling CC (returns_cc_closes.json)",
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 21.3,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-11-15",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 6,
+          "from": "2021-11-15",
+          "to": "2021-11-22",
+          "differ": []
+        },
+        "identity": "two answers, one series",
+        "bar": {
+          "close": 21.3,
+          "volume": 22773130.0,
+          "open": 22.15,
+          "traded": true
+        },
+        "later_copies": {
+          "2021-12-01": "0001873923"
+        }
+      },
+      "the_series": {
+        "piece": "first",
+        "the_day_before": "2021-11-12",
+        "close_as_traded_the_day_before": 72.74,
+        "close_as_traded_on_the_day": 71.14,
+        "fully_adjusted_step": 1.0001273124779433,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9709294390610073
+    }
+  ]
+}

@@ -13,6 +13,12 @@ will be handed: the member months with a code and without one.
 RUN AGAIN FOR THE SIXTH BUILD (the owner's ruling M, 26 Dec 2026: "its rule may say that the market cap counts move by exactly 720 blanks and 6 new figures,
 and by nothing else"). The fifth build is beside it as universe_<index>_build5.parquet, whose counts must still be the ones of 12 Dec 2026. The two hold the same rows (day and
 name), with the same sector and SIC code in each; and over both indexes exactly 720 rows lose their market cap and 6 gain one. If anything else moved, nothing is written.
+(That run is feature_tables_run2.json, made by this script as it stood at ee00fd7.)
+
+RUN AGAIN FOR THE SEVENTH BUILD (ruling L1, 28 Dec 2026: "The script that records the tables' hashes gets a new rule: the counts that move are the ones the row-by-row
+comparison explains by name, and nothing else"). The sixth build is beside it as universe_<index>_build6.parquet, and must be the file its own record names. The
+two hold the same rows, with the same sector and SIC code in each. The comparison (market_caps_seventh_changes.json) must have passed on these two very files, and the rows that
+lose their market cap, and those that gain one, must be the ones it names, each by index, name and day. If anything else moved, nothing is written.
 
 It reads no price and no return, and makes no call.
 
@@ -31,22 +37,29 @@ SETTINGS_CHECK = Path(__file__).resolve().parents[1] / "phase-1" / "results" / "
 SEARCHED_TO = "2024-05"                          # the last month a new feature may be measured on
 
 
-BLANKED, NEW = 720, 6                            # ruling M, over both indexes
+COMPARISON = Path(__file__).resolve().parent / "results" / "market_caps_seventh_changes.json"
+BEFORE = Path(__file__).resolve().parent / "results" / "feature_tables_run2.json"         # the sixth build's record
 
 
 def moves(before: pd.DataFrame, after: pd.DataFrame) -> dict:
-    """What the sixth build moved of what this record counts, row by row: {"rows_the_same", "sectors_the_same", "blanked", "new"}."""
+    """What the new build moved of what this record counts, row by row: {"rows_the_same", "sectors_the_same", "blanked", "new"}, the last two the rows by name and day."""
     one, two = (frame.set_index(["date", "ticker"]).sort_index() for frame in (before, after))
     if not one.index.equals(two.index):
         return {"rows_the_same": False, "sectors_the_same": False, "blanked": None, "new": None}
     same = all((one[name].fillna("") == two[name].fillna("")).all() for name in ("sector", "sic"))
     had, has = one["market_cap"].notna(), two["market_cap"].notna()
-    return {"rows_the_same": True, "sectors_the_same": bool(same), "blanked": int((had & ~has).sum()), "new": int((~had & has).sum())}
+
+    def named(which) -> list[str]:
+        return sorted(f"{key} {day}" for day, key in one.index[which])
+
+    return {"rows_the_same": True, "sectors_the_same": bool(same), "blanked": named(had & ~has), "new": named(~had & has)}
 
 
-def as_ruled(moved: list[dict]) -> bool:
-    return (all(one["rows_the_same"] and one["sectors_the_same"] for one in moved)
-            and (sum(one["blanked"] for one in moved), sum(one["new"] for one in moved)) == (BLANKED, NEW))
+def as_ruled(moved: dict[str, dict], comparison: dict) -> bool:
+    """Whether the rows that lost or gained a market cap are the very ones the row-by-row comparison names, and it passed (ruling L1). moved: {index: moves()}."""
+    if not comparison["passes"] or not all(one["rows_the_same"] and one["sectors_the_same"] for one in moved.values()):
+        return False
+    return all({(index, row) for index, one in moved.items() for row in one[what]} == {(index, f"{key} {day}") for index, key, day in comparison[what]} for what in ("blanked", "new"))
 
 
 def record(path: Path, counted: dict) -> dict:
@@ -69,14 +82,19 @@ def main() -> int:
 
     guard.use_scratch(paths.scratch_db())
     counted = json.loads(SETTINGS_CHECK.read_text(encoding="utf-8"))["the_tables_read_directly"]
-    now, fifth = ({index: paths.must_exist(paths.panels("phase1", f"universe_{index}{ending}.parquet")) for index in run_settings.INDEXES} for ending in ("", "_build5"))
-    found = {index: {**record(now[index], counted[index]), "the_fifth_build": record(fifth[index], counted[index]),
-                     "moved_from_the_fifth_build": moves(pd.read_parquet(fifth[index]), pd.read_parquet(now[index]))} for index in run_settings.INDEXES}
+    comparison, sixths = json.loads(COMPARISON.read_text(encoding="utf-8")), json.loads(BEFORE.read_text(encoding="utf-8"))["sic_codes"]
+    now, sixth = ({index: paths.must_exist(paths.panels("phase1", f"universe_{index}{ending}.parquet")) for index in run_settings.INDEXES} for ending in ("", "_build6"))
+    found = {index: {**record(now[index], counted[index]), "the_sixth_build": record(sixth[index], counted[index]),
+                     "moved_from_the_sixth_build": moves(pd.read_parquet(sixth[index]), pd.read_parquet(now[index]))} for index in run_settings.INDEXES}
+    wrong = [f"{index}: {what} is not the file its record names" for index, one in found.items()
+             for what, held in (("the sixth build", (one["the_sixth_build"]["sha256"], sixths[index]["sha256"], comparison["hashes"]["before"][index])), ("the table in use", (one["sha256"], comparison["hashes"]["after"][index])))
+             if len(set(held)) != 1]
+    wrong += [] if as_ruled({index: one["moved_from_the_sixth_build"] for index, one in found.items()}, comparison) else ["the counts that move are not the ones the comparison names"]
     for index, one in found.items():
-        print(index, one["file"], one["sha256"][:12], one["rows"], "rows,", one["rows_with_a_code"], "with a code; the fifth build's counts of 12 Dec:",
-              "the same" if one["the_fifth_build"]["the_counts_are_the_same"] else "NOT THE SAME", "; moved", one["moved_from_the_fifth_build"])
-    if not all(one["the_fifth_build"]["the_counts_are_the_same"] for one in found.values()) or not as_ruled([one["moved_from_the_fifth_build"] for one in found.values()]):
-        print("Nothing is written: bring it to the owner.")
+        moved = one["moved_from_the_sixth_build"]
+        print(index, one["file"], one["sha256"][:12], one["rows"], "rows,", one["rows_with_a_code"], "with a code; moved from the sixth build: blanked", len(moved["blanked"] or []), "new", len(moved["new"] or []))
+    if wrong:
+        print("Nothing is written: bring it to the owner.", wrong)
         return 1
     results.write_new(feature_tables.RESULT, {"what_it_is": __doc__, "sic_codes": found})
     print("wrote", feature_tables.RESULT.name)

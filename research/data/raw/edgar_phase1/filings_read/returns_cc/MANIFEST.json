@@ -1,0 +1,34 @@
+{
+  "source": "SEC EDGAR, single filings read for a fact (research/workstreams/phase_2/returns_cc_calls.py)",
+  "pulled_at": "2026-12-26T21:21:54.126518+00:00",
+  "files": [
+    {
+      "file": "CIK0000078003_0001193125-20-294847_whole.txt",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 207163,
+      "sha256": "8647a317b8fa7eb2256c02c1425366c45fcd94ed4e33f30a426cd3b18d9305c0"
+    },
+    {
+      "file": "CIK0000316206_0001104659-16-120268_whole.txt",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 1259625,
+      "sha256": "fe6a24c05d7018f88ec246b9d4e6787d6e4a6f7eef0c0b2f5a72cc2e90229f02"
+    },
+    {
+      "file": "CIK0000797468_0001140361-20-016673_whole.txt",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 425777,
+      "sha256": "b59891a150669d2dea84137d1520a1ec07e35d90793bc990a361378320e0a88a"
+    },
+    {
+      "file": "tries.json",
+      "rows": 1,
+      "query": "one call, see the script",
+      "bytes": 228,
+      "sha256": "64cdc214b09847e7b65bf0ddfdbcc63c1c3467daabd61fe333f518f83dd69d17"
+    }
+  ]
+}

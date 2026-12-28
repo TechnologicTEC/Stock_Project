@@ -1,0 +1,148 @@
+{
+  "what_it_is": "\nDUPONT, 1 FEB 2021: DOES THE UNIVERSE TABLE'S SHARE COUNT FOLLOW THE 197,410,113 SHARES TAKEN IN BY THE EXCHANGE OFFER, AND FROM WHICH MONTH? (The owner, 27 Dec 2026: on the\nfiles on disk alone; \"Change nothing. If any member month is over 10% off, list it for a ruling.\") The review read the offer in the filing and did not look at the count.\n\nFor each member month as of October 2020 to September 2021, the table's count beside the count that is right for the as-of day: of the company's own filed counts (the cover\nand the balance sheet, SEC's facts on disk), the one that describes the day nearest the as-of day on the same side of 1 Feb 2021, WHENEVER IT WAS FILED. So a table that\nstill used an old cover after the offer would show. It is a check of the count and not a rule for making one: it reads what was filed later.\n\nNo call, no price, no return. The table is not touched.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.returns_dupont\n",
+  "run": {
+    "repo_commit": "0374b4e7d799adad2750a140b61657db8a42f17d",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "taken_in": 197410113,
+  "the_first_month_as_of_after_the_offer": {
+    "index": "sp500",
+    "month": "2021-03",
+    "as_of": "2021-02-26",
+    "the_tables_count": 538089014.0,
+    "it_describes": "2021-02-10",
+    "right_for_the_day": 538089014.0,
+    "which_describes": "2021-02-10",
+    "off": 0.0
+  },
+  "the_tables_count_falls_by": 195760591.0,
+  "over_10_percent_off": [],
+  "each": [
+    {
+      "index": "sp500",
+      "month": "2020-11",
+      "as_of": "2020-10-30",
+      "the_tables_count": 733849605.0,
+      "it_describes": "2020-10-28",
+      "right_for_the_day": 733849605.0,
+      "which_describes": "2020-10-28",
+      "off": 0.0
+    },
+    {
+      "index": "sp500",
+      "month": "2020-12",
+      "as_of": "2020-11-30",
+      "the_tables_count": 733849605.0,
+      "it_describes": "2020-10-28",
+      "right_for_the_day": 734204054.0,
+      "which_describes": "2020-12-31",
+      "off": -0.0005
+    },
+    {
+      "index": "sp500",
+      "month": "2021-01",
+      "as_of": "2020-12-31",
+      "the_tables_count": 733849605.0,
+      "it_describes": "2020-10-28",
+      "right_for_the_day": 734204054.0,
+      "which_describes": "2020-12-31",
+      "off": -0.0005
+    },
+    {
+      "index": "sp500",
+      "month": "2021-02",
+      "as_of": "2021-01-29",
+      "the_tables_count": 733849605.0,
+      "it_describes": "2020-10-28",
+      "right_for_the_day": 734204054.0,
+      "which_describes": "2020-12-31",
+      "off": -0.0005
+    },
+    {
+      "index": "sp500",
+      "month": "2021-03",
+      "as_of": "2021-02-26",
+      "the_tables_count": 538089014.0,
+      "it_describes": "2021-02-10",
+      "right_for_the_day": 538089014.0,
+      "which_describes": "2021-02-10",
+      "off": 0.0
+    },
+    {
+      "index": "sp500",
+      "month": "2021-04",
+      "as_of": "2021-03-31",
+      "the_tables_count": 538089014.0,
+      "it_describes": "2021-02-10",
+      "right_for_the_day": 532090582.0,
+      "which_describes": "2021-03-31",
+      "off": 0.0113
+    },
+    {
+      "index": "sp500",
+      "month": "2021-05",
+      "as_of": "2021-04-30",
+      "the_tables_count": 538089014.0,
+      "it_describes": "2021-02-10",
+      "right_for_the_day": 532142336.0,
+      "which_describes": "2021-04-30",
+      "off": 0.0112
+    },
+    {
+      "index": "sp500",
+      "month": "2021-06",
+      "as_of": "2021-05-28",
+      "the_tables_count": 532142336.0,
+      "it_describes": "2021-04-30",
+      "right_for_the_day": 532142336.0,
+      "which_describes": "2021-04-30",
+      "off": 0.0
+    },
+    {
+      "index": "sp500",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "the_tables_count": 532142336.0,
+      "it_describes": "2021-04-30",
+      "right_for_the_day": 524644217.0,
+      "which_describes": "2021-06-30",
+      "off": 0.0143
+    },
+    {
+      "index": "sp500",
+      "month": "2021-08",
+      "as_of": "2021-07-30",
+      "the_tables_count": 532142336.0,
+      "it_describes": "2021-04-30",
+      "right_for_the_day": 523056692.0,
+      "which_describes": "2021-08-02",
+      "off": 0.0174
+    },
+    {
+      "index": "sp500",
+      "month": "2021-09",
+      "as_of": "2021-08-31",
+      "the_tables_count": 523056692.0,
+      "it_describes": "2021-08-02",
+      "right_for_the_day": 523056692.0,
+      "which_describes": "2021-08-02",
+      "off": 0.0
+    },
+    {
+      "index": "sp500",
+      "month": "2021-10",
+      "as_of": "2021-09-30",
+      "the_tables_count": 523056692.0,
+      "it_describes": "2021-08-02",
+      "right_for_the_day": 518103127.0,
+      "which_describes": "2021-09-30",
+      "off": 0.0096
+    }
+  ]
+}

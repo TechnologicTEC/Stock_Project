@@ -1,0 +1,16 @@
+{
+  "script": "research/workstreams/phase-1/fixes_to_12_dec_baseline_effect.py",
+  "arguments": [],
+  "commit": "288dfefd7f91c6db5231fb6d1e4695bb6ca4cfdc",
+  "started_nz": "2026-12-28 18:03:20",
+  "finished_nz": "2026-12-28 18:03:47",
+  "seconds": 26.6,
+  "exit_code": 1,
+  "error": "ValueError: the ruling of 2022-04-05 asks for the engine's spin-off factor, and there is none for that day",
+  "files_written": [],
+  "printed": [
+    "part 1: 29 keys, 425 name-dates whose momentum looks back over a day | THE CHECK: 425 rows scored from Phase 0's inputs, 3825 values; that differ from the saved panel: 0",
+    "[part3] fixes_to_12_dec_baseline_effect.py stopped with ValueError: the ruling of 2022-04-05 asks for the engine's spin-off factor, and there is none for that day"
+  ],
+  "scratch_database_still_the_lab_s": true
+}
