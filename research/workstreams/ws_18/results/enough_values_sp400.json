@@ -1,0 +1,44 @@
+{
+  "what_it_is": "how many names have a value in each month, for each member of the combination and for itself; no return is read",
+  "combination": "WS18-ALL",
+  "index": "sp400",
+  "commit": "148a1f5961f8b81c4dde7fe3e1b0f705c262032a",
+  "lab_tables": [
+    "filed_figures",
+    "filed_for",
+    "market_caps",
+    "sic_codes"
+  ],
+  "own_tables": [],
+  "rule": "at least 20 names with a value in at least half of the window's months, in both indexes (the owner, 24 Dec 2026)",
+  "months": 101,
+  "first": "2016-01",
+  "last": "2024-05",
+  "entries": {
+    "WS18-RDM": {
+      "months_with_20_names": 100,
+      "enough": true,
+      "first_month": "2016-02",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 101,
+      "months_with_20_names_and_two_values": 100
+    },
+    "WS18-OCFP": {
+      "months_with_20_names": 100,
+      "enough": true,
+      "first_month": "2016-02",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 281,
+      "months_with_20_names_and_two_values": 100
+    },
+    "WS18-ALL": {
+      "months_with_20_names": 100,
+      "enough": true,
+      "first_month": "2016-02",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 285,
+      "months_with_20_names_and_two_values": 100
+    }
+  },
+  "not_enough": []
+}
