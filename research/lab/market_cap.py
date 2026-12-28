@@ -33,7 +33,8 @@ MAX_AGE_DAYS = 200
 # table made before them. The first three are how a count is read (research.lab.share_counts).
 WAITING = "issue 2: no market cap while a count waits"
 DEAL = "ruling 1: no market cap on a count from before a deal"
-RULINGS = share_counts.RULINGS | {WAITING, DEAL}
+COUNTS_RULED = "rulings J, O and L2: the count ruled for named months"            # 26 and 28 Dec 2026 (research.lab.ruled_counts)
+RULINGS = share_counts.RULINGS | {WAITING, DEAL, COUNTS_RULED}
 A_COUNT_WAITS = "a newer count waits for the next filing to repeat it"
 A_DEAL_SINCE = "a deal was completed after the day the count describes, within 24 months of an S-4"
 
@@ -120,6 +121,8 @@ PLAUSIBLE = (200_000_000.0, 20_000_000_000_000.0)
 IMPLAUSIBLE = "price x count is outside $0.2 billion to $20 trillion"
 IMPLAUSIBLE_AS_BUILT_5_DEC = "price x count is outside $0.2 billion to $6 trillion"      # the reason on the rows of the tables built on 5 Dec
 BY_CLASS_RULING = "the ruling for names with more than one class of share"
+BY_COUNT_RULING = "the same report's balance sheet count, ruled for the month"
+RULED_BLANK = "the count in use is ruled wrong for the month, and no right one was known on the day"
 NO_CLASS_COUNT = "more than one class of share: its ruling gives no count in age on the day"
 NO_FACTS = "no SEC company number or no facts file"
 
@@ -140,7 +143,7 @@ def accepted_counts(sources: dict, splits: list[tuple[date, float]]) -> dict:
 
 def v1_on_day(*, counts: dict | None, as_of: date, raw_close: float | None, splits: list[tuple[date, float]],
               class_ruling: str | None = None, class_count: dict | None = None,
-              plausible: tuple[float, float] | None = PLAUSIBLE, deals: dict | None = None, rulings: frozenset = RULINGS) -> dict:
+              plausible: tuple[float, float] | None = PLAUSIBLE, deals: dict | None = None, rulings: frozenset = RULINGS, ruled: dict | None = None) -> dict:
     """The lab's market cap, version 1, on `as_of`, with where its share count came from.
 
     counts         accepted_counts of the month's company; None where it has no number or no facts file
@@ -153,7 +156,9 @@ def v1_on_day(*, counts: dict | None, as_of: date, raw_close: float | None, spli
     plausible      the plausibility check's range in dollars; None leaves the check off (for measuring it)
     deals          the month's company's deals and S-4s (research.lab.deals.on_disk); None where the filing
                    list is not handed over, and then nothing is said of a deal
-    rulings        the rulings of 25 Dec 2026 that hold (RULINGS: all of them)
+    rulings        the rulings of 25 Dec 2026 and after that hold (RULINGS: all of them)
+    ruled          research.lab.ruled_counts.on's answer for the month: the balance sheet's count takes the place of the one
+                   in use, or, where its count is None, the month has no market cap. None: nothing is ruled for the month
 
     With a market cap: {"market_cap", "market_cap_unchecked", "shares", "source", "how", "counted_on",
     "filed", "age_days", "split_since_the_count", "why": None}. Where the figure is outside the range, a newer
@@ -165,7 +170,15 @@ def v1_on_day(*, counts: dict | None, as_of: date, raw_close: float | None, spli
 
     if not raw_close:
         return {"market_cap": None, "why": "no close on the day"}
-    if class_ruling is not None:
+    ruled = ruled if COUNTS_RULED in rulings else None
+    if ruled is not None and class_ruling is not None:
+        raise ValueError(f"two rulings on one month's share count: {class_ruling!r}, and a count ruled for {as_of}")
+    if ruled is not None and ruled["count"] is not None:
+        given = {"on": ruled["on"], "filed": ruled["filed"], "value": ruled["count"]}
+        since = split_scaling(given, None, splits, as_of)["factor"]
+        found = {"shares": given["value"] * since, "source": SOURCES[1], "how": BY_COUNT_RULING, "counted_on": given["on"], "filed": given["filed"],
+                 "age_days": (as_of - given["on"]).days, "split_since_the_count": since}
+    elif class_ruling is not None:
         if class_ruling == "none":
             return {"market_cap": None, "why": share_classes.NO_MARKET_CAP}
         if class_count is None:
@@ -185,7 +198,9 @@ def v1_on_day(*, counts: dict | None, as_of: date, raw_close: float | None, spli
                  "filed": count["filed"], "age_days": count["age_days"], "split_since_the_count": since}
     unchecked = raw_close * found["shares"]
     why = None
-    if plausible is not None and not plausible[0] <= unchecked <= plausible[1]:
+    if ruled is not None and ruled["count"] is None:
+        why = RULED_BLANK
+    elif plausible is not None and not plausible[0] <= unchecked <= plausible[1]:
         why = IMPLAUSIBLE
     elif WAITING in rulings and found["how"] == rules.THE_LAST_ACCEPTED:
         why = A_COUNT_WAITS
