@@ -1,0 +1,202 @@
+workstream: ws-18
+registered_on: 2026-12-29
+registered_by: the WS-18 session of 29 Dec 2026
+questions:
+  - id: WS18-RDM
+    name: Research spending over market value
+    hypothesis: >
+      Of the companies of an index that file research spending, those that spend most
+      for their market value do better over the next 21 trading days than those that
+      spend least. The reason given is that the spending lowers today's profit, and
+      that investors give too little for what it may bring.
+    definition: >
+      research_and_development / market cap. The spending is twelve months, the newest
+      whose period ended no more than 200 days before the as-of day, under the first of
+      the lab's two tags that has one; a figure the lab blanks is not filled by the second.
+      The market cap is the lab's, for the whole company, at the as-of day's close. A
+      company with no figure has no value: it is never read as zero, whatever may_be_zero says. A filed
+      zero is zero. A figure below zero is blank. SIC code 6798 (property trusts) has no
+      value; the code is today's, applied to the past, and a name with no code is kept.
+    tier: A
+    reference: >
+      Chan, Lakonishok and Sougiannis (2001), The Stock Market Valuation of Research and
+      Development Expenditures, Journal of Finance 56(6). In Chen and Zimmermann's Open
+      Source Asset Pricing it is the clear predictor RD, "R&D over market cap". Their
+      code is this formula, and leaves a missing figure missing. The list reads the last
+      full year, at least six months old. This is the yearly definition read on the last
+      twelve months, by the day they became public: the formula and the span are the
+      same, and only how soon it is read differs, so it keeps the rating (project
+      decision, 24 Dec 2026). A version on one quarter's flow is another definition. One
+      difference: a figure below zero is blank here.
+    prior_evidence: >
+      For: Hou, Xue and Zhang (2020) 0.70% a month, t 2.75, value weights, 1976 to 2016,
+      companies with spending above zero alone. Against: 0.47, t 1.38, in the first
+      paper's years. High values are past losers with low profit, so it may lean on the
+      controls. Median monthly rank correlation with every row already seen, by index:
+      S&P 500 then S&P 400 (research/workstreams/ws_18/results/values_only_sp500.json and
+      _sp400.json): the site's valuation factor 0.5104 and 0.4561; the other three
+      controls, growth -0.020 and -0.115, profitability -0.064 and -0.253, momentum -0.183
+      and -0.246; the valuation factor's parts, earnings to price 0.214 and 0.039, book to
+      price 0.155 and 0.247, sales to price 0.165 and 0.209; WS02-GPA 0.032 and 0.080,
+      WS02-NOA 0.188 and 0.148, WS02-INVCH 0.026 and 0.094, WS02-PACC 0.138 and 0.271,
+      WS02-ACCR -0.004 and 0.223, WS02-CFOA -0.016 and -0.174, WS02-DGPA 0.003 and -0.046,
+      WS02-ALL 0.085 and 0.151; WS06-BOLL 0.052 and 0.072, WS06-GOLDEN -0.141 and -0.238,
+      WS06-HIGH52 -0.205 and -0.270, WS06-INDMOM 0.082 and -0.026, WS06-LOWIVOL -0.122 and
+      -0.163, WS06-LOWVOL -0.228 and -0.263, WS06-MACD 0.011 and 0.009, WS06-RESMOM -0.065
+      and -0.062, WS06-REV1M 0.053 and 0.066, WS06-REVIND 0.050 and 0.080, WS06-RSI 0.079
+      and 0.103, WS06-SEASON -0.032 and -0.071, WS06-STEADY -0.237 and -0.254.
+      OVER THE LINE OF 0.50 WITH ONE ROW, and allowed by a ruling of 29 Dec 2026 (F18, in
+      research/workstreams/ws_18/LOG.md), made before any return of it was read: "WS18-RDM may
+      be registered. It is 0.5104 alike with the site's valuation factor in the S&P 500 and
+      0.4561 in the S&P 400, where the line that brings an entry back for a ruling is 0.50.
+      The definition is the paper's and was written before the figure was measured, every
+      other row already seen is under 0.28, and the incremental row takes the valuation
+      factor out. A clear result for it is always reported with the valuation factor's own
+      rows beside it, with its incremental row, and with the words that the factor already
+      leaned the same way. That holds in the registry entry, the findings report, the
+      hand-over and any later summary." The site's valuation factor's own rows: 2016 to 2021
+      +0.0113 (t 0.55) and +0.0068 (t 0.37), 2021 to 2026 +0.0218 (t 1.17) and +0.0249 (t
+      1.48), S&P 500 then S&P 400. They are not evidence for or against this entry.
+      IT SPEAKS FOR PART OF THE INDEX ONLY: 31.4% of the S&P 500's
+      member months and 26.7% of the S&P 400's have a figure, most of them in
+      technology, health care and industry. Coverage: of all member months, those with a value
+      (a figure and a market cap, property trusts left out). S&P 500 30.2%: 2016 25.3, 2017
+      27.6, 2018 28.2, 2019 29.9, 2020 30.3, 2021 31.8, 2022 32.6, 2023 33.3, 2024 36.0.
+      S&P 400 26.2%: 2016 22.5, 2017 25.9, 2018 25.3, 2019 25.1, 2020 26.3, 2021 27.1, 2022
+      27.4, 2023 28.2, 2024 29.7.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 100 months of discovery
+      and validation with a market cap. Against it: the S&P 500's headline does not
+      clear both bars at 5%; the mean IC is on the wrong side in discovery or in
+      validation; the incremental IC is on the wrong side; the S&P 400's headline is on
+      the wrong side. The findings report gives the share of values from each tag.
+      "Not shown" is the likeliest result: at a true IC of 0.01 it clears its bars about
+      5% of the time, and less if so few names make its months noisier.
+    reason_for_one_index: none
+    noise_seed: 18000002
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS18-OCFP
+    name: Operating cash flow to price
+    hypothesis: >
+      The companies of an index that take in the most operating cash for their market
+      value do better over the next 21 trading days than those that take in the least.
+      The reason given is that prices follow reported profit too closely, and are slow to
+      see the cash behind it.
+    definition: >
+      operating_cash_flow / market cap. The cash flow is twelve months, the newest whose
+      period ended no more than 200 days before the as-of day, under the first of the lab's
+      two tags that has one; a figure the lab blanks is not filled by the second. The market
+      cap is the lab's, for the whole company, at the as-of day's close. A negative cash flow is
+      kept and ranks lowest. A company with no figure has no value, and nothing stands in
+      for it. SIC codes 6000 to 6999 (banks, insurers, property) have no value; the code
+      is today's, applied to the past, and a name with no code is kept.
+    tier: A
+    reference: >
+      Desai, Rajgopal and Venkatachalam (2004), Value-Glamour and Accruals Mispricing: One
+      Anomaly or Two?, The Accounting Review 79(2). In Chen and Zimmermann's Open Source
+      Asset Pricing it is the clear predictor cfp, "Operating Cash flows to price". Their
+      code is this formula. Two differences: where no cash flow was filed it takes income
+      less accruals, and here the value is blank; and it keeps banks and insurers, which
+      the paper leaves out, as here. The list reads the last full year, at least six
+      months old. This is the yearly definition read on the last twelve months, by the
+      day they became public: the formula and the span are the same, and only how soon it
+      is read differs, so it keeps the rating (project decision, 24 Dec 2026). A version
+      on one quarter's flow is another definition, and the list does not rate it a
+      predictor.
+    prior_evidence: >
+      For: Hou, Xue and Zhang (2020) 0.70% a month, t 3.14, value weights, 1972 to 2016,
+      with negative cash flows left out; 0.57, t 2.11, in the first paper's years.
+      Against: no figure for large stocks alone was found, and value measures have been
+      weak since 2007.
+      CLOSE TO THREE ROWS ALREADY SEEN, and allowed by a ruling of 27 Dec 2026 (F6, in
+      research/workstreams/ws_18/LOG.md), made before any value of it was seen: "Under 0.80
+      with every one of them, it goes ahead without another ruling. At 0.80 or more with any
+      of them, in either index, it is the same test again: it is dropped and not replaced."
+      The site's valuation factor: 2016 to 2021 +0.0113 (t 0.55) and +0.0068 (t 0.37), 2021 to
+      2026 +0.0218 (t 1.17) and +0.0249 (t 1.48), S&P 500 then S&P 400. WS02-CFOA, the same
+      cash flow over assets: +0.0178 (t 1.44) and +0.0087, not shown. WS02-PACC, of which
+      the same cash flow is half: -0.0045 (t -0.42) and -0.0031, not shown. None of these is
+      evidence for or against this entry. Median monthly rank correlation with every row
+      already seen, by index: S&P 500 then S&P 400, each under 0.80 in size
+      (research/workstreams/ws_18/results/values_only_sp500.json and _sp400.json): the site's
+      valuation factor 0.527 and 0.477; the other three controls, growth -0.108 and -0.125,
+      profitability -0.244 and -0.138, momentum -0.259 and -0.253; the valuation factor's
+      parts, earnings to price 0.615 and 0.558, book to price 0.532 and 0.476, sales to price
+      0.634 and 0.561; WS02-GPA -0.194 and -0.114, WS02-NOA -0.023 and 0.016, WS02-INVCH 0.247
+      and 0.257, WS02-PACC 0.453 and 0.410, WS02-ACCR 0.311 and 0.352, WS02-CFOA 0.001 and
+      0.136, WS02-DGPA 0.007 and 0.015, WS02-ALL 0.222 and 0.282; WS06-BOLL 0.090 and 0.088,
+      WS06-GOLDEN -0.245 and -0.189, WS06-HIGH52 -0.281 and -0.247, WS06-INDMOM -0.184 and
+      -0.156, WS06-LOWIVOL -0.176 and -0.155, WS06-LOWVOL -0.097 and -0.118, WS06-MACD -0.003
+      and -0.010, WS06-RESMOM -0.094 and -0.047, WS06-REV1M 0.097 and 0.074, WS06-REVIND 0.079
+      and 0.056, WS06-RSI 0.138 and 0.114, WS06-SEASON -0.088 and -0.063, WS06-STEADY -0.248
+      and -0.247. Coverage: of all member months, those with a value. S&P 500 73.0%: 2016
+      66.7, 2017 69.7, 2018 68.1, 2019 71.0, 2020 75.4, 2021 76.4, 2022 76.7, 2023 77.7, 2024
+      78.4. S&P 400 68.8%: 2016 62.4, 2017 65.7, 2018 64.4, 2019 67.3, 2020 71.5, 2021 71.2,
+      2022 72.1, 2023 73.8, 2024 73.5.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 100 months of discovery and
+      validation with a market cap. Against it: the S&P 500's headline does not clear both
+      bars at 5%; the mean IC is on the wrong side in discovery or in validation; the
+      incremental IC is on the wrong side; the S&P 400's headline is on the wrong side.
+      The findings report says beside the incremental row that the controls skip the
+      fourth quarter and this entry does not. A clear result is always reported with the
+      three rows above beside it, and with the words that two of them already leaned the
+      same way (ruling F7, 27 Dec 2026). "Not shown" is the likeliest result: at a
+      true IC of 0.01 it clears its bars about 5% of the time.
+    reason_for_one_index: none
+    noise_seed: 18000003
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS18-ALL
+    name: the equal-weight combination of this workstream's entries
+    combines: [WS18-RDM, WS18-OCFP]
+    hypothesis: >
+      The companies of an index that rank high on average over the two entries do
+      better over the next 21 trading days than those that rank low. Each is a different
+      sign that a company is cheap for what it does with its cash: it
+      spends on research that lowers its profit, or it takes in much cash for its price.
+      They are expected to rank the stocks unlike each other, so the noise of one should
+      partly cancel that of another, if the entries are real.
+    definition: >
+      The plain average of the ranks of every entry named under combines.
+      Each month, inside the index: each entry's values are ranked over
+      the names that have one and put on a scale from -0.5 (lowest) to
+      +0.5 (highest), where equal values share a rank; an entry with fewer
+      than 20 names that month counts as blank for all. A name's value is
+      the sum of its ranks divided by the number of entries, blanks
+      included, so that a blank adds nothing; it is rounded to 12 decimals
+      before it is ranked. A name with a rank in fewer than half of the
+      entries has no value.
+    tier: B
+    reference: none
+    prior_evidence: >
+      None of its own. Against: a name needs one of the two, so almost no financial
+      company has a value (only a bank or insurer that files research spending, and it has
+      one from that alone). For the two in three that file no research spending it is one
+      entry and not the average of two. If research spending is the only one that is
+      real, most names carry none of it.
+    predicted_sign: 1
+    rough_size: 0.015
+    horizon: 21 trading days
+    test_plan: >
+      Run last, after both runs of the two, one run in the S&P 500 and then one in the
+      S&P 400, on the months with a value. Against it: the S&P 500's headline does not
+      clear both bars at 0.5%; the S&P 400's does not clear both at 5%; the mean IC is on
+      the wrong side in discovery or in validation; the incremental IC is on the wrong
+      side.
+    reason_for_one_index: none
+    noise_seed: 18000004
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
