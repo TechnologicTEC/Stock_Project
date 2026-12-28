@@ -2847,3 +2847,19 @@ All but the first also skipped 3. All are under the five-minute line.
 
 **Waiting on a decision**
 - Whether the 21 entries of WS-06 and WS-02 are run again, once each in both indexes (ruling 5 of 25 Dec 2026). WS-18 may start once this branch is on `main`.
+
+## 2026-12-28 · Lead · THE RETURNS: ruling L6, the recorded results stand and no entry is run again; recorded before any file is changed for it (written from 8:46pm NZ, from the clock)
+
+On arrival: `lead/returns` at `0281724` with a clean working copy, not on GitHub, and `main` still at `a90b8ed`, which the branch holds. The ruling (project decision, 28 Dec 2026):
+
+> L6. The 21 entries of WS-06 and WS-02 stand as recorded, and none is run again for the returns or the market caps. The bound of 28 Dec 2026 is a worst case: it says nine verdicts could change, and shows none that did. The reasons: the same fixes left the 2021 to 2026 baseline at +0.0275 in the S&P 500 and moved it by 0.0002 in the S&P 400; the 2016 to 2021 test and the known null are not run again in any case; and promotion also asks for the FDR step, where a lone entry among 66 tests needs a t of about 3.26 and WS02-NOA could reach 2.49 at most. For INDMOM, RESMOM, REVIND and SEASON the bound settles nothing, and that is a known limit. The closing report gives the nine by name and says "could have changed in the worst case", never "could not have changed". The FDR step and ruling L5 read the recorded figures. The closing report also names each entry whose range of t in the bound crosses L5's line, WS02-NOA and WS02-CFOA among them.
+
+**Its figures, checked against the result files before it was recorded** (`research/workstreams/phase_2/results/`)
+- +0.0275 before and after in the S&P 500, and +0.0203 to +0.0205 in the S&P 400: `returns_baseline_compare.json`, `rule_2/tables`, "with_the_returns_too", the composite's mean IC.
+- 3.26: Benjamini-Hochberg at 10% asks a lone entry among 66 for a p of 0.10 / 66, which at 101 months is a t of 3.262. The count is 62 now and WS-18's four to come. It is the least it could be, since the step also reads the noise share.
+- 2.49: `returns_d_bound.json`, WS02-NOA in the S&P 500, `t_highest` 2.493.
+- L5's line at 101 months is a t of 1.660. NOA's range is +1.30 to +2.49 and CFOA's +1.21 to +1.68, so both cross it.
+
+**Measured beside it, deciding nothing** (ruling L5 is not applied here)
+- In the S&P 500 seven more ranges cross L5's line, each at its own months: WS06-HIGH52, INDMOM, LOWVOL, RESMOM, REVIND, RSI and STEADY.
+- For SEASON the bound does say one thing: its t reaches +0.98 at most on the predicted side. Its verdict could change only on the side that was not predicted, as ACCR's could.
