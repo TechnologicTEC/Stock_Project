@@ -1,0 +1,830 @@
+{
+  "what_it_is": "the twenty values of WS18-NSI farthest from zero, drawn by the rule in share_counts.py; no return is read",
+  "index": "sp500",
+  "commit": "95c93f0a88069d8bec3286a736f37ee7f5c91e36",
+  "tables": {
+    "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+    "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+    "sic_codes": "7c14a143569fce316b1cfe377898f90b785df8072ab1958471846e4b72bb0652"
+  },
+  "member_months_with_a_value": 36924,
+  "different_pairs_of_counts": 12524,
+  "drawn": [
+    {
+      "number": 1,
+      "key": "CTRA",
+      "value": -0.9906591954508928,
+      "item": "shares_cover_page",
+      "filings": "0000858470",
+      "before": 399664181.0,
+      "now": 795595177.0,
+      "before_period_end": "2021-07-28",
+      "period_end": "2022-08-02",
+      "months": 3,
+      "first_month": "2022-09",
+      "last_month": "2022-11",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000858470"
+      ],
+      "report_now": {
+        "accession": "0000858470-22-000032",
+        "form": "10-Q",
+        "filed": "2022-08-03",
+        "as_filed": 795595177.0,
+        "main_document": "cog-20220630.htm",
+        "bytes": 8282047,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0000858470-21-000049",
+        "form": "10-Q",
+        "filed": "2021-07-30",
+        "as_filed": 399664181.0,
+        "main_document": "cog-20210630.htm",
+        "bytes": 5958378,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 2,
+      "key": "WAB",
+      "value": -0.9843148319832951,
+      "item": "shares_cover_page",
+      "filings": "0000943452",
+      "before": 96613310.0,
+      "now": 191711224.0,
+      "before_period_end": "2019-02-20",
+      "period_end": "2020-02-14",
+      "months": 3,
+      "first_month": "2020-03",
+      "last_month": "2020-05",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000943452"
+      ],
+      "report_now": {
+        "accession": "0001628280-20-002098",
+        "form": "10-K",
+        "filed": "2020-02-24",
+        "as_filed": 191711224.0,
+        "main_document": "wab-20191231.htm",
+        "bytes": 27900284,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001628280-19-002095",
+        "form": "10-K",
+        "filed": "2019-02-27",
+        "as_filed": 96613310.0,
+        "main_document": "wab1231201810k.htm",
+        "bytes": 22538355,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 3,
+      "key": "WAB",
+      "value": -0.983983740983512,
+      "item": "shares_cover_page",
+      "filings": "0000943452",
+      "before": 96614946.0,
+      "now": 191682482.0,
+      "before_period_end": "2018-10-24",
+      "period_end": "2019-10-25",
+      "months": 3,
+      "first_month": "2019-12",
+      "last_month": "2020-02",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000943452"
+      ],
+      "report_now": {
+        "accession": "0001628280-19-013038",
+        "form": "10-Q",
+        "filed": "2019-11-01",
+        "as_filed": 191682482.0,
+        "main_document": "wab-20190930x10q.htm",
+        "bytes": 14267771,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001628280-18-013088",
+        "form": "10-Q",
+        "filed": "2018-10-30",
+        "as_filed": 96614946.0,
+        "main_document": "wab-20180930x10q.htm",
+        "bytes": 13214418,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 4,
+      "key": "LUMN",
+      "value": -0.9657846806475899,
+      "item": "shares_cover_page",
+      "filings": "0000018926",
+      "before": 548812063.0,
+      "now": 1078846346.0,
+      "before_period_end": "2017-04-27",
+      "period_end": "2018-05-04",
+      "months": 3,
+      "first_month": "2018-06",
+      "last_month": "2018-08",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000018926"
+      ],
+      "report_now": {
+        "accession": "0000018926-18-000020",
+        "form": "10-Q",
+        "filed": "2018-05-10",
+        "as_filed": 1078846346.0,
+        "main_document": "ctl2018033110q.htm",
+        "bytes": 7978146,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0000018926-17-000023",
+        "form": "10-Q",
+        "filed": "2017-05-05",
+        "as_filed": 548812063.0,
+        "main_document": "ctl2017033110q.htm",
+        "bytes": 6261369,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 5,
+      "key": "LUMN",
+      "value": -0.9652566434582095,
+      "item": "shares_cover_page",
+      "filings": "0000018926",
+      "before": 549609275.0,
+      "now": 1080123279.0,
+      "before_period_end": "2017-07-27",
+      "period_end": "2018-08-03",
+      "months": 3,
+      "first_month": "2018-09",
+      "last_month": "2018-11",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000018926"
+      ],
+      "report_now": {
+        "accession": "0000018926-18-000023",
+        "form": "10-Q",
+        "filed": "2018-08-09",
+        "as_filed": 1080123279.0,
+        "main_document": "ctl2018063010q.htm",
+        "bytes": 10222683,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0000018926-17-000055",
+        "form": "10-Q",
+        "filed": "2017-08-07",
+        "as_filed": 549609275.0,
+        "main_document": "ctl2017063010q.htm",
+        "bytes": 8334067,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 6,
+      "key": "LUMN",
+      "value": -0.9573908305614133,
+      "item": "shares_cover_page",
+      "filings": "0000018926",
+      "before": 546575404.0,
+      "now": 1069861684.0,
+      "before_period_end": "2017-02-16",
+      "period_end": "2018-02-16",
+      "months": 2,
+      "first_month": "2018-04",
+      "last_month": "2018-05",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000018926"
+      ],
+      "report_now": {
+        "accession": "0000018926-18-000012",
+        "form": "10-K",
+        "filed": "2018-03-01",
+        "as_filed": 1069861684.0,
+        "main_document": "ctl2017123110k.htm",
+        "bytes": 22262866,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0000018926-17-000013",
+        "form": "10-K",
+        "filed": "2017-02-23",
+        "as_filed": 546575404.0,
+        "main_document": "ctl2016123110k.htm",
+        "bytes": 18460592,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 7,
+      "key": "LUMN",
+      "value": -0.9554095843295274,
+      "item": "shares_cover_page",
+      "filings": "0000018926",
+      "before": 546690239.0,
+      "now": 1069003333.0,
+      "before_period_end": "2016-10-27",
+      "period_end": "2017-11-02",
+      "months": 4,
+      "first_month": "2017-12",
+      "last_month": "2018-03",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000018926"
+      ],
+      "report_now": {
+        "accession": "0000018926-17-000074",
+        "form": "10-Q",
+        "filed": "2017-11-09",
+        "as_filed": 1069003333.0,
+        "main_document": "ctl2017093010q.htm",
+        "bytes": 8907995,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0000018926-16-000070",
+        "form": "10-Q",
+        "filed": "2016-11-04",
+        "as_filed": 546690239.0,
+        "main_document": "ctl2016093010q.htm",
+        "bytes": 7501528,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 8,
+      "key": "WAB",
+      "value": -0.9520925254386826,
+      "item": "shares_cover_page",
+      "filings": "0000943452",
+      "before": 96386379.0,
+      "now": 188155130.0,
+      "before_period_end": "2018-07-25",
+      "period_end": "2019-07-29",
+      "months": 3,
+      "first_month": "2019-09",
+      "last_month": "2019-11",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000943452"
+      ],
+      "report_now": {
+        "accession": "0001628280-19-009750",
+        "form": "10-Q",
+        "filed": "2019-08-01",
+        "as_filed": 188155130.0,
+        "main_document": "wab-20190630x10q.htm",
+        "bytes": 14665181,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001628280-18-009841",
+        "form": "10-Q",
+        "filed": "2018-07-31",
+        "as_filed": 96386379.0,
+        "main_document": "wab-20180630x10q.htm",
+        "bytes": 86094174,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 9,
+      "key": "OKE",
+      "value": -0.9490659509809161,
+      "item": "shares_cover_page",
+      "filings": "0001039684",
+      "before": 210909327.0,
+      "now": 411076188.0,
+      "before_period_end": "2017-04-24",
+      "period_end": "2018-04-23",
+      "months": 3,
+      "first_month": "2018-06",
+      "last_month": "2018-08",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001039684"
+      ],
+      "report_now": {
+        "accession": "0001039684-18-000034",
+        "form": "10-Q",
+        "filed": "2018-05-02",
+        "as_filed": 411076188.0,
+        "main_document": "oke-2018331x10q.htm",
+        "bytes": 15527927,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001039684-17-000045",
+        "form": "10-Q",
+        "filed": "2017-05-03",
+        "as_filed": 210909327.0,
+        "main_document": "oke-2017331x10q.htm",
+        "bytes": 25243450,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 10,
+      "key": "OKE",
+      "value": -0.9483701922765319,
+      "item": "shares_cover_page",
+      "filings": "0001039684",
+      "before": 210757806.0,
+      "now": 410634227.0,
+      "before_period_end": "2017-02-21",
+      "period_end": "2018-02-22",
+      "months": 3,
+      "first_month": "2018-03",
+      "last_month": "2018-05",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001039684"
+      ],
+      "report_now": {
+        "accession": "0001039684-18-000021",
+        "form": "10-K",
+        "filed": "2018-02-27",
+        "as_filed": 410634227.0,
+        "main_document": "oke10-k2017.htm",
+        "bytes": 33567472,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001039684-17-000019",
+        "form": "10-K",
+        "filed": "2017-02-28",
+        "as_filed": 210757806.0,
+        "main_document": "oke10-k2016.htm",
+        "bytes": 22097258,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 11,
+      "key": "LIN",
+      "value": -0.9247093577622082,
+      "item": "shares_cover_page",
+      "filings": "0001707925+0000884905 to 2018-10-30",
+      "before": 286305341.0,
+      "now": 551054569.0,
+      "before_period_end": "2017-09-30",
+      "period_end": "2018-09-30",
+      "months": 4,
+      "first_month": "2018-12",
+      "last_month": "2019-03",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001707925",
+        "0000884905"
+      ],
+      "report_now": {
+        "accession": "0001707925-18-000033",
+        "form": "10-Q",
+        "filed": "2018-11-09",
+        "as_filed": 551054569.0,
+        "main_document": "lindeplcq3201810q.htm",
+        "bytes": 3606437,
+        "on_disk": [
+          "filings_read/CIK0001707925_0001707925-18-000033_lindeplcq3201810q.htm"
+        ]
+      },
+      "report_before": {
+        "accession": "0000884905-17-000072",
+        "form": "10-Q",
+        "filed": "2017-10-26",
+        "as_filed": 286305341.0,
+        "main_document": "px-q3201710q.htm",
+        "bytes": 10098702,
+        "on_disk": []
+      },
+      "documents_near": [
+        {
+          "accession": "0000884905-18-000014",
+          "form": "10-K",
+          "filed": "2018-02-28",
+          "files": [
+            "annual_reports/CIK0000884905_0000884905-18-000014.head.htm"
+          ]
+        },
+        {
+          "accession": "0001157523-18-002086",
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "files": [
+            "filings_read/CIK0000884905_0001157523-18-002086_a51886674.htm"
+          ]
+        },
+        {
+          "accession": "0001193125-18-304144",
+          "form": "8-K",
+          "filed": "2018-10-22",
+          "files": [
+            "filings_read/CIK0000884905_0001193125-18-304144_d641032d8k.htm"
+          ]
+        },
+        {
+          "accession": "0001193125-18-313073",
+          "form": "8-K",
+          "filed": "2018-10-31",
+          "files": [
+            "filings_read/CIK0001707925_0001193125-18-313073_d643979d8k.htm"
+          ]
+        },
+        {
+          "accession": "0001193125-18-313154",
+          "form": "8-K",
+          "filed": "2018-10-31",
+          "files": [
+            "filings_read/CIK0000884905_0001193125-18-313154_d646523d8k.htm"
+          ]
+        },
+        {
+          "accession": "0001193125-18-315340",
+          "form": "8-K",
+          "filed": "2018-11-01",
+          "files": [
+            "filings_read/CIK0001707925_0001193125-18-315340_d638867d8k.htm"
+          ]
+        },
+        {
+          "accession": "0001193125-18-317160",
+          "form": "8-K12B",
+          "filed": "2018-11-02",
+          "files": [
+            "filings_read/CIK0001707925_0001193125-18-317160_d648396d8k12b.htm"
+          ]
+        },
+        {
+          "accession": "0001707925-18-000033",
+          "form": "10-Q",
+          "filed": "2018-11-09",
+          "files": [
+            "filings_read/CIK0001707925_0001707925-18-000033_lindeplcq3201810q.htm"
+          ]
+        },
+        {
+          "accession": "0001628280-19-003050",
+          "form": "10-K",
+          "filed": "2019-03-18",
+          "files": [
+            "filings_read/CIK0001707925_0001628280-19-003050_plc201810-k.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "key": "GPN",
+      "value": -0.9099240933485657,
+      "item": "shares_cover_page",
+      "filings": "0001123360",
+      "before": 156678101.0,
+      "now": 299243280.0,
+      "before_period_end": "2019-07-25",
+      "period_end": "2020-07-26",
+      "months": 2,
+      "first_month": "2020-09",
+      "last_month": "2020-10",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001123360"
+      ],
+      "report_now": {
+        "accession": "0001123360-20-000028",
+        "form": "10-Q",
+        "filed": "2020-08-03",
+        "as_filed": 299243280.0,
+        "main_document": "gpn20200630-10q.htm",
+        "bytes": 9505238,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001123360-19-000022",
+        "form": "10-Q",
+        "filed": "2019-07-30",
+        "as_filed": 156678101.0,
+        "main_document": "gpn20190630-10q.htm",
+        "bytes": 9523753,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 13,
+      "key": "FIS",
+      "value": -0.90907210874587,
+      "item": "shares_cover_page",
+      "filings": "0001136893",
+      "before": 323630424.0,
+      "now": 617833816.0,
+      "before_period_end": "2019-04-29",
+      "period_end": "2020-05-06",
+      "months": 3,
+      "first_month": "2020-06",
+      "last_month": "2020-08",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001136893"
+      ],
+      "report_now": {
+        "accession": "0001136893-20-000111",
+        "form": "10-Q",
+        "filed": "2020-05-07",
+        "as_filed": 617833816.0,
+        "main_document": "fis-20200331.htm",
+        "bytes": 14979885,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001136893-19-000024",
+        "form": "10-Q",
+        "filed": "2019-04-30",
+        "as_filed": 323630424.0,
+        "main_document": "fis-10xq03x31x2019.htm",
+        "bytes": 6207136,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 14,
+      "key": "FIS",
+      "value": -0.9085857468906349,
+      "item": "shares_cover_page",
+      "filings": "0001136893",
+      "before": 322920584.0,
+      "now": 616321624.0,
+      "before_period_end": "2019-02-19",
+      "period_end": "2020-02-19",
+      "months": 3,
+      "first_month": "2020-03",
+      "last_month": "2020-05",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001136893"
+      ],
+      "report_now": {
+        "accession": "0001136893-20-000032",
+        "form": "10-K",
+        "filed": "2020-02-20",
+        "as_filed": 616321624.0,
+        "main_document": "a10-k2019.htm",
+        "bytes": 19085182,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001136893-19-000008",
+        "form": "10-K",
+        "filed": "2019-02-21",
+        "as_filed": 322920584.0,
+        "main_document": "a10-k2018.htm",
+        "bytes": 14124953,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 15,
+      "key": "LHX",
+      "value": -0.9031304245573943,
+      "item": "shares_cover_page",
+      "filings": "0000202058",
+      "before": 117322936.0,
+      "now": 223280849.0,
+      "before_period_end": "2018-08-24",
+      "period_end": "2019-08-16",
+      "months": 2,
+      "first_month": "2019-09",
+      "last_month": "2019-10",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000202058"
+      ],
+      "report_now": {
+        "accession": "0000202058-19-000090",
+        "form": "10-K",
+        "filed": "2019-08-22",
+        "as_filed": 223280849.0,
+        "main_document": "hrs628201910-k.htm",
+        "bytes": 25420478,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0000202058-18-000063",
+        "form": "10-K",
+        "filed": "2018-08-27",
+        "as_filed": 117322936.0,
+        "main_document": "hrs629201810-k.htm",
+        "bytes": 18173432,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 16,
+      "key": "GPN",
+      "value": -0.9029215617502141,
+      "item": "shares_cover_page",
+      "filings": "0001123360",
+      "before": 157182370.0,
+      "now": 299105721.0,
+      "before_period_end": "2019-04-30",
+      "period_end": "2020-05-01",
+      "months": 3,
+      "first_month": "2020-06",
+      "last_month": "2020-08",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001123360"
+      ],
+      "report_now": {
+        "accession": "0001123360-20-000020",
+        "form": "10-Q",
+        "filed": "2020-05-06",
+        "as_filed": 299105721.0,
+        "main_document": "gpn20200331-10q.htm",
+        "bytes": 8031992,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001123360-19-000016",
+        "form": "10-Q",
+        "filed": "2019-05-02",
+        "as_filed": 157182370.0,
+        "main_document": "gpn20190331-10q.htm",
+        "bytes": 7031264,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 17,
+      "key": "GPN",
+      "value": -0.9011484619637162,
+      "item": "shares_cover_page",
+      "filings": "0001123360",
+      "before": 157603304.0,
+      "now": 299627279.0,
+      "before_period_end": "2019-02-19",
+      "period_end": "2020-02-19",
+      "months": 3,
+      "first_month": "2020-03",
+      "last_month": "2020-05",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001123360"
+      ],
+      "report_now": {
+        "accession": "0001123360-20-000009",
+        "form": "10-K",
+        "filed": "2020-02-21",
+        "as_filed": 299627279.0,
+        "main_document": "gpn20191231-10k.htm",
+        "bytes": 17818975,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001123360-19-000008",
+        "form": "10-K",
+        "filed": "2019-02-21",
+        "as_filed": 157603304.0,
+        "main_document": "gpn20181231-10k.htm",
+        "bytes": 16014046,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 18,
+      "key": "GPN",
+      "value": -0.8996457824617995,
+      "item": "shares_cover_page",
+      "filings": "0001123360",
+      "before": 158212663.0,
+      "now": 300548018.0,
+      "before_period_end": "2018-10-28",
+      "period_end": "2019-10-27",
+      "months": 4,
+      "first_month": "2019-11",
+      "last_month": "2020-02",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001123360"
+      ],
+      "report_now": {
+        "accession": "0001123360-19-000034",
+        "form": "10-Q",
+        "filed": "2019-10-31",
+        "as_filed": 300548018.0,
+        "main_document": "gpn20190930-10q.htm",
+        "bytes": 13121186,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001123360-18-000042",
+        "form": "10-Q",
+        "filed": "2018-10-30",
+        "as_filed": 158212663.0,
+        "main_document": "gpn20180930-10q.htm",
+        "bytes": 7531312,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 19,
+      "key": "LHX",
+      "value": -0.8788603453249912,
+      "item": "shares_cover_page",
+      "filings": "0000202058",
+      "before": 117658904.0,
+      "now": 221064649.0,
+      "before_period_end": "2018-10-19",
+      "period_end": "2019-10-25",
+      "months": 7,
+      "first_month": "2019-11",
+      "last_month": "2020-05",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0000202058"
+      ],
+      "report_now": {
+        "accession": "0000202058-19-000103",
+        "form": "10-Q",
+        "filed": "2019-10-31",
+        "as_filed": 221064649.0,
+        "main_document": "l3harris927201910-qstub.htm",
+        "bytes": 13199046,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0000202058-18-000106",
+        "form": "10-Q",
+        "filed": "2018-10-26",
+        "as_filed": 117658904.0,
+        "main_document": "hrsq1fy1910-q.htm",
+        "bytes": 7448419,
+        "on_disk": []
+      },
+      "documents_near": []
+    },
+    {
+      "number": 20,
+      "key": "FIS",
+      "value": -0.8767093818457032,
+      "item": "shares_cover_page",
+      "filings": "0001136893",
+      "before": 327488268.0,
+      "now": 614600305.0,
+      "before_period_end": "2018-10-29",
+      "period_end": "2019-11-04",
+      "months": 3,
+      "first_month": "2019-12",
+      "last_month": "2020-02",
+      "splits_put_in_between": [],
+      "company_numbers": [
+        "0001136893"
+      ],
+      "report_now": {
+        "accession": "0001136893-19-000192",
+        "form": "10-Q",
+        "filed": "2019-11-05",
+        "as_filed": 614600305.0,
+        "main_document": "fis-10xq09x30x2019.htm",
+        "bytes": 11804476,
+        "on_disk": []
+      },
+      "report_before": {
+        "accession": "0001136893-18-000058",
+        "form": "10-Q",
+        "filed": "2018-10-30",
+        "as_filed": 327488268.0,
+        "main_document": "fis-10xq09x30x2018.htm",
+        "bytes": 11145437,
+        "on_disk": []
+      },
+      "documents_near": []
+    }
+  ]
+}
