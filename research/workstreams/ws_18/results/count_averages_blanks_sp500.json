@@ -1,0 +1,148 @@
+{
+  "what_it_is": "the share of WS18-NSI's values that each version of the condition of ruling F15 blanks; no return is read",
+  "index": "sp500",
+  "commit": "296303c79a6c332eb89791ab1266bd729ad96471",
+  "table": "da36160cc42e08c8cce4c24764c94ae2adbb399f1808db43c1dab265c7049dce",
+  "rows": {
+    "file": "nsi_rows_sp500.parquet",
+    "sha256": "cb4fe784ec64f411ac08e2e40a951b4612c2a012add82f369fa44672b967015f"
+  },
+  "values with a count whose report gives no average": {
+    "one": 378,
+    "both": 595
+  },
+  "versions": {
+    "1": {
+      "all": {
+        "values": 36924,
+        "blanked": 848,
+        "percent": 2.3
+      },
+      "by year": {
+        "2017": {
+          "values": 4039,
+          "blanked": 122,
+          "percent": 3.02
+        },
+        "2018": {
+          "values": 5104,
+          "blanked": 122,
+          "percent": 2.39
+        },
+        "2019": {
+          "values": 5085,
+          "blanked": 148,
+          "percent": 2.91
+        },
+        "2020": {
+          "values": 5029,
+          "blanked": 150,
+          "percent": 2.98
+        },
+        "2021": {
+          "values": 5099,
+          "blanked": 98,
+          "percent": 1.92
+        },
+        "2022": {
+          "values": 5153,
+          "blanked": 96,
+          "percent": 1.86
+        },
+        "2023": {
+          "values": 5227,
+          "blanked": 69,
+          "percent": 1.32
+        },
+        "2024": {
+          "values": 2188,
+          "blanked": 43,
+          "percent": 1.97
+        }
+      },
+      "by sign": {
+        "above zero": {
+          "values": 23151,
+          "blanked": 374,
+          "percent": 1.62
+        },
+        "below zero": {
+          "values": 13594,
+          "blanked": 461,
+          "percent": 3.39
+        },
+        "zero": {
+          "values": 179,
+          "blanked": 13,
+          "percent": 7.26
+        }
+      }
+    },
+    "2": {
+      "all": {
+        "values": 36924,
+        "blanked": 466,
+        "percent": 1.26
+      },
+      "by year": {
+        "2017": {
+          "values": 4039,
+          "blanked": 67,
+          "percent": 1.66
+        },
+        "2018": {
+          "values": 5104,
+          "blanked": 59,
+          "percent": 1.16
+        },
+        "2019": {
+          "values": 5085,
+          "blanked": 81,
+          "percent": 1.59
+        },
+        "2020": {
+          "values": 5029,
+          "blanked": 80,
+          "percent": 1.59
+        },
+        "2021": {
+          "values": 5099,
+          "blanked": 56,
+          "percent": 1.1
+        },
+        "2022": {
+          "values": 5153,
+          "blanked": 47,
+          "percent": 0.91
+        },
+        "2023": {
+          "values": 5227,
+          "blanked": 41,
+          "percent": 0.78
+        },
+        "2024": {
+          "values": 2188,
+          "blanked": 35,
+          "percent": 1.6
+        }
+      },
+      "by sign": {
+        "above zero": {
+          "values": 23151,
+          "blanked": 257,
+          "percent": 1.11
+        },
+        "below zero": {
+          "values": 13594,
+          "blanked": 196,
+          "percent": 1.44
+        },
+        "zero": {
+          "values": 179,
+          "blanked": 13,
+          "percent": 7.26
+        }
+      }
+    }
+  }
+}
