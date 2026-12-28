@@ -104,3 +104,13 @@ The first, second and fourth also skipped 3. All are under the five-minute line.
 **Not done**: the measures from values alone, and the registration. No feature was built, no entry or gate run, no return read, no IC worked out, no call made, nothing pushed.
 
 **Waiting on the owner**: the 69 reports of `research/requests/ws_18_share_count_reports.md`, or a ruling in their place.
+
+The hand-over's commit was `00792ff`.
+
+## 2026-12-28 · Three more rulings, word for word, before anything is done under them (10:09pm NZ, from the clock)
+
+On arrival: the working copy clean at `00792ff`, `main` still at `c975192`, which the branch holds, and no other program using the data folder.
+
+- F12. The 69 reports of the request are pulled, one call each, 69 calls. The three readings written in share_counts.py before the draw stand.
+- F13. The forty values drawn are all companies that issued shares, so a second check looks at the other side. In each index, the ten largest values above zero of WS18-NSI that the definition leaves standing, one for each company, its largest. Equal values go by the key, then the month. They are held to filings by the same three readings. The rule is committed before the draw. The reports it lacks may be pulled without asking again, at most 40 calls. It counts only if at least eight of the ten in each index can be held to a filing. More than two wrong in either index: back for a ruling. It changes no definition, no line and no size rule, and does not replace the check of rulings F9 and F11.
+- F14. This session makes both pulls as the lead, on this branch, in commits of their own that hold only the pull's script, its tests, its manifest and its records. It is the one exception to the rule that a workstream does not pull.
