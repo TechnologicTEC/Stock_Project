@@ -1,0 +1,457 @@
+{
+  "what": "member months where the first tag's figure is taken and the second tag has a value for a later period; no return is read",
+  "index": "sp500",
+  "commit": "6c411357100273f682eb824ea27b595f9376b6d8",
+  "each": {
+    "WS18-RDM": {
+      "values_on_a_figure_older_than_the_second_tags": 25,
+      "of_values": 15375,
+      "companies": 2,
+      "blank_by_the_labs_rule_where_the_second_tag_has_a_newer_figure": 0,
+      "the_two_figures_apart_middle_and_most": [
+        0.0595,
+        0.1135
+      ],
+      "apart_by_over_10_percent": 2,
+      "the_first": [
+        {
+          "month": "2016-05",
+          "key": "PPG",
+          "taken": 505000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 485000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-06",
+          "key": "PPG",
+          "taken": 505000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 485000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-07",
+          "key": "PPG",
+          "taken": 505000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 485000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2017-05",
+          "key": "PPG",
+          "taken": 487000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 458000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-06",
+          "key": "PPG",
+          "taken": 487000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 458000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-07",
+          "key": "PPG",
+          "taken": 487000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 458000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2018-07",
+          "key": "PPG",
+          "taken": 474000000.0,
+          "its_period_end": "2017-12-31",
+          "the_second_tags": 455000000.0,
+          "its_period_end_": "2018-03-31"
+        },
+        {
+          "month": "2019-05",
+          "key": "PPG",
+          "taken": 464000000.0,
+          "its_period_end": "2018-12-31",
+          "the_second_tags": 434000000.0,
+          "its_period_end_": "2019-03-31"
+        },
+        {
+          "month": "2019-06",
+          "key": "PPG",
+          "taken": 464000000.0,
+          "its_period_end": "2018-12-31",
+          "the_second_tags": 434000000.0,
+          "its_period_end_": "2019-03-31"
+        },
+        {
+          "month": "2019-07",
+          "key": "PPG",
+          "taken": 464000000.0,
+          "its_period_end": "2018-12-31",
+          "the_second_tags": 434000000.0,
+          "its_period_end_": "2019-03-31"
+        },
+        {
+          "month": "2020-05",
+          "key": "PPG",
+          "taken": 456000000.0,
+          "its_period_end": "2019-12-31",
+          "the_second_tags": 428000000.0,
+          "its_period_end_": "2020-03-31"
+        },
+        {
+          "month": "2020-06",
+          "key": "PPG",
+          "taken": 456000000.0,
+          "its_period_end": "2019-12-31",
+          "the_second_tags": 428000000.0,
+          "its_period_end_": "2020-03-31"
+        },
+        {
+          "month": "2020-07",
+          "key": "PPG",
+          "taken": 456000000.0,
+          "its_period_end": "2019-12-31",
+          "the_second_tags": 428000000.0,
+          "its_period_end_": "2020-03-31"
+        },
+        {
+          "month": "2021-05",
+          "key": "PPG",
+          "taken": 401000000.0,
+          "its_period_end": "2020-12-31",
+          "the_second_tags": 380000000.0,
+          "its_period_end_": "2021-03-31"
+        },
+        {
+          "month": "2021-06",
+          "key": "PPG",
+          "taken": 401000000.0,
+          "its_period_end": "2020-12-31",
+          "the_second_tags": 380000000.0,
+          "its_period_end_": "2021-03-31"
+        },
+        {
+          "month": "2021-07",
+          "key": "PPG",
+          "taken": 401000000.0,
+          "its_period_end": "2020-12-31",
+          "the_second_tags": 380000000.0,
+          "its_period_end_": "2021-03-31"
+        },
+        {
+          "month": "2022-05",
+          "key": "PPG",
+          "taken": 463000000.0,
+          "its_period_end": "2021-12-31",
+          "the_second_tags": 452000000.0,
+          "its_period_end_": "2022-03-31"
+        },
+        {
+          "month": "2022-06",
+          "key": "PPG",
+          "taken": 463000000.0,
+          "its_period_end": "2021-12-31",
+          "the_second_tags": 452000000.0,
+          "its_period_end_": "2022-03-31"
+        },
+        {
+          "month": "2022-07",
+          "key": "PPG",
+          "taken": 463000000.0,
+          "its_period_end": "2021-12-31",
+          "the_second_tags": 452000000.0,
+          "its_period_end_": "2022-03-31"
+        },
+        {
+          "month": "2023-03",
+          "key": "VTRS",
+          "taken": 747000000.0,
+          "its_period_end": "2022-09-30",
+          "the_second_tags": 662200000.0,
+          "its_period_end_": "2022-12-31"
+        },
+        {
+          "month": "2023-04",
+          "key": "VTRS",
+          "taken": 747000000.0,
+          "its_period_end": "2022-09-30",
+          "the_second_tags": 662200000.0,
+          "its_period_end_": "2022-12-31"
+        },
+        {
+          "month": "2023-05",
+          "key": "PPG",
+          "taken": 470000000.0,
+          "its_period_end": "2022-12-31",
+          "the_second_tags": 437000000.0,
+          "its_period_end_": "2023-03-31"
+        },
+        {
+          "month": "2023-06",
+          "key": "PPG",
+          "taken": 470000000.0,
+          "its_period_end": "2022-12-31",
+          "the_second_tags": 437000000.0,
+          "its_period_end_": "2023-03-31"
+        },
+        {
+          "month": "2023-07",
+          "key": "PPG",
+          "taken": 470000000.0,
+          "its_period_end": "2022-12-31",
+          "the_second_tags": 437000000.0,
+          "its_period_end_": "2023-03-31"
+        },
+        {
+          "month": "2024-05",
+          "key": "PPG",
+          "taken": 456000000.0,
+          "its_period_end": "2023-12-31",
+          "the_second_tags": 438000000.0,
+          "its_period_end_": "2024-03-31"
+        }
+      ]
+    },
+    "WS18-OCFP": {
+      "values_on_a_figure_older_than_the_second_tags": 28,
+      "of_values": 37178,
+      "companies": 11,
+      "blank_by_the_labs_rule_where_the_second_tag_has_a_newer_figure": 1,
+      "the_two_figures_apart_middle_and_most": [
+        0.1471,
+        0.3397
+      ],
+      "apart_by_over_10_percent": 16,
+      "the_first": [
+        {
+          "month": "2016-03",
+          "key": "COR",
+          "taken": 3920379000.0,
+          "its_period_end": "2015-09-30",
+          "the_second_tags": 3774263000.0,
+          "its_period_end_": "2015-12-31"
+        },
+        {
+          "month": "2016-03",
+          "key": "WEC",
+          "taken": 1236300000.0,
+          "its_period_end": "2015-09-30",
+          "the_second_tags": 1293600000.0,
+          "its_period_end_": "2015-12-31"
+        },
+        {
+          "month": "2016-04",
+          "key": "COR",
+          "taken": 3920379000.0,
+          "its_period_end": "2015-09-30",
+          "the_second_tags": 3774263000.0,
+          "its_period_end_": "2015-12-31"
+        },
+        {
+          "month": "2016-04",
+          "key": "WEC",
+          "taken": 1236300000.0,
+          "its_period_end": "2015-09-30",
+          "the_second_tags": 1293600000.0,
+          "its_period_end_": "2015-12-31"
+        },
+        {
+          "month": "2016-05",
+          "key": "KSU",
+          "taken": 909300000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 907100000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-05",
+          "key": "PSX",
+          "taken": 5713000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 4619000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-05",
+          "key": "RAI",
+          "taken": 196000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 249000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-06",
+          "key": "KSU",
+          "taken": 909300000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 907100000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-06",
+          "key": "PSX",
+          "taken": 5713000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 4619000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-06",
+          "key": "RAI",
+          "taken": 196000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 249000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-07",
+          "key": "KSU",
+          "taken": 909300000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 907100000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-07",
+          "key": "PSX",
+          "taken": 5713000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 4619000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2016-07",
+          "key": "RAI",
+          "taken": 196000000.0,
+          "its_period_end": "2015-12-31",
+          "the_second_tags": 249000000.0,
+          "its_period_end_": "2016-03-31"
+        },
+        {
+          "month": "2017-06",
+          "key": "COP",
+          "taken": 4403000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 5772000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-06",
+          "key": "HES",
+          "taken": 795000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 1204000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-06",
+          "key": "MRO",
+          "taken": 1073000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 1505000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-07",
+          "key": "COP",
+          "taken": 4403000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 5772000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-07",
+          "key": "HES",
+          "taken": 795000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 1204000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-07",
+          "key": "MRO",
+          "taken": 1073000000.0,
+          "its_period_end": "2016-12-31",
+          "the_second_tags": 1505000000.0,
+          "its_period_end_": "2017-03-31"
+        },
+        {
+          "month": "2017-08",
+          "key": "CTAS",
+          "taken": 652449000.0,
+          "its_period_end": "2017-02-28",
+          "the_second_tags": 763887000.0,
+          "its_period_end_": "2017-05-31"
+        },
+        {
+          "month": "2017-09",
+          "key": "CTAS",
+          "taken": 652449000.0,
+          "its_period_end": "2017-02-28",
+          "the_second_tags": 763887000.0,
+          "its_period_end_": "2017-05-31"
+        },
+        {
+          "month": "2018-06",
+          "key": "HES",
+          "taken": 945000000.0,
+          "its_period_end": "2017-12-31",
+          "the_second_tags": 806000000.0,
+          "its_period_end_": "2018-03-31"
+        },
+        {
+          "month": "2018-07",
+          "key": "HES",
+          "taken": 945000000.0,
+          "its_period_end": "2017-12-31",
+          "the_second_tags": 806000000.0,
+          "its_period_end_": "2018-03-31"
+        },
+        {
+          "month": "2019-03",
+          "key": "WEC",
+          "taken": 2340100000.0,
+          "its_period_end": "2018-09-30",
+          "the_second_tags": 2445500000.0,
+          "its_period_end_": "2018-12-31"
+        },
+        {
+          "month": "2019-04",
+          "key": "WEC",
+          "taken": 2340100000.0,
+          "its_period_end": "2018-09-30",
+          "the_second_tags": 2445500000.0,
+          "its_period_end_": "2018-12-31"
+        },
+        {
+          "month": "2019-09",
+          "key": "GEN",
+          "taken": 1495000000.0,
+          "its_period_end": "2019-03-29",
+          "the_second_tags": 1489000000.0,
+          "its_period_end_": "2019-07-05"
+        },
+        {
+          "month": "2019-10",
+          "key": "GEN",
+          "taken": 1495000000.0,
+          "its_period_end": "2019-03-29",
+          "the_second_tags": 1489000000.0,
+          "its_period_end_": "2019-07-05"
+        },
+        {
+          "month": "2024-05",
+          "key": "NEM",
+          "taken": 2763000000.0,
+          "its_period_end": "2023-12-31",
+          "the_second_tags": 3049000000.0,
+          "its_period_end_": "2024-03-31"
+        }
+      ]
+    }
+  }
+}
