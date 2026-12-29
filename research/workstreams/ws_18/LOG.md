@@ -476,3 +476,45 @@ Those of over 4,000 also skipped 3. All are under the five-minute line. This com
 **Not done, by the instructions**: no entry was run again and none registered; no definition, feature, run script, result file or registered word was changed; the false-discovery step and ruling L5 are not applied; no call was made; nothing was pushed.
 
 **Next**: the red team, by the prompt in the hand-over.
+
+## 2026-12-30 · The red team: nothing found changes a verdict; one medium issue and eight low (first commit 8:10am, written from 8:24am NZ, from the clock)
+
+By a session that did not write the report, build the features or make the runs. On arrival: the working copy clean at `d231db9`, `main` at `c975192`, which the branch holds. `RESEARCH_DATA_ROOT` was the main folder's `research/data`, and no other program used the data folder.
+
+**Done**
+- `ece7827` the rules of two checks, each in its own script's text, with 24 tests, each seen to fail on an empty stub first: `research/reviews/ws_18/numbers_again.py` and `process_order.py`. Committed before either was run.
+- `1b58a12` their two results, `results/numbers_again.json` and `results/process_order.json`, made at `ece7827`.
+- The commit that holds this line: the review, `research/reviews/ws_18_review.md`, the hand-over and this entry.
+
+**Numbers** (`research/reviews/ws_18/results/numbers_again.json`, `process_order.json`)
+- Of 676 figures held to the six reports, `power.json`, `left_possible.json` and the findings report as printed, 675 come back. The one that does not: WS18-ALL's share of all the noise beyond its t in the S&P 400, 0.8728 in the report and 0.8727 made again, which turns on four noise values saved as 0.1676 beside a t of 0.16763. It is used nowhere in the findings.
+- The chances by formula are within 0.00001 of `power.json` and by blocks within 0.7 points; every end of a block interval is within 0.10 of a standard error; all 60 words are the same.
+- WS18-RDM in the S&P 500: t 2.19, Student's bar 1.98, the noise bar made again 2.40. The bars of the five sets of 4,000 saved noise values are 2.40, 2.41, 2.42, 2.34 and 2.36. Of all 20,000, 1,477 are at or beyond the t (7.4%). The chance that a new draw's bar is at or below the t is about 2 in a million. By the word fixed beforehand, another draw could not have changed the verdict, short of a chance under 1 in 1,000.
+- All ten rules on the order of the commits and on each run's record hold: registered at `5186965`, the features at `a5efc8a`, the same lab, features and engine at the check (`81d2a01`) and at each run, the pinned engine `403f7325`, one run each, each run file with one commit, no day from June 2024 on in any report.
+
+**What was found** (`research/reviews/ws_18_review.md`)
+- High: none. No verdict and no figure is wrong.
+- Medium, one: two figures with no verdict stand where they read as evidence against WS18-RDM. The size of its S&P 400 figure ("near zero", findings lines 9 and 165), and the table of its sector-neutral row with a t (lines 170 to 175), which this log had put forward "to be struck if wrong". The review gives the words that would settle each.
+- Low, eight, in one table, each with its words: a sentence that can be read as WS18-RDM's three signs holding in the S&P 400; "each entry's test plan", where WS18-ALL's says nothing of its chances; that the two entries' values were made before registration, with no return read; a range that mixes the combination with the two signals; "Of those, 7.5%"; WS18-ALL's 1,050 and 2 values left out of the second known limit; figures left out on both sides of a reason; and "No red team has read this report yet".
+
+**The papers**
+- All five have a record in Crossref's index, and the two that had none beside them now have one in the review: 10.1111/0022-1082.00411 and 10.2308/accr.2004.79.2.355. The abstracts of three were read there. A helper session looked first; each thing it handed back was looked up again here before it was used.
+- The list's table was read at its own repository: `RD` and `cfp` are both predictors rated `1_clear`, so tier A is right, and release v2.1.0 is of 27 Oct 2026.
+- **Not checked**: Hou, Xue and Zhang's table. The publisher's page shows the abstract alone without a subscription, and no other copy was opened. No call was made to SEC, Alpaca or Finnhub.
+
+**Not as it should be**
+- A count in the review's first draft was wrong and was put right before the commit: 36 noise bars, where it is 42, seven a report.
+- A shell command changed folder once, into the results folder, to read a report. The next command went back to the working copy's top. Nothing was written from there.
+
+**The hook's times** (all NZ, 30 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `ece7827` | 8:10am, 8:14am | 4,575 | 230.67 |
+| `1b58a12` | 8:15am, 8:16am | 461 | 48.83 |
+
+The first also skipped 3. Both are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done, by the instructions**: no entry was run and the harness was not called; nothing was registered; no definition, feature, run script, result file, registered word or line of the findings report was changed; the false-discovery step and ruling L5 are not applied; no idea, variant or second look is proposed; nothing was pushed.
+
+**Next**: a session that settles what the review found, by the prompt in the hand-over.
