@@ -528,3 +528,42 @@ On arrival: the working copy clean at `6629a57`, `main` at `c975192`, which the 
 - F23. Hou, Xue and Zhang's table may be read at the authors' own site, global-q.org/uploads/1/2/2/6/122679606/houxuezhang2020rfs.pdf, to close what the review could not check. If a quoted figure differs from it, the report's words are put right and the registry's are not changed.
 
 Ruling L7, on the words of ruling L5, is the lead's and is in `research/LOG.md`, 30 Dec 2026.
+
+## 2026-12-30 · The review's nine issues settled, and the paper's table read: every figure quoted is right (first commit 8:42am, written from 9:04am NZ, from the clock)
+
+By the lead's session. `RESEARCH_DATA_ROOT` was the main folder's `research/data`. No entry was run, no return was read and no call was made to SEC, Alpaca or Finnhub.
+
+**Where each issue is settled**, all at `be33581`, through `findings_words.md` and `findings.py`. The report's sentences, by part:
+
+| Issue | Where in the report | How |
+|---|---|---|
+| 1 (medium) | "Bottom line"; WS18-RDM, "In plain words" | The review's words. The size of the S&P 400 figure is no longer told as a reason. The paragraph and the table of the sector-neutral row are struck, and the one count is kept where the review puts it |
+| 2 | "Section 6.4's rules, entry by entry" | The words under ruling F22, above, in place of the review's |
+| 3 | "What each test could see" | The review's words |
+| 4 | "Hypotheses tested" | The review's words |
+| 5 | "Bottom line" | The review's words, and the rest of the old sentence as one of its own: "With a true rank IC of 0.03 an entry clears its bars 8.8% to 34.8% of the time." |
+| 6 | WS18-RDM, "In plain words" | The review's words |
+| 7 | "Known limits", the second | The review's words |
+| 8 | WS18-RDM, "Why it may have failed" | The review's words. Its two figures come from `paper_rows.csv` |
+| 9 | "Risks to these conclusions" | The review's words, moved to the end of "What was checked". Under the old heading, "What was not", they would have said the opposite. That heading is gone |
+
+No verdict and no figure changed. 13 tests were seen to fail on the old words first: nine new ones and one more for issue 1's table, and three that had held the old words. The review and its files are not edited.
+
+**Hou, Xue and Zhang's Table 3** (ruling F23)
+- **Read**: the published pages at the authors' own site, global-q.org, fetched at 8:40am NZ on 30 Dec 2026 (115 pages, 859,985 bytes). The row `Ocp` is on page 25 of the file (the journal's 2043) and `Rdm` on page 33 (2051); the note under the table is on page 44. The text was taken out in two reading orders, which agree. For the right-hand half of the `Ocp` row the page itself was looked at as well.
+- **Both rows as printed are in `paper_rows.csv`**, all eight columns.
+- **The columns marked SS**: by the note and by the text of the paper's Section 3.2, they are the same procedures "in the shorter, original samples". So "in the first paper's own years" is right.
+- **The definitions**: A.5.4 keeps only companies with positive research spending, and A.2.24 leaves out those whose operating cash flow is not above zero, as the registry says. The rows start in July 1976 and July 1972.
+- **Held to every place that quotes them**: the findings, the registry, the design, the planning note and its table of ideas, and two literature notes (`tests/research/ws_18/test_paper_rows.py`, 26 tests, 24 of them seen to fail on an empty stub). Every figure is the paper's. Nothing had to be put right, in the report or elsewhere.
+- The planning note still says of research spending "not confirmed". It is a record of its day; the design and this entry settle it.
+
+**The list's two rows** (issue 8)
+- **Read**: `SignalDoc.csv` in OpenSourceAP/CrossSection at commit `9f053398`, at 8:56am NZ on 30 Dec 2026, 331 rows.
+- `RD`: "R&D over market cap", predictor, `1_clear`, Stock Weight "EW", test "port sort no LS", table "4, first year".
+- `cfp`: "Operating Cash flows to price", predictor, `1_clear`, Stock Weight "EW", test "port sort", table "2E R1", 1.275, t 2.77.
+- So the list's own evidence for both is an equal-weighted sort, as the report now says, and tier A is right for both.
+
+**Not as it should be**
+- The paper was fetched at 8:40am, two minutes before the ruling that allows it was written down. It changed nothing.
+- An empty here-document was typed once. The guard refused the command, and nothing ran.
+- One of the review's sentences, issue 2's, was wrong for WS18-ALL. The work stopped on it until its new words were ruled.
