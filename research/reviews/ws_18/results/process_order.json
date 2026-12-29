@@ -1,0 +1,325 @@
+{
+  "what_it_is": "the order of WS-18's commits and each run's own record, read from git and the 24 run files; the rules are this script's own text",
+  "commit": "ece7827c69b17483cb352a524c34e0b8e12511db",
+  "no_return_read": true,
+  "holds": {
+    "1 registered before built": true,
+    "2 nothing registered changes": true,
+    "3 built before a run": true,
+    "4 one run each, clean, on the pin": true,
+    "5 run in order": true,
+    "6 run files never change": true,
+    "7 the months": true,
+    "8 the tables": true,
+    "9 after the results": true,
+    "10 nothing else changes": true
+  },
+  "found": {
+    "1": {
+      "registered_at": "5186965",
+      "first_feature_file_at": "a5efc8a",
+      "commits_of_the_features_folder": [
+        "a5efc8a"
+      ],
+      "the_workstreams_scripts_committed_before_the_registration": [
+        "count_averages.py",
+        "share_counts.py",
+        "share_counts_pull.py",
+        "share_counts_second.py",
+        "values_only.py"
+      ]
+    },
+    "2": {
+      "versions_of_the_registry_file": [
+        "5186965",
+        "eb5a524",
+        "c9a27a2",
+        "cd041eb"
+      ],
+      "entries": [
+        "WS18-RDM",
+        "WS18-OCFP",
+        "WS18-ALL"
+      ],
+      "changed_outside_the_three_fields": []
+    },
+    "3": {
+      "trees_that_differ_from_the_checks": [],
+      "the_checks_trees": {
+        "research/lab": "3a8b58b57251",
+        "research/lab/features/ws_18": "cda6948564bd",
+        "engine": "403f7325f99b"
+      }
+    },
+    "4": {
+      "problems": {
+        "WS18-RDM_sp500": [],
+        "WS18-RDM_sp400": [],
+        "WS18-OCFP_sp500": [],
+        "WS18-OCFP_sp400": [],
+        "WS18-ALL_sp500": [],
+        "WS18-ALL_sp400": []
+      },
+      "pinned_engine_tree": [
+        "403f7325"
+      ],
+      "run_from": {
+        "WS18-RDM_sp500": "671aa09",
+        "WS18-RDM_sp400": "87ba7b7",
+        "WS18-OCFP_sp500": "eb5a524",
+        "WS18-OCFP_sp400": "b954a8d",
+        "WS18-ALL_sp500": "c9a27a2",
+        "WS18-ALL_sp400": "23e10d2"
+      }
+    },
+    "5": {
+      "started_utc": {
+        "WS18-RDM_sp500": "2026-12-29T07:48:30+00:00",
+        "WS18-RDM_sp400": "2026-12-29T07:55:30+00:00",
+        "WS18-OCFP_sp500": "2026-12-29T08:04:11+00:00",
+        "WS18-OCFP_sp400": "2026-12-29T08:12:50+00:00",
+        "WS18-ALL_sp500": "2026-12-29T08:23:25+00:00",
+        "WS18-ALL_sp400": "2026-12-29T08:31:48+00:00"
+      },
+      "files_in_one_commit_whose_parent_is_the_runs": {
+        "WS18-RDM_sp500": true,
+        "WS18-RDM_sp400": true,
+        "WS18-OCFP_sp500": true,
+        "WS18-OCFP_sp400": true,
+        "WS18-ALL_sp500": true,
+        "WS18-ALL_sp400": true
+      },
+      "each_before_the_next": {
+        "WS18-RDM_sp500 then WS18-RDM_sp400": true,
+        "WS18-RDM_sp400 then WS18-OCFP_sp500": true,
+        "WS18-OCFP_sp500 then WS18-OCFP_sp400": true,
+        "WS18-OCFP_sp400 then WS18-ALL_sp500": true,
+        "WS18-ALL_sp500 then WS18-ALL_sp400": true
+      },
+      "each_record_between_its_commit_and_its_files": {
+        "WS18-RDM_sp500": true,
+        "WS18-RDM_sp400": true,
+        "WS18-OCFP_sp500": true,
+        "WS18-OCFP_sp400": true,
+        "WS18-ALL_sp500": true,
+        "WS18-ALL_sp400": true
+      },
+      "results_recorded": {
+        "WS18-RDM": {
+          "at": "eb5a524",
+          "after_its_own_runs": true,
+          "before_the_next_entrys_first_run": true
+        },
+        "WS18-OCFP": {
+          "at": "c9a27a2",
+          "after_its_own_runs": true,
+          "before_the_next_entrys_first_run": true
+        },
+        "WS18-ALL": {
+          "at": "cd041eb",
+          "after_its_own_runs": true,
+          "before_the_next_entrys_first_run": true
+        }
+      },
+      "files_at": {
+        "WS18-RDM_sp500": "87ba7b7",
+        "WS18-RDM_sp400": "19df62c",
+        "WS18-OCFP_sp500": "b954a8d",
+        "WS18-OCFP_sp400": "5c78147",
+        "WS18-ALL_sp500": "23e10d2",
+        "WS18-ALL_sp400": "ace11eb"
+      }
+    },
+    "6": {
+      "run_files": 24,
+      "with_more_than_one_commit": {}
+    },
+    "7": {
+      "months": {
+        "WS18-RDM_sp500": [
+          "2016-01",
+          "2024-05",
+          101
+        ],
+        "WS18-RDM_sp400": [
+          "2016-01",
+          "2024-05",
+          101
+        ],
+        "WS18-OCFP_sp500": [
+          "2016-01",
+          "2024-05",
+          101
+        ],
+        "WS18-OCFP_sp400": [
+          "2016-01",
+          "2024-05",
+          101
+        ],
+        "WS18-ALL_sp500": [
+          "2016-01",
+          "2024-05",
+          101
+        ],
+        "WS18-ALL_sp400": [
+          "2016-01",
+          "2024-05",
+          101
+        ]
+      },
+      "days_from_june_2024_on": {
+        "WS18-RDM_sp500": [],
+        "WS18-RDM_sp400": [],
+        "WS18-OCFP_sp500": [],
+        "WS18-OCFP_sp400": [],
+        "WS18-ALL_sp500": [],
+        "WS18-ALL_sp400": []
+      },
+      "dropped_at_each_hold": {
+        "WS18-RDM_sp500": {
+          "21": {},
+          "63": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          },
+          "126": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          },
+          "252": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        },
+        "WS18-RDM_sp400": {
+          "21": {},
+          "63": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          },
+          "126": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          },
+          "252": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        },
+        "WS18-OCFP_sp500": {
+          "21": {},
+          "63": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          },
+          "126": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          },
+          "252": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        },
+        "WS18-OCFP_sp400": {
+          "21": {},
+          "63": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          },
+          "126": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          },
+          "252": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        },
+        "WS18-ALL_sp500": {
+          "21": {},
+          "63": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          },
+          "126": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          },
+          "252": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        },
+        "WS18-ALL_sp400": {
+          "21": {},
+          "63": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          },
+          "126": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          },
+          "252": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        }
+      }
+    },
+    "8": {
+      "tables_named": {
+        "sp500": {
+          "members": "ce1b48fe9a4d",
+          "controls": "3a456e21e8ee",
+          "sic_codes": "7c14a143569f",
+          "filed_figures": "5c3629cb977b",
+          "filed_for": "e87b3578edbb",
+          "market_caps": "7c14a143569f"
+        },
+        "sp400": {
+          "members": "1f62bbc887db",
+          "controls": "3a456e21e8ee",
+          "sic_codes": "e385cdf0d0a5",
+          "filed_figures": "0c6cffe53e74",
+          "filed_for": "ad1c1de4d881",
+          "market_caps": "e385cdf0d0a5"
+        }
+      },
+      "written_down_by_the_second_version_before_the_runs": {
+        "sp500": {
+          "members": false,
+          "controls": false,
+          "sic_codes": true,
+          "filed_figures": true,
+          "filed_for": true,
+          "market_caps": true
+        },
+        "sp400": {
+          "members": false,
+          "controls": false,
+          "sic_codes": true,
+          "filed_figures": true,
+          "filed_for": true,
+          "market_caps": true
+        }
+      }
+    },
+    "9": {
+      "first_commit_of": {
+        "power.py": "cdc146a",
+        "left_possible.py": "cdc146a",
+        "power.json": "67d9e83",
+        "left_possible.json": "67d9e83",
+        "ws_18.md": "e4b758e"
+      },
+      "the_last_runs_files_at": "ace11eb",
+      "the_last_result_recorded_at": "cd041eb"
+    },
+    "10": {
+      "files_changed_since_the_first_runs_commit": 40,
+      "outside_the_list": []
+    }
+  }
+}
