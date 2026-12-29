@@ -1,0 +1,26 @@
+{
+  "what": "the day the lab's table gives each figure behind a value of WS18-RDM or WS18-OCFP, beside the filing day in SEC's facts on disk; no return is read",
+  "index": "sp500",
+  "commit": "4954dbaa6678afdb4c4b3eb6fcad3897bbc9fd43",
+  "the_rule": "the opening text of research/reviews/ws_18/days.py",
+  "own_values": {
+    "result": "own_values_sp500.json",
+    "sha256_of_every_value": "2500f66a5ae7aba3cd52256c2135a2f9dd335141a37bfc78f8abcba83df7fb2c"
+  },
+  "figures": 17682,
+  "figures_by_item": {
+    "operating_cash_flow": 12741,
+    "research_and_development": 4941
+  },
+  "by_what_is_said": {
+    "1 to 10 days after": 4,
+    "on the filing day": 17678
+  },
+  "days_from_the_filing_day_to_the_labs_day": {
+    "0": 17678,
+    "1": 4
+  },
+  "values_touched": {},
+  "companies_with_no_facts_file": [],
+  "named": []
+}
