@@ -355,3 +355,9 @@ Those of over 4,000 also skipped 3. All are under the five-minute line. This com
 **Not done, by the instructions**: no entry or gate run, no return read, no IC worked out, no call made, nothing pushed, and nothing of the workstream's features, tests, run scripts or registry changed.
 
 **Next**: a ruling on what the review found. Then the runs, by the prompt in the hand-over.
+
+## 2026-12-29 · One more ruling, word for word, before any run (8:42pm NZ, from the clock)
+
+On arrival: the working copy clean at `81d2a01`, `main` still at `c975192`, which the branch holds, so nothing was merged, and no other program using the data folder.
+
+- F21. The findings of research/reviews/ws_18/before_the_runs.md are accepted, and the runs go ahead. The five known limits stand and go in the findings report, under "Data". No definition, feature, test or run script is changed for them. The registry's words stay as they are. Wherever the valuation factor's 2021 to 2026 rows are given beside a result, both records are given and named: report 00's, and the lab's baseline of 28 Dec 2026. The count of tests in research/HANDOFF.md and WS-18's place in PROGRAM.md are put right by the lead at the merge.
