@@ -1,0 +1,159 @@
+{
+  "what": "WS-18's registry entries beside the design's drafts, the result files and the rulings; no return is read",
+  "the_words": {
+    "the_same_but_for_the_marked_places": true,
+    "what_differs": null,
+    "marked_places": [
+      {
+        "place": "<the day>",
+        "words_filled_in": 1,
+        "begins": "2026-12-29"
+      },
+      {
+        "place": "<the session that registers it>",
+        "words_filled_in": 7,
+        "begins": "the WS-18 session of 29 Dec 2026"
+      },
+      {
+        "place": "<from the measure; each under 0.50 in size, or the ruling given>",
+        "words_filled_in": 318,
+        "begins": "S&P 500 then S&P 400 (research/workstreams/ws_18/results/values_only_sp500.json and _sp400"
+      },
+      {
+        "place": "<by index and year>",
+        "words_filled_in": 60,
+        "begins": "of all member months, those with a value (a figure and a market cap, property trusts left "
+      },
+      {
+        "place": "<from the measure; each under 0.80 in size>",
+        "words_filled_in": 142,
+        "begins": "S&P 500 then S&P 400, each under 0.80 in size (research/workstreams/ws_18/results/values_o"
+      },
+      {
+        "place": "<by index and year>",
+        "words_filled_in": 50,
+        "begins": "of all member months, those with a value. S&P 500 73.0%: 2016 66.7, 2017 69.7, 2018 68.1, "
+      }
+    ]
+  },
+  "the_figures": {
+    "WS18-RDM": {
+      "rows_in_the_result_file": [
+        28,
+        28
+      ],
+      "rows_expected": 28,
+      "likenesses_held": 56,
+      "coverages_held": 20,
+      "problems": [],
+      "the_line": 0.5,
+      "sizes_by_index": {
+        "sp500": {
+          "largest": 0.5103565271327831,
+          "at_the_line_or_over": [
+            "valuation"
+          ]
+        },
+        "sp400": {
+          "largest": 0.45606318273870544,
+          "at_the_line_or_over": []
+        }
+      }
+    },
+    "WS18-OCFP": {
+      "rows_in_the_result_file": [
+        28,
+        28
+      ],
+      "rows_expected": 28,
+      "likenesses_held": 56,
+      "coverages_held": 20,
+      "problems": [],
+      "the_line": 0.8,
+      "sizes_by_index": {
+        "sp500": {
+          "largest": 0.634355396941937,
+          "at_the_line_or_over": []
+        },
+        "sp400": {
+          "largest": 0.5606611202811496,
+          "at_the_line_or_over": []
+        }
+      }
+    }
+  },
+  "ruling_F18": {
+    "in_the_entry_word_for_word": true,
+    "words": 113,
+    "every_other_row_is_under_0_28": true,
+    "the_largest_other_row": 0.2711461046206485
+  },
+  "the_valuation_factors_own_rows": {
+    "2016_to_2021_in_ws-00.yaml": true,
+    "2021_to_2026_in_report_00": true,
+    "written_the_same_in_both_entries": true
+  },
+  "the_rest": {
+    "WS18-RDM": {
+      "tier_sign_seed": [
+        "A",
+        1,
+        18000002
+      ],
+      "as_the_draft": true,
+      "seed_in_the_range": true,
+      "times_the_seed_is_written_in_the_registry": 1,
+      "status": "pre-registered",
+      "result": "not run",
+      "n_variants_tried": 1,
+      "refused_by_the_labs_check": null
+    },
+    "WS18-OCFP": {
+      "tier_sign_seed": [
+        "A",
+        1,
+        18000003
+      ],
+      "as_the_draft": true,
+      "seed_in_the_range": true,
+      "times_the_seed_is_written_in_the_registry": 1,
+      "status": "pre-registered",
+      "result": "not run",
+      "n_variants_tried": 1,
+      "refused_by_the_labs_check": null
+    },
+    "WS18-ALL": {
+      "tier_sign_seed": [
+        "B",
+        1,
+        18000004
+      ],
+      "as_the_draft": true,
+      "seed_in_the_range": true,
+      "times_the_seed_is_written_in_the_registry": 1,
+      "status": "pre-registered",
+      "result": "not run",
+      "n_variants_tried": 1,
+      "refused_by_the_labs_check": null
+    }
+  },
+  "combines": [
+    "WS18-RDM",
+    "WS18-OCFP"
+  ],
+  "entries_in_the_file": [
+    "WS18-ALL",
+    "WS18-OCFP",
+    "WS18-RDM"
+  ],
+  "the_labs_check_names": [],
+  "the_count_of_tests": {
+    "total": 65,
+    "by_file": {
+      "ws-00.yaml": 41,
+      "ws_02.yaml": 8,
+      "ws_06.yaml": 13,
+      "ws_18.yaml": 3
+    }
+  }
+}
