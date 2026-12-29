@@ -518,3 +518,12 @@ The first also skipped 3. Both are under the five-minute line. This commit's own
 **Not done, by the instructions**: no entry was run and the harness was not called; nothing was registered; no definition, feature, run script, result file, registered word or line of the findings report was changed; the false-discovery step and ruling L5 are not applied; no idea, variant or second look is proposed; nothing was pushed.
 
 **Next**: a session that settles what the review found, by the prompt in the hand-over.
+
+## 2026-12-30 · Two more rulings, on the review, word for word, before any file is changed under them (8:42am NZ, from the clock)
+
+On arrival: the working copy clean at `6629a57`, `main` at `c975192`, which the branch holds, so nothing was merged.
+
+- F22. All nine issues of research/reviews/ws_18_review.md are accepted, and each is settled in the review's own words, the paragraph and table of WS18-RDM's sector-neutral row struck as it says. The review's paragraph on the tier, read at the list's own repository, stands.
+- F23. Hou, Xue and Zhang's table may be read at the authors' own site, global-q.org/uploads/1/2/2/6/122679606/houxuezhang2020rfs.pdf, to close what the review could not check. If a quoted figure differs from it, the report's words are put right and the registry's are not changed.
+
+Ruling L7, on the words of ruling L5, is the lead's and is in `research/LOG.md`, 30 Dec 2026.

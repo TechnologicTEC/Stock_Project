@@ -2927,3 +2927,11 @@ The second also skipped 3. Both are under the five-minute line.
 
 **Waiting on the owner**
 - The merge of this branch's pull request. WS-18 may start after it.
+
+## 2026-12-30 · Lead · WS-18: ruling L7, what "in the S&P 400" means in ruling L5, recorded before anything is done under it (8:42am NZ, from the clock)
+
+On arrival: `research/ws-18-final-three` at `6629a57` with a clean working copy, not on GitHub, and `main` at `c975192`, which the branch holds. The ruling (project decision, 30 Dec 2026):
+
+> L7. In ruling L5, "in the S&P 400" means that index's headline mean IC at 21 trading days, on the predicted side, which is what PROGRAM.md Section 6.4 judges in that index. This was settled on 30 Dec 2026, when every result was known. So the closing report says that, gives the other reading beside it (discovery, validation and the incremental row of the S&P 400 on the predicted side as well), and names each entry that the choice changes. WS18-RDM's incremental row there is -0.0003.
+
+Its figure, checked against the result file: -0.00032 (`research/workstreams/ws_18/results/WS18-RDM_sp400.json`, `by_horizon/21/incremental/ic/mean`). Ruling L5 is not applied here. Rulings F22 and F23, on the red team's review, are in `research/workstreams/ws_18/LOG.md`.

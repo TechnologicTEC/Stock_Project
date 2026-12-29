@@ -10886,3 +10886,9 @@ Written from 8:46pm NZ, from the clock, before any file is changed for it. **The
 **Hand-over**: the open decision, the steps left on this branch, and rulings O and P are taken out. O and P stood word for word nowhere else, so they are now in the log's entry of the same night.
 
 **Not changed**: any table, any recorded entry or its report, any result file, any price, any rule.
+
+## 2026-12-30 (morning: WS-18: ruling L7, the words of ruling L5 on the S&P 400, recorded before anything is done under it)
+
+Written from 8:42am NZ, from the clock. **The ruling** (project decision, 30 Dec 2026). It settles a point that WS-18's review left for the lead. Ruling L5 is not applied here.
+
+> L7. In ruling L5, "in the S&P 400" means that index's headline mean IC at 21 trading days, on the predicted side, which is what PROGRAM.md Section 6.4 judges in that index. This was settled on 30 Dec 2026, when every result was known. So the closing report says that, gives the other reading beside it (discovery, validation and the incremental row of the S&P 400 on the predicted side as well), and names each entry that the choice changes. WS18-RDM's incremental row there is -0.0003.
