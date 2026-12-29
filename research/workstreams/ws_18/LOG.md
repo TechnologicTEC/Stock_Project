@@ -287,3 +287,71 @@ Those of over 4,000 also skipped 3. All are under the five-minute line. This com
 **Not done, by the instructions**: no entry or gate run, no return read, no IC worked out, no call made to SEC or Alpaca, nothing pushed. No definition was changed.
 
 **Next**: a checking session, by the prompt in the hand-over. Nothing waits on the owner.
+
+## 2026-12-29 · The check before the runs, by a session that did not build the features: nothing found stops them. Stopped for a ruling on what was found (first commit 7:16pm, written from 8:13pm NZ, from the clock)
+
+On arrival: the working copy clean at `6407439`, `main` at `c975192`, which the branch holds, so nothing was merged. `RESEARCH_DATA_ROOT` was set to the main folder's `research/data`.
+
+**Done** (all in `research/reviews/ws_18/`, with tests in `tests/research/ws_18/test_review_*.py`)
+- `f9c0dd9` a second version of the three values, written blind from the registry's words and the lab's tables, and the rule for "the same value", in the text of `own_values.py`, with 32 tests, each seen to fail first. Before `research/lab/features/ws_18/`, `filed.py`, `combination.py`, `values_only.py` or `features_match.py` was opened.
+- `67c1248` a slip in its summary put right. `7196f8a` and `11b67c5` its values, S&P 500 and S&P 400.
+- `5c5154d` the comparison with the features' own, 5 tests. `cde6662` and `7734406` its results.
+- `9c3638a` the rules of the days check and of the registry check, 8 and 7 tests. `c87b706` and `94022b9` the days. `851f19c` the registry.
+- `4954dba` the rule of the draw of twenty values, 5 tests, and fifteen faults to plant, 17 tests. `b403cc5` the draw. `6c41135` what was followed by hand, its check, and the faults' result.
+- `6c41135` and `e876343` a count that the days check asked for: how often the first tag's figure is older than one the second tag has, 3 tests.
+- The commit that holds this line: the count's S&P 400 file, the review `before_the_runs.md`, the hand-over and this entry.
+
+**Numbers** (each in `research/reviews/ws_18/results/`)
+- The values (`compare_values_*.json`): S&P 500 then S&P 400, of 50,953 and 40,400 member months, with a value in both versions 15,375 and 10,572 (WS18-RDM), 37,178 and 27,789 (WS18-OCFP), 37,703 and 28,296 (WS18-ALL). Every one the same to the last digit, the two hashes equal, and none in one version only.
+- The days (`days_*.json`): 17,682 and 13,107 figures behind a value. On the filing day 17,678 and 13,101; one day after 4 and 4; eight days after 0 and 1; more than ten days after 0 and 1; before the filing 0 and 0.
+- The registry (`registry_held.json`): the same words but for six marked places; 152 figures filled in, none wrong; the count of tests 65.
+- The faults (`planted_faults.json`): 42 tests pass with none, and each of fifteen fails one or more.
+- By hand (`by_hand.json`): 20 drawn, 20 followed, none with a problem.
+- The first tag's older figure (`first_tag_older_*.json`): WS18-RDM 25 of 15,375 values and 4 of 10,572; WS18-OCFP 28 of 37,178 and 41 of 27,789.
+
+**Found**
+- Nothing that changes a value, lets in something not public on the day, or makes a run script do other than the skill says.
+- One figure is dated 111 days after the part that ends on its day: NJR's cash flow to June 2016, behind 2 values. Its year was first filed under the first tag that late, and the second tag had a newer year by then. It is the definition's rule on the two tags, and the count above is its size.
+- The registry's words do not say which of a year as filed and twelve months put together is taken for one day. 36 and 6 values of WS18-OCFP turn on it, and both versions read it the same way.
+- The valuation factor's 2021 to 2026 rows that both entries quote are report 00's. The lab's baseline of 28 Dec 2026 gives the S&P 400 as +0.0229 to +0.0230 (t 1.35), where the entries have +0.0249 (t 1.48).
+
+**Settled here before anything was measured, to be struck if wrong**
+- How the registry's words were taken for the second version: the list in `own_values.py`'s opening text.
+- "The same value": the same names, every value within 1e-12 of the larger (1.5e-12 for the combination), and the same ranks.
+- The filing day of twelve months put together is that of the part that ends on its day.
+- "Ten values in each index, five of each entry": five of WS18-RDM and five of WS18-OCFP. WS18-ALL has no figure to follow, and its arithmetic is held by the comparison.
+
+**Not as it should be**
+- The second version's summary stopped on a name with no SIC code, at its first run. Nothing had been written. A test was added and seen to fail, and it was put right in `67c1248`.
+- The tests of `planted_faults.py` and of `first_tag_older.py` were written after the code they test.
+- The rule of `first_tag_older.py` was written after NJR's case had been seen, as its text says.
+- A made-up figure in a test of the registry check sat on a rounding edge. It was put right before its commit.
+- The review's first draft gave 86 tests, fourteen and six, and one value from the second tag, where the files say 78, fifteen and five, and two. It also named companies where it now gives their keys. Put right before the commit.
+- CBRL's row of `by_hand_followed.csv` gained the note "the second tag" after its first commit. No figure of it changed.
+- The hand-over's first draft carried a time two minutes ahead of the clock. It was put right before the commit.
+
+**The hook's times** (all NZ, 29 Dec 2026; one session working)
+
+| Commit | From | Passed | Seconds |
+|---|---|---|---|
+| `f9c0dd9` | 7:16pm | 4,371 | 214.54 |
+| `67c1248` | 7:20pm | 4,372 | 202.26 |
+| `7196f8a` | 7:24pm | 341 | 53.47 |
+| `11b67c5` | 7:25pm | 341 | 53.36 |
+| `5c5154d` | 7:29pm | 4,377 | 194.37 |
+| `cde6662` | 7:39pm | 341 | 45.32 |
+| `9c3638a` | 7:40pm | 4,392 | 171.50 |
+| `7734406` | 7:48pm | 341 | 51.15 |
+| `4954dba` | 7:49pm | 4,414 | 188.29 |
+| `c87b706` | 7:53pm | 341 | 58.69 |
+| `94022b9` | 7:56pm | 341 | 48.04 |
+| `851f19c` | 7:58pm | 341 | 55.21 |
+| `b403cc5` | 8:00pm | 341 | 47.66 |
+| `6c41135` | 8:04pm | 4,417 | 212.81 |
+| `e876343` | 8:08pm | 341 | 51.32 |
+
+Those of over 4,000 also skipped 3. All are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done, by the instructions**: no entry or gate run, no return read, no IC worked out, no call made, nothing pushed, and nothing of the workstream's features, tests, run scripts or registry changed.
+
+**Next**: a ruling on what the review found. Then the runs, by the prompt in the hand-over.
