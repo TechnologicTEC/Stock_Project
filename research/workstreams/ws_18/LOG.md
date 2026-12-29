@@ -419,3 +419,60 @@ All are under the five-minute line. This commit's own line is given in the sessi
 **Not done, by the instructions**: the false-discovery step and ruling L5, the watchlist's rule, are not applied; both wait for the closing report. No definition, feature, test or run script was changed, no entry was run twice, no call was made, and nothing was pushed.
 
 **Next**: the findings report, by the prompt in the hand-over. Nothing waits on the owner before it.
+
+The hand-over's commit was `57ae891`.
+
+## 2026-12-30 · The findings report: not shown for all three entries (first commit 7:11am, written from 7:29am NZ, from the clock)
+
+On arrival: the working copy clean at `57ae891`, `main` at `c975192`, which the branch holds, so nothing was merged.
+
+**Done**
+- `cdc146a` the rules of two files on size, `power.py` and `left_possible.py`, with 14 tests, each seen to fail on a stub first. The methods and the words are WS-02's and its review's, unchanged and with their own functions. On WS-02's committed reports they give WS-02's committed figures again. Committed before either was worked out for WS-18.
+- `67d9e83` the two files: `results/power.json` and `results/left_possible.json`.
+- `e4b758e` the report, `research/findings/ws_18.md`, with the script that makes it (`findings.py`), its words (`findings_words.md`, in which no figure is typed) and its 120 tests.
+- The commit that holds this line: the hand-over and this entry.
+
+**Numbers** (`results/power.json`, `results/left_possible.json`)
+
+The chance that an entry clears both of its bars in the S&P 500, by formula, had its true rank IC been of that size:
+
+| Entry | 0.01 | 0.02 | 0.03 | 0.05 |
+|---|---|---|---|---|
+| WS18-RDM | 4.4% | 14.8% | 34.8% | 82.1% |
+| WS18-OCFP | 4.8% | 12.8% | 27.2% | 67.4% |
+| WS18-ALL | 0.5% | 2.5% | 8.8% | 43.7% |
+
+- By WS-02's words, at 0.01, 0.02 and 0.03 all three entries would mostly have been missed, and at 0.05 none would almost surely have been seen.
+- The months are consistent with a true rank IC of 0.01, 0.02 and 0.03 for all three entries in both indexes. 0.05 is outside for WS18-OCFP and WS18-ALL in the S&P 500 and for all three in the S&P 400, each by itself, and inside for WS18-RDM in the S&P 500. Zero is at the edge for WS18-RDM in the S&P 500 and inside everywhere else.
+- Of WS18-ALL's name-months, 39.4% in the S&P 500 and 35.6% in the S&P 400 rest on both entries, counted from `results/features_match_*.json`.
+- The lab's sectors for technology, health care and industry hold 83.4% and 85.8% of WS18-RDM's values, counted from its reports' own coverage.
+
+**Settled here, to be struck if wrong**
+- The report has the part on what each result leaves possible as well as the part on what each test could see, since WS-02's report has both. "All three read at once" is at a level of 1 - 0.05 / 3, where WS-02 had eight entries.
+- The input to the false-discovery step is copied from each report into the rules table, as in WS-02's report. Nothing is said of how it would come out. Nor is it said of any entry whether it meets ruling L5.
+- WS18-RDM's sector-neutral row is given with its t and the words "no verdict", in a table of its own.
+- The valuation factor's rows are in one place only, under "Data", with both records named.
+- The parts of the template that need a paper use what the design and WS-02's notes had opened. No record was looked up, since no call was to be made: two of the five papers have none beside them, and the report says so.
+
+**How the tests were tried**
+- Of the first 99 tests of the report 94 failed on an empty stub. The other five ask that something is absent, and pass on an empty file. Each was seen to fail with a forbidden sentence or figure planted, in a copy or in the test beside it.
+- The report's 644 figures with a decimal point were changed one at a time in a copy. All change what the script gives, so the test that holds the report to the letter sees each. At first some were seen by that test alone, the headline's sentence on WS18-RDM and the sectors' table among them. 16 tests were added for them after the report was written. 18 are left: section numbers, sizes that a sentence supposes, words copied from the design, and DOIs. None is a result.
+
+**Not as it should be**
+- The first draft said a little more than its evidence in places: that the bars were set before any run, where the noise bar is made in it; that the months "could see only a large effect"; that WS18-RDM "leans on" the valuation factor, where what was measured is a likeness of ranks; and two counts of the whole market cap table without saying so. It also left out that zero is still at the edge for WS18-RDM with all three read at once. Five tests were added and one was made to ask more, all six were seen to fail, and the words were put right before the commit.
+- The script refused its first run, since it took "Ruling" with a capital for a typed figure. 74 tests failed on the report that was still empty. The pattern was put right.
+- A `sed -i` was typed once, on a scratch script outside the project. No file of the project was touched by it.
+
+**The hook's times** (all NZ, 30 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `cdc146a` | 7:11am, 7:14am | 4,431 | 178.90 |
+| `67d9e83` | 7:14am, 7:15am | 341 | 62.55 |
+| `e4b758e` | 7:25am, 7:29am | 4,551 | 188.46 |
+
+Those of over 4,000 also skipped 3. All are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done, by the instructions**: no entry was run again and none registered; no definition, feature, run script, result file or registered word was changed; the false-discovery step and ruling L5 are not applied; no call was made; nothing was pushed.
+
+**Next**: the red team, by the prompt in the hand-over.
