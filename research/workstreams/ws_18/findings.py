@@ -10,6 +10,7 @@ THE WORDS hold no figure. Where one belongs they hold its place, {{...}}, which 
     {{review.days_sp500:figures|,}}               a result file of the review before the runs, research/reviews/ws_18/results/
     {{registry.RDM:definition}}                   the entry's field in research/registry/ws_18.yaml
     {{words:<file>|<text>}}                       a text copied from one of TEXTS: an error if the file does not hold it
+    {{paper:<row>/<column>}}                      a figure of Hou, Xue and Zhang's Table 3 with its t, from paper_rows.csv
     {{count:<name>}}                              counted here (COUNTS)
     {{table:<name>}}                              a table made here (TABLES)
     {{head:<entry>}}, {{body:<entry>}}            an entry's heading, definition and links; its tables, with its own chances and interval
@@ -20,6 +21,7 @@ marked, and no sentence rests on one (PROGRAM.md Section 6.4). tests/research/ws
 TWO QUESTIONS ARE KEPT APART, as in WS-02's report: what a test could see (power.json) and what a result leaves possible (left_possible.json)."""
 from __future__ import annotations
 
+import csv
 import json
 import re
 from functools import lru_cache
@@ -35,6 +37,7 @@ from research.workstreams.ws_18.left_possible import ALONE, AT_ONCE, SIZES, WAYS
 ROOT = Path(__file__).resolve().parents[3]
 REPORT = ROOT / "research" / "findings" / "ws_18.md"
 WORDS = Path(__file__).with_name("findings_words.md")
+PAPER = Path(__file__).with_name("paper_rows.csv")
 RUNS = "research/workstreams/ws_18/results"                                  # read from, never written to
 REVIEW = "research/reviews/ws_18/results"                                    # the review before the runs: read from, never written to
 REPORT_00, BASELINE = ("research/workstreams/ws-00/results", "factor_tables"), ("research/workstreams/phase_2/results", "returns_baseline_compare")
@@ -54,8 +57,8 @@ NOT_A_FIGURE = re.compile("|".join((
     r"\b21 trading days\b", r"\b63 and 126 trading days\b", r"\bat (5|0\.5)%", r"\babout 84% of name-dates\b", r"\b6000 to 6999\b", r"\bcode 6798\b", r"\b2021 to 2026\b", r"\bJanuary (2016|2021)\b",
     r"\bJune 2024\b", r"\bdiscovery \+ validation\b", r"^ *\d\. (?=\*\*)", r"^#{1,6} ")), re.MULTILINE)
 
-# The rows a sentence may rest on: WS-02's list, and how many noise features are beyond the headline's noise bar and beyond its own t, which is how that bar judges it.
-MAY_BE_CITED = re.compile(MAY_BE_CITED_IN_WS_02.pattern + r"|by_horizon/21/ic/both_bars/share_of_noise_beyond(_the_t)?")
+# The rows a sentence may rest on: WS-02's list, how many noise features are beyond the headline's noise bar and beyond its own t, which is how that bar judges it, and how many the run made.
+MAY_BE_CITED = re.compile(MAY_BE_CITED_IN_WS_02.pattern + r"|by_horizon/21/ic/both_bars/share_of_noise_beyond(_the_t)?|fdr_input/noise_features_with_a_t")
 
 
 # --- reading ---------------------------------------------------------------------------------------------
@@ -88,6 +91,16 @@ def _copied(asked: str) -> str:
     if _one_line(text) not in _one_line((ROOT / TEXTS[name]).read_text(encoding="utf-8")):
         raise ValueError(f"{_one_line(text)!r} is not in {TEXTS[name]}")
     return _one_line(text)
+
+
+def _in_the_paper(asked: str) -> str:
+    """A figure of Hou, Xue and Zhang's Table 3 with its t, as read at the authors' own site (paper_rows.csv; LOG.md, 30 Dec 2026)."""
+    row, _, column = asked.partition("/")
+    with PAPER.open(encoding="utf-8", newline="") as handle:
+        found = [one for one in csv.DictReader(handle) if (one["row"], one["column"]) == (row, column)]
+    if len(found) != 1:
+        raise ValueError(f"{asked!r} is not one figure of {PAPER.name}")
+    return f"{found[0]['figure']} (t {found[0]['t']})"
 
 
 # --- counted here -------------------------------------------------------------------------------------------
@@ -206,12 +219,6 @@ def _left_at_once(index: str) -> str:
     return _table((f"All three read at once, {INDEXES[index]}", "The widest of the three ways", *SIZE_HEADS), rows)
 
 
-def _sector_neutral() -> str:
-    rows = [(words, f"{ic['mean']:+.4f}", f"{ic['t']:+.2f}", ic["n_dates"], ic["verdict"].partition(":")[0]) for index, words in INDEXES.items()
-            for ic in [_report("RDM", index)["by_horizon"]["21"]["sector_neutral"]["ic"]]]
-    return _table(("WS18-RDM, sector-neutral, 21 trading days", "Mean rank IC", "t", "Months", "Verdict"), rows)
-
-
 def _made_of() -> str:
     """How many of the combination's values rest on both entries. A name has a value where it has one of the two (its definition: a rank in half of the entries or more), so those with both are the two
     counts added, less the combination's."""
@@ -320,7 +327,7 @@ def _body(name: str) -> str:
     return f"{_judged(name)}\n\n{_own_power(name)}\n\n{_own_interval(name)}\n\n{_not_judged(name)}"
 
 
-TABLES = {"hypotheses": _hypotheses, "promotion": _promotion, "power": _power_table, "power in the S&P 400": _power_in_the_sp400, "sector-neutral": _sector_neutral, "made of": _made_of,
+TABLES = {"hypotheses": _hypotheses, "promotion": _promotion, "power": _power_table, "power in the S&P 400": _power_in_the_sp400, "made of": _made_of,
           "by sector": _by_sector, "tags": _tags, "which record": _which_record,
           **{f"left possible, {words}": lambda index=index: _left_alone(index) for index, words in INDEXES.items()},
           **{f"left possible at once, {words}": lambda index=index: _left_at_once(index) for index, words in INDEXES.items()},
@@ -339,6 +346,8 @@ def _place(asked: str) -> str:
         return {"head": _head, "body": _body}[kind](rest)
     if kind == "words":
         return _copied(rest)
+    if kind == "paper":
+        return _in_the_paper(rest)
     what, _, which = kind.partition(".")
     path, _, how = rest.partition("|")
     if what == "registry":

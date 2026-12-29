@@ -3,6 +3,7 @@ file by a path written in this file, not the script's. The words between the fig
 hand-over of 29 Dec 2026 lists under "What the findings report owes" is there."""
 from __future__ import annotations
 
+import csv
 import json
 import re
 
@@ -291,9 +292,8 @@ def test_the_bottom_line_says_what_was_tested_that_none_is_shown_and_what_that_m
         assert words in opening, words
     assert "**What that means.**" in bottom and "**What it does not mean.**" in bottom
     chances = [one["sp500"]["by_formula"] for one in _file("power")["each"].values()]
-    for size in ("0.01", "0.03"):
-        assert f"{_chance(min(one[size] for one in chances))} to {_chance(max(one[size] for one in chances))}" in bottom
-    assert "WS18-RDM" in bottom and "passed Student's bar and not the noise bar" in bottom and "near zero in the S&P 400" in bottom
+    assert f"With a true rank IC of 0.03 an entry clears its bars {_chance(min(one['0.03'] for one in chances))} to {_chance(max(one['0.03'] for one in chances))} of the time" in bottom
+    assert "WS18-RDM" in bottom and "passed Student's bar and not the noise bar" in bottom
 
 
 def test_no_effect_is_never_said():
@@ -313,8 +313,8 @@ def test_nothing_is_called_nearly_shown():
 def test_rdm_is_told_plainly():
     told, first, second = _plain("RDM"), _result("RDM", "sp500"), _result("RDM", "sp400")
     judged, ic = first["verdict_at_the_registered_tier"], second["by_horizon"]["21"]["ic"]
-    assert judged["students_bar"] < judged["t"] < judged["noise_bar"] and abs(ic["mean"]) < 0.005
-    assert "WS18-RDM is not shown." in told and "It passed Student's bar and not the noise bar in the S&P 500" in told and "It was near zero in the S&P 400" in told
+    assert judged["students_bar"] < judged["t"] < judged["noise_bar"] and ic["mean"] > 0
+    assert "WS18-RDM is not shown." in told and "It passed Student's bar and not the noise bar in the S&P 500" in told
     for value in (f"{first['by_horizon']['21']['ic']['mean']:+.4f}", f"{judged['t']:+.2f}", f"{judged['students_bar']:.2f}", f"{judged['noise_bar']:.2f}", f"{ic['mean']:+.4f}"):
         assert value in told, value
     beyond = first["by_horizon"]["21"]["ic"]["both_bars"]["share_of_noise_beyond_the_t"]
@@ -330,23 +330,92 @@ def test_rdm_is_treated_as_the_design_said_before_any_run():
     assert "Section 7" in told and "written before any run" in told
 
 
-def test_rdms_sector_neutral_row_is_a_figure_with_no_verdict():
-    told = _part("RDM").split("**Its sector-neutral row.**", 1)[1].split("\n\n**", 1)[0]
-    assert "a figure with no verdict" in _flat(told) and "It is largely a ranking inside technology, health care and industry." in _flat(told) and "Nothing is concluded from it" in _flat(told)
-    rows = _rows(told)
-    for index, words in INDEXES.items():
-        one = _result("RDM", index)["by_horizon"]["21"]["sector_neutral"]
-        assert rows[words] == [f"{one['ic']['mean']:+.4f}", f"{one['ic']['t']:+.2f}", str(one["ic"]["n_dates"]), "no verdict"] and one["ic"]["verdict"].startswith("no verdict")
-
-
 def test_where_rdms_values_lie_is_counted():
-    told = _flat(_part("RDM"))
+    told, shares = _plain("RDM"), []
     for index in INDEXES:
         covered = _result("RDM", index)["coverage"]
         inside = sum(covered["by_sector"][name]["with_a_value"] for name in ("Technology / Software", "Biotech / Pharma", "Healthcare Services", "Industrials / Materials"))
-        assert f"{100 * inside / covered['all']['with_a_value']:.1f}%" in told
+        shares.append(f"{100 * inside / covered['all']['with_a_value']:.1f}%")
         assert f"{covered['all']['pct']:.1f}%" in told
-    assert "speaks only for companies that file research spending" in told
+    bullet = told.split("**It speaks only for companies that file research spending**", 1)[1]
+    assert f"nothing is said of the rest. The lab's sectors for technology, health care and industry hold {shares[0]} of its values in the S&P 500 and {shares[1]} in the S&P 400." in bullet
+
+
+# --- the red team's nine issues, each settled by ruling F22 (research/reviews/ws_18_review.md; this workstream's log, 30 Dec 2026) ---------
+
+def test_issue_1_the_size_of_rdms_sp400_figure_is_not_told_as_a_reason():
+    mean = f"{_result('RDM', 'sp400')['by_horizon']['21']['ic']['mean']:+.4f}"
+    assert f"In the S&P 400 its headline is on the predicted side ({mean}), which is all its clause asks." in _flat(_chapter("Bottom line"))
+    assert f"**In the S&P 400 its headline is on the predicted side**: {mean}. That is all its clause asks, and the size of that figure has no verdict." in _plain("RDM")
+    assert "near zero" not in _flat(_text())
+
+
+def test_issue_1_rdms_sector_neutral_row_has_no_table_and_no_paragraph_of_its_own():
+    """Its mean stands in the two tables where every entry has one. Its t stands nowhere."""
+    assert "Its sector-neutral row" not in _text() and "sector-neutral, 21 trading days" not in _text() and "sector-neutral" not in findings.TABLES
+    for entry in ENTRIES:
+        assert "Sector-neutral / size-neutral" in _rows(_part(entry))
+    for index in INDEXES:
+        assert f"{_result('RDM', index)['by_horizon']['21']['sector_neutral']['ic']['t']:+.2f} |" not in _part("RDM")
+
+
+def test_issue_2_what_the_sp400_asks_is_told_by_tier():
+    tiers = [one["tier"] for one in _registry()]
+    asked = [_result(entry, "sp400")["the_sp400s_clause"] for entry in ENTRIES]
+    assert all(one["on_the_predicted_side"] for one in asked) and [one.get("clears_both_at_5_percent") for one in asked] == [None, None, False] and tiers == ["A", "A", "B"]
+    assert ("WS18-RDM has all three signs as predicted in the S&P 500. In the S&P 400 the headline of each of the 3 entries is on the predicted side, which is all Section 6.4 asks there of the 2 entries "
+            "of tier A. Of WS18-ALL, tier B, it also asks for both bars at 5%, which it does not clear.") in _flat(_under("Section 6.4's rules"))
+
+
+def test_issue_3_whose_test_plan_said_not_shown_was_likely():
+    said = {one["id"]: '"Not shown" is the likeliest result' in _flat(one["test_plan"]) for one in _registry()}
+    assert said == {"WS18-RDM": True, "WS18-OCFP": True, "WS18-ALL": False}
+    design = _flat((findings.ROOT / "research/workstreams/ws_18/design.md").read_text(encoding="utf-8")).split("## 6. ", 1)[1].split("## 7. ", 1)[0]
+    assert "At 0.015 it clears Tier B's bars 1% to 3.5% of the time" in design
+    assert ('would mostly read "not shown", as the test plans of WS18-RDM and WS18-OCFP said before any run. Of WS18-ALL the design said, in its Section 6, that at 0.015 it clears its bars 1% to 3.5% '
+            "of the time.") in _flat(_under("What each test could see"))
+
+
+def test_issue_4_that_the_values_were_made_once_before_registration_is_said():
+    assert ("The values of the two had been made once before registration, with no return read, to measure how alike they are to rows already seen and whether they give enough values (rulings F6, F10 and "
+            "F17).") in _flat(_chapter("Hypotheses tested"))
+
+
+def test_issue_5_the_two_signals_chances_and_the_combinations_are_told_apart():
+    each = {name: _chance(one["sp500"]["by_formula"]["0.01"]) for name, one in _file("power")["each"].items()}
+    assert (f"With a true rank IC of 0.01, the size expected for each of the two signals, they clear their bars {each['WS18-RDM']} and {each['WS18-OCFP']} of the time, and the combination "
+            f"{each['WS18-ALL']}. With a true rank IC of 0.03") in _flat(_chapter("Bottom line"))
+
+
+def test_issue_6_the_two_shares_of_the_noise_are_each_said_to_be_of_what():
+    first = _result("RDM", "sp500")
+    bars, step = first["by_horizon"]["21"]["ic"]["both_bars"], first["fdr_input"]
+    assert (f"Of the {bars['noise_features_with_a_t']:,}, {100 * bars['share_of_noise_beyond_the_t']:.1f}% have a t as large as this entry's, on either side ({100 * step['p']:.1f}% of all "
+            f"{step['noise_features_with_a_t']:,} that the run made, which is the last column of the rules table).") in _plain("RDM")
+    assert step["p"] == step["share_of_noise_at_or_beyond_the_t"]
+
+
+def test_issue_7_the_combinations_values_are_in_the_second_known_limit():
+    changed = [_review(f"own_values_{index}")["each"]["WS18-ALL"]["values_the_other_reading_of_one_day_two_rows_would_change"] for index in INDEXES]
+    assert f"and none of WS18-RDM. Through the ranks it would change {changed[0]:,} values of WS18-ALL in the S&P 500 and {changed[1]:,} in the S&P 400." in _flat(_under("Known limits"))
+
+
+def _paper() -> dict[tuple[str, str], str]:
+    """The two rows of Hou, Xue and Zhang's Table 3 as read at the authors' own site (this workstream's log, 30 Dec 2026)."""
+    with open(findings.ROOT / "research/workstreams/ws_18/paper_rows.csv", encoding="utf-8", newline="") as handle:
+        return {(one["row"], one["column"]): f"{one['figure']} (t {one['t']})" for one in csv.DictReader(handle)}
+
+
+def test_issue_8_the_reason_gives_what_was_left_out_on_both_sides():
+    row = _paper()
+    assert (f"The same row has more on both sides: {row['Rdm', 'NYSE-EW']} with every company counted equally, and in the first paper's years a size-weighted slope of {row['Rdm', 'FM-WLS-SS']}. The "
+            "list's own evidence for both signals is an equal-weighted sort.") in _flat(_part("RDM")).split("**Why it may have failed.**", 1)[1]
+
+
+def test_issue_9_the_report_says_a_red_team_has_read_it_and_where_what_it_found_is_settled():
+    part = _flat(_chapter("Risks to these conclusions"))
+    assert "A red team has read this report: `research/reviews/ws_18_review.md`. What it found is settled where the workstream's log says." in part
+    assert "No red team" not in part
 
 
 def test_the_share_of_rdms_values_from_each_tag():
@@ -392,9 +461,8 @@ def test_the_signs_in_rdms_words_are_its_reports():
 
 
 def test_the_bottom_lines_words_on_rdm_are_its_reports():
-    judged, ic = _result("RDM", "sp500")["verdict_at_the_registered_tier"], _result("RDM", "sp400")["by_horizon"]["21"]["ic"]
-    assert (f"(t {judged['t']:+.2f}, bars {judged['students_bar']:.2f} and {judged['noise_bar']:.2f}), and an entry must clear both. It was near zero in the S&P 400 ({ic['mean']:+.4f})."
-            in _flat(_chapter("Bottom line")))
+    judged = _result("RDM", "sp500")["verdict_at_the_registered_tier"]
+    assert f"(t {judged['t']:+.2f}, bars {judged['students_bar']:.2f} and {judged['noise_bar']:.2f}), and an entry must clear both. In the S&P 400" in _flat(_chapter("Bottom line"))
 
 
 def test_who_rdm_speaks_for_and_ocfps_bars_and_the_combinations_clause():
@@ -436,7 +504,7 @@ def test_which_sectors_file_research_spending():
 def test_the_papers_figures_are_the_designs_own_table(entry, row, columns):
     design = (findings.ROOT / "research/workstreams/ws_18/design.md").read_text(encoding="utf-8")
     cells = next(_cells(line)[1:] for line in design.splitlines() if line.startswith(f"| {row} |"))
-    reason = _flat(_part(entry)).split("**Why it may have failed.**", 1)[1]
+    reason = _flat(_part(entry)).split("**Why it may have failed.**", 1)[1].split("The same row has more on both sides", 1)[0]
     assert sorted(re.findall(r"\d\.\d\d \(t \d\.\d\d\)", reason)) == sorted(cells[column].strip("*") for column in columns)
 
 
@@ -559,7 +627,7 @@ def test_the_risks_name_what_a_reader_should_look_at_hard():
     alike = [_file(f"values_only_{index}")["alike"] for index in INDEXES]
     for value in (alike[0]["WS18-RDM"]["valuation"], alike[1]["WS18-RDM"]["valuation"], alike[0]["WS18-OCFP"]["valuation"], alike[1]["WS18-OCFP"]["valuation"], alike[0]["WS18-OCFP"]["SALES_TO_PRICE"]):
         assert f"{value:+.2f}" in part, value
-    for words in ("Low power", "F18", "F6", "before any return of it was read", "No red team has read this report yet", "singled out after the results"):
+    for words in ("Low power", "F18", "F6", "before any return of it was read", "singled out after the results"):
         assert words in part, words
 
 

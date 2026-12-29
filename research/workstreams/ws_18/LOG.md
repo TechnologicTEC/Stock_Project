@@ -524,6 +524,7 @@ The first also skipped 3. Both are under the five-minute line. This commit's own
 On arrival: the working copy clean at `6629a57`, `main` at `c975192`, which the branch holds, so nothing was merged.
 
 - F22. All nine issues of research/reviews/ws_18_review.md are accepted, and each is settled in the review's own words, the paragraph and table of WS18-RDM's sector-neutral row struck as it says. The review's paragraph on the tier, read at the list's own repository, stands.
+  - **Issue 2, settled after F22 was recorded** (30 Dec 2026). The review's words for it, "which is all Section 6.4 asks of that index", were right for the two entries of tier A and not for WS18-ALL: of a tier B entry Section 6.4 also asks for both bars at 5% in the S&P 400. These words take their place: "WS18-RDM has all three signs as predicted in the S&P 500. In the S&P 400 the headline of each of the 3 entries is on the predicted side, which is all Section 6.4 asks there of the 2 entries of tier A. Of WS18-ALL, tier B, it also asks for both bars at 5%, which it does not clear." The rest of issue 5's sentence becomes a sentence of its own, and issue 8 is used as written.
 - F23. Hou, Xue and Zhang's table may be read at the authors' own site, global-q.org/uploads/1/2/2/6/122679606/houxuezhang2020rfs.pdf, to close what the review could not check. If a quoted figure differs from it, the report's words are put right and the registry's are not changed.
 
 Ruling L7, on the words of ruling L5, is the lead's and is in `research/LOG.md`, 30 Dec 2026.
