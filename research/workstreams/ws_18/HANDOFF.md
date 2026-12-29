@@ -1,87 +1,75 @@
-# WS-18 hand-over: checked before the runs, and nothing found stops them; what was found waits for a ruling
+# WS-18 hand-over: the six runs are made, and all three entries are "not shown"; the findings report is next
 
-Written 29 Dec 2026, from 8:14pm NZ (from the clock), by the checking session. It replaces the one of 10:16am that day.
+Written 29 Dec 2026, from 9:36pm NZ (from the clock), by the session that made the runs. It replaces the one of 8:14pm that day.
 
-## Where it stands: registered, built, checked. Nothing is run
+## Where it stands: run and recorded. The findings report is not written
 
-- **WS18-RDM, WS18-OCFP and WS18-ALL are registered** (`research/registry/ws_18.yaml`, `5186965`) and their features built (`research/lab/features/ws_18/`, `a5efc8a`). The run scripts are written and not run: `rdm_run.py`, `ocfp_run.py`, `all_run.py`.
-- **A checking session that did not build them has been through all of it**: `research/reviews/ws_18/before_the_runs.md`. **Nothing it found stops the runs.**
-- **Its findings wait for a ruling.** No run is made before it.
-- No return was read, no IC worked out, no entry or gate run, no call made, nothing pushed. `main` is at `c975192`, which the branch holds.
-- The rulings F1 to F20 are in `LOG.md`, word for word. **The program's count of tests is 65**: 41 of WS-00's, 13 of WS-06's, 8 of WS-02's and these 3.
+- **WS18-RDM, WS18-OCFP and WS18-ALL each ran once in each index**, and each result is in `research/registry/ws_18.yaml` in its two reports' own words. No report is stamped, and no run stopped partway.
+- **No entry is run again, varied or added.** By ruling F3 the search closes with these three, whatever they show.
+- The rulings F1 to F21 are in `LOG.md`, word for word. F21 accepts the review of before the runs and says what the findings report gives.
+- **The program's count of tests is 65**: 41 of WS-00's, 13 of WS-06's, 8 of WS-02's and these 3.
+- `main` is at `c975192`, which the branch holds. Nothing is pushed.
 
-## What the check found
+## The results
 
-Each figure is in a result file of `research/reviews/ws_18/results/`, which the review names.
+Rank IC at 21 trading days, every month, 100 dates in each, from `results/WS18-*_sp500.json` and `_sp400.json`. The words are the reports' own: the verdict is the S&P 500's, the clause the S&P 400's. The bars are at 5%, and at 0.5% for WS18-ALL (tier B) in the S&P 500.
 
-- **The values are the same.** A second version, written blind from the registry's words and the lab's tables, gives the features' own value in every one of the S&P 500's 50,953 member months and the S&P 400's 40,400, for all three entries, to the last digit.
-- **Nothing is used before it was public.** Of 30,789 figures behind a value, 30,779 are dated on their filing day in SEC's facts, nine within eight days after and one 111 days after. None is dated or used before its report was filed.
-- **The registry entries are the design's drafts** word for word but for the six marked places, and all 152 figures filled in are their result files'. Ruling F18 is in WS18-RDM word for word.
-- **Fifteen faults planted one at a time each fail a test**, and the three run scripts hand on only what the skill's lines make.
-- **Twenty values followed by hand** from SEC's facts on disk to the value all hold.
+| Entry and index | Mean IC | t | Student's bar | Noise bar | The report's words |
+|---|---|---|---|---|---|
+| WS18-RDM, S&P 500 | +0.0329 | 2.19 | 1.98 | 2.40 | not shown |
+| WS18-RDM, S&P 400 | +0.0042 | 0.28 | 1.98 | 1.96 | on the predicted side: yes |
+| WS18-OCFP, S&P 500 | +0.0003 | 0.02 | 1.98 | 2.23 | not shown |
+| WS18-OCFP, S&P 400 | +0.0036 | 0.21 | 1.98 | 2.07 | on the predicted side: yes |
+| WS18-ALL, S&P 500 | +0.0083 | 0.51 | 2.87 | 3.24 | not shown |
+| WS18-ALL, S&P 400 | +0.0025 | 0.17 | 1.98 | 2.12 | on the predicted side: yes; clears both bars at 5%: no |
 
-### What waits for a ruling
+The rows judged by their sign, in the S&P 500 (no verdict is taken from them):
 
-**Stops the runs: nothing.**
-
-**To put right, but it changes no value and no run**
-1. Both entries quote the valuation factor's 2021 to 2026 rows as report 00 has them, +0.0218 (t 1.17) and +0.0249 (t 1.48). The lab's baseline of 28 Dec 2026 gives +0.0218 to +0.0219 (t 1.16 to 1.17) and +0.0229 to +0.0230 (t 1.35). The registry's words are not changed after registration; the findings report would say which record it quotes.
-2. `research/HANDOFF.md` still says 62 tests, and `PROGRAM.md` Section 7 has no WS-18. Both are the lead's.
-
-**Known limits**, for the findings report, under "Data"
-1. The first tag's figure is taken even where the second tag has a newer one: 25 and 4 values of WS18-RDM, 28 and 41 of WS18-OCFP, S&P 500 then S&P 400, under 0.2% of each entry's values. It is the registered rule.
-2. Where a year as filed and twelve months put together end on one day, the words do not say which is taken. 36 and 6 values of WS18-OCFP turn on it. Both versions read it the same way.
-3. Twelve months are put together from pieces as first filed, so a later restatement of one piece is not in the sum.
-4. A report filed on the scoring day is used, whatever the hour.
-5. Ten figures are dated after their filing day: eight by one day, one by eight and one by 111.
-
-**What the check could not check** is the review's Section 7: the market cap beyond its share count times its close, SEC's acceptance day, whose filings a name is handed, the likenesses themselves, the tier, and the harness.
-
-## What must be said beside a result, whatever later file gives it
-
-- **WS18-RDM (ruling F18).** It is 0.5104 alike with the site's valuation factor in the S&P 500 and 0.4561 in the S&P 400. A clear result for it is always reported with the valuation factor's own rows beside it, with its incremental row, and with the words that the factor already leaned the same way.
-- **WS18-OCFP (ruling F7).** A clear result is always reported with three rows beside it, the site's valuation factor, WS02-CFOA and WS02-PACC, and with the words that two of them already leaned the same way. Its incremental row carries the words on the fourth quarter.
-- The valuation factor's own rows, as the entries have them: 2016 to 2021 +0.0113 (t 0.55) and +0.0068 (t 0.37), 2021 to 2026 +0.0218 (t 1.17) and +0.0249 (t 1.48), S&P 500 then S&P 400. Point 1 above bears on the last. The other two rows are in the registry entry.
-- **The false-discovery step is over 65 tests** (ruling F20). Where ruling L6 says 66, it was written before WS18-NSI was dropped.
-- What each result would mean was written before any is seen: the design, Section 7. "Not shown" is the likeliest for all three. After these entries the search closes, whatever they show (F3).
-
-## What was measured of the values (`results/values_only_*.json`, before registration)
-
-| | WS18-RDM, S&P 500 / S&P 400 | WS18-OCFP, S&P 500 / S&P 400 | WS18-ALL, S&P 500 / S&P 400 |
+| Entry | Discovery, the predicted sign | Validation, the predicted sign | Incremental, in the predicted direction |
 |---|---|---|---|
-| Member months with a value | 30.2% / 26.2% | 73.0% / 68.8% | 74.0% / 70.0% |
-| Names in the middle month | 149 / 101 | 381 / 281 | 384 / 285 |
-| First month | February 2016 | February 2016 | February 2016 |
+| WS18-RDM | yes (+0.0397) | yes (+0.0179) | yes (+0.0190) |
+| WS18-OCFP | no (-0.0177) | yes (+0.0402) | no (-0.0134) |
+| WS18-ALL | no (-0.0036) | yes (+0.0346) | no (-0.0041) |
 
-- Each of the three has 20 names or more in 100 of the 101 months, in both indexes (`results/enough_values_*.json`). The second version counts the same.
-- WS18-RDM's values come from the first tag in 88.8% and 96.3%, and from the second in the rest. The findings report gives this.
-- WS18-NSI stays dropped (ruling F19). What was measured of it is in the design's Section 12.
+- **WS18-RDM is what the design calls "a result close to the bar"** (Section 7, written before any run): on the predicted side, with a t at or above about 1.66. It is recorded as "not shown" and is treated in every way as any other. The word gives it no second look, no other window and no other universe.
+- **"Not shown" is not "no effect"**: the same section has what a null here leaves open.
+- **Not applied, and not to be before the closing report**: the false-discovery step, over 65 tests (F20), and ruling L5, the watchlist's rule.
+
+## What the findings report owes
+
+1. The template of `research/PROGRAM.md` Section 8, with its tests in `tests/research/ws_18/test_findings.py`: every figure held to the exact path in its result file.
+2. **Under "Data", the five known limits of the review**, `research/reviews/ws_18/before_the_runs.md`, Section 6 (ruling F21), with the lab's own that touch these entries, in `research/HANDOFF.md`, "Known limits that stand".
+3. **Wherever the valuation factor's 2021 to 2026 rows are given beside a result, both records, named** (F21), S&P 500 then S&P 400:
+   - report 00's: +0.0218 (t 1.17) and +0.0249 (t 1.48);
+   - the lab's baseline of 28 Dec 2026, without and with the ruled returns: +0.0218 and +0.0219 (t 1.16 and 1.17), and +0.0229 and +0.0230 (t 1.35 for both) (`phase_2/results/returns_baseline_compare.json`).
+4. Beside the incremental rows, that the four controls skip the fourth quarter on about 84% of name-dates and these figures do not.
+5. For WS18-RDM: the share of its values from each tag (the first in 88.8% and 96.3%, the second in the rest, `results/values_only_*.json`); that it speaks only for companies that file research spending, 30.2% and 26.2% of member months; and coverage by year, which its entry has.
+6. For WS18-ALL: that for most names it is one entry and not the average of two, and that companies which file research spending are over-represented in its top and bottom fifths (the design, Section 6 and its notes on the combination).
+7. WS18-NSI: registered never, dropped by rulings F15 and F19, and why (the design, Section 12). It goes under "Ideas not tested and why".
+8. What each result means was written before any was seen: the design, Section 7. The report uses those words and adds none that go further.
+9. **No row without a verdict is quoted as evidence.** The words and rows of rulings F7 and F18 go beside a clear result, and none is clear.
 
 ## What comes next, in order
 
-1. **A ruling on the review's findings**, recorded word for word in `LOG.md` before anything is done under it.
-2. Whatever it asks is put right, before any run.
-3. **The runs, in a session of their own, one at a time**, by the prompt below.
-4. The findings report, the red team, and the lead's check.
+1. The findings report, in a session of its own, by the prompt below.
+2. The red team: `research/reviews/ws_18_review.md`. It runs nothing again but on the lead's word.
+3. The lead's check, its last commit, the push and the pull request (`RULES.md`, "Who pushes").
 
 ## For the lead
 
+- **At the merge** (F21): `research/HANDOFF.md` still says 62 tests, and it is 65; `PROGRAM.md` Section 7 has no WS-18.
+- **The runs took longer than the "about six and a half minutes" on file**: 7 min 24 s, 8 min 32 s and 8 min 44 s in the S&P 500, 5 min 32 s, 6 min 48 s and 6 min 15 s in the S&P 400 (`LOG.md`).
 - **The review's files** are in `research/reviews/ws_18/`, with 78 tests in `tests/research/ws_18/test_review_*.py`. The second version's values are in the data folder's `scratch/ws_18_review/`, two files that git does not hold, each held to a hash in its committed result.
 - **The date of Salesforce's report.** The lab's table of filed figures was made on 24 Dec 2026 and the older filing lists were fetched on 25 Dec. They give Salesforce's report filed on 1 June 2020 (0001108524-22-000007) an acceptance day of 24 February 2022, so a table made again today would date its figures 20 months later. The days check shows that the table in use carries no such date for any figure behind a value of these entries.
 - **FFIN's fault** (ruling F19): a later split already in a report's count and put in again by the lab. A known limit of the filed share counts. Neither entry here reads one.
-- **The filed-figures helper stops with a KeyError in one odd month** (`research/lab/features/filed.py`, in `_with_the_year_before`): one where no name has a figure a year before and some figure had been filed again. No month of either index is like that: the features went through all 101 again in the check.
-- `research/HANDOFF.md` says that the count of tests is 62. It is 65 since `5186965`. `PROGRAM.md` Section 7 has no WS-18.
+- **The filed-figures helper stops with a KeyError in one odd month** (`research/lab/features/filed.py`, in `_with_the_year_before`): one where no name has a figure a year before and some figure had been filed again. No month of either index is like that.
 - The branch started from `lead/next-workstream`, so it carries that branch's files: `research/plans/next-workstream*.md`, `next_workstream_*` in `research/workstreams/phase_2/` with their results, one test file, and its lines in `research/LOG.md` and `CHANGELOG.md`. The pull's manifest under `research/data/raw/` is here by ruling F14.
-- The check's comparison took 4 minutes 52 seconds for the S&P 500, alone on the PC. `enough_values` had taken 6 minutes 11 seconds and 4 minutes 59 seconds, side by side.
 
-## Starter prompt for the session that makes the runs
+## Starter prompt for the session that writes the findings report
 
-**To be used only when the review's findings are ruled on.**
-
-> You are the session that makes WS-18's runs. Follow research/RULES.md and the evaluate-factor skill, steps 6 to 13. Work in the existing worktree of branch research/ws-18-final-three. Its working copy should be clean, and its last commits should be the checking session's hand-over and, after it, only the rulings on research/reviews/ws_18/before_the_runs.md and what they ask. If the rulings are not in WS-18's LOG.md word for word, or anything else is there, stop and say so.
-> Set RESEARCH_DATA_ROOT to the main folder's research/data; no other session may use the data folder meanwhile. Merge main if it has moved. Read research/HANDOFF.md, WS-18's HANDOFF.md, the last two entries of its LOG.md, the review's Section 6, and the three entries of research/registry/ws_18.yaml.
-> Change no definition, feature, test or run script. Make no call, push nothing, and give no verdict of your own.
-> The runs, one at a time, from the worktree's top: python -m research.workstreams.ws_18.rdm_run sp500; commit its four files unchanged and read the hook's line; then rdm_run sp400, committed; then record WS18-RDM's result in its registry entry in the two reports' own words, in quotes, with their paths. The same for ocfp_run. Then all_run, last, whatever the two show.
-> A run counts from its record: one that stops partway is committed and brought back, and is not run again. A report stamped "suspect" stops the work: commit its files, write "suspect: with the lead", and run nothing more.
-> Quote no row without a verdict as evidence. Beside a clear result for WS18-RDM go the words ruling F18 asks for, and beside one for WS18-OCFP those of ruling F7.
-> Bring WS-18's LOG.md and HANDOFF.md up to date, with each run's time and the hook's lines, and stop. The findings report, the red team and the lead's check come after, each in a session of its own.
+> This session writes WS-18's findings report. Follow research/RULES.md. Work in the existing worktree of branch research/ws-18-final-three. Its last commit should be the hand-over of the session that made the runs, with a clean working copy. If not, stop and say so. Set RESEARCH_DATA_ROOT to the main folder's research/data. If main has moved past c975192, stop and say so before merging.
+> Read RULES.md, research/HANDOFF.md, WS-18's HANDOFF.md, the last two entries of its LOG.md, the three entries of research/registry/ws_18.yaml, Sections 7 and 12 of its design, Section 6 of research/reviews/ws_18/before_the_runs.md, and PROGRAM.md Section 8. WS-02's report, its script and its tests are the worked example.
+> All three entries are run and recorded. Run none again, register none, and change no definition, feature, run script, result file or registered word.
+> Write research/findings/ws_18.md in the template, with its tests in tests/research/ws_18/test_findings.py, seen to fail first, and every figure held to the exact path in its result file. Give everything the hand-over lists under "What the findings report owes".
+> Give each report's own verdict and no other. Quote no row without a verdict as evidence. Say "not shown", never "no effect". Do not apply the false-discovery step or ruling L5: both wait for the closing report.
+> Write neutrally, with no names. Make no call and push nothing. Bring WS-18's LOG.md and HANDOFF.md up to date, with a starter prompt for the red team, commit, and stop.

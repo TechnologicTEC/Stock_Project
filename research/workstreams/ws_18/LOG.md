@@ -361,3 +361,61 @@ Those of over 4,000 also skipped 3. All are under the five-minute line. This com
 On arrival: the working copy clean at `81d2a01`, `main` still at `c975192`, which the branch holds, so nothing was merged, and no other program using the data folder.
 
 - F21. The findings of research/reviews/ws_18/before_the_runs.md are accepted, and the runs go ahead. The five known limits stand and go in the findings report, under "Data". No definition, feature, test or run script is changed for them. The registry's words stay as they are. Wherever the valuation factor's 2021 to 2026 rows are given beside a result, both records are given and named: report 00's, and the lab's baseline of 28 Dec 2026. The count of tests in research/HANDOFF.md and WS-18's place in PROGRAM.md are put right by the lead at the merge.
+
+## 2026-12-29 · The six runs: "not shown" for all three entries (first run 8:43pm, written from 9:36pm NZ, from the clock)
+
+**Done**: each entry ran once in each index, one run at a time, from the working copy's top, with `RESEARCH_DATA_ROOT` set to the main folder's `research/data` and nothing else running. Each run's four files were committed unchanged before the next run. No report is stamped, no run stopped partway, and each ran on the pinned engine from a clean working copy.
+
+| Run | From commit | Started, ended (NZ) | Took | Its files |
+|---|---|---|---|---|
+| WS18-RDM, S&P 500 | `671aa09` | 8:43:07pm, 8:50:31pm | 7 min 24 s | `87ba7b7` |
+| WS18-RDM, S&P 400 | `87ba7b7` | 8:51:39pm, 8:57:11pm | 5 min 32 s | `19df62c` |
+| WS18-OCFP, S&P 500 | `eb5a524` | 8:59:15pm, 9:07:47pm | 8 min 32 s | `b954a8d` |
+| WS18-OCFP, S&P 400 | `b954a8d` | 9:08:50pm, 9:15:38pm | 6 min 48 s | `5c78147` |
+| WS18-ALL, S&P 500 | `c9a27a2` | 9:18:13pm, 9:26:57pm | 8 min 44 s | `23e10d2` |
+| WS18-ALL, S&P 400 | `23e10d2` | 9:27:57pm, 9:34:12pm | 6 min 15 s | `ace11eb` |
+
+**Numbers** (rank IC at 21 trading days, every month, 100 dates in each; `results/WS18-*_sp500.json` and `_sp400.json`). The verdict is the S&P 500 report's and the clause the S&P 400 report's, in their own words. The bars are those each report judges its row by: at 5%, and at 0.5% for WS18-ALL in the S&P 500.
+
+| Entry and index | Mean IC | t | Student's bar | Noise bar | The report's words |
+|---|---|---|---|---|---|
+| WS18-RDM, S&P 500 | +0.0329 | 2.19 | 1.98 | 2.40 | not shown |
+| WS18-RDM, S&P 400 | +0.0042 | 0.28 | 1.98 | 1.96 | on the predicted side: yes |
+| WS18-OCFP, S&P 500 | +0.0003 | 0.02 | 1.98 | 2.23 | not shown |
+| WS18-OCFP, S&P 400 | +0.0036 | 0.21 | 1.98 | 2.07 | on the predicted side: yes |
+| WS18-ALL, S&P 500 | +0.0083 | 0.51 | 2.87 | 3.24 | not shown |
+| WS18-ALL, S&P 400 | +0.0025 | 0.17 | 1.98 | 2.12 | on the predicted side: yes; clears both bars at 5%: no |
+
+The rows judged by their sign, in the S&P 500's reports ("the predicted sign", and for the incremental row "in the predicted direction"). No verdict is taken from them.
+
+| Entry | Discovery | Validation | Incremental |
+|---|---|---|---|
+| WS18-RDM | yes (+0.0397) | yes (+0.0179) | yes (+0.0190) |
+| WS18-OCFP | no (-0.0177) | yes (+0.0402) | no (-0.0134) |
+| WS18-ALL | no (-0.0036) | yes (+0.0346) | no (-0.0041) |
+
+- The verdict at 63 and at 126 trading days, on the fixed offset, by both bars: "no" for every entry in both indexes. It is not part of a tier's rule.
+- **By the design's Section 7, written before any run**, WS18-RDM falls under "a result close to the bar": on the predicted side with a t at or above about 1.66. What that section says of one holds: it is "not shown", and is treated in every way as any other "not shown". The word gives it no second look, no other window and no other universe.
+- The results are in the registry in the reports' own words: `eb5a524`, `c9a27a2`, `cd041eb`.
+- No result is clear, so the words and rows of rulings F7 and F18, which go beside a clear result, are not called for.
+
+**The hook's times** (all NZ, 29 Dec 2026; one session working)
+
+| Commit | From | Passed | Seconds |
+|---|---|---|---|
+| `671aa09` | 8:42pm | 341 | 47.36 |
+| `87ba7b7` | 8:50pm | 341 | 52.16 |
+| `19df62c` | 8:57pm | 341 | 53.16 |
+| `eb5a524` | 8:58pm | 341 | 48.59 |
+| `b954a8d` | 9:07pm | 341 | 45.38 |
+| `5c78147` | 9:15pm | 341 | 70.81 |
+| `c9a27a2` | 9:17pm | 341 | 57.92 |
+| `23e10d2` | 9:27pm | 341 | 47.81 |
+| `ace11eb` | 9:34pm | 341 | 45.77 |
+| `cd041eb` | 9:35pm | 341 | 45.30 |
+
+All are under the five-minute line. This commit's own line is given in the session's last message.
+
+**Not done, by the instructions**: the false-discovery step and ruling L5, the watchlist's rule, are not applied; both wait for the closing report. No definition, feature, test or run script was changed, no entry was run twice, no call was made, and nothing was pushed.
+
+**Next**: the findings report, by the prompt in the hand-over. Nothing waits on the owner before it.
