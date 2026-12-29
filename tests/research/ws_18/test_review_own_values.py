@@ -168,6 +168,19 @@ def test_what_is_behind_a_value_is_kept_beside_it():
     assert (one["cf"], one["cf_tag"], one["cf_period_end"], one["cf_public"], one["cf_kind"]) == (80.0, CF1, date(2019, 9, 30), date(2019, 11, 5), "twelve months")
 
 
+def test_what_the_result_says_counts_a_name_with_no_code_and_no_company():
+    given = tables([rd("AAA", 50.0), cf("AAA", 80.0), cf("BBB", 80.0), cf("CCC", -8.0)],
+                   sics=[{"date": DAY, "key": "AAA", "sic": "6798"}, {"date": DAY, "key": "BBB", "sic": "6021"}])
+    frame = own.every_month([MONTH], {"2020-03": ["AAA", "BBB", "CCC", "DDD"]}, given)       # CCC has no code, DDD no company
+    got = own.told("sp500", frame, frame, {}, "abc1234")
+    assert (got["member_months"], got["member_months_with_no_sic_code"], got["member_months_of_sic_6798"], got["member_months_of_sic_6000_to_6999"]) == (4, 2, 1, 2)
+    assert (got["member_months_with_no_filings"], got["member_months_with_no_market_cap"]) == (1, 1)
+    assert got["each"]["WS18-OCFP"]["member_months_with_a_value"] == 1 and got["each"]["WS18-RDM"]["member_months_with_a_value"] == 0
+    assert got["figures"]["operating_cash_flow"]["below_zero"] == 1
+    assert got["each"]["WS18-OCFP"]["values_the_other_reading_of_one_day_two_rows_would_change"] == 0
+    assert got["sha256_of_every_value"] == own.hash_of(frame)
+
+
 # ---- the combination
 
 

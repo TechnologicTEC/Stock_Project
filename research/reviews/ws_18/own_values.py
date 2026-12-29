@@ -146,7 +146,8 @@ def combine(entries: list, least: int = LEAST) -> dict:
 
 
 def _is_financial(sic) -> bool:
-    return sic is not None and 6000 <= int(sic) <= 6999
+    """A SIC code from 6000 to 6999. No code (None, or the blank a table of member months holds in its place) is not one."""
+    return isinstance(sic, str) and 6000 <= int(sic) <= 6999
 
 
 def _by(frame: pd.DataFrame, value: str) -> dict:
