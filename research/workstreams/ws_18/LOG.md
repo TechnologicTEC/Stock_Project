@@ -529,7 +529,7 @@ On arrival: the working copy clean at `6629a57`, `main` at `c975192`, which the 
 
 Ruling L7, on the words of ruling L5, is the lead's and is in `research/LOG.md`, 30 Dec 2026.
 
-## 2026-12-30 · The review's nine issues settled, and the paper's table read: every figure quoted is right (first commit 8:42am, written from 9:04am NZ, from the clock)
+## 2026-12-30 · The review's nine issues settled, and the paper's table read: every figure quoted is right (first commit 8:42am, written from 9:03am NZ, from the clock)
 
 By the lead's session. `RESEARCH_DATA_ROOT` was the main folder's `research/data`. No entry was run, no return was read and no call was made to SEC, Alpaca or Finnhub.
 
@@ -567,3 +567,18 @@ No verdict and no figure changed. 13 tests were seen to fail on the old words fi
 - The paper was fetched at 8:40am, two minutes before the ruling that allows it was written down. It changed nothing.
 - An empty here-document was typed once. The guard refused the command, and nothing ran.
 - One of the review's sentences, issue 2's, was wrong for WS18-ALL. The work stopped on it until its new words were ruled.
+- This entry's own time was first written as 9:04am, under a minute ahead of the clock, and was committed so at `bcb5b47`. Put right in the next commit.
+
+**The lead's check of the branch** (9:03am NZ): each of the 80 commits from `main` to `be33581`, by the files it touches. Nothing is outside `PROGRAM.md` Section 9's list but what the hand-over names: the 11 files of `lead/next-workstream`, in its own six commits; the pull's manifest, by ruling F14; and the lead's own log and changelog (ruling L7, and the merge of `main`, which kept both sides). The lab's shared code, the lead's registry files and `engine/` are not touched. No result file was written over: the two that were removed under their name were renamed `_run1` first. The review, the registry, the features, the design and every result file are as they were at `6629a57`.
+
+**The hook's times** (all NZ, 30 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `46c6247` | 8:42am, 8:43am | 461 | 57.91 |
+| `be33581` | 8:59am, 9:02am | 4,584 | 200.08 |
+| `bcb5b47` | 9:03am, 9:06am | 4,610 | 172.22 |
+
+The last two also skipped 3. All are under the five-minute line. The lead's last commit's own line is given in the session's last message.
+
+**WS-18 is closed.** What is left is the closing report's and the lead's: `research/HANDOFF.md`.

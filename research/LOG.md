@@ -2935,3 +2935,28 @@ On arrival: `research/ws-18-final-three` at `6629a57` with a clean working copy,
 > L7. In ruling L5, "in the S&P 400" means that index's headline mean IC at 21 trading days, on the predicted side, which is what PROGRAM.md Section 6.4 judges in that index. This was settled on 30 Dec 2026, when every result was known. So the closing report says that, gives the other reading beside it (discovery, validation and the incremental row of the S&P 400 on the predicted side as well), and names each entry that the choice changes. WS18-RDM's incremental row there is -0.0003.
 
 Its figure, checked against the result file: -0.00032 (`research/workstreams/ws_18/results/WS18-RDM_sp400.json`, `by_horizon/21/incremental/ic/mean`). Ruling L5 is not applied here. Rulings F22 and F23, on the red team's review, are in `research/workstreams/ws_18/LOG.md`.
+
+## 2026-12-30 · Lead · WS-18, THE FINAL THREE, CLOSED: none of its three entries is shown, its review is settled, and by ruling F3 the search is closed; the branch is ready for its pull request (first commit 8:42am, written from 9:10am NZ, from the clock)
+
+**Done** (branch `research/ws-18-final-three`)
+- `46c6247` rulings F22, F23 and L7. `be33581` the review's nine issues settled in the findings report. `bcb5b47` Hou, Xue and Zhang's two rows read, and held to every place that quotes them.
+- The commit that holds this line: the hand-over, `PROGRAM.md` Section 7, this entry, the changelog, and WS-18's own hand-over and log.
+
+**Numbers** (`research/workstreams/ws_18/results/`)
+- WS18-RDM +0.0329 (t 2.19) in the S&P 500 and +0.0042 in the S&P 400; WS18-OCFP +0.0003 (t 0.02) and +0.0036; WS18-ALL +0.0083 (t 0.51) and +0.0025. All three read "not shown".
+- The program's count of tests is 65.
+
+**The lead's check** (9:03am): each of the 80 commits from `main` to `be33581`, by the files it touches. Nothing is outside `PROGRAM.md` Section 9's list but the files of `lead/next-workstream`, the pull's manifest (ruling F14) and the lead's own log and changelog. The details are in `research/workstreams/ws_18/LOG.md`.
+
+**The search before the push** (9:09am): the 81 commits from `main` to `bcb5b47`, those of `lead/next-workstream` among them, 121,099 lines of messages and added text, with the repository's own check and a second one for names, paths, session ids, usage figures, accounts and attribution. Nothing was found. The second one was tried on a planted example of each kind first, and saw all eight. The commit that holds this line is searched the same way before the push.
+
+**Failed, or not as it should be**
+- One sentence of the review, issue 2's, was wrong for WS18-ALL. The work stopped on it and went on with new words.
+- The paper was fetched two minutes before the ruling that allows it was written down, and an empty here-document was typed once and refused. Neither changed anything.
+
+**Not done**
+- No entry was run and nothing was registered. Neither the false-discovery step nor ruling L5 is applied. No call was made to SEC, Alpaca or Finnhub. `CLOSED` in `hook_set.py` is left for the closing report's session, since the findings report must be on `main` first.
+- No literature note was moved: WS-18 has none of its own, and what it read is in its design, Section 1.
+
+**Waiting on the owner**
+- The merge of this branch's pull request. The closing report may start after it: `research/HANDOFF.md`, "The closing report: what it has to do".

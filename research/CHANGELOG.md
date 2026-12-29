@@ -10892,3 +10892,18 @@ Written from 8:46pm NZ, from the clock, before any file is changed for it. **The
 Written from 8:42am NZ, from the clock. **The ruling** (project decision, 30 Dec 2026). It settles a point that WS-18's review left for the lead. Ruling L5 is not applied here.
 
 > L7. In ruling L5, "in the S&P 400" means that index's headline mean IC at 21 trading days, on the predicted side, which is what PROGRAM.md Section 6.4 judges in that index. This was settled on 30 Dec 2026, when every result was known. So the closing report says that, gives the other reading beside it (discovery, validation and the incremental row of the S&P 400 on the predicted side as well), and names each entry that the choice changes. WS18-RDM's incremental row there is -0.0003.
+
+## 2026-12-30 (morning: WS-18, THE FINAL THREE, CLOSED, and the search with it)
+
+Written from 9:10am NZ, from the clock. The figures are in the log's entry of the same morning and in `research/findings/ws_18.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| The findings report says in other words what the review found wrong in nine places; a paragraph and a table of a row with no verdict are struck | `research/findings/ws_18.md`, `workstreams/ws_18/findings_words.md`, `findings.py` | Ruling F22. For issue 2 the words are not the review's: its own were wrong for the tier B entry |
+| Hou, Xue and Zhang's two rows are on file, and a test holds every quote of them | `workstreams/ws_18/paper_rows.csv`, `tests/research/ws_18/test_paper_rows.py` | Ruling F23. Every figure quoted was right |
+| WS-18 is in the program's list of workstreams | `PROGRAM.md`, Section 7 | Ruling F21. Section 6 is frozen and is not touched |
+| The hand-over says that WS-18 and the search are closed, gives the count as 65, and lists what the closing report has to do and what is open for the lead | `HANDOFF.md` | Rulings F3, F20, L5, L6 and L7 |
+
+**Hand-over**: what waited for the pull request of `lead/returns`, "The lead's open list" and WS-18's and WS-01's turn are taken out, since they are done, moved to the top or out of date.
+
+**Not changed**: any verdict, figure, registered word, result file, table, rule or lab code. The review is not edited.
