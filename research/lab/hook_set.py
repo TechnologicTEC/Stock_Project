@@ -72,10 +72,16 @@ NOTE = re.compile(r"research/(workstreams/ws_\d{2}/(?!results/).+|literature/.+|
 HAND_OVER = "HANDOFF.md"
 RESULT_FIELDS = ("status", "result", "report_path")
 # The workstreams that are closed: their tests are left out where a commit touches nothing they can read.
-CLOSED = ("ws_06", "ws_02")
-# What else a closed workstream's tests import: another workstream (any file of it), or a file. A change there runs its tests as well. A test follows the
-# imports and says what is missing here.
-READS_TOO = {"ws_02": ("ws_06", "research/reviews/__init__.py", "research/workstreams/phase_2/filed_figures_make.py", "research/workstreams/phase_2/filings_coverage.py")}
+CLOSED = ("ws_06", "ws_02", "ws_18")
+# What else a closed workstream's tests import or open: another workstream (any file of it), or a file. A change there runs its tests as well. A test follows the
+# imports and says what is missing here. The files WS-18's tests open and do not import were measured on 30 Dec 2026, with Python's own audit hook.
+READS_TOO = {"ws_02": ("ws_06", "research/reviews/__init__.py", "research/workstreams/phase_2/filed_figures_make.py", "research/workstreams/phase_2/filings_coverage.py"),
+             "ws_18": ("ws_06", "ws_02", "research/reviews/__init__.py", "research/workstreams/phase_2/filed_figures_make.py", "research/workstreams/phase_2/filings_coverage.py",
+                       "research/workstreams/phase_2/market_caps_filings.py", "research/workstreams/phase_2/returns_filings.py", "research/workstreams/phase_2/returns_b_filings.py",
+                       "research/workstreams/phase_2/returns_cc_calls.py", "research/LOG.md", "research/literature/ws-01-valuation.md", "research/literature/ws-07-capital.md", "research/plans/next-workstream.md",
+                       "research/reports/02b-filed-figures.md", "research/reports/02c-market-caps.md", "research/reports/02d-returns.md",
+                       "research/workstreams/phase_2/next_workstream_ideas.csv", "research/workstreams/phase_2/results/returns_baseline_compare.json",
+                       "research/workstreams/ws-00/results/factor_tables.json")}
 # A path of one workstream's own, wherever PROGRAM.md Section 9 lets it, its red team or the lead write for it.
 OF_A_WORKSTREAM = re.compile(r"(?:research/(?:lab/features|workstreams|registry|findings|reviews|requests|literature)|tests/research)/ws[_-](\d{2})(?!\d)")
 READ_BY_ALL = ("research/lab/", "research/lab0/", "engine/", "db/", "tests/research/", "research/__init__.py", "tests/__init__.py", "tests/conftest.py",
@@ -91,7 +97,7 @@ def workstream_of(path: str) -> str | None:
 def can_be_read_by(folder: str, path: str) -> bool:
     """Whether a workstream's tests can read this file: its own, or one that every workstream's tests stand on."""
     whose, too = workstream_of(path), READS_TOO.get(folder, ())
-    return whose in (folder, *too) if whose else path in too or path.startswith(READ_BY_ALL)
+    return path in too or (whose in (folder, *too) if whose else path.startswith(READ_BY_ALL))
 
 
 def findings_tests(changes: list, there) -> list[str]:

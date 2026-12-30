@@ -1,0 +1,722 @@
+{
+  "what_it_is": "\nTHE CHECK OF THE CLOSING REPORT (research/reports/03-closing.md), by a session that did not write it. This text is the\nrule, committed before the script is run. It shares no code with research/workstreams/phase_3/false_discovery.py,\nwatchlist.py or closing_report.py, or with tests/research/test_report_03.py, and imports none of them. NO ENTRY IS RUN AND\nNO RETURN IS READ: it reads git, the registry, the 48 committed reports, result files already on file, the report's own\ntext, and the site's files as they stand on the branch.\n\nEACH RULE \"holds\" OR NOT, set here before anything is read\n\n  A. THE ORDER OF THE COMMITS (git)\n     1 rulings first        the commit that first holds ruling L8's words in research/LOG.md comes before the first commit\n                            of each rule: false_discovery.py, ws00_tests.csv and watchlist.py\n     2 a rule before its    each rule's first commit comes before its result's; each result names, as the commit it was\n       result               made from, the parent of the commit that added it\n     3 each step once       each result file has one commit in its history and no earlier run beside it; each rule file\n                            has one commit; the rule's text as git holds it has the hash its result wrote down\n     4 the step, then the   false_discovery.json comes before watchlist.json, and both before the report\n       list, then the report\n     5 the earlier rulings  L5, L6 and L7 (research/LOG.md) and F3 and F20 (ws_18/LOG.md) are on main at 2c9844d\n\n  B. NOTHING ELSE CHANGED (git, against 2c9844d)\n     1 Section 6            PROGRAM.md Section 6 is the same text\n     2 no record changed    from 2c9844d to the branch as handed over (5c06b24) no file of research/registry/,\n                            research/findings/, research/reviews/ or research/reports/00 to 02d changed, and no file in a\n                            results folder but the two added to phase_3/results/\n     3 moved word for word  the archive file, after its own opening, is the old hand-over less the three sections the new\n                            one keeps, to the letter\n     4 only the check since from 5c06b24 to HEAD the files changed are this check's own and the lead's three records\n\n  C. THE TWO STEPS, MADE AGAIN FROM THE REPORTS\n     1 the count            65 from the registry files: an entry's n_variants_tried where it is a number, else the count a\n                            later dated block gives it; a gate or a harness check counts nothing. ws00_tests.csv has one\n                            row a test, the rows of an entry as many as its count\n     2 each p               an entry's p is the larger of its two-sided Student's p, from its own t at its own months less\n                            one, and the share of its 20,000 noise features at or beyond its |t|; WS-00's two with a\n                            headline from the file and path the table names. Each agrees with false_discovery.json\n     3 the step             Benjamini and Hochberg at 10% over the 65, as recorded and with WS-00's 41 at 0: rank, line and\n                            pass agree with false_discovery.json and with every cell of the report's table\n     4 any reading          BESIDE IT, DECIDING NOTHING: 10,000 seeded draws of WS-00's 41 p's between 0 and 1 (three in\n                            ten set to 0), and all 41 at 1. In how many does any of the 24 entries pass\n     5 the watchlist        ruling L5's conditions as ruling L7 reads them, and the other reading: each condition, each\n                            entry's place and the two lists agree with watchlist.json and with every cell of the report's\n                            table. The line is the one-sided 5% value of Student's t at the entry's own months less one\n     6 the ranges           an entry's range of t in the bound of 28 Dec 2026 crosses its line when one end is under it and\n                            the other at or over it; the nine and their figures agree with the report's second table\n     7 the chances          the lowest and highest chance of each group of Section 4's table, from the three power files\n     8 the longer holds     BESIDE IT: of the 96 verdicts at 63 and 126 trading days on the fixed offset, how many clear\n                            both bars, and on which side\n\n  D. FIGURES AND QUOTATIONS (held.csv, site_words.csv; committed with this text)\n     1 held                 each row's words are in the report and its figure or words are in the source it names. A row\n                            marked \"differs\" holds on both sides too: the review says what the difference is\n     2 the site's words     each row's words stand in its file at its lines, on the branch\n\n    (from the working copy's top) python -m research.reviews.closing_report.checks\n",
+  "commit": "0c6c8cd6f91c70d362e04d861f49cf5967540c5b",
+  "the_working_copy_was_clean": true,
+  "A the order of the commits": {
+    "commits": {
+      "rulings L8 and L9": "af985431b7efcd74e6c206956d503e84cb477ca2",
+      "research/workstreams/phase_3/false_discovery.py": "6a4ca11feef2832ed42e09dd70ef8790c8514583",
+      "research/workstreams/phase_3/ws00_tests.csv": "6a4ca11feef2832ed42e09dd70ef8790c8514583",
+      "research/workstreams/phase_3/watchlist.py": "6a4ca11feef2832ed42e09dd70ef8790c8514583",
+      "research/workstreams/phase_3/results/false_discovery.json": "6bd1079132ebeff0c19aca6dee452313bb695e58",
+      "research/workstreams/phase_3/results/watchlist.json": "e4deee97580b91883b2450b8f3baaf9bca69a9ff",
+      "research/reports/03-closing.md": "26adeff1848ad6204173af7c579ea26fbf2653cc"
+    },
+    "1 rulings first": true,
+    "2 a rule before its result": true,
+    "3 each step once": true,
+    "3 the facts": {
+      "commits of each file": {
+        "research/workstreams/phase_3/false_discovery.py": 1,
+        "research/workstreams/phase_3/ws00_tests.csv": 1,
+        "research/workstreams/phase_3/watchlist.py": 1,
+        "research/workstreams/phase_3/results/false_discovery.json": 1,
+        "research/workstreams/phase_3/results/watchlist.json": 1
+      },
+      "in the results folder": [
+        "research/workstreams/phase_3/results/false_discovery.json",
+        "research/workstreams/phase_3/results/watchlist.json"
+      ],
+      "a rule's hash now and as its result wrote it": {
+        "research/workstreams/phase_3/false_discovery.py": [
+          "3788352ebe64afaba25395ed64eb1d699929b0c74ab043f3a887f1f0c7bf3264",
+          "3788352ebe64afaba25395ed64eb1d699929b0c74ab043f3a887f1f0c7bf3264"
+        ],
+        "research/workstreams/phase_3/ws00_tests.csv": [
+          "eee295241ca27180a7a81285530633af78af9e96fe1ebce6aaea38bc106e3c44",
+          "eee295241ca27180a7a81285530633af78af9e96fe1ebce6aaea38bc106e3c44"
+        ],
+        "research/workstreams/phase_3/watchlist.py": [
+          "d3c55008e42611ba732e60269d1018c17fb0df56ff06b14425cfccd4572ff411",
+          "d3c55008e42611ba732e60269d1018c17fb0df56ff06b14425cfccd4572ff411"
+        ]
+      },
+      "made from, and the parent of its commit": {
+        "research/workstreams/phase_3/results/false_discovery.json": [
+          "6a4ca11feef2832ed42e09dd70ef8790c8514583",
+          "6a4ca11feef2832ed42e09dd70ef8790c8514583"
+        ],
+        "research/workstreams/phase_3/results/watchlist.json": [
+          "6bd1079132ebeff0c19aca6dee452313bb695e58",
+          "6bd1079132ebeff0c19aca6dee452313bb695e58"
+        ]
+      }
+    },
+    "4 the step, then the list, then the report": true,
+    "5 the earlier rulings are on main": true
+  },
+  "B nothing else changed": {
+    "1 Section 6": true,
+    "2 no record changed": true,
+    "2 the facts": {
+      "files changed": 20,
+      "records among them": [],
+      "every file": [
+        "M research/CHANGELOG.md",
+        "M research/HANDOFF.md",
+        "M research/LOG.md",
+        "M research/PROGRAM.md",
+        "A research/archive/closing-handoff.md",
+        "M research/lab/hook_set.py",
+        "A research/reports/03-closing.md",
+        "A research/workstreams/phase_3/closing_report.py",
+        "A research/workstreams/phase_3/closing_words.md",
+        "A research/workstreams/phase_3/false_discovery.py",
+        "A research/workstreams/phase_3/hand_over_archive.py",
+        "A research/workstreams/phase_3/results/false_discovery.json",
+        "A research/workstreams/phase_3/results/watchlist.json",
+        "A research/workstreams/phase_3/watchlist.py",
+        "A research/workstreams/phase_3/ws00_tests.csv",
+        "A tests/research/test_closing_false_discovery.py",
+        "A tests/research/test_closing_watchlist.py",
+        "A tests/research/test_hand_over_archive.py",
+        "M tests/research/test_lab_hook_set.py",
+        "A tests/research/test_report_03.py"
+      ]
+    },
+    "3 moved word for word": true,
+    "3 the facts": {
+      "word_for_word": true,
+      "sections_moved": 15,
+      "first_difference": null
+    },
+    "3 the three sections kept, same words as before": {
+      "## Open points for the lead": false,
+      "## Known limits that stand": true,
+      "## For the lead": false
+    },
+    "4 only the check since": true,
+    "4 the facts": [
+      "research/reviews/closing_report/__init__.py",
+      "research/reviews/closing_report/checks.py",
+      "research/reviews/closing_report/held.csv",
+      "research/reviews/closing_report/site_words.csv",
+      "tests/research/test_closing_review.py"
+    ]
+  },
+  "C the two steps": {
+    "1 the count": true,
+    "1 the facts": {
+      "count": {
+        "total": 65,
+        "by_file": {
+          "ws-00.yaml": 41,
+          "ws_06.yaml": 13,
+          "ws_02.yaml": 8,
+          "ws_18.yaml": 3
+        },
+        "no_count": []
+      },
+      "rows of the table by entry": {
+        "WS00-X1": 1,
+        "WS00-B1": 1,
+        "WS00-F1": 1,
+        "WS00-F3": 1,
+        "WS00-S2": 1,
+        "WS00-C1": 1,
+        "WS00-S1": 2,
+        "WS00-P1": 1,
+        "WS00-T1": 1,
+        "WS00-M1": 1,
+        "WS00-R1": 1,
+        "WS00-U1": 4,
+        "WS00-H1": 1,
+        "WS00-H2016": 2,
+        "WS00-A1": 1,
+        "WS00-S3": 1,
+        "WS00-L1": 1,
+        "WS00-BT": 18,
+        "WS00-F2": 1
+      },
+      "WS-00's counts in the registry": {
+        "WS00-S1": 2,
+        "WS00-S2": 1,
+        "WS00-S3": 1,
+        "WS00-U1": 4,
+        "WS00-F1": 1,
+        "WS00-F2": 1,
+        "WS00-F3": 1,
+        "WS00-M1": 1,
+        "WS00-T1": 1,
+        "WS00-C1": 1,
+        "WS00-B1": 1,
+        "WS00-L1": 1,
+        "WS00-R1": 1,
+        "WS00-H1": 1,
+        "WS00-X1": 1,
+        "WS00-P1": 1,
+        "WS00-A1": 1,
+        "WS00-BT": 18,
+        "WS00-H2016": 2
+      },
+      "with a headline": [
+        "WS00-F1",
+        "WS00-H2016 (the finished run)"
+      ]
+    },
+    "2 each p": true,
+    "2 the facts": {
+      "p's that disagree": [],
+      "noise features behind each share": [
+        20000
+      ],
+      "inputs": {
+        "WS00-F1": {
+          "t": 1.8042468096858355,
+          "months": 60.0,
+          "students_p": 0.07629760064814749,
+          "noise_share": null,
+          "p": 0.07629760064814749
+        },
+        "WS00-H2016 (the finished run)": {
+          "t": -0.4362574362807425,
+          "months": 68,
+          "students_p": 0.6640525185547669,
+          "noise_share": 0.70525,
+          "p": 0.70525
+        },
+        "WS06-REV1M": {
+          "t": 0.8519721281851927,
+          "months": 99.0,
+          "students_p": 0.39630677451005614,
+          "noise_share": 0.46525,
+          "noise_features": 20000,
+          "p": 0.46525
+        },
+        "WS06-LOWVOL": {
+          "t": 0.4512835363297976,
+          "months": 88.0,
+          "students_p": 0.6529081092363083,
+          "noise_share": 0.6808,
+          "noise_features": 20000,
+          "p": 0.6808
+        },
+        "WS06-SEASON": {
+          "t": -1.2118770204575653,
+          "months": 88.0,
+          "students_p": 0.22884055795552072,
+          "noise_share": 0.28075,
+          "noise_features": 20000,
+          "p": 0.28075
+        },
+        "WS06-HIGH52": {
+          "t": 0.345541920357006,
+          "months": 88.0,
+          "students_p": 0.7305211134996055,
+          "noise_share": 0.7561,
+          "noise_features": 20000,
+          "p": 0.7561
+        },
+        "WS06-REVIND": {
+          "t": 0.9204514409269793,
+          "months": 99.0,
+          "students_p": 0.3595971409268106,
+          "noise_share": 0.43015,
+          "noise_features": 20000,
+          "p": 0.43015
+        },
+        "WS06-INDMOM": {
+          "t": 0.946415680615549,
+          "months": 94.0,
+          "students_p": 0.34638919032359194,
+          "noise_share": 0.41315,
+          "noise_features": 20000,
+          "p": 0.41315
+        },
+        "WS06-GOLDEN": {
+          "t": 0.16454377230668604,
+          "months": 91.0,
+          "students_p": 0.8696720842463989,
+          "noise_share": 0.88565,
+          "noise_features": 20000,
+          "p": 0.88565
+        },
+        "WS06-RSI": {
+          "t": 0.741870683236875,
+          "months": 96.0,
+          "students_p": 0.45999588664917196,
+          "noise_share": 0.5132,
+          "noise_features": 20000,
+          "p": 0.5132
+        },
+        "WS06-MACD": {
+          "t": 0.22057205974344155,
+          "months": 96.0,
+          "students_p": 0.8258989992265816,
+          "noise_share": 0.84705,
+          "noise_features": 20000,
+          "p": 0.84705
+        },
+        "WS06-BOLL": {
+          "t": 0.9780222754652207,
+          "months": 99.0,
+          "students_p": 0.33047147524042747,
+          "noise_share": 0.40215,
+          "noise_features": 20000,
+          "p": 0.40215
+        },
+        "WS06-LOWIVOL": {
+          "t": 0.7135596705289335,
+          "months": 100.0,
+          "students_p": 0.4771783060188275,
+          "noise_share": 0.5415,
+          "noise_features": 20000,
+          "p": 0.5415
+        },
+        "WS06-STEADY": {
+          "t": 0.26634509029126646,
+          "months": 88.0,
+          "students_p": 0.790603679728207,
+          "noise_share": 0.81505,
+          "noise_features": 20000,
+          "p": 0.81505
+        },
+        "WS06-RESMOM": {
+          "t": -0.32382158145334394,
+          "months": 64.0,
+          "students_p": 0.7471456983415786,
+          "noise_share": 0.7506,
+          "noise_features": 20000,
+          "p": 0.7506
+        },
+        "WS02-GPA": {
+          "t": -0.1421262785066099,
+          "months": 101.0,
+          "students_p": 0.887266215392097,
+          "noise_share": 0.9079,
+          "noise_features": 20000,
+          "p": 0.9079
+        },
+        "WS02-NOA": {
+          "t": 1.8338989414767797,
+          "months": 101.0,
+          "students_p": 0.06964298280516737,
+          "noise_share": 0.1009,
+          "noise_features": 20000,
+          "p": 0.1009
+        },
+        "WS02-INVCH": {
+          "t": 0.14836870678852002,
+          "months": 101.0,
+          "students_p": 0.8823505675114146,
+          "noise_share": 0.90205,
+          "noise_features": 20000,
+          "p": 0.90205
+        },
+        "WS02-PACC": {
+          "t": -0.4158998707649509,
+          "months": 101.0,
+          "students_p": 0.6783744505968977,
+          "noise_share": 0.7251,
+          "noise_features": 20000,
+          "p": 0.7251
+        },
+        "WS02-ACCR": {
+          "t": -1.4260456322673145,
+          "months": 101.0,
+          "students_p": 0.15696952156859306,
+          "noise_share": 0.1781,
+          "noise_features": 20000,
+          "p": 0.1781
+        },
+        "WS02-CFOA": {
+          "t": 1.4371014856844757,
+          "months": 101.0,
+          "students_p": 0.153810734641762,
+          "noise_share": 0.21675,
+          "noise_features": 20000,
+          "p": 0.21675
+        },
+        "WS02-DGPA": {
+          "t": -1.2339603072559782,
+          "months": 101.0,
+          "students_p": 0.22010990657652746,
+          "noise_share": 0.3064,
+          "noise_features": 20000,
+          "p": 0.3064
+        },
+        "WS02-ALL": {
+          "t": 0.5109734199766601,
+          "months": 101.0,
+          "students_p": 0.6104959464149624,
+          "noise_share": 0.66395,
+          "noise_features": 20000,
+          "p": 0.66395
+        },
+        "WS18-RDM": {
+          "t": 2.1899427587543667,
+          "months": 100.0,
+          "students_p": 0.030876656843149813,
+          "noise_share": 0.07385,
+          "noise_features": 20000,
+          "p": 0.07385
+        },
+        "WS18-OCFP": {
+          "t": 0.015249610697876084,
+          "months": 100.0,
+          "students_p": 0.9878637327484583,
+          "noise_share": 0.9887,
+          "noise_features": 20000,
+          "p": 0.9887
+        },
+        "WS18-ALL": {
+          "t": 0.5080857128751135,
+          "months": 100.0,
+          "students_p": 0.612523467687234,
+          "noise_share": 0.6643,
+          "noise_features": 20000,
+          "p": 0.6643
+        }
+      }
+    },
+    "3 the step": true,
+    "3 the facts": {
+      "against false_discovery.json": [],
+      "cells of the report's table that differ": [],
+      "rows of the table": 26,
+      "passing, as recorded": [],
+      "passing with WS-00's at 0": 41,
+      "of the 24": {
+        "as_recorded": [],
+        "ws00_at_0": []
+      },
+      "rank and line of the tests at a p of 1": {
+        "as_recorded": [
+          [
+            65,
+            0.1
+          ]
+        ],
+        "ws00_at_0": [
+          [
+            41,
+            0.0631
+          ]
+        ]
+      },
+      "a lone entry needs a p of": 0.0015384615384615385
+    },
+    "4 any reading (beside it)": {
+      "draws": 10000,
+      "seed": 20261230,
+      "draws in which any of the 24 passes": 0,
+      "passing with all 41 at 1": []
+    },
+    "5 the watchlist": true,
+    "5 the facts": {
+      "on the list": {
+        "as_l7_reads_it": [
+          "WS02-NOA",
+          "WS18-RDM"
+        ],
+        "the_other_reading": []
+      },
+      "in watchlist.json": {
+        "ruling_l5_as_l7_reads_it": [
+          "WS02-NOA",
+          "WS18-RDM"
+        ],
+        "the_other_reading": []
+      },
+      "cells of the report's table that differ": [],
+      "rows of the table": 24,
+      "the entries the choice changes": {
+        "WS02-NOA": {
+          "sp400_discovery": 0.012397641744033322,
+          "sp400_validation": -0.015121289063174436,
+          "sp400_incremental": 0.004318697260497581
+        },
+        "WS18-RDM": {
+          "sp400_discovery": 0.0010251071043700067,
+          "sp400_validation": 0.01135776727252058,
+          "sp400_incremental": -0.00031916774178117476
+        }
+      },
+      "by the signs alone, of the 24": {
+        "every S&P 500 sign and the S&P 400's headline": 6,
+        "the three more of the other reading as well": 3
+      }
+    },
+    "6 the ranges": true,
+    "6 the facts": {
+      "the ranges that cross": [
+        [
+          "WS06-LOWVOL",
+          "+0.45",
+          "1.66",
+          "-0.78 to +1.84"
+        ],
+        [
+          "WS06-HIGH52",
+          "+0.35",
+          "1.66",
+          "-1.02 to +1.85"
+        ],
+        [
+          "WS06-REVIND",
+          "+0.92",
+          "1.66",
+          "any"
+        ],
+        [
+          "WS06-INDMOM",
+          "+0.95",
+          "1.66",
+          "any"
+        ],
+        [
+          "WS06-RSI",
+          "+0.74",
+          "1.66",
+          "-0.25 to +1.99"
+        ],
+        [
+          "WS06-STEADY",
+          "+0.27",
+          "1.66",
+          "-1.60 to +2.27"
+        ],
+        [
+          "WS06-RESMOM",
+          "-0.32",
+          "1.67",
+          "-5.85 to +4.75"
+        ],
+        [
+          "WS02-NOA",
+          "+1.83",
+          "1.66",
+          "+1.30 to +2.49"
+        ],
+        [
+          "WS02-CFOA",
+          "+1.44",
+          "1.66",
+          "+1.21 to +1.68"
+        ]
+      ],
+      "cells of the report's table that differ": [],
+      "entries of the 24 that are not in the bound": [
+        "WS18-RDM",
+        "WS18-OCFP",
+        "WS18-ALL"
+      ]
+    },
+    "7 the chances": true,
+    "7 the facts": {
+      "cells of the report's table that differ": [],
+      "as this check has them": [
+        [
+          "WS-06",
+          "A",
+          "5",
+          "3.6% to 5.8%",
+          "7.4% to 16.8%",
+          "13.8% to 36.4%",
+          "35.0% to 81.1%"
+        ],
+        [
+          "WS-06",
+          "B",
+          "8",
+          "0.4% to 0.8%",
+          "1.3% to 4.3%",
+          "3.6% to 16.3%",
+          "17.2% to 68.7%"
+        ],
+        [
+          "WS-02",
+          "A",
+          "5",
+          "6.0% to 17.4%",
+          "19.9% to 63.3%",
+          "44.7% to 94.7%",
+          "90.2% to over 99.9%"
+        ],
+        [
+          "WS-02",
+          "B",
+          "3",
+          "0.9% to 2.5%",
+          "5.5% to 22.4%",
+          "21.0% to 67.1%",
+          "77.8% to 99.8%"
+        ],
+        [
+          "WS-18",
+          "A",
+          "2",
+          "4.4% to 4.8%",
+          "12.8% to 14.8%",
+          "27.2% to 34.8%",
+          "67.4% to 82.1%"
+        ],
+        [
+          "WS-18",
+          "B",
+          "1",
+          "0.5%",
+          "2.5%",
+          "8.8%",
+          "43.7%"
+        ]
+      ]
+    },
+    "8 the longer holds (beside it)": {
+      "verdicts": 96,
+      "clear both bars": 7,
+      "on the predicted side": 2,
+      "which": [
+        {
+          "entry": "WS06-SEASON",
+          "index": "sp500",
+          "hold": 126,
+          "t": -2.23,
+          "bars": [
+            2.2,
+            2.15
+          ],
+          "clears_both": true,
+          "side": "not predicted"
+        },
+        {
+          "entry": "WS06-SEASON",
+          "index": "sp400",
+          "hold": 63,
+          "t": -2.73,
+          "bars": [
+            2.06,
+            2.02
+          ],
+          "clears_both": true,
+          "side": "not predicted"
+        },
+        {
+          "entry": "WS06-REVIND",
+          "index": "sp400",
+          "hold": 126,
+          "t": 2.59,
+          "bars": [
+            2.16,
+            2.2
+          ],
+          "clears_both": true,
+          "side": "predicted"
+        },
+        {
+          "entry": "WS06-MACD",
+          "index": "sp400",
+          "hold": 63,
+          "t": -2.11,
+          "bars": [
+            2.05,
+            2.07
+          ],
+          "clears_both": true,
+          "side": "not predicted"
+        },
+        {
+          "entry": "WS02-NOA",
+          "index": "sp500",
+          "hold": 126,
+          "t": 2.34,
+          "bars": [
+            2.14,
+            2.17
+          ],
+          "clears_both": true,
+          "side": "predicted"
+        },
+        {
+          "entry": "WS02-DGPA",
+          "index": "sp400",
+          "hold": 63,
+          "t": -2.46,
+          "bars": [
+            2.04,
+            2.02
+          ],
+          "clears_both": true,
+          "side": "not predicted"
+        },
+        {
+          "entry": "WS02-DGPA",
+          "index": "sp400",
+          "hold": 126,
+          "t": -2.22,
+          "bars": [
+            2.14,
+            2.13
+          ],
+          "clears_both": true,
+          "side": "not predicted"
+        }
+      ],
+      "what luck alone gives at 5%": 4.8
+    }
+  },
+  "D figures and quotations": {
+    "1 held": true,
+    "1 the facts": {
+      "rows": 106,
+      "marked as differing from the source": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "10-1",
+        "10-6",
+        "11-2",
+        "2-3",
+        "4-1",
+        "4-3",
+        "6-3",
+        "6-5",
+        "6-7",
+        "7-3c",
+        "7-4a",
+        "7-4b",
+        "7-4c",
+        "7-6",
+        "7-7",
+        "7-9c",
+        "8-3"
+      ],
+      "not held": {}
+    },
+    "2 the site's words": true,
+    "2 the facts": {
+      "rows": 37,
+      "not at their lines": []
+    }
+  },
+  "rules": {
+    "A 1 rulings first": true,
+    "A 2 a rule before its result": true,
+    "A 3 each step once": true,
+    "A 4 the step, then the list, then the report": true,
+    "A 5 the earlier rulings are on main": true,
+    "B 1 Section 6": true,
+    "B 2 no record changed": true,
+    "B 3 moved word for word": true,
+    "B 4 only the check since": true,
+    "C 1 the count": true,
+    "C 2 each p": true,
+    "C 3 the step": true,
+    "C 5 the watchlist": true,
+    "C 6 the ranges": true,
+    "C 7 the chances": true,
+    "D 1 held": true,
+    "D 2 the site's words": true
+  },
+  "rules_that_do_not_hold": []
+}

@@ -10907,3 +10907,71 @@ Written from 9:10am NZ, from the clock. The figures are in the log's entry of th
 **Hand-over**: what waited for the pull request of `lead/returns`, "The lead's open list" and WS-18's and WS-01's turn are taken out, since they are done, moved to the top or out of date.
 
 **Not changed**: any verdict, figure, registered word, result file, table, rule or lab code. The review is not edited.
+
+## 2026-12-30 (evening: THE CLOSING REPORT: rulings L8 and L9, recorded before anything is done under them)
+
+Written from 8:53pm NZ, from the clock. **The rulings** (project decisions, 30 Dec 2026). L8 settles what stands for WS-00's 41 tests in the false-discovery step, which the hand-over had left open. L9 settles what Phase 3 is if nothing passes.
+
+> L8. In the false-discovery step, each of WS-00's 41 tests takes the p its record gives, if it has an S&P 500 headline rank IC at one month with a t: the larger of its Student's p and its noise share, where a noise share was recorded. Any other has a p of 1, as Section 6.4 says of a headline with no t, and is not left out. Beside it the step is made once more with all 41 at a p of 0, the most they could do for the others. If the two readings give another answer for any entry of WS-06, WS-02 or WS-18, the work stops.
+> L9. If nothing passes the step and nothing is promoted, Phase 3 ends with this report. No shortlist, no model comparison (WS-14) and no freeze is made, and the lockbox stays closed and unread for a later search. The site's score is not changed on this evidence.
+
+## 2026-12-30 (night: THE CLOSING REPORT IS WRITTEN, and Phase 3 ends with it; stopped for its check)
+
+Written from 9:24pm NZ, from the clock. The figures and the hook's times are in the log's entry of the same night.
+
+| What changed | Where | Why |
+|---|---|---|
+| The false-discovery step has a rule, a table of what stands for each of WS-00's 41 tests, and one result: nothing passes, in either reading | `research/workstreams/phase_3/false_discovery.py`, `ws00_tests.csv`, `results/false_discovery.json` | Rulings F20, L6 and L8 |
+| The watchlist has a rule and one result: WS02-NOA and WS18-RDM by ruling L5 as L7 reads it, none by the other reading | `phase_3/watchlist.py`, `results/watchlist.json` | Rulings L5 and L7 |
+| The closing report | `research/reports/03-closing.md`, made from `phase_3/closing_words.md` by `closing_report.py` | Rulings F3, L6 and L9 |
+| WS-18 is a closed workstream for the hook, with what its tests read of others. A path that names a workstream can now be listed by itself, since they read one note each of WS-01's and WS-07's | `research/lab/hook_set.py`, `CLOSED`, `READS_TOO` and `can_be_read_by` | Its findings report is on `main` since pull request 19 |
+| The hand-over holds what a later session needs. Its old opening and fifteen sections are in the archive, word for word | `HANDOFF.md`, `archive/closing-handoff.md`, `phase_3/hand_over_archive.py` | The search is closed, so most of it was for sessions that do not start |
+| Four sections say how the program ended and point to the report | `PROGRAM.md`, Sections 5, 7 (WS-14), 10 and 12 | Ruling L9. Section 6 is frozen and is not touched; a test holds it to its hash |
+
+**How ruling L8's "headline" is read**: what a test was registered to measure is itself a mean rank IC. A difference between two is not one, nor is what is left of one after other factors. The second reading covers every other way of reading it.
+
+**Not changed**: any verdict, figure, registered word, result file, registry entry, findings report, review, table, bar or word of the site.
+
+## 2026-12-30 (late night: THE CLOSING REPORT IS CHECKED: nothing found changes the answer; five medium issues and thirteen low wait for rulings)
+
+Written from 10:18pm NZ, from the clock. The hook's times are in the log's entry of the same night.
+
+| What changed | Where | Why |
+|---|---|---|
+| The closing report has its check: no high issue, 5 medium, 13 low, each with what it touches and the words that would settle it | `research/reviews/closing_report_review.md` | The hand-over's starter prompt, with seven points the owner added |
+| The check's rules, made before it was run, and its one result: all 17 rules hold | `research/reviews/closing_report/checks.py`, `results/checks.json`; `tests/research/test_closing_review.py` (24 tests) | It shares no code with the report's two scripts or with the report's own tests |
+| 106 figures and quotations of the report, each with its source; in 20 the report's sentence says something other than the source | `research/reviews/closing_report/held.csv` | Every figure against the file it comes from |
+| 37 places where the site's own words go further than the evidence, each held to its file and lines. None was changed | `research/reviews/closing_report/site_words.csv` | The owner's second point. Section 6 of the report names three |
+| The hand-over says what the check found, and has the starter prompt for the session that settles it | `HANDOFF.md` | The check stops for rulings |
+
+**Each figure, with its file** (`research/reviews/closing_report/results/checks.json`): the count of 65 (C1); no cell of the report's five tables differs (C3, C5, C6, C7); none of the 24 entries passes in any of 10,000 other readings of WS-00's 41 tests (C4); by the signs alone 6 of the 24 pass the watchlist's reading in use and 3 the other (C5); 7 of the 96 verdicts at 63 and 126 trading days clear both bars, 2 of them on the predicted side (C8).
+
+**Not changed**: the report, its words, any verdict, figure, result file, registry entry, findings report or earlier review, `README.md`, `app/` or `engine/`.
+
+## 2026-12-31 (morning: THE CLOSING REPORT'S CHECK: rulings L10 and L11, recorded before any file is changed under them)
+
+Written from 9:37am NZ, from the clock. **The rulings** (project decisions, 31 Dec 2026). L10 settles the eighteen issues of the check. L11 settles what the lockbox waits for, now that Phase 3 has ended with it closed.
+
+> L10. All eighteen issues of research/reviews/closing_report_review.md are accepted, and each is settled in the review's own words. Where those words do not fit the sentence around them, only what is needed to join them is changed, and the log says so. Where a sentence of the review is wrong, the work stops and it is shown.
+> L11. The lockbox, June 2024 on, stays locked until a new ruling opens it. Where RULES.md, CLAUDE.md and research/lab/README.md say that it is locked "until Phase 3", they now say that. PROGRAM.md Section 6 is frozen and keeps its words, and so do the records, the code and the tests. What the code refuses is not changed.
+
+## 2026-12-31 (morning: THE CLOSING REPORT'S CHECK: ruling L12 on three sentences of the review that do not hold, recorded before any file is changed under it)
+
+Written from 9:43am NZ, from the clock. By ruling L10 the work stopped at three sentences of the review: issue 6, on what the seventh build of the universe table was for; issue 3, on what the site's own test of one stock uses; and issue 15, which would have said that valuation was never tested. The ruling (project decision, 31 Dec 2026), on the words put forward for the three, which stand in the log's entry of the same morning with what each source says:
+
+> L12. Accept all three.
+
+## 2026-12-31 (morning: THE CLOSING REPORT IS SETTLED: the eighteen issues of its check carried out, and the lockbox's words by ruling L11)
+
+Written from 9:55am NZ, from the clock. Where each issue is settled, and the hook's times, are in the log's entry of the same morning.
+
+| What changed | Where | Why |
+|---|---|---|
+| The closing report settles the eighteen issues of its check, in the review's words but for the three sentences of ruling L12. Its opening says when it was changed and by which rulings | `research/workstreams/phase_3/closing_words.md`, and `research/reports/03-closing.md` made from it | Rulings L10 and L12 |
+| 99 tests hold the report, where 46 did: each new sentence to its place and its source, each old one to be gone | `tests/research/test_report_03.py` | Tests first: 53 were seen to fail |
+| The lockbox, June 2024 on, "stays locked until a new ruling opens it", where three files said "until Phase 3" | `CLAUDE.md`, `RULES.md`, `research/lab/README.md` | Ruling L11 |
+| The hand-over says what comes after the merge: the site's words, then the bots. What is done is taken out | `HANDOFF.md` | The check is settled |
+
+**Each figure, with its file**: 7 of the 96 verdicts at 63 and 126 trading days clear both bars, 2 of them on the predicted side (`research/reviews/closing_report/results/checks.json`, C8, and counted again from the 48 reports by a test); 634 of the sixth build's 952 changed rows by a deal (`LOG.md`, 25 Dec); 81 and 34 of the seventh's 115 by ruled counts and by the returns (`phase_2/results/market_caps_seventh_changes.json`).
+
+**Not changed**: any verdict, result file, registry entry, findings report or review, `PROGRAM.md`, `README.md`, `app/`, `engine/`, or what the lab's code refuses.
