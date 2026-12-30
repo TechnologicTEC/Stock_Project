@@ -3017,3 +3017,44 @@ All but the first also skipped 3. Every one is under the five-minute line.
 
 **Waiting on the owner**
 - The checking session, whose starter prompt is in `research/HANDOFF.md`, "What comes next".
+
+## 2026-12-30 · Review · THE CLOSING REPORT IS CHECKED: nothing found changes the answer; no high issue, five medium and thirteen low; stopped for rulings, not pushed (first commit 10:01pm, written from 10:18pm NZ, from the clock)
+
+On arrival: `lead/closing-report` at `5c06b24` with a clean working copy, not on GitHub, and `main` at `2c9844d`. By a session that did not write the report, its two steps or their rules.
+
+**Done** (branch `lead/closing-report`)
+- `0c6c8cd` the check's rules, its tests and its two tables, before it was run. `6a57f83` its result, run once. `2e116a9` the review.
+- The commit that holds this line: the hand-over with the starter prompt for the session that settles the check, this entry, the changelog.
+
+**Numbers** (`research/reviews/closing_report/results/checks.json`)
+- All 17 rules hold. The order of the commits: `af98543`, then the three rules in `6a4ca11`, then `6bd1079`, `e4deee9` and `26adeff`. Each rule and each result has one commit.
+- From `2c9844d` to `5c06b24`, 20 files changed, none of them a record. `PROGRAM.md` Section 6 is the same text, and fifteen sections of the hand-over moved word for word.
+- The count is 65. Each of the 65 p's, both readings of the step and both of the watchlist come back, and no cell of the report's five tables differs.
+- Beside them, deciding nothing: none of the 24 entries passes in any of 10,000 drawn readings of WS-00's 41 tests. By the signs alone 6 of the 24 pass the watchlist's reading in use and 3 the other. 7 of the 96 verdicts at 63 and 126 trading days clear both bars, 2 on the predicted side, where luck alone gives about 5.
+- 106 figures and quotations are in their sources as quoted. In 20 the report's sentence says something other than its source. 37 places in `README.md`, `app/` and the code whose words the pages show go further than the evidence; Section 6 names three.
+
+**Found** (`research/reviews/closing_report_review.md`)
+- Five medium issues: the first page on the watchlist's reading; Section 6's list of the site's words, and three claims with no row; two claims marked "Yes" that a visitor would read otherwise; "Longer holds ... were not judged"; and the simulator and the backtests told to the bot project without their limits.
+- Thirteen low ones. One is a wrong date: of the seven builds of the universe table, five were made on 5, 5, 7, 7 and 11 Dec, and two on 25 to 28 Dec.
+
+**Failed, or not as it should be**
+- One test of the check failed on its first run against the finished code: `test_the_moved_sections_are_word_for_word_and_one_changed_word_is_seen` expected line 9 where the changed word is on line 8. The test was wrong and was put right; no rule was changed.
+- The 37 places were held to their lines once before the first commit, to check what a subagent had handed back. Every other rule was first run after it.
+- Three searches were made by subagents, which changed nothing. Each line they handed back was held to its file, by the script or by reading, before it was used.
+- Several commands printed more of a result file than the step needed.
+
+**The hook's times** (all NZ, 30 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `0c6c8cd` | 10:01pm, 10:06pm | 5,578 | 249.02 |
+| `6a57f83` | 10:08pm, 10:11pm | 4,297 | 189.04 |
+| `2e116a9` | 10:14pm, 10:17pm | 4,297 | 189.72 |
+
+Each also skipped 3. Every one is under the five-minute line.
+
+**Not done**
+- No entry and no gate was run, nothing was registered, and neither step was made again with its own script. No return was read. Nothing of the report, of a recorded result or of the site was changed. No call was made to SEC, Alpaca or Finnhub. Production was not read. Nothing was pushed.
+
+**Waiting on the owner**
+- Rulings on the eighteen issues. Then the session whose starter prompt is in `research/HANDOFF.md`, "What comes next".

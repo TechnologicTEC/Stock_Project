@@ -1,4 +1,4 @@
-# Research hand-over: the program's search is closed, the closing report is written, and its check is next
+# Research hand-over: the program's search is closed, the closing report is written and checked, and the check's eighteen issues wait for rulings
 
 **The answer**: the site's score is not shown to predict returns in either period, and none of the 24 new signals is shown. Nothing passes the false-discovery step and nothing is promoted (30 Dec 2026). The report is `research/reports/03-closing.md`; its first page is for a reader who has not followed the program.
 
@@ -6,36 +6,38 @@
 
 **Phase 3 ended with that report** (ruling L9): "No shortlist, no model comparison (WS-14) and no freeze is made, and the lockbox stays closed and unread for a later search. The site's score is not changed on this evidence."
 
-Brought up to date on 30 Dec 2026, from 9:23pm NZ (from the clock), by the lead, on branch `lead/closing-report`. The standing rules are `research/RULES.md`; the protocol is `research/PROGRAM.md` Section 6. Where this note and the registry, `LOG.md` or `CHANGELOG.md` disagree, they win.
+Brought up to date on 30 Dec 2026, from 10:17pm NZ (from the clock), by the session that checked the report, on branch `lead/closing-report`. The standing rules are `research/RULES.md`; the protocol is `research/PROGRAM.md` Section 6. Where this note and the registry, `LOG.md` or `CHANGELOG.md` disagree, they win.
 
 ## What comes next
 
-1. **A check of the closing report, by a session that did not write it.** Its starter prompt is below. The branch is not pushed before it: the report is checked first.
-2. **What the check finds is settled on this branch**, on the owner's rulings. Then its session may push its own branch and open one pull request (`RULES.md`, "Who pushes"). The owner decides the merge.
-3. **Nothing else of the search.** The site's words, the Phase 4 list, the bots (Phase 5) and the cleanup (Phase 6) are each the owner's to start.
+1. **The check is done: `research/reviews/closing_report_review.md`.** Nothing found changes the answer. Both steps come back to every cell of the report's tables, and the order of the commits is clean. It found no high issue, 5 medium and 13 low, each with what it touches and the words that would settle it. The branch is not pushed.
+2. **The owner's rulings on the eighteen issues.** Then one session settles them on this branch, through the report's words, and makes the report again. Its starter prompt is below. Then its session may push its own branch and open one pull request (`RULES.md`, "Who pushes"). The owner decides the merge.
+3. **Nothing else of the search.** The site's words, the Phase 4 list, the bots (Phase 5) and the cleanup (Phase 6) are each the owner's to start. For the site's words the check left a list of 37 places, each held to its file and lines: `research/reviews/closing_report/site_words.csv`.
 
-### The starter prompt for the checking session
+**The five medium issues**, in a line each:
+
+- The first page does not say that the watchlist's reading was chosen after every result was known, and calls the other reading "slightly stricter".
+- Section 6 names three places where the site's words go too far; the check found 37. Three claims the site makes have no row: the projection's lean, one stock's track record, and the bots' page.
+- Two claims marked "Yes" would not be read by a visitor as the evidence has them: "Since 2021 it has pointed the right way", and "have never been tested against returns".
+- Section 4 says that longer holds were not judged. Each entry has a verdict at 63 and 126 trading days, and 7 of the 96 clear both bars, 2 of them on the predicted side.
+- Section 7 says that the simulator reproduces the bots, and gives the backtests, without the limits report 00 gives: six runs each for the three bots that buy on the score, and four-factor backtests of six-factor bots.
+
+**Of the low ones, one is a wrong date**: "Seven builds of the universe table, 25 to 28 Dec 2026". Five of the seven were made on 5, 5, 7, 7 and 11 Dec.
+
+### The starter prompt for the session that settles the check
 
 ```
-This session checks the closing report of the research program. It did not write it. Follow research/RULES.md.
+This session settles what the check of the closing report found. Follow research/RULES.md.
 
 Work in the worktree .claude/worktrees/closing-report, on branch lead/closing-report, which is not on GitHub. Set RESEARCH_DATA_ROOT to the main folder's research/data. Write neutrally, with no names.
 
-Read RULES.md; research/HANDOFF.md to the end of "Open points for the lead"; the closing report, research/reports/03-closing.md, whole; rulings L5 to L9 in research/LOG.md; rulings F3 and F20 in research/workstreams/ws_18/LOG.md; PROGRAM.md Sections 6.4, 10 and 12; and the rule at the head of each of research/workstreams/phase_3/false_discovery.py and watchlist.py.
+Read RULES.md; research/HANDOFF.md to the end of "Open points for the lead"; the review, research/reviews/closing_report_review.md, whole; and the closing report, research/reports/03-closing.md, whole. The owner's rulings on the eighteen issues are given with this prompt: record them word for word in research/LOG.md before any file is changed under them.
 
-Check, with code that shares nothing with those two scripts or with tests/research/test_report_03.py:
-1. The order of the commits: L8 and L9 before the rules, each rule before its result, each step made once.
-2. The count of 65, from the registry. What stands for each of WS-00's 41 tests in research/workstreams/phase_3/ws00_tests.csv, held to research/registry/ws-00.yaml: does each "no" follow from ruling L8's words, and could a "yes" be missing?
-3. The false-discovery step in both readings, from the 24 entries' own S&P 500 reports.
-4. The watchlist in both readings, from the 48 reports. Is it said plainly that the choice between the readings was settled when every result was known, and that it decides the whole list?
-5. Every figure and every quotation of the report, against the file it comes from.
-6. The words. Does the first page stand for a reader who has not followed the program? Is any "not shown" softened, or told as proof of no effect? Is each of the nine verdicts told as "could have changed in the worst case"? Is any figure with no verdict used as evidence (PROGRAM.md Section 6.4)? Does each claim in Section 6 follow from its evidence, and is a claim missing?
-7. What the hand-over asked of the report is in research/archive/closing-handoff.md, "The closing report: what it has to do". Is every point there?
-8. PROGRAM.md Section 6 is untouched, the moved sections of the hand-over are word for word, and no recorded result, registry entry, findings report or review changed: compare with 2c9844d.
+For each issue that is accepted, change the words in research/workstreams/phase_3/closing_words.md and make the report again with closing_report.py: the report is never edited by hand. Tests first: tests/research/test_report_03.py holds the report to its sources, so a changed sentence needs its test changed or added, and seen to fail. Then say in the log where each of the eighteen is settled.
 
-Write the review to research/reviews/closing_report_review.md, with its scripts and results in research/reviews/closing_report/, tests first. Give each issue a severity as research/reviews/ws_18_review.md does, what it touches, and exact words that would settle it. Change nothing of the report.
+Change no recorded result, registry entry, findings report or review, and nothing under research/reviews/closing_report/. Change nothing of README.md, app/ or engine/: the site's words are production work for the owner. Run no entry and no gate, register nothing, and do not make either step again. Read no return. Make no call to SEC, Alpaca or Finnhub.
 
-Run no entry and no gate, register nothing, and do not make either step again with its own script. Read no return, and nothing from June 2024 on that is not already in a report. Make no call to SEC, Alpaca or Finnhub. Push nothing. Commit each step, read the hook's pass line and log its time. If a check or a test fails, stop and show it. Bring the hand-over up to date and stop for rulings.
+Commit each step, read the hook's pass line and log its time. If a check or a test fails, stop and show it. When every ruling is carried out, search every commit and message on the branch for what RULES.md keeps out, bring the hand-over, the log and the changelog up to date, then push the branch and open one pull request. Never merge.
 ```
 
 ## Where things are
@@ -45,6 +47,7 @@ Run no entry and no gate, register nothing, and do not make either step again wi
 | The answer, and everything it rests on | `research/reports/03-closing.md` |
 | The false-discovery step and the watchlist: rules and results | `research/workstreams/phase_3/`: `false_discovery.py`, `ws00_tests.csv`, `watchlist.py`, `results/` |
 | The report's words, and what puts its tables in | `phase_3/closing_words.md`, `closing_report.py`. The report is changed through its words, and made again |
+| The check of the closing report | `research/reviews/closing_report_review.md`; its rules, its two tables and its result in `research/reviews/closing_report/` (`checks.py`, `held.csv`, `site_words.csv`, `results/checks.json`) |
 | Each workstream's findings, and its review | `research/findings/ws_06.md`, `ws_02.md`, `ws_18.md`; `research/reviews/ws_06_review.md`, `ws_02_review.md`, `ws_18_review.md` |
 | The audit, the lab, and the data put right | `research/reports/00-audit.md`, `01-factor-lab.md`, `02a` to `02d` |
 | How a workstream starts, how a feature is run, the scans, what bit Phase 1, what can be read of the filed figures, the returns, the market caps, the stock lists | `research/archive/closing-handoff.md`: this file's old opening and fifteen of its sections, moved word for word on 30 Dec 2026. Read it first if a ruling opens the search again |

@@ -10931,3 +10931,19 @@ Written from 9:24pm NZ, from the clock. The figures and the hook's times are in 
 **How ruling L8's "headline" is read**: what a test was registered to measure is itself a mean rank IC. A difference between two is not one, nor is what is left of one after other factors. The second reading covers every other way of reading it.
 
 **Not changed**: any verdict, figure, registered word, result file, registry entry, findings report, review, table, bar or word of the site.
+
+## 2026-12-30 (late night: THE CLOSING REPORT IS CHECKED: nothing found changes the answer; five medium issues and thirteen low wait for rulings)
+
+Written from 10:18pm NZ, from the clock. The hook's times are in the log's entry of the same night.
+
+| What changed | Where | Why |
+|---|---|---|
+| The closing report has its check: no high issue, 5 medium, 13 low, each with what it touches and the words that would settle it | `research/reviews/closing_report_review.md` | The hand-over's starter prompt, with seven points the owner added |
+| The check's rules, made before it was run, and its one result: all 17 rules hold | `research/reviews/closing_report/checks.py`, `results/checks.json`; `tests/research/test_closing_review.py` (24 tests) | It shares no code with the report's two scripts or with the report's own tests |
+| 106 figures and quotations of the report, each with its source; in 20 the report's sentence says something other than the source | `research/reviews/closing_report/held.csv` | Every figure against the file it comes from |
+| 37 places where the site's own words go further than the evidence, each held to its file and lines. None was changed | `research/reviews/closing_report/site_words.csv` | The owner's second point. Section 6 of the report names three |
+| The hand-over says what the check found, and has the starter prompt for the session that settles it | `HANDOFF.md` | The check stops for rulings |
+
+**Each figure, with its file** (`research/reviews/closing_report/results/checks.json`): the count of 65 (C1); no cell of the report's five tables differs (C3, C5, C6, C7); none of the 24 entries passes in any of 10,000 other readings of WS-00's 41 tests (C4); by the signs alone 6 of the 24 pass the watchlist's reading in use and 3 the other (C5); 7 of the 96 verdicts at 63 and 126 trading days clear both bars, 2 of them on the predicted side (C8).
+
+**Not changed**: the report, its words, any verdict, figure, result file, registry entry, findings report or earlier review, `README.md`, `app/` or `engine/`.
