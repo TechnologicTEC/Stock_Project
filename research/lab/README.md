@@ -13,8 +13,9 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 ## Rules that are in the code, not only on paper
 
 - **Every script starts on the scratch database** (`research.lab0.guard`).
-- **The lockbox is locked until Phase 3**: no new feature gets a return
-  entered in a month from June 2024 on (`locks.py`, `returns.py`). The lock on
+- **The lockbox, June 2024 on, stays locked until a new ruling opens it**
+  (ruling L11, 31 Dec 2026): no new feature gets a return entered in a month
+  from June 2024 on (`locks.py`, `returns.py`). The lock on
   returns dated before 1 September 2021 lifted on 10 Dec 2026, when the
   one-time 2016-2021 test got its recorded result. The code still reads that
   result, and would lock again if it could not.

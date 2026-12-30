@@ -79,9 +79,9 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
   dated before 1 September 2021 may now be computed and read;
   the lab's returns function hands them out. `CLAUDE.md` says the same, since
   the Phase 1 merge (22 Dec 2026).
-- **The lockbox stays locked until Phase 3**: no new feature gets a return
-  entered in a month from June 2024 on. The lab's returns function refuses
-  one.
+- **The lockbox, June 2024 on, stays locked until a new ruling opens it**
+  (ruling L11, 31 Dec 2026): no new feature gets a return entered in a month
+  from June 2024 on. The lab's returns function refuses one.
 - **`WS00-H2016` has run. No re-run and no variation of any kind** (the owner, 10
   Dec 2026). Neither stage of `ws00_h2016_run.py` is called again, not even
   to watch it refuse. Its result stands as recorded, with the data it ran on,

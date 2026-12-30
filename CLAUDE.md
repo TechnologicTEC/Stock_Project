@@ -12,9 +12,9 @@ and 10 Dec 2026).** The one-time 2016-2021 test of the existing score
 (`WS00-H2016`) ran on 10 Dec 2026 and its result is recorded in
 `research/registry/ws-00.yaml`. So returns dated before 1 September 2021 may be
 computed and read, through the lab's returns function. That test is never run
-again and no variation of it is made. **The lockbox stays locked until Phase
-3:** no new feature gets a return entered in a month from June 2024 on. The lab
-refuses one in code. Don't work around it (`research/PROGRAM.md`, Section 6.3).
+again and no variation of it is made. **The lockbox, June 2024 on, stays locked
+until a new ruling opens it** (ruling L11, 31 Dec 2026): no new feature gets a
+return entered in a month from June 2024 on. The lab refuses one in code. Don't work around it (`research/PROGRAM.md`, Section 6.3).
 
 ## The project
 
