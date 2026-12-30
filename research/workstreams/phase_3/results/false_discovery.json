@@ -1,0 +1,1307 @@
+{
+  "what_it_is": "\nTHE PROGRAM'S FALSE-DISCOVERY STEP (PROGRAM.md Section 6.4; rulings F20, L6 and L8, word for word in the logs). Made\nonce, over 65 tests. The rule is this text, committed before the script is run. It was written on 30 Dec 2026, when\nevery result of the program was known, the p of each of the 24 entries among them.\n\nTHE FAMILY: every registered test of the program, the failures included. 41 of WS-00's, 13 of WS-06's, 8 of WS-02's\nand 3 of WS-18's. The count is held to the registry's own (research.lab.registry.test_count): another total stops the\nscript. A harness check, the known nulls among them, is outside (Section 6.4).\n\nEACH TEST'S p\n  WS-06, WS-02, WS-18   `fdr_input` of the entry's S&P 500 report: the larger of the headline's two-sided Student's p\n                        and the share of the 20,000 noise features at or beyond its |t|. It is worked out again from\n                        the report's own t and share, and a report that does not agree with itself stops the script.\n  WS-00's 41            Ruling L8: \"the p its record gives, if it has an S&P 500 headline rank IC at one month with a\n                        t: the larger of its Student's p and its noise share, where a noise share was recorded. Any\n                        other has a p of 1\". Which has one is ws00_tests.csv, one row a test with the reason,\n                        committed with this text. HOW \"HEADLINE\" IS READ THERE: what the test was registered to\n                        measure is itself the mean rank IC of a score with the return that follows. A difference\n                        between two rank ICs is not one, nor is what is left of one after other factors, a return, a\n                        count or a coverage. By that two of the 41 have one: WS00-F1, and WS00-H2016's finished run.\n\nTHE STEP: Benjamini and Hochberg's, at 10%. The tests are put in order of p. The line of rank k is 0.10 x k / 65. The\nlargest p at or under its own line passes, and so does every smaller one. Equal p's share the highest rank among them.\n\nTWO READINGS, by ruling L8\n  as_recorded           the p's above.\n  ws00_at_0             the same with all 41 of WS-00's at a p of 0. No smaller p can be had, and a smaller p for one\n                        test never takes a pass from another. So where the two readings give one answer for an entry,\n                        every other way of reading WS-00's 41 gives it too.\nIf the two give another answer for any entry of WS-06, WS-02 or WS-18, the result says so, the script ends with an\nerror, and the work stops.\n\nWHAT IT DOES NOT GIVE. The step stands beside a tier's bars and does not replace them (Section 6.4). An entry that\npasses it and has not cleared its bars is not promoted.\n\nNO ENTRY IS RUN AND NO RETURN IS READ: only reports already committed. The script refuses to run while this text, the\ntable or a report it reads has an uncommitted change, and it writes its result once.\n\n    (from the working copy's top) python -m research.workstreams.phase_3.false_discovery\n",
+  "commit": "6a4ca11feef2832ed42e09dd70ef8790c8514583",
+  "tests": 65,
+  "level": 0.1,
+  "counted_by_the_registry": {
+    "phase-1.yaml": 0,
+    "ws-00-archive.yaml": 0,
+    "ws-00.yaml": 41,
+    "ws_02.yaml": 8,
+    "ws_06.yaml": 13,
+    "ws_18.yaml": 3
+  },
+  "inputs": {
+    "WS00-S1 (1 of 2)": {
+      "p": 1.0,
+      "why": "Its result is a difference between two rank ICs, paired date by date, and not a rank IC"
+    },
+    "WS00-S1 (2 of 2)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-S2": {
+      "p": 1.0,
+      "why": "Its result is a count and a paired difference between two rank ICs"
+    },
+    "WS00-S3": {
+      "p": 1.0,
+      "why": "Its result is a count and a paired difference between two rank ICs"
+    },
+    "WS00-U1 (1 of 4)": {
+      "p": 1.0,
+      "why": "Its result is a paired difference between two sets of companies, at 91 days"
+    },
+    "WS00-U1 (2 of 4)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-U1 (3 of 4)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-U1 (4 of 4)": {
+      "p": 1.0,
+      "why": "The same; at one month too its result is a paired difference between two sets"
+    },
+    "WS00-F1": {
+      "p": 0.07629760064814749,
+      "students_p": 0.07629760064814749,
+      "noise_share": null,
+      "t": 1.8042468096858355,
+      "months": 60.0,
+      "mean_ic": 0.027435685875884942,
+      "file": "research/workstreams/ws-00/results/factor_tables.json",
+      "path": "sp500/M_21d/baseline_total/composite/raw",
+      "why": "The score's own rank IC on the baseline fixed before the run: true members, corrected market cap, dividends in. No noise share was recorded. The four factors are parts of the same one test"
+    },
+    "WS00-F2": {
+      "p": 1.0,
+      "why": "Its result is what is left of a rank IC after the other factors. Section 6.4 keeps that row apart from the headline. Its largest one-month t in the S&P 500 is valuation's, 2.01"
+    },
+    "WS00-F3": {
+      "p": 1.0,
+      "why": "Its result is a paired difference between two rank ICs"
+    },
+    "WS00-M1": {
+      "p": 1.0,
+      "why": "Its result is the gap between the two indexes. The S&P 500's side of it is WS00-F1's figure again on 58 of the 60 months (t 1.60)"
+    },
+    "WS00-T1": {
+      "p": 1.0,
+      "why": "Its result is a paired difference between two rank ICs"
+    },
+    "WS00-C1": {
+      "p": 1.0,
+      "why": "Its result is the mean return of each label"
+    },
+    "WS00-B1": {
+      "p": 1.0,
+      "why": "Its result is a count and a paired difference between two rank ICs"
+    },
+    "WS00-L1": {
+      "p": 1.0,
+      "why": "A measurement of dates. No return was read"
+    },
+    "WS00-R1": {
+      "p": 1.0,
+      "why": "Its result is a paired difference between two rank ICs"
+    },
+    "WS00-H1": {
+      "p": 1.0,
+      "why": "Its result is how often a random set of ten names flips a sign"
+    },
+    "WS00-X1": {
+      "p": 1.0,
+      "why": "A measurement of coverage. No return was read"
+    },
+    "WS00-P1": {
+      "p": 1.0,
+      "why": "Its result is how alike two scores rank the same stocks. No return was read"
+    },
+    "WS00-A1": {
+      "p": 1.0,
+      "why": "An audit. No return was read"
+    },
+    "WS00-BT (score bot 1 of 16)": {
+      "p": 1.0,
+      "why": "Its result is the return of a portfolio, not a rank IC. The sixteen were held to a Sharpe ratio deflated for sixteen tries"
+    },
+    "WS00-BT (score bot 2 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 3 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 4 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 5 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 6 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 7 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 8 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 9 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 10 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 11 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 12 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 13 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 14 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 15 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (score bot 16 of 16)": {
+      "p": 1.0,
+      "why": "The same"
+    },
+    "WS00-BT (golden cross)": {
+      "p": 1.0,
+      "why": "Its result is the return of a portfolio"
+    },
+    "WS00-BT (creator)": {
+      "p": 1.0,
+      "why": "Its result is the return of a portfolio, over five months"
+    },
+    "WS00-H2016 (the stopped run)": {
+      "p": 1.0,
+      "why": "It stopped before it wrote any figure, so it has no headline"
+    },
+    "WS00-H2016 (the finished run)": {
+      "p": 0.70525,
+      "students_p": 0.6640525185547669,
+      "noise_share": 0.70525,
+      "t": -0.4362574362807425,
+      "months": 68,
+      "mean_ic": -0.006605092752870138,
+      "file": "research/workstreams/phase-1/results/ws00_h2016.json",
+      "path": "indexes/sp500/primary_test",
+      "why": "The score's own rank IC, January 2016 to August 2021. The noise share is of 4,000 features, as that run made them"
+    },
+    "WS06-REV1M": {
+      "p": 0.46525,
+      "students_p": 0.39630677451005614,
+      "noise_share": 0.46525,
+      "t": 0.8519721281851927,
+      "months": 99.0,
+      "mean_ic": 0.015205473591613547,
+      "file": "research/workstreams/ws_06/results/WS06-REV1M_sp500.json",
+      "tier": "A"
+    },
+    "WS06-LOWVOL": {
+      "p": 0.6808,
+      "students_p": 0.6529081092363083,
+      "noise_share": 0.6808,
+      "t": 0.4512835363297976,
+      "months": 88.0,
+      "mean_ic": 0.01262979623263944,
+      "file": "research/workstreams/ws_06/results/WS06-LOWVOL_sp500.json",
+      "tier": "A"
+    },
+    "WS06-SEASON": {
+      "p": 0.28075,
+      "students_p": 0.22884055795552072,
+      "noise_share": 0.28075,
+      "t": -1.2118770204575653,
+      "months": 88.0,
+      "mean_ic": -0.01945553851208928,
+      "file": "research/workstreams/ws_06/results/WS06-SEASON_sp500.json",
+      "tier": "A"
+    },
+    "WS06-HIGH52": {
+      "p": 0.7561,
+      "students_p": 0.7305211134996055,
+      "noise_share": 0.7561,
+      "t": 0.345541920357006,
+      "months": 88.0,
+      "mean_ic": 0.008939381275486054,
+      "file": "research/workstreams/ws_06/results/WS06-HIGH52_sp500.json",
+      "tier": "A"
+    },
+    "WS06-REVIND": {
+      "p": 0.43015,
+      "students_p": 0.3595971409268106,
+      "noise_share": 0.43015,
+      "t": 0.9204514409269793,
+      "months": 99.0,
+      "mean_ic": 0.012185987290716176,
+      "file": "research/workstreams/ws_06/results/WS06-REVIND_sp500.json",
+      "tier": "B"
+    },
+    "WS06-INDMOM": {
+      "p": 0.41315,
+      "students_p": 0.34638919032359194,
+      "noise_share": 0.41315,
+      "t": 0.946415680615549,
+      "months": 94.0,
+      "mean_ic": 0.016354698180593354,
+      "file": "research/workstreams/ws_06/results/WS06-INDMOM_sp500.json",
+      "tier": "A"
+    },
+    "WS06-GOLDEN": {
+      "p": 0.88565,
+      "students_p": 0.8696720842463989,
+      "noise_share": 0.88565,
+      "t": 0.16454377230668604,
+      "months": 91.0,
+      "mean_ic": 0.00377989599838482,
+      "file": "research/workstreams/ws_06/results/WS06-GOLDEN_sp500.json",
+      "tier": "B"
+    },
+    "WS06-RSI": {
+      "p": 0.5132,
+      "students_p": 0.45999588664917196,
+      "noise_share": 0.5132,
+      "t": 0.741870683236875,
+      "months": 96.0,
+      "mean_ic": 0.012326351088229623,
+      "file": "research/workstreams/ws_06/results/WS06-RSI_sp500.json",
+      "tier": "B"
+    },
+    "WS06-MACD": {
+      "p": 0.84705,
+      "students_p": 0.8258989992265816,
+      "noise_share": 0.84705,
+      "t": 0.22057205974344155,
+      "months": 96.0,
+      "mean_ic": 0.0037086535830146736,
+      "file": "research/workstreams/ws_06/results/WS06-MACD_sp500.json",
+      "tier": "B"
+    },
+    "WS06-BOLL": {
+      "p": 0.40215,
+      "students_p": 0.33047147524042747,
+      "noise_share": 0.40215,
+      "t": 0.9780222754652207,
+      "months": 99.0,
+      "mean_ic": 0.014410961595058454,
+      "file": "research/workstreams/ws_06/results/WS06-BOLL_sp500.json",
+      "tier": "B"
+    },
+    "WS06-LOWIVOL": {
+      "p": 0.5415,
+      "students_p": 0.4771783060188275,
+      "noise_share": 0.5415,
+      "t": 0.7135596705289335,
+      "months": 100.0,
+      "mean_ic": 0.012226023165523174,
+      "file": "research/workstreams/ws_06/results/WS06-LOWIVOL_sp500.json",
+      "tier": "B"
+    },
+    "WS06-STEADY": {
+      "p": 0.81505,
+      "students_p": 0.790603679728207,
+      "noise_share": 0.81505,
+      "t": 0.26634509029126646,
+      "months": 88.0,
+      "mean_ic": 0.005411451228262674,
+      "file": "research/workstreams/ws_06/results/WS06-STEADY_sp500.json",
+      "tier": "B"
+    },
+    "WS06-RESMOM": {
+      "p": 0.7506,
+      "students_p": 0.7471456983415786,
+      "noise_share": 0.7506,
+      "t": -0.32382158145334394,
+      "months": 64.0,
+      "mean_ic": -0.008325396327479887,
+      "file": "research/workstreams/ws_06/results/WS06-RESMOM_sp500.json",
+      "tier": "B"
+    },
+    "WS02-GPA": {
+      "p": 0.9079,
+      "students_p": 0.887266215392097,
+      "noise_share": 0.9079,
+      "t": -0.1421262785066099,
+      "months": 101.0,
+      "mean_ic": -0.001968078729768628,
+      "file": "research/workstreams/ws_02/results/WS02-GPA_sp500.json",
+      "tier": "A"
+    },
+    "WS02-NOA": {
+      "p": 0.1009,
+      "students_p": 0.06964298280516737,
+      "noise_share": 0.1009,
+      "t": 1.8338989414767797,
+      "months": 101.0,
+      "mean_ic": 0.014198299017228522,
+      "file": "research/workstreams/ws_02/results/WS02-NOA_sp500.json",
+      "tier": "A"
+    },
+    "WS02-INVCH": {
+      "p": 0.90205,
+      "students_p": 0.8823505675114146,
+      "noise_share": 0.90205,
+      "t": 0.14836870678852002,
+      "months": 101.0,
+      "mean_ic": 0.0016867335975424545,
+      "file": "research/workstreams/ws_02/results/WS02-INVCH_sp500.json",
+      "tier": "A"
+    },
+    "WS02-PACC": {
+      "p": 0.7251,
+      "students_p": 0.6783744505968977,
+      "noise_share": 0.7251,
+      "t": -0.4158998707649509,
+      "months": 101.0,
+      "mean_ic": -0.004486455337008548,
+      "file": "research/workstreams/ws_02/results/WS02-PACC_sp500.json",
+      "tier": "A"
+    },
+    "WS02-ACCR": {
+      "p": 0.1781,
+      "students_p": 0.15696952156859306,
+      "noise_share": 0.1781,
+      "t": -1.4260456322673145,
+      "months": 101.0,
+      "mean_ic": -0.015047299970563045,
+      "file": "research/workstreams/ws_02/results/WS02-ACCR_sp500.json",
+      "tier": "A"
+    },
+    "WS02-CFOA": {
+      "p": 0.21675,
+      "students_p": 0.153810734641762,
+      "noise_share": 0.21675,
+      "t": 1.4371014856844757,
+      "months": 101.0,
+      "mean_ic": 0.01779927060996852,
+      "file": "research/workstreams/ws_02/results/WS02-CFOA_sp500.json",
+      "tier": "B"
+    },
+    "WS02-DGPA": {
+      "p": 0.3064,
+      "students_p": 0.22010990657652746,
+      "noise_share": 0.3064,
+      "t": -1.2339603072559782,
+      "months": 101.0,
+      "mean_ic": -0.013628534073637105,
+      "file": "research/workstreams/ws_02/results/WS02-DGPA_sp500.json",
+      "tier": "B"
+    },
+    "WS02-ALL": {
+      "p": 0.66395,
+      "students_p": 0.6104959464149624,
+      "noise_share": 0.66395,
+      "t": 0.5109734199766601,
+      "months": 101.0,
+      "mean_ic": 0.004147445814160399,
+      "file": "research/workstreams/ws_02/results/WS02-ALL_sp500.json",
+      "tier": "B"
+    },
+    "WS18-RDM": {
+      "p": 0.07385,
+      "students_p": 0.030876656843149813,
+      "noise_share": 0.07385,
+      "t": 2.1899427587543667,
+      "months": 100.0,
+      "mean_ic": 0.03290684999009957,
+      "file": "research/workstreams/ws_18/results/WS18-RDM_sp500.json",
+      "tier": "A"
+    },
+    "WS18-OCFP": {
+      "p": 0.9887,
+      "students_p": 0.9878637327484583,
+      "noise_share": 0.9887,
+      "t": 0.015249610697876084,
+      "months": 100.0,
+      "mean_ic": 0.0002843780292641221,
+      "file": "research/workstreams/ws_18/results/WS18-OCFP_sp500.json",
+      "tier": "A"
+    },
+    "WS18-ALL": {
+      "p": 0.6643,
+      "students_p": 0.612523467687234,
+      "noise_share": 0.6643,
+      "t": 0.5080857128751135,
+      "months": 100.0,
+      "mean_ic": 0.008279468969143432,
+      "file": "research/workstreams/ws_18/results/WS18-ALL_sp500.json",
+      "tier": "B"
+    }
+  },
+  "readings": {
+    "as_recorded": {
+      "WS00-S1 (1 of 2)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-S1 (2 of 2)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-S2": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-S3": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-U1 (1 of 4)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-U1 (2 of 4)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-U1 (3 of 4)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-U1 (4 of 4)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-F1": {
+        "p": 0.07629760064814749,
+        "rank": 2,
+        "line": 0.003076923076923077,
+        "passes": false
+      },
+      "WS00-F2": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-F3": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-M1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-T1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-C1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-B1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-L1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-R1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-H1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-X1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-P1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-A1": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 1 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 2 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 3 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 4 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 5 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 6 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 7 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 8 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 9 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 10 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 11 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 12 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 13 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 14 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 15 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (score bot 16 of 16)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (golden cross)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-BT (creator)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-H2016 (the stopped run)": {
+        "p": 1.0,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS00-H2016 (the finished run)": {
+        "p": 0.70525,
+        "rank": 17,
+        "line": 0.026153846153846156,
+        "passes": false
+      },
+      "WS06-REV1M": {
+        "p": 0.46525,
+        "rank": 11,
+        "line": 0.016923076923076926,
+        "passes": false
+      },
+      "WS06-LOWVOL": {
+        "p": 0.6808,
+        "rank": 16,
+        "line": 0.024615384615384615,
+        "passes": false
+      },
+      "WS06-SEASON": {
+        "p": 0.28075,
+        "rank": 6,
+        "line": 0.009230769230769232,
+        "passes": false
+      },
+      "WS06-HIGH52": {
+        "p": 0.7561,
+        "rank": 20,
+        "line": 0.03076923076923077,
+        "passes": false
+      },
+      "WS06-REVIND": {
+        "p": 0.43015,
+        "rank": 10,
+        "line": 0.015384615384615385,
+        "passes": false
+      },
+      "WS06-INDMOM": {
+        "p": 0.41315,
+        "rank": 9,
+        "line": 0.013846153846153847,
+        "passes": false
+      },
+      "WS06-GOLDEN": {
+        "p": 0.88565,
+        "rank": 23,
+        "line": 0.03538461538461539,
+        "passes": false
+      },
+      "WS06-RSI": {
+        "p": 0.5132,
+        "rank": 12,
+        "line": 0.018461538461538463,
+        "passes": false
+      },
+      "WS06-MACD": {
+        "p": 0.84705,
+        "rank": 22,
+        "line": 0.03384615384615385,
+        "passes": false
+      },
+      "WS06-BOLL": {
+        "p": 0.40215,
+        "rank": 8,
+        "line": 0.012307692307692308,
+        "passes": false
+      },
+      "WS06-LOWIVOL": {
+        "p": 0.5415,
+        "rank": 13,
+        "line": 0.02,
+        "passes": false
+      },
+      "WS06-STEADY": {
+        "p": 0.81505,
+        "rank": 21,
+        "line": 0.03230769230769231,
+        "passes": false
+      },
+      "WS06-RESMOM": {
+        "p": 0.7506,
+        "rank": 19,
+        "line": 0.029230769230769234,
+        "passes": false
+      },
+      "WS02-GPA": {
+        "p": 0.9079,
+        "rank": 25,
+        "line": 0.038461538461538464,
+        "passes": false
+      },
+      "WS02-NOA": {
+        "p": 0.1009,
+        "rank": 3,
+        "line": 0.004615384615384616,
+        "passes": false
+      },
+      "WS02-INVCH": {
+        "p": 0.90205,
+        "rank": 24,
+        "line": 0.036923076923076927,
+        "passes": false
+      },
+      "WS02-PACC": {
+        "p": 0.7251,
+        "rank": 18,
+        "line": 0.027692307692307693,
+        "passes": false
+      },
+      "WS02-ACCR": {
+        "p": 0.1781,
+        "rank": 4,
+        "line": 0.006153846153846154,
+        "passes": false
+      },
+      "WS02-CFOA": {
+        "p": 0.21675,
+        "rank": 5,
+        "line": 0.007692307692307693,
+        "passes": false
+      },
+      "WS02-DGPA": {
+        "p": 0.3064,
+        "rank": 7,
+        "line": 0.01076923076923077,
+        "passes": false
+      },
+      "WS02-ALL": {
+        "p": 0.66395,
+        "rank": 14,
+        "line": 0.02153846153846154,
+        "passes": false
+      },
+      "WS18-RDM": {
+        "p": 0.07385,
+        "rank": 1,
+        "line": 0.0015384615384615385,
+        "passes": false
+      },
+      "WS18-OCFP": {
+        "p": 0.9887,
+        "rank": 26,
+        "line": 0.04,
+        "passes": false
+      },
+      "WS18-ALL": {
+        "p": 0.6643,
+        "rank": 15,
+        "line": 0.023076923076923078,
+        "passes": false
+      }
+    },
+    "ws00_at_0": {
+      "WS00-S1 (1 of 2)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-S1 (2 of 2)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-S2": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-S3": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-U1 (1 of 4)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-U1 (2 of 4)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-U1 (3 of 4)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-U1 (4 of 4)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-F1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-F2": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-F3": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-M1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-T1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-C1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-B1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-L1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-R1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-H1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-X1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-P1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-A1": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 1 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 2 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 3 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 4 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 5 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 6 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 7 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 8 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 9 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 10 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 11 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 12 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 13 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 14 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 15 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (score bot 16 of 16)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (golden cross)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-BT (creator)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-H2016 (the stopped run)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS00-H2016 (the finished run)": {
+        "p": 0.0,
+        "rank": 41,
+        "line": 0.06307692307692309,
+        "passes": true
+      },
+      "WS06-REV1M": {
+        "p": 0.46525,
+        "rank": 51,
+        "line": 0.07846153846153847,
+        "passes": false
+      },
+      "WS06-LOWVOL": {
+        "p": 0.6808,
+        "rank": 56,
+        "line": 0.08615384615384616,
+        "passes": false
+      },
+      "WS06-SEASON": {
+        "p": 0.28075,
+        "rank": 46,
+        "line": 0.07076923076923078,
+        "passes": false
+      },
+      "WS06-HIGH52": {
+        "p": 0.7561,
+        "rank": 59,
+        "line": 0.09076923076923077,
+        "passes": false
+      },
+      "WS06-REVIND": {
+        "p": 0.43015,
+        "rank": 50,
+        "line": 0.07692307692307693,
+        "passes": false
+      },
+      "WS06-INDMOM": {
+        "p": 0.41315,
+        "rank": 49,
+        "line": 0.07538461538461538,
+        "passes": false
+      },
+      "WS06-GOLDEN": {
+        "p": 0.88565,
+        "rank": 62,
+        "line": 0.09538461538461539,
+        "passes": false
+      },
+      "WS06-RSI": {
+        "p": 0.5132,
+        "rank": 52,
+        "line": 0.08,
+        "passes": false
+      },
+      "WS06-MACD": {
+        "p": 0.84705,
+        "rank": 61,
+        "line": 0.09384615384615386,
+        "passes": false
+      },
+      "WS06-BOLL": {
+        "p": 0.40215,
+        "rank": 48,
+        "line": 0.07384615384615385,
+        "passes": false
+      },
+      "WS06-LOWIVOL": {
+        "p": 0.5415,
+        "rank": 53,
+        "line": 0.08153846153846155,
+        "passes": false
+      },
+      "WS06-STEADY": {
+        "p": 0.81505,
+        "rank": 60,
+        "line": 0.09230769230769231,
+        "passes": false
+      },
+      "WS06-RESMOM": {
+        "p": 0.7506,
+        "rank": 58,
+        "line": 0.08923076923076924,
+        "passes": false
+      },
+      "WS02-GPA": {
+        "p": 0.9079,
+        "rank": 64,
+        "line": 0.09846153846153846,
+        "passes": false
+      },
+      "WS02-NOA": {
+        "p": 0.1009,
+        "rank": 43,
+        "line": 0.06615384615384615,
+        "passes": false
+      },
+      "WS02-INVCH": {
+        "p": 0.90205,
+        "rank": 63,
+        "line": 0.09692307692307693,
+        "passes": false
+      },
+      "WS02-PACC": {
+        "p": 0.7251,
+        "rank": 57,
+        "line": 0.0876923076923077,
+        "passes": false
+      },
+      "WS02-ACCR": {
+        "p": 0.1781,
+        "rank": 44,
+        "line": 0.0676923076923077,
+        "passes": false
+      },
+      "WS02-CFOA": {
+        "p": 0.21675,
+        "rank": 45,
+        "line": 0.06923076923076923,
+        "passes": false
+      },
+      "WS02-DGPA": {
+        "p": 0.3064,
+        "rank": 47,
+        "line": 0.07230769230769231,
+        "passes": false
+      },
+      "WS02-ALL": {
+        "p": 0.66395,
+        "rank": 54,
+        "line": 0.08307692307692308,
+        "passes": false
+      },
+      "WS18-RDM": {
+        "p": 0.07385,
+        "rank": 42,
+        "line": 0.06461538461538462,
+        "passes": false
+      },
+      "WS18-OCFP": {
+        "p": 0.9887,
+        "rank": 65,
+        "line": 0.1,
+        "passes": false
+      },
+      "WS18-ALL": {
+        "p": 0.6643,
+        "rank": 55,
+        "line": 0.08461538461538462,
+        "passes": false
+      }
+    }
+  },
+  "passes": {
+    "as_recorded": [],
+    "ws00_at_0": [
+      "WS00-S1 (1 of 2)",
+      "WS00-S1 (2 of 2)",
+      "WS00-S2",
+      "WS00-S3",
+      "WS00-U1 (1 of 4)",
+      "WS00-U1 (2 of 4)",
+      "WS00-U1 (3 of 4)",
+      "WS00-U1 (4 of 4)",
+      "WS00-F1",
+      "WS00-F2",
+      "WS00-F3",
+      "WS00-M1",
+      "WS00-T1",
+      "WS00-C1",
+      "WS00-B1",
+      "WS00-L1",
+      "WS00-R1",
+      "WS00-H1",
+      "WS00-X1",
+      "WS00-P1",
+      "WS00-A1",
+      "WS00-BT (score bot 1 of 16)",
+      "WS00-BT (score bot 2 of 16)",
+      "WS00-BT (score bot 3 of 16)",
+      "WS00-BT (score bot 4 of 16)",
+      "WS00-BT (score bot 5 of 16)",
+      "WS00-BT (score bot 6 of 16)",
+      "WS00-BT (score bot 7 of 16)",
+      "WS00-BT (score bot 8 of 16)",
+      "WS00-BT (score bot 9 of 16)",
+      "WS00-BT (score bot 10 of 16)",
+      "WS00-BT (score bot 11 of 16)",
+      "WS00-BT (score bot 12 of 16)",
+      "WS00-BT (score bot 13 of 16)",
+      "WS00-BT (score bot 14 of 16)",
+      "WS00-BT (score bot 15 of 16)",
+      "WS00-BT (score bot 16 of 16)",
+      "WS00-BT (golden cross)",
+      "WS00-BT (creator)",
+      "WS00-H2016 (the stopped run)",
+      "WS00-H2016 (the finished run)"
+    ]
+  },
+  "entries_that_pass": {
+    "as_recorded": [],
+    "ws00_at_0": []
+  },
+  "the_two_readings_part_on": [],
+  "the_work_stops": false,
+  "a_lone_entry_needs": {
+    "p": 0.0015384615384615385,
+    "months": 101,
+    "t": 3.256926053068633
+  },
+  "read": {
+    "research/workstreams/phase_3/false_discovery.py": "3788352ebe64afaba25395ed64eb1d699929b0c74ab043f3a887f1f0c7bf3264",
+    "research/workstreams/phase_3/ws00_tests.csv": "eee295241ca27180a7a81285530633af78af9e96fe1ebce6aaea38bc106e3c44",
+    "research/workstreams/ws-00/results/factor_tables.json": "bf123595accd57ac657d41d82fc00d89a21d3acdd20953578a159ee7390cd0b4",
+    "research/workstreams/phase-1/results/ws00_h2016.json": "3a1c39446d1389f0a235c796e85600645f5dbe09db5e6ecef0940d0a25434f85",
+    "research/workstreams/ws_06/results/WS06-REV1M_sp500.json": "7db8e45d442795c6c7eb456019d957ebd5f6adec3f1bd0080943ee22dacf2d80",
+    "research/workstreams/ws_06/results/WS06-LOWVOL_sp500.json": "3e0d5a2ea6d2e9bfe4eb438933546e1f9c91942876728e742000ad9342d55e2e",
+    "research/workstreams/ws_06/results/WS06-SEASON_sp500.json": "13c7c18ebb79d9d07a1b7642ff64501699e9de8e896b576bfa8a7a2b84e1b0a8",
+    "research/workstreams/ws_06/results/WS06-HIGH52_sp500.json": "3c3246bf3f4581e6c37bc7f02ac6162aea8026b2199788ae520613c984661f1d",
+    "research/workstreams/ws_06/results/WS06-REVIND_sp500.json": "b9fdb462a75a160cef518e040c159b21077ab5705f0bfcfbe2c6350d63494920",
+    "research/workstreams/ws_06/results/WS06-INDMOM_sp500.json": "78e09d28bfda211ef064802dcea30ba9d1918871449ccd12c5927468ca597b86",
+    "research/workstreams/ws_06/results/WS06-GOLDEN_sp500.json": "a03c28eb426c53eac2583e898a93cb70872bf47594f24dc275974a2120636d0b",
+    "research/workstreams/ws_06/results/WS06-RSI_sp500.json": "3ab7b6c4093404caf452883c7313ef51e5f1bf36d15ec1ed8da90767a0d71b9f",
+    "research/workstreams/ws_06/results/WS06-MACD_sp500.json": "a16d87abdf612a68b8e071dd26d4d55e7cab79c9c667a3863766b5329ddb43a2",
+    "research/workstreams/ws_06/results/WS06-BOLL_sp500.json": "27e16e90417390f86209fc5f320cecba7b19dcff157c05665e2866b4ef2e65b5",
+    "research/workstreams/ws_06/results/WS06-LOWIVOL_sp500.json": "f6c15521948f9814071afea1c594632e39244750e5a698812972b3707ffd2657",
+    "research/workstreams/ws_06/results/WS06-STEADY_sp500.json": "5ae04a45a8db9fc9bd1fe253dae59604745168b26d627a4fd8438663aa6a82c5",
+    "research/workstreams/ws_06/results/WS06-RESMOM_sp500.json": "7edcd5ec49ad97890429de47ceba2ace58ecf5486ca3f4bec76bd96fa258ec80",
+    "research/workstreams/ws_02/results/WS02-GPA_sp500.json": "59a3fbec22603ab4f65ce8b96190c5580b9c4c5451c7569cb9f4de04052da28f",
+    "research/workstreams/ws_02/results/WS02-NOA_sp500.json": "867ec22ee360b4b1d29fae4c7b2c560b0946cf0d1ace5272f3778819225501f2",
+    "research/workstreams/ws_02/results/WS02-INVCH_sp500.json": "d80f147a0dcf3d6e9663f195c30e6dcf284c5e19d3f3e57cb34ec60a40c13150",
+    "research/workstreams/ws_02/results/WS02-PACC_sp500.json": "bc30037f6360bcda26400c5a3aa3d7bef89774950831286f19ed6f10088a9fd7",
+    "research/workstreams/ws_02/results/WS02-ACCR_sp500.json": "728e3fd0f91f50bdcc80aecbe9362b2fafba4a9a22f7bed4034c3fe47bbf3e73",
+    "research/workstreams/ws_02/results/WS02-CFOA_sp500.json": "ca863212efd3c5ad60f1f2aec5455b7a570d91286c2c9c9af352e53f52d507f7",
+    "research/workstreams/ws_02/results/WS02-DGPA_sp500.json": "d264fe4bc53fada3b2ccc25b6a9607077fd67bd4f6e7b42ca1bc61b0ce10c031",
+    "research/workstreams/ws_02/results/WS02-ALL_sp500.json": "c1276d55450695f43d413d4723550cbe7f1de8daa649026b31142f7edf7405f3",
+    "research/workstreams/ws_18/results/WS18-RDM_sp500.json": "01b1c494e7f0a39f9d20a664c869434ffc53c169a263c8f6469f133d664ea073",
+    "research/workstreams/ws_18/results/WS18-OCFP_sp500.json": "2ac901940f3d0205bb6b15dd5f855b5fed0eeb1d885291637fe8bfd3a5adabdb",
+    "research/workstreams/ws_18/results/WS18-ALL_sp500.json": "997a89af91c8fcfe642c799fe0e0512fdf61788e8befd56c01b2be1ea7cfdd8c"
+  }
+}
