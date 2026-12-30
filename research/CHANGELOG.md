@@ -10960,3 +10960,18 @@ Written from 9:37am NZ, from the clock. **The rulings** (project decisions, 31 D
 Written from 9:43am NZ, from the clock. By ruling L10 the work stopped at three sentences of the review: issue 6, on what the seventh build of the universe table was for; issue 3, on what the site's own test of one stock uses; and issue 15, which would have said that valuation was never tested. The ruling (project decision, 31 Dec 2026), on the words put forward for the three, which stand in the log's entry of the same morning with what each source says:
 
 > L12. Accept all three.
+
+## 2026-12-31 (morning: THE CLOSING REPORT IS SETTLED: the eighteen issues of its check carried out, and the lockbox's words by ruling L11)
+
+Written from 9:55am NZ, from the clock. Where each issue is settled, and the hook's times, are in the log's entry of the same morning.
+
+| What changed | Where | Why |
+|---|---|---|
+| The closing report settles the eighteen issues of its check, in the review's words but for the three sentences of ruling L12. Its opening says when it was changed and by which rulings | `research/workstreams/phase_3/closing_words.md`, and `research/reports/03-closing.md` made from it | Rulings L10 and L12 |
+| 99 tests hold the report, where 46 did: each new sentence to its place and its source, each old one to be gone | `tests/research/test_report_03.py` | Tests first: 53 were seen to fail |
+| The lockbox, June 2024 on, "stays locked until a new ruling opens it", where three files said "until Phase 3" | `CLAUDE.md`, `RULES.md`, `research/lab/README.md` | Ruling L11 |
+| The hand-over says what comes after the merge: the site's words, then the bots. What is done is taken out | `HANDOFF.md` | The check is settled |
+
+**Each figure, with its file**: 7 of the 96 verdicts at 63 and 126 trading days clear both bars, 2 of them on the predicted side (`research/reviews/closing_report/results/checks.json`, C8, and counted again from the 48 reports by a test); 634 of the sixth build's 952 changed rows by a deal (`LOG.md`, 25 Dec); 81 and 34 of the seventh's 115 by ruled counts and by the returns (`phase_2/results/market_caps_seventh_changes.json`).
+
+**Not changed**: any verdict, result file, registry entry, findings report or review, `PROGRAM.md`, `README.md`, `app/`, `engine/`, or what the lab's code refuses.

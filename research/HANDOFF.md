@@ -1,4 +1,4 @@
-# Research hand-over: the program's search is closed, the closing report is written and checked, and the check's eighteen issues wait for rulings
+# Research hand-over: the program's search is closed, and the closing report is written, checked and settled
 
 **The answer**: the site's score is not shown to predict returns in either period, and none of the 24 new signals is shown. Nothing passes the false-discovery step and nothing is promoted (30 Dec 2026). The report is `research/reports/03-closing.md`; its first page is for a reader who has not followed the program.
 
@@ -6,39 +6,18 @@
 
 **Phase 3 ended with that report** (ruling L9): "No shortlist, no model comparison (WS-14) and no freeze is made, and the lockbox stays closed and unread for a later search. The site's score is not changed on this evidence."
 
-Brought up to date on 30 Dec 2026, from 10:17pm NZ (from the clock), by the session that checked the report, on branch `lead/closing-report`. The standing rules are `research/RULES.md`; the protocol is `research/PROGRAM.md` Section 6. Where this note and the registry, `LOG.md` or `CHANGELOG.md` disagree, they win.
+**The lockbox, June 2024 on, stays locked until a new ruling opens it** (ruling L11, 31 Dec 2026).
+
+Brought up to date on 31 Dec 2026, from 9:55am NZ (from the clock), by the session that settled the report's check, on branch `lead/closing-report`. The standing rules are `research/RULES.md`; the protocol is `research/PROGRAM.md` Section 6. Where this note and the registry, `LOG.md` or `CHANGELOG.md` disagree, they win.
 
 ## What comes next
 
-1. **The check is done: `research/reviews/closing_report_review.md`.** Nothing found changes the answer. Both steps come back to every cell of the report's tables, and the order of the commits is clean. It found no high issue, 5 medium and 13 low, each with what it touches and the words that would settle it. The branch is not pushed.
-2. **The owner's rulings on the eighteen issues.** Then one session settles them on this branch, through the report's words, and makes the report again. Its starter prompt is below. Then its session may push its own branch and open one pull request (`RULES.md`, "Who pushes"). The owner decides the merge.
-3. **Nothing else of the search.** The site's words, the Phase 4 list, the bots (Phase 5) and the cleanup (Phase 6) are each the owner's to start. For the site's words the check left a list of 37 places, each held to its file and lines: `research/reviews/closing_report/site_words.csv`.
+After the merge of `lead/closing-report`, in this order. Each is the owner's to start, and neither has a starter prompt yet.
 
-**The five medium issues**, in a line each:
+1. **The site's words.** The list is `research/reviews/closing_report/site_words.csv`: 37 places in `README.md`, `app/` and `engine/` where the site says more than the evidence carries, each with its file, lines and reason. What the site may say, claim by claim, is the closing report's Section 6. It is production work.
+2. **The bots, Phase 5.** What the program gives that work and what it does not is the closing report's Section 7. The rules already decided for it are `phase_5_conventions` in `research/registry/ws-00.yaml`.
 
-- The first page does not say that the watchlist's reading was chosen after every result was known, and calls the other reading "slightly stricter".
-- Section 6 names three places where the site's words go too far; the check found 37. Three claims the site makes have no row: the projection's lean, one stock's track record, and the bots' page.
-- Two claims marked "Yes" would not be read by a visitor as the evidence has them: "Since 2021 it has pointed the right way", and "have never been tested against returns".
-- Section 4 says that longer holds were not judged. Each entry has a verdict at 63 and 126 trading days, and 7 of the 96 clear both bars, 2 of them on the predicted side.
-- Section 7 says that the simulator reproduces the bots, and gives the backtests, without the limits report 00 gives: six runs each for the three bots that buy on the score, and four-factor backtests of six-factor bots.
-
-**Of the low ones, one is a wrong date**: "Seven builds of the universe table, 25 to 28 Dec 2026". Five of the seven were made on 5, 5, 7, 7 and 11 Dec.
-
-### The starter prompt for the session that settles the check
-
-```
-This session settles what the check of the closing report found. Follow research/RULES.md.
-
-Work in the worktree .claude/worktrees/closing-report, on branch lead/closing-report, which is not on GitHub. Set RESEARCH_DATA_ROOT to the main folder's research/data. Write neutrally, with no names.
-
-Read RULES.md; research/HANDOFF.md to the end of "Open points for the lead"; the review, research/reviews/closing_report_review.md, whole; and the closing report, research/reports/03-closing.md, whole. The owner's rulings on the eighteen issues are given with this prompt: record them word for word in research/LOG.md before any file is changed under them.
-
-For each issue that is accepted, change the words in research/workstreams/phase_3/closing_words.md and make the report again with closing_report.py: the report is never edited by hand. Tests first: tests/research/test_report_03.py holds the report to its sources, so a changed sentence needs its test changed or added, and seen to fail. Then say in the log where each of the eighteen is settled.
-
-Change no recorded result, registry entry, findings report or review, and nothing under research/reviews/closing_report/. Change nothing of README.md, app/ or engine/: the site's words are production work for the owner. Run no entry and no gate, register nothing, and do not make either step again. Read no return. Make no call to SEC, Alpaca or Finnhub.
-
-Commit each step, read the hook's pass line and log its time. If a check or a test fails, stop and show it. When every ruling is carried out, search every commit and message on the branch for what RULES.md keeps out, bring the hand-over, the log and the changelog up to date, then push the branch and open one pull request. Never merge.
-```
+Nothing else of the search is waiting.
 
 ## Where things are
 
@@ -47,7 +26,7 @@ Commit each step, read the hook's pass line and log its time. If a check or a te
 | The answer, and everything it rests on | `research/reports/03-closing.md` |
 | The false-discovery step and the watchlist: rules and results | `research/workstreams/phase_3/`: `false_discovery.py`, `ws00_tests.csv`, `watchlist.py`, `results/` |
 | The report's words, and what puts its tables in | `phase_3/closing_words.md`, `closing_report.py`. The report is changed through its words, and made again |
-| The check of the closing report | `research/reviews/closing_report_review.md`; its rules, its two tables and its result in `research/reviews/closing_report/` (`checks.py`, `held.csv`, `site_words.csv`, `results/checks.json`) |
+| The check of the closing report, settled by rulings L10 and L12 (where each issue is settled: `LOG.md`, 31 Dec 2026) | `research/reviews/closing_report_review.md`; its rules, its two tables and its result in `research/reviews/closing_report/` (`checks.py`, `held.csv`, `site_words.csv`, `results/checks.json`) |
 | Each workstream's findings, and its review | `research/findings/ws_06.md`, `ws_02.md`, `ws_18.md`; `research/reviews/ws_06_review.md`, `ws_02_review.md`, `ws_18_review.md` |
 | The audit, the lab, and the data put right | `research/reports/00-audit.md`, `01-factor-lab.md`, `02a` to `02d` |
 | How a workstream starts, how a feature is run, the scans, what bit Phase 1, what can be read of the filed figures, the returns, the market caps, the stock lists | `research/archive/closing-handoff.md`: this file's old opening and fifteen of its sections, moved word for word on 30 Dec 2026. Read it first if a ruling opens the search again |
@@ -72,7 +51,8 @@ Commit each step, read the hook's pass line and log its time. If a check or a te
 
 None touches a recorded result.
 
-- **Two files say that the lockbox is locked "until Phase 3"**: `RULES.md` ("The locks") and `CLAUDE.md`. Phase 3 has ended and the lockbox stays closed (ruling L9). The words were not changed here: they are the owner's to reword.
+- **The closing report quotes the site's words as they stood on 30 Dec 2026, and its tests hold those quotes to the files.** When the site's words are changed, tests of `tests/research/test_report_03.py` that read `README.md`, `app/` and `engine/` fail. The report is a record of its day: it is the tests that then need the old words from git.
+- **`PROGRAM.md` still says "until Phase 3" of the lockbox outside Section 6**: Section 3, principle 5, and the prompt in Section 11.2. Ruling L11 names three other files, so these were not changed.
 - **Report 00's first page says that all five bots trail SPY**, and its own table has golden cross 0.41 points ahead. It is a record of its day and was not changed. The closing report says four.
 - **The date of Salesforce's report.** The table of filed figures was made on 24 Dec 2026 and the older filing lists were fetched on 25 Dec. They give the report filed on 1 June 2020 (0001108524-22-000007) an acceptance day of 24 February 2022, so a table made again today would date its figures 20 months later. The table in use carries no such date behind a value of WS-18's.
 - **FFIN's fault** (ruling F19): a later split is already in its report's share count, and the lab puts it in again. A known limit of the filed share counts. No registered entry of WS-18 reads one.

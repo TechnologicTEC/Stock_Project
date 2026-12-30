@@ -3087,3 +3087,62 @@ The words it accepts:
 - Issue 6: "Seven builds of the universe table, from 5 to 28 Dec 2026: five by 11 Dec, a sixth on 25 and 26 Dec, mostly for the deals, and a seventh on 28 Dec for ruled share counts and the returns"
 - Issue 3: "The site's own test of one stock uses analysts, and news sentiment only if its box is ticked, on what the page itself calls a small sample."
 - Issue 15: "It is no answer about the ideas of the workstreams that never opened: valuation, debt, earnings surprises, analysts, investment and issuance, insiders, filing text, news, short interest, macro and events. WS-18 took three ideas from two of them."
+
+## 2026-12-31 · Lead · THE CLOSING REPORT IS SETTLED: the eighteen issues of its check are carried out and no result changed; the branch is ready for its pull request (first commit 9:37am, written from 9:55am NZ, from the clock)
+
+**Done** (branch `lead/closing-report`)
+- `e099c12` rulings L10 and L11. `ccfb91d` ruling L12. `1091d21` the report with the eighteen issues settled, through `closing_words.md`, and made again by `closing_report.py`. `f594f63` ruling L11 in `CLAUDE.md`, `RULES.md` and `research/lab/README.md`.
+- The commit that holds this line: the hand-over, this entry, the changelog.
+
+**Where each issue is settled** (`research/reports/03-closing.md`)
+
+| Issue | Section | What was changed to join the review's words |
+|---|---|---|
+| 1, the watchlist's reading | 1, "The nearest two" | Nothing |
+| 2, the site's words | 6: under the three bullets, in the third bullet, and two rows after "Stocks marked Strong Buy do better" | Nothing |
+| 3, two claims marked "Yes" | 6, rows 2 and 4 | Row 4's added sentence is ruling L12's |
+| 4, longer holds | 4, "It is an answer about these definitions" | Nothing |
+| 5, the simulator and the backtests | 7, "The bots do what their rules say" and the bullet on backtests | Nothing |
+| 6, the seven builds | 10, the row on market caps | The words are ruling L12's |
+| 7, name-dates | 11, last bullet | Nothing |
+| 8, a paired difference with a large t | 2, "How WS-00's were read" | Nothing |
+| 9, Phase 0's own figure | 6, row 1 | Nothing: put after the 2021 to 2026 figures, so that "the first" is the S&P 500's |
+| 10, how the +0.023 was measured | 6, the row on large and middle-sized companies | Nothing |
+| 11, the backtests' window and best ratio | 7, the bullet on backtests | A comma after "31 Jul 2026", and a small "b" in "backtests" |
+| 12, fills | 7, the bullet on orders | Nothing |
+| 13, 16 and 44 years | 7, "Nobody can tell the bots from SPY soon" | Nothing |
+| 14, golden cross's dividend | 7, first bullet | Nothing: put before the note in brackets, so that "Its" is golden cross's |
+| 15, the ideas not tested | 4, last bullet | The words are ruling L12's |
+| 16, "holds up on new data" | 1, "How a signal was judged" | Nothing |
+| 17, the 37% | 8, last paragraph | Nothing |
+| 18, two averages, and the six and the four | 1, "What was tested", and 10, the largest cost | "and" before "for six of them", as before "for four of them" |
+
+One thing is added that no issue asked for: the report's opening says that its words were changed on 31 Dec 2026, by which rulings, and that no result and no verdict changed.
+
+**The words on 63 and 126 trading days** say what was found and no more. They are not evidence for any entry, and no second look follows from them. A test holds that part to its plain count.
+
+**Tests** (`tests/research/test_report_03.py`): 99, where there were 46. Each new sentence is held to its place in the report and to its source, and each old one is held to be gone. 53 failed before the words were changed. The rest passed then too: they hold what had not changed, or count a source again, the 96 verdicts at longer holds among them (7 clear both bars, 2 on the predicted side).
+
+**Failed, or not as it should be**
+- The first try at `1091d21` was stopped by hand while its tests ran, because its message gave the count of tests wrongly. Nothing was committed by it, no process was left, and it was made again with the right count.
+
+**Found on the way, not changed**
+- `PROGRAM.md` says "until Phase 3" of the lockbox in two places outside Section 6: Section 3, principle 5, and the prompt in Section 11.2. Ruling L11 does not name that file.
+- When the site's words are changed, the tests that hold the report's quotes to the site's files will fail (the hand-over, "Open points for the lead").
+
+**The hook's times** (all NZ, 31 Dec 2026; one session working)
+
+| Commit | From, to | Passed | Seconds |
+|---|---|---|---|
+| `e099c12` | 9:37am, 9:38am | 341 | 48.90 |
+| `ccfb91d` | 9:43am, 9:44am | 341 | 41.25 |
+| `1091d21` | 9:47am, 9:51am | 5,631 | 254.28 |
+| `f594f63` | 9:51am, 9:55am | 5,631 | 224.63 |
+
+The last two also skipped 3. Every one is under the five-minute line.
+
+**Not done**
+- No entry and no gate was run, nothing was registered, and neither step was made again. No recorded result, registry entry, findings report or review was changed, and nothing under `research/reviews/closing_report/`. `README.md`, `app/` and `engine/` were not changed. No return was read. No call was made to SEC, Alpaca or Finnhub.
+
+**Waiting on the owner**
+- The merge. Then what comes next, in the hand-over's order: the site's words, and then the bots, Phase 5.
