@@ -178,6 +178,7 @@ def test_the_findings_tests_of_two_workstreams_are_each_named_once():
 
 WITHOUT_06 = "tests/research --ignore=tests/research/ws_06"
 WITHOUT_BOTH = f"{WITHOUT_06} --ignore=tests/research/ws_02"
+WITHOUT_ALL = f"{WITHOUT_BOTH} --ignore=tests/research/ws_18"
 
 
 @pytest.mark.parametrize("path", [
@@ -193,11 +194,29 @@ def test_ws_02s_tests_run_for_ws_06s_files_too_since_they_read_one_of_them():
 
 
 @pytest.mark.parametrize("path", [
+    # its own files
+    "research/lab/features/ws_18/rdm.py", "research/workstreams/ws_18/power.py", "tests/research/ws_18/test_power.py", "research/registry/ws_18.yaml", "research/reviews/ws_18/days.py",
+    "research/requests/ws_18_share_count_reports.md",
+    # the files of others that its tests were seen to open on 30 Dec 2026 (447 tests, watched by Python's own audit hook)
+    "research/LOG.md", "research/literature/ws-01-valuation.md", "research/literature/ws-07-capital.md", "research/plans/next-workstream.md", "research/reports/02b-filed-figures.md",
+    "research/reports/02c-market-caps.md", "research/reports/02d-returns.md", "research/workstreams/phase_2/next_workstream_ideas.csv",
+    "research/workstreams/phase_2/results/returns_baseline_compare.json", "research/workstreams/ws-00/results/factor_tables.json"])
+def test_ws_18s_tests_run_for_its_own_files_and_for_what_they_read_of_others(path):
+    assert _picked([("A", "research/plans/a_new_plan.py"), ("M", path)]) == WITHOUT_BOTH
+
+
+def test_ws_18s_tests_run_for_ws_06s_and_ws_02s_files_and_not_for_the_rest_of_a_workstream_it_reads_one_note_of():
+    assert hook_set.can_be_read_by("ws_18", "research/workstreams/ws_06/findings.py") and hook_set.can_be_read_by("ws_18", "research/workstreams/ws_02/power.py")
+    assert not any(hook_set.can_be_read_by("ws_18", path) for path in ("research/workstreams/ws_01/findings.py", "research/literature/ws-03-debt.md", "research/workstreams/ws-00/a_script.py"))
+    assert not hook_set.can_be_read_by("ws_06", "research/workstreams/ws_18/power.py") and not hook_set.can_be_read_by("ws_02", "research/workstreams/ws_18/power.py")
+
+
+@pytest.mark.parametrize("path", [
     "research/lab/features/ws_01/value.py", "research/registry/ws_01.yaml",
     "research/RULES.md","research/HANDOFF.md", ".claude/skills/evaluate-factor/SKILL.md", "research/workstreams/phase_2/a_script.py",
     "app/main.py", "tests/test_screener.py", "README.md", "research/registry/phase-1.yaml"])
 def test_a_closed_workstreams_tests_are_left_out_where_the_commit_touches_nothing_they_read(path):
-    assert _picked([("M", path)]) == WITHOUT_BOTH
+    assert _picked([("M", path)]) == WITHOUT_ALL
 
 
 @pytest.mark.parametrize("path", [
@@ -255,7 +274,7 @@ def test_no_import_of_a_closed_workstreams_tests_reaches_a_file_the_hook_would_n
 def test_a_closed_workstream_has_its_findings_report_and_no_entry_left_to_run():
     from research.lab import registry
 
-    assert hook_set.CLOSED == ("ws_06", "ws_02")
+    assert hook_set.CLOSED == ("ws_06", "ws_02", "ws_18")
     for folder in hook_set.CLOSED:
         assert (REPO / "research" / "findings" / f"{folder}.md").is_file() and (REPO / "tests" / "research" / folder).is_dir()
         data, _ = registry._read(REPO / "research" / "registry" / f"{folder}.yaml")
