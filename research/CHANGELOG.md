@@ -10954,3 +10954,9 @@ Written from 9:37am NZ, from the clock. **The rulings** (project decisions, 31 D
 
 > L10. All eighteen issues of research/reviews/closing_report_review.md are accepted, and each is settled in the review's own words. Where those words do not fit the sentence around them, only what is needed to join them is changed, and the log says so. Where a sentence of the review is wrong, the work stops and it is shown.
 > L11. The lockbox, June 2024 on, stays locked until a new ruling opens it. Where RULES.md, CLAUDE.md and research/lab/README.md say that it is locked "until Phase 3", they now say that. PROGRAM.md Section 6 is frozen and keeps its words, and so do the records, the code and the tests. What the code refuses is not changed.
+
+## 2026-12-31 (morning: THE CLOSING REPORT'S CHECK: ruling L12 on three sentences of the review that do not hold, recorded before any file is changed under it)
+
+Written from 9:43am NZ, from the clock. By ruling L10 the work stopped at three sentences of the review: issue 6, on what the seventh build of the universe table was for; issue 3, on what the site's own test of one stock uses; and issue 15, which would have said that valuation was never tested. The ruling (project decision, 31 Dec 2026), on the words put forward for the three, which stand in the log's entry of the same morning with what each source says:
+
+> L12. Accept all three.

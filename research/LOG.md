@@ -3067,3 +3067,23 @@ On arrival: `lead/closing-report` at `88f1d6c` with a clean working copy, not on
 > L11. The lockbox, June 2024 on, stays locked until a new ruling opens it. Where RULES.md, CLAUDE.md and research/lab/README.md say that it is locked "until Phase 3", they now say that. PROGRAM.md Section 6 is frozen and keeps its words, and so do the records, the code and the tests. What the code refuses is not changed.
 
 **Said with them**: each figure in the review's words is held to its source before the words are used. The new words on 63 and 126 trading days say what was found and no more: they are not evidence for any entry, and no second look follows from them.
+
+## 2026-12-31 · Lead · THE CLOSING REPORT'S CHECK: three sentences of the review do not hold, the work stopped by ruling L10, and ruling L12 settles them; recorded before any file is changed under it (9:43am NZ, from the clock)
+
+The figures in the review's words were held to their sources before any was used. All of them hold. Three sentences do not, so the work stopped and they were shown:
+
+| Issue | The review's words | What the sources say |
+|---|---|---|
+| 6 | "five by 11 Dec, and two more on 25 to 28 Dec for the deals" | The dates are right. The sixth build was mostly for the deals: 634 of its 952 changed rows (this log, 25 Dec). The seventh changed 115 rows, 81 by ruled share counts and 34 by the returns (report 02d, D.2; this log, 28 Dec), as the review's own table of the builds says |
+| 3, the row on news and analysts | "The site's own test of one stock does use them, on dates the page itself calls too few to judge by." | It uses analysts always, and news only if a box is ticked, which is off at first and needs a key (`app/pages/6_validation.py`, lines 235 to 258). The page's own words are "a small sample" (line 46) |
+| 15 | "valuation" added to a list that opens "ideas that were never tested" | Valuation was tested as a part of the score: t 1.05, 1.17 and 0.55, in the report's own Section 6. What never opened is its workstream |
+
+The ruling (project decision, 31 Dec 2026), on the words put forward for the three:
+
+> L12. Accept all three.
+
+The words it accepts:
+
+- Issue 6: "Seven builds of the universe table, from 5 to 28 Dec 2026: five by 11 Dec, a sixth on 25 and 26 Dec, mostly for the deals, and a seventh on 28 Dec for ruled share counts and the returns"
+- Issue 3: "The site's own test of one stock uses analysts, and news sentiment only if its box is ticked, on what the page itself calls a small sample."
+- Issue 15: "It is no answer about the ideas of the workstreams that never opened: valuation, debt, earnings surprises, analysts, investment and issuance, insiders, filing text, news, short interest, macro and events. WS-18 took three ideas from two of them."
