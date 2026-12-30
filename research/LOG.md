@@ -2960,3 +2960,12 @@ Its figure, checked against the result file: -0.00032 (`research/workstreams/ws_
 
 **Waiting on the owner**
 - The merge of this branch's pull request. The closing report may start after it: `research/HANDOFF.md`, "The closing report: what it has to do".
+
+## 2026-12-30 · Lead · THE CLOSING REPORT: rulings L8 and L9, recorded before anything is done under them (8:53pm NZ, from the clock)
+
+On arrival: pull request 19 is merged on `main` (`2c9844d`), and `lead/closing-report` starts from it with a clean working copy. The rulings (project decisions, 30 Dec 2026):
+
+> L8. In the false-discovery step, each of WS-00's 41 tests takes the p its record gives, if it has an S&P 500 headline rank IC at one month with a t: the larger of its Student's p and its noise share, where a noise share was recorded. Any other has a p of 1, as Section 6.4 says of a headline with no t, and is not left out. Beside it the step is made once more with all 41 at a p of 0, the most they could do for the others. If the two readings give another answer for any entry of WS-06, WS-02 or WS-18, the work stops.
+> L9. If nothing passes the step and nothing is promoted, Phase 3 ends with this report. No shortlist, no model comparison (WS-14) and no freeze is made, and the lockbox stays closed and unread for a later search. The site's score is not changed on this evidence.
+
+**Said with them**: when they were written every result of the program was known, and the p of each of the 24 entries of WS-06, WS-02 and WS-18 stood in its findings report. The session that records them had read those reports first, as it was asked to.

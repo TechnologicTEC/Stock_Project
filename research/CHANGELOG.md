@@ -10907,3 +10907,10 @@ Written from 9:10am NZ, from the clock. The figures are in the log's entry of th
 **Hand-over**: what waited for the pull request of `lead/returns`, "The lead's open list" and WS-18's and WS-01's turn are taken out, since they are done, moved to the top or out of date.
 
 **Not changed**: any verdict, figure, registered word, result file, table, rule or lab code. The review is not edited.
+
+## 2026-12-30 (evening: THE CLOSING REPORT: rulings L8 and L9, recorded before anything is done under them)
+
+Written from 8:53pm NZ, from the clock. **The rulings** (project decisions, 30 Dec 2026). L8 settles what stands for WS-00's 41 tests in the false-discovery step, which the hand-over had left open. L9 settles what Phase 3 is if nothing passes.
+
+> L8. In the false-discovery step, each of WS-00's 41 tests takes the p its record gives, if it has an S&P 500 headline rank IC at one month with a t: the larger of its Student's p and its noise share, where a noise share was recorded. Any other has a p of 1, as Section 6.4 says of a headline with no t, and is not left out. Beside it the step is made once more with all 41 at a p of 0, the most they could do for the others. If the two readings give another answer for any entry of WS-06, WS-02 or WS-18, the work stops.
+> L9. If nothing passes the step and nothing is promoted, Phase 3 ends with this report. No shortlist, no model comparison (WS-14) and no freeze is made, and the lockbox stays closed and unread for a later search. The site's score is not changed on this evidence.
