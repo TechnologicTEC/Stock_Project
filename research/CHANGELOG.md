@@ -10947,3 +10947,10 @@ Written from 10:18pm NZ, from the clock. The hook's times are in the log's entry
 **Each figure, with its file** (`research/reviews/closing_report/results/checks.json`): the count of 65 (C1); no cell of the report's five tables differs (C3, C5, C6, C7); none of the 24 entries passes in any of 10,000 other readings of WS-00's 41 tests (C4); by the signs alone 6 of the 24 pass the watchlist's reading in use and 3 the other (C5); 7 of the 96 verdicts at 63 and 126 trading days clear both bars, 2 of them on the predicted side (C8).
 
 **Not changed**: the report, its words, any verdict, figure, result file, registry entry, findings report or earlier review, `README.md`, `app/` or `engine/`.
+
+## 2026-12-31 (morning: THE CLOSING REPORT'S CHECK: rulings L10 and L11, recorded before any file is changed under them)
+
+Written from 9:37am NZ, from the clock. **The rulings** (project decisions, 31 Dec 2026). L10 settles the eighteen issues of the check. L11 settles what the lockbox waits for, now that Phase 3 has ended with it closed.
+
+> L10. All eighteen issues of research/reviews/closing_report_review.md are accepted, and each is settled in the review's own words. Where those words do not fit the sentence around them, only what is needed to join them is changed, and the log says so. Where a sentence of the review is wrong, the work stops and it is shown.
+> L11. The lockbox, June 2024 on, stays locked until a new ruling opens it. Where RULES.md, CLAUDE.md and research/lab/README.md say that it is locked "until Phase 3", they now say that. PROGRAM.md Section 6 is frozen and keeps its words, and so do the records, the code and the tests. What the code refuses is not changed.

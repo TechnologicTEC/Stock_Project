@@ -3058,3 +3058,12 @@ Each also skipped 3. Every one is under the five-minute line.
 
 **Waiting on the owner**
 - Rulings on the eighteen issues. Then the session whose starter prompt is in `research/HANDOFF.md`, "What comes next".
+
+## 2026-12-31 · Lead · THE CLOSING REPORT'S CHECK: rulings L10 and L11, recorded before any file is changed under them (9:37am NZ, from the clock)
+
+On arrival: `lead/closing-report` at `88f1d6c` with a clean working copy, not on GitHub, and `main` at `2c9844d`. The rulings (project decisions, 31 Dec 2026):
+
+> L10. All eighteen issues of research/reviews/closing_report_review.md are accepted, and each is settled in the review's own words. Where those words do not fit the sentence around them, only what is needed to join them is changed, and the log says so. Where a sentence of the review is wrong, the work stops and it is shown.
+> L11. The lockbox, June 2024 on, stays locked until a new ruling opens it. Where RULES.md, CLAUDE.md and research/lab/README.md say that it is locked "until Phase 3", they now say that. PROGRAM.md Section 6 is frozen and keeps its words, and so do the records, the code and the tests. What the code refuses is not changed.
+
+**Said with them**: each figure in the review's words is held to its source before the words are used. The new words on 63 and 126 trading days say what was found and no more: they are not evidence for any entry, and no second look follows from them.
