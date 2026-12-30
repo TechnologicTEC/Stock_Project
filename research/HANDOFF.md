@@ -1,24 +1,60 @@
-# Research hand-over: the prices are put right, the tables made from them are made again, and the recorded results stand; WS-18 is next; and what a workstream starts from
+# Research hand-over: WS-18 is closed with none of its three entries shown, the search is closed, and the closing report is next
 
-**No workstream runs an entry before this branch, `lead/returns`, is on `main`.** WS-18 may start once it is. WS-01 waits for its own word.
+**The search is closed** (ruling F3): "After these entries the search closes, whatever they show. It opens again only for a new source of data or a longer history, by a new ruling." So no workstream starts and no entry is registered or run, WS-01's among them, without one.
 
-Brought up to date 28 Dec 2026, by 8:52pm NZ (from the clock), by the lead, on branch
-`lead/returns`. The next section is where the work stands. The standing rules are `research/RULES.md`; the
+Brought up to date 30 Dec 2026, from 9:07am NZ (from the clock), by the lead, on branch
+`research/ws-18-final-three`. The next three sections are where the work stands. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
+## WS-18, the final three: closed
+
+**None of the three entries is shown** (29 Dec 2026). Each ran once in each index, on the tables in use since 28 Dec 2026. None is promoted, and none is run again. **They bring the program's count of tests to 65**: 41 of WS-00's, 13 of WS-06's, 8 of WS-02's and these 3.
+
+| Entry | Tier | S&P 500: mean rank IC, 21 trading days (t) | Its two bars | Verdict | S&P 400: mean rank IC | The S&P 400's clause |
+|---|---|---|---|---|---|---|
+| WS18-RDM, research spending over market value | A | +0.0329 (+2.19) | 1.98 and 2.40 | not shown | +0.0042 | on the predicted side: yes |
+| WS18-OCFP, operating cash flow over market value | A | +0.0003 (+0.02) | 1.98 and 2.23 | not shown | +0.0036 | on the predicted side: yes |
+| WS18-ALL, the two together | B | +0.0083 (+0.51) | 2.87 and 3.24 | not shown | +0.0025 | on the predicted side: yes; clears both bars at 5%: no |
+
+- **"Not shown" is a weak word here too.** At a true rank IC of 0.03 the three clear their bars 34.8%, 27.2% and 8.8% of the time, and 0.01, 0.02 and 0.03 are all consistent with their months.
+- **WS18-RDM passed Student's bar and not the noise bar.** By Section 7 of its design, written before any run, it is treated as any other "not shown".
+- **A fourth idea, WS18-NSI (net share issues), was dropped before registration** by rulings F15 and F19. No return was read for it.
+- Where things are: the report, `research/findings/ws_18.md`; the review, `research/reviews/ws_18_review.md`, whose nine issues are each settled where `research/workstreams/ws_18/LOG.md`, 30 Dec 2026, says; the check before the runs, `research/reviews/ws_18/before_the_runs.md`; its own hand-over.
+  Its notes on papers are in `research/workstreams/ws_18/design.md`, Section 1, so there was none to move to `research/literature/`.
+
+## The closing report: what it has to do
+
+It is the next piece of work, and starts once this branch is on `main`. The rulings are word for word in `LOG.md` (L5 and L6, 28 Dec 2026; L7, 30 Dec 2026) and in `research/workstreams/ws_18/LOG.md` (F3 and F20). **Neither the false-discovery step nor ruling L5 has been applied.**
+
+1. **The false-discovery step, once, over 65 tests** (F20: "62 and these three. Where ruling L6 says 66, it was written before WS18-NSI was dropped"). It reads the recorded figures (L6). For the 24 entries of WS-06, WS-02 and WS-18 the input is `fdr_input` in the entry's S&P 500 report. **WS-00's 41 have no such field in any report**, so that session first finds what stands for each. A harness check, the known nulls among them, is outside the family (`PROGRAM.md` Section 6.4).
+2. **Ruling L5, the watchlist's one rule, once**, to the entries of WS-06, WS-02 and WS-18 together, read from the recorded reports. Beside it stands when it was written: with the results of WS-06 and WS-02 known, and those of WS-18 not.
+3. **Ruling L7: "in the S&P 400" in L5 is that index's headline mean IC at 21 trading days, on the predicted side.** The report says that this was settled on 30 Dec 2026, when every result was known; gives the other reading beside it (discovery, validation and the incremental row of the S&P 400 on the predicted side as well); and names each entry that the choice changes. WS18-RDM's incremental row there is -0.0003.
+4. **The nine verdicts, by name** (L6; they are listed in the next section but one): "could have changed in the worst case", never "could not have changed".
+5. **Each entry whose range of t in the bound crosses L5's line, by name** (L6): WS02-NOA and WS02-CFOA, and the seven the log measured on 28 Dec 2026, WS06-HIGH52, INDMOM, LOWVOL, RESMOM, REVIND, RSI and STEADY.
+6. **WS02-DGPA's "yes" is read together with its side.** In the S&P 400 its report says `clears_both_at_5_percent: true`, on the side that was not predicted (mean rank IC -0.0230, t -2.32). The field is the size of the t alone, so whatever reads the reports reads `on_the_predicted_side` with it. A dated note beside the entry says so.
+7. **WS-18 joins `CLOSED`** in `research/lab/hook_set.py`, in that session and not before, since its findings report must be on `main` first. It needs a line in `READS_TOO`: its tests and scripts read files of WS-02's, WS-06's, `ws-00`'s and `phase_2`'s, reports 02b to 02d, the planning note and two literature notes.
+
+## Open points for the lead
+
+None touches a recorded result.
+
+- **The date of Salesforce's report.** The table of filed figures was made on 24 Dec 2026 and the older filing lists were fetched on 25 Dec. They give the report filed on 1 June 2020 (0001108524-22-000007) an acceptance day of 24 February 2022, so a table made again today would date its figures 20 months later. The table in use carries no such date behind a value of WS-18's.
+- **FFIN's fault** (ruling F19): a later split is already in its report's share count, and the lab puts it in again. A known limit of the filed share counts. No registered entry of WS-18 reads one.
+- **The filed-figures helper stops with a KeyError in one odd month** (`research/lab/features/filed.py`, `_with_the_year_before`): one where no name has a figure a year before and some figure had been filed again. No month of either index is like that.
+- **The hashes of the lab's tables, written into each result made from them.** The tables are not in git, so a result that names only its commit does not say which tables it was made on (the review of WS-02, issue 9: `features_match_*.json` and `enough_values_*.json`).
+
 ## The returns: done, and the recorded results stand
 
-**In one line**: 57 days of 44 keys give what a holder had; the universe table (its seventh build), the control table and the baseline are made again from them; and no recorded entry is run again.
-The work goes to `main` as one pull request of branch `lead/returns`, which holds the review's branch, `lead/returns-review`, whole.
+**In one line**: 57 days of 44 keys give what a holder had; the universe table (its seventh build), the control table and the baseline are made again from them; and no recorded entry is run again. All of it is on `main` since pull request 18.
 
 **The decision is made** (ruling L6, 28 Dec 2026, word for word in `LOG.md`): the 21 entries of WS-06 and WS-02 stand as recorded, and none is run again for the returns or the market caps. **The 2016 to 2021 test is never run again.**
 
 - **The nine whose verdict could have changed in the worst case**: WS06-INDMOM, WS06-RESMOM, WS06-REVIND, WS06-SEASON, WS02-ACCR, WS02-NOA, P1-KNOWN-NULL-3 and the 2016 to 2021 test in the S&P 500, and that test in the S&P 400. None is shown to have changed. Only ACCR, NOA and the known null turn on the returns
-  alone; the others are there because a feature's own move is not known (`phase_2/results/returns_d_bound.json`; report 02d, D.4). What the closing report says of them is in "The lead's open list".
+  alone; the others are there because a feature's own move is not known (`phase_2/results/returns_d_bound.json`; report 02d, D.4). What the closing report says of them is above, points 4 and 5.
 - **The control table is new** (28 Dec 2026): 412 of 91,353 rows changed in a control, each with a named cause (`returns_d_controls.json`). The old one is kept as `control_table_run1`, its file and its result. The recorded runs name the old one by its hash and are not touched.
 - **The latest baseline is `returns_with_...`**, at `0f8b77f` (`baseline_returns_rerun.py with`, and `returns_baseline_compare.json`): S&P 500 +0.0275 (t 1.81), S&P 400 +0.0205 (t 1.51). Hold the next one to it. With the ruled rows taken out in a copy, 2,902 of 2,905 values equal the one before.
-- **Rulings L1 to L6** are word for word in `LOG.md`, 28 Dec 2026. L1 to L4 are carried out. **L5, the watchlist's one rule, is applied once, in the closing report, and not before.** What L6 asks of that report waits for it too.
+- **Rulings L1 to L6** are word for word in `LOG.md`, 28 Dec 2026. L1 to L4 are carried out. L5, and what L6 asks of the closing report, wait for it.
 - **What was done**: `research/reports/02d-returns.md`. Part B is the fixes. Part C is the review settled and the last six calls (27 Dec 2026). Part D is the tables. The review: `research/reports/02d-returns-review.md`; its files in `research/reviews/returns/` are not edited (ruling EE).
 - **The list of what was ruled in**: `phase_2/returns_b_ruled.csv`, 57 rows, with its terms in `returns_b_terms.csv`. What each filing says and what was decided: `returns_b_said.csv` and `returns_b_decided.csv`, and for the last six calls `returns_cc_said.csv` and `returns_cc_decided.csv`. The closes:
   `results/returns_b_first_closes.json` and `returns_cc_first_closes.json`.
@@ -40,12 +76,11 @@ Rulings Q to CC are carried out, and are word for word in `LOG.md`, 26 Dec 2026.
 **What to know:**
 
 - `phase-1/check_report_numbers.py` counts 48 and 26 rows in the two older tables, as report 01 says. They now hold 67 and 53, so those lines of it fail. Report 01 is a record of its day: the check is run on the tables of before 26 Dec 2026, or not at all.
-- The pull of the filings moves the manifest out of the data folder into the working copy, so the main folder shows `filings_read/MANIFEST.json` as deleted until this branch is merged. Nothing is lost: the file is in this branch.
 
 ## The market caps: done, the seventh build in use
 
 **In one line**: the seventh build of the universe table is in use since 28 Dec 2026. It passes its four checks, and its 115 changed rows are all of names the rulings give (`phase_2/results/market_caps_seventh_changes.json`; report 02d, D.2).
-**A branch without this one refuses the new table, by its hash, and the new control table too.** So until this is on `main`, no other working copy can run an entry.
+**A branch made before pull request 18 refuses the new table, by its hash, and the new control table too**, until it merges `main`.
 
 - What was measured, ruled, done and found: `research/reports/02c-market-caps.md`. The review: `research/reviews/market_caps_review.md`; its files are not edited.
 - Every ruling, step and result, as this file held them: `research/archive/market-caps-handoff.md`, word for word.
@@ -105,14 +140,17 @@ review, issue 1; the program's middle figures are in
 `research/reports/02a-what-the-bars-miss.md`).
 
 **WS-02, quality, is closed** (25 Dec 2026). Its seven signals and their combination each ran
-once in both indexes, and none is shown. Its section is the last one here. **WS-18 is
-next**, once this branch is on `main`. Any other starts on the owner's word.
+once in both indexes, and none is shown. Its section is the last one here.
+
+**WS-18, the final three, is closed** (30 Dec 2026). Its section is the first one here.
 
 Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
 by their short hash are on the lead's PC only, under a local tag that is never
 pushed: do not look for them. From Phase 2 on, every commit is on `main`.
 
 ## Where you start
+
+**This section and the two after it are for a workstream's session.** None starts while the search is closed; they are kept for the day a ruling opens it again.
 
 1. Your prompt is `research/PROGRAM.md` Section 11.2, with your number and
    name filled in. It lists what you read. Read it in parts, by heading.
@@ -153,8 +191,8 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
   validation in each index. The lockbox, June 2024 on, is refused.
 - **The literature report** of your area, `research/literature/ws-XX-*.md`,
   and `methods.md`.
-- **The program's count of tests stands at 62**: 41 of WS-00's, WS-06's 13 and
-  WS-02's 8. Each entry you register adds to it, the failures included.
+- **The program's count of tests stands at 65**: 41 of WS-00's, WS-06's 13,
+  WS-02's 8 and WS-18's 3. Each entry you register adds to it, the failures included.
 
 **`WS00-H2016` has run: no re-run and no variation of any kind.** The S&P
 400's sector-neutral figure (t -2.06) gets no follow-up. `P1-KNOWN-NULL`, `-2`,
@@ -415,24 +453,7 @@ trick is a known limit; the red team and the lockbox hold against that")
 
 ## For the lead
 
-### The lead's open list
-
-What waits for the closing report (rulings L5 and L6, 28 Dec 2026, word for word in `LOG.md`), and what WS-02's close left (25 Dec 2026).
-
-1. **The closing report**:
-   - applies the watchlist's one rule once, to the entries of WS-06, WS-02 and WS-18. Nothing is put on the watchlist before it (L5);
-   - gives the nine verdicts by name and says "could have changed in the worst case", never "could not have changed" (L6);
-   - names each entry whose range of t in the bound crosses L5's line, WS02-NOA and WS02-CFOA among them (L6). The log's entry of that night has the others, measured;
-   - reads the recorded figures, for the FDR step and for L5 (L6).
-2. **WS02-DGPA's "yes" is read together with its side.** In the S&P 400 its report says
-   `clears_both_at_5_percent: true`, and that is on the side that was not predicted (mean rank IC
-   -0.0230, t -2.32). The field is the size of the t alone. Whatever reads the reports, for the FDR step
-   or for Phase 3, reads `on_the_predicted_side` with it. A dated note beside the entry says so.
-3. **The hashes of the lab's tables, written into each result made from them.** The tables are
-   not in git, so a result that names only its commit does not say which tables it was made on (the
-   review of WS-02, issue 9: `features_match_*.json` and `enough_values_*.json`).
-4. **WS-02 is in `CLOSED`** (`research/lab/hook_set.py`) since 25 Dec 2026. Its tests import a file of WS-06's and
-   two of `phase_2`'s, so a change there runs them too (`READS_TOO`).
+What is open is at the top: "The closing report: what it has to do" and "Open points for the lead".
 
 ### Standing notes
 
@@ -586,16 +607,10 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The pull request of branch `lead/returns`. WS-18 may start once it is on `main`**: its design is on its own branch, and it merges `main` first.
-   Then the points of "The lead's open list", above.
-2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
-   made, its pull request is merged, and the list it left for the lead is done (24 Dec
-   2026). **The FDR step waits** until the program's entries are all in (project
-   decision, 24 Dec 2026). Its reports were written before a blank by-sector row gave
+1. **The pull request of branch `research/ws-18-final-three`**, and its merge, which is the owner's.
+2. **The closing report**, in a session of its own, by the list near the top. WS-06's reports were written before a blank by-sector row gave
    its reason, and before a run saved its noise t values. They stay as they are.
-3. **The combination entry is built** (24 Dec 2026), with the S&P 400 report's first table,
-   the noise t values and the hook's choice of tests. All of it is on `main`.
-4. **Waiting for the owner's word**: WS-01, and any workstream after WS-18.
+3. **Nothing else of the search.** It opens again only by a new ruling (F3).
 
 ## WS-02, quality: closed
 
@@ -618,7 +633,7 @@ program's count of tests to 62.** The FDR step waits for the whole program.
   outside what the months are consistent with for all eight, and 0.03 for six; the size expected before the runs is
   inside for five and at the edge for three. With all eight read at once it is inside for all.
 - **WS02-NOA is the nearest**: it meets every rule judged by a sign and fails the bars (1.98 and 2.25).
-- **WS02-DGPA's "yes" in the S&P 400 counts against it**: see "The lead's open list", point 2.
+- **WS02-DGPA's "yes" in the S&P 400 counts against it**: see "The closing report: what it has to do", point 6.
 
 Where things are: the report, `research/findings/ws_02.md`; the review, `research/reviews/ws_02_review.md`, whose ten
 issues are each settled where `research/workstreams/ws_02/LOG.md`, part 6, says; the notes on papers,

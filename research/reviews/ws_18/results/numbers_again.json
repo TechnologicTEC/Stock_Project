@@ -1,0 +1,894 @@
+{
+  "what_it_is": "WS-18's key numbers made again by the red team from the six committed reports and their saved noise t values; the method and the rules are this script's own text",
+  "commit": "ece7827c69b17483cb352a524c34e0b8e12511db",
+  "no_return_read": true,
+  "seed": 30122026,
+  "draws": 20000,
+  "blocks": "circular blocks of 6",
+  "figures_held": 676,
+  "came_back": 675,
+  "not_back": [
+    {
+      "where": "WS18-ALL, sp400: the share of all the noise features beyond the t",
+      "mine": 0.8727,
+      "theirs": 0.8728,
+      "within": 5.0001000000000005e-05
+    }
+  ],
+  "largest_gap_from_power_json": {
+    "by_formula": 1.0154555147634525e-05,
+    "by_blocks": 0.006999999999999895
+  },
+  "largest_gap_of_a_block_interval_in_standard_errors": 0.10046963805363007,
+  "each": {
+    "WS18-RDM": {
+      "sp500": {
+        "months": 100,
+        "mean": 0.03290684999009957,
+        "sd": 0.15026351651682845,
+        "se": 0.015026351651682845,
+        "t": 2.1899427587543667,
+        "at_5_percent": [
+          1.9842169515864172,
+          2.399254999999999
+        ],
+        "at_half_a_percent": [
+          2.8713076612147734,
+          3.373301
+        ],
+        "share_of_the_first_noise_at_or_beyond_the_t": 0.07525,
+        "share_of_all_the_noise_at_or_beyond_the_t": 0.07385,
+        "students_p": 0.030876656843149813,
+        "judged_by_their_sign": {
+          "discovery": {
+            "months": 69,
+            "mean": 0.039669462237144425,
+            "t": 2.103737069801597,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.3965099999999993
+          },
+          "validation": {
+            "months": 31,
+            "mean": 0.017854584020870694,
+            "t": 0.7296940978509127,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.155535
+          },
+          "incremental": {
+            "months": 99,
+            "mean": 0.018968143828659686,
+            "t": 1.3199987660263137,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.3686249999999993
+          }
+        },
+        "sector_neutral": {
+          "months": 100,
+          "mean": 0.012667547913610194,
+          "t": 0.8440600180399093
+        },
+        "longer_holds": {
+          "63": {
+            "dates": 31,
+            "t": 2.27973448562294,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.3926899999999995,
+            "clears_both": false
+          },
+          "126": {
+            "dates": 14,
+            "t": 2.175255079200485,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.2868049999999998,
+            "clears_both": false
+          }
+        },
+        "on_the_predicted_side": true,
+        "price_only_mean_as_the_report_has_it": 0.03058654060915302,
+        "verdict": "not shown",
+        "fdr_input": 0.07385
+      },
+      "sp400": {
+        "months": 100,
+        "mean": 0.004228231756496683,
+        "sd": 0.14979102355072113,
+        "se": 0.014979102355072113,
+        "t": 0.2822753764724059,
+        "at_5_percent": [
+          1.9842169515864172,
+          1.9569949999999985
+        ],
+        "at_half_a_percent": [
+          2.8713076612147734,
+          2.756704000000001
+        ],
+        "share_of_the_first_noise_at_or_beyond_the_t": 0.77425,
+        "share_of_all_the_noise_at_or_beyond_the_t": 0.77605,
+        "students_p": 0.778321644022919,
+        "judged_by_their_sign": {
+          "discovery": {
+            "months": 69,
+            "mean": 0.0010251071043700067,
+            "t": 0.05568373778824248,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.013879999999999
+          },
+          "validation": {
+            "months": 31,
+            "mean": 0.01135776727252058,
+            "t": 0.43677535720364496,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.075425
+          },
+          "incremental": {
+            "months": 99,
+            "mean": -0.00031916774178117026,
+            "t": -0.023276384789238793,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.0393449999999995
+          }
+        },
+        "sector_neutral": {
+          "months": 100,
+          "mean": 0.001184401903093896,
+          "t": 0.07246173128923362
+        },
+        "longer_holds": {
+          "63": {
+            "dates": 31,
+            "t": 0.28914794389535436,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.1194249999999992,
+            "clears_both": false
+          },
+          "126": {
+            "dates": 14,
+            "t": 0.5643874312885521,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.227474999999999,
+            "clears_both": false
+          }
+        },
+        "on_the_predicted_side": true,
+        "price_only_mean_as_the_report_has_it": 0.005753169544231953,
+        "clears_both_at_5_percent": false
+      }
+    },
+    "WS18-OCFP": {
+      "sp500": {
+        "months": 100,
+        "mean": 0.00028437802926412433,
+        "sd": 0.18648215675678165,
+        "se": 0.018648215675678165,
+        "t": 0.015249610697876196,
+        "at_5_percent": [
+          1.9842169515864172,
+          2.2297549999999995
+        ],
+        "at_half_a_percent": [
+          2.8713076612147734,
+          3.1964350000000072
+        ],
+        "share_of_the_first_noise_at_or_beyond_the_t": 0.9885,
+        "share_of_all_the_noise_at_or_beyond_the_t": 0.9887,
+        "students_p": 0.9878637327484583,
+        "judged_by_their_sign": {
+          "discovery": {
+            "months": 69,
+            "mean": -0.017667606481662667,
+            "t": -0.8270796040000367,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.232574999999998
+          },
+          "validation": {
+            "months": 31,
+            "mean": 0.04024202097293988,
+            "t": 1.1065254172776233,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.20311
+          },
+          "incremental": {
+            "months": 99,
+            "mean": -0.013412544023001523,
+            "t": -0.9206608702778176,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.2808849999999996
+          }
+        },
+        "sector_neutral": {
+          "months": 100,
+          "mean": -0.00023892176447530826,
+          "t": -0.014880486346005696
+        },
+        "longer_holds": {
+          "63": {
+            "dates": 31,
+            "t": -0.47602723797343804,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.3012699999999997,
+            "clears_both": false
+          },
+          "126": {
+            "dates": 14,
+            "t": -0.3320446468830832,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.2597949999999987,
+            "clears_both": false
+          }
+        },
+        "on_the_predicted_side": true,
+        "price_only_mean_as_the_report_has_it": -0.00883288882415239,
+        "verdict": "not shown",
+        "fdr_input": 0.9887
+      },
+      "sp400": {
+        "months": 100,
+        "mean": 0.003572130705005097,
+        "sd": 0.16827170712904543,
+        "se": 0.016827170712904543,
+        "t": 0.2122835006520541,
+        "at_5_percent": [
+          1.9842169515864172,
+          2.0650649999999997
+        ],
+        "at_half_a_percent": [
+          2.8713076612147734,
+          2.9646255000000052
+        ],
+        "share_of_the_first_noise_at_or_beyond_the_t": 0.83,
+        "share_of_all_the_noise_at_or_beyond_the_t": 0.83755,
+        "students_p": 0.8323223271728745,
+        "judged_by_their_sign": {
+          "discovery": {
+            "months": 69,
+            "mean": -0.01719965361899593,
+            "t": -0.8088904672236007,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.0649599999999997
+          },
+          "validation": {
+            "months": 31,
+            "mean": 0.049806102264878326,
+            "t": 1.984479089203403,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.29282
+          },
+          "incremental": {
+            "months": 99,
+            "mean": -0.011503394149421815,
+            "t": -0.8085561332871275,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.134525
+          }
+        },
+        "sector_neutral": {
+          "months": 100,
+          "mean": 0.005485576877361044,
+          "t": 0.40417475720186413
+        },
+        "longer_holds": {
+          "63": {
+            "dates": 31,
+            "t": -0.2340372394977243,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.09191,
+            "clears_both": false
+          },
+          "126": {
+            "dates": 14,
+            "t": -0.4002619354063884,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.309424999999998,
+            "clears_both": false
+          }
+        },
+        "on_the_predicted_side": true,
+        "price_only_mean_as_the_report_has_it": -0.00043526718914426777,
+        "clears_both_at_5_percent": false
+      }
+    },
+    "WS18-ALL": {
+      "sp500": {
+        "months": 100,
+        "mean": 0.008279468969143427,
+        "sd": 0.16295417799276926,
+        "se": 0.016295417799276925,
+        "t": 0.5080857128751133,
+        "at_5_percent": [
+          1.9842169515864172,
+          2.270205
+        ],
+        "at_half_a_percent": [
+          2.8713076612147734,
+          3.2389380000000076
+        ],
+        "share_of_the_first_noise_at_or_beyond_the_t": 0.66675,
+        "share_of_all_the_noise_at_or_beyond_the_t": 0.6643,
+        "students_p": 0.612523467687234,
+        "judged_by_their_sign": {
+          "discovery": {
+            "months": 69,
+            "mean": -0.0035611373181431653,
+            "t": -0.18688171565265646,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.2994249999999994
+          },
+          "validation": {
+            "months": 31,
+            "mean": 0.034634366834394234,
+            "t": 1.1171236263860573,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.1824149999999998
+          },
+          "incremental": {
+            "months": 99,
+            "mean": -0.004057343297617684,
+            "t": -0.36033255050282936,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.4000399999999993
+          }
+        },
+        "sector_neutral": {
+          "months": 100,
+          "mean": 0.0027438754965192513,
+          "t": 0.1772873869960955
+        },
+        "longer_holds": {
+          "63": {
+            "dates": 31,
+            "t": 0.1736943969332317,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.373045,
+            "clears_both": false
+          },
+          "126": {
+            "dates": 14,
+            "t": 0.1408630324587409,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.32673,
+            "clears_both": false
+          }
+        },
+        "on_the_predicted_side": true,
+        "price_only_mean_as_the_report_has_it": 0.0003951152387792875,
+        "verdict": "not shown",
+        "fdr_input": 0.6643
+      },
+      "sp400": {
+        "months": 100,
+        "mean": 0.002494184707684284,
+        "sd": 0.1487899596058378,
+        "se": 0.01487899596058378,
+        "t": 0.16763125107982246,
+        "at_5_percent": [
+          1.9842169515864172,
+          2.117754999999999
+        ],
+        "at_half_a_percent": [
+          2.8713076612147734,
+          2.994809000000002
+        ],
+        "share_of_the_first_noise_at_or_beyond_the_t": 0.8745,
+        "share_of_all_the_noise_at_or_beyond_the_t": 0.8727,
+        "students_p": 0.8672153377245145,
+        "judged_by_their_sign": {
+          "discovery": {
+            "months": 69,
+            "mean": -0.014684706317159768,
+            "t": -0.7775329484332685,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.0954999999999995
+          },
+          "validation": {
+            "months": 31,
+            "mean": 0.040731071182337174,
+            "t": 1.8466944101151734,
+            "on_the_predicted_side": true,
+            "noise_bar": 2.2812999999999986
+          },
+          "incremental": {
+            "months": 99,
+            "mean": -0.012817556734639426,
+            "t": -1.1541049157168508,
+            "on_the_predicted_side": false,
+            "noise_bar": 2.2321699999999995
+          }
+        },
+        "sector_neutral": {
+          "months": 100,
+          "mean": 0.002285801668018594,
+          "t": 0.16757367895817246
+        },
+        "longer_holds": {
+          "63": {
+            "dates": 31,
+            "t": -0.1740497101457696,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.1103299999999994,
+            "clears_both": false
+          },
+          "126": {
+            "dates": 14,
+            "t": -0.32027054664628296,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.2848749999999995,
+            "clears_both": false
+          }
+        },
+        "on_the_predicted_side": true,
+        "price_only_mean_as_the_report_has_it": -0.0003883428284361408,
+        "clears_both_at_5_percent": false
+      }
+    }
+  },
+  "what_a_test_could_see": {
+    "WS18-RDM": {
+      "sp500": {
+        "bar": 2.399254999999999,
+        "by_formula": {
+          "0.01": 0.04425645955940596,
+          "0.02": 0.14751752187710473,
+          "0.03": 0.3478861755501241,
+          "0.05": 0.8214834573979779
+        },
+        "by_blocks": {
+          "0.01": 0.01815,
+          "0.02": 0.0898,
+          "0.03": 0.2995,
+          "0.05": 0.88865
+        },
+        "mean_that_reaches_the_bar": 0.03605204933205831,
+        "true_ic_for_an_80_percent_chance": 0.04878942904938526
+      }
+    },
+    "WS18-OCFP": {
+      "sp500": {
+        "bar": 2.2297549999999995,
+        "by_formula": {
+          "0.01": 0.04773539359083165,
+          "0.02": 0.12766479952899323,
+          "0.03": 0.2716584583778974,
+          "0.05": 0.6741880929407471
+        },
+        "by_blocks": {
+          "0.01": 0.07675,
+          "0.02": 0.1637,
+          "0.03": 0.29725,
+          "0.05": 0.65295
+        },
+        "mean_that_reaches_the_bar": 0.04158095214392176,
+        "true_ic_for_an_80_percent_chance": 0.057365900472757414
+      }
+    },
+    "WS18-ALL": {
+      "sp500": {
+        "bar": 3.2389380000000076,
+        "by_formula": {
+          "0.01": 0.005365959235927289,
+          "0.02": 0.025417019714152948,
+          "0.03": 0.08778152134179973,
+          "0.05": 0.4371644102058339
+        },
+        "by_blocks": {
+          "0.01": 0.0148,
+          "0.02": 0.0455,
+          "0.03": 0.12165,
+          "0.05": 0.4495
+        },
+        "mean_that_reaches_the_bar": 0.052779847935954534,
+        "true_ic_for_an_80_percent_chance": 0.066718387266279
+      },
+      "sp400_at_5_percent": {
+        "bar": 2.117754999999999,
+        "by_formula": {
+          "0.01": 0.0771703415635468,
+          "0.02": 0.22372100815886928,
+          "0.03": 0.4621407354815221,
+          "0.05": 0.8914252281950886
+        },
+        "by_blocks": {
+          "0.01": 0.1022,
+          "0.02": 0.24945,
+          "0.03": 0.4724,
+          "0.05": 0.87645
+        },
+        "mean_that_reaches_the_bar": 0.031510068090506084,
+        "true_ic_for_an_80_percent_chance": 0.04409357901744642
+      }
+    }
+  },
+  "what_a_result_leaves_possible": {
+    "WS18-RDM": {
+      "sp500": {
+        "95%": {
+          "by_students_t": [
+            0.003091308322331905,
+            0.06272239165786722
+          ],
+          "by_the_noise_bars_width": [
+            -0.0031451993419587404,
+            0.06895889932215787
+          ],
+          "by_blocks": [
+            0.0081628348640489,
+            0.0594503747888117
+          ],
+          "the_widest": [
+            -0.0031451993419587404,
+            0.06895889932215787
+          ],
+          "word": {
+            "0.0": "at the edge",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "inside"
+          }
+        },
+        "all three at once": {
+          "by_students_t": [
+            -0.0036874147288992604,
+            0.0695011147090984
+          ],
+          "by_the_noise_bars_width": [
+            -0.01099769523201459,
+            0.07681139521221372
+          ],
+          "by_blocks": [
+            0.0021443590709882762,
+            0.06620889748599157
+          ],
+          "the_widest": [
+            -0.01099769523201459,
+            0.07681139521221372
+          ],
+          "word": {
+            "0.0": "at the edge",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "inside"
+          }
+        }
+      },
+      "sp400": {
+        "95%": {
+          "by_students_t": [
+            -0.025493557055985428,
+            0.03395002056897879
+          ],
+          "by_the_noise_bars_width": [
+            -0.025085796656867644,
+            0.03354226016986101
+          ],
+          "by_blocks": [
+            -0.024056135152242746,
+            0.0334653025491508
+          ],
+          "the_widest": [
+            -0.025493557055985428,
+            0.03395002056897879
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "outside"
+          }
+        },
+        "all three at once": {
+          "by_students_t": [
+            -0.03225096489354969,
+            0.04070742840654306
+          ],
+          "by_the_noise_bars_width": [
+            -0.03132569125526124,
+            0.039782154768254606
+          ],
+          "by_blocks": [
+            -0.031347929939177364,
+            0.04075393877831739
+          ],
+          "the_widest": [
+            -0.03225096489354969,
+            0.04075393877831739
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "outside"
+          }
+        }
+      }
+    },
+    "WS18-OCFP": {
+      "sp500": {
+        "95%": {
+          "by_students_t": [
+            -0.03671772763125604,
+            0.037286483689784294
+          ],
+          "by_the_noise_bars_width": [
+            -0.04129657411465763,
+            0.04186533017318589
+          ],
+          "by_blocks": [
+            -0.04295475759754614,
+            0.047173548204746
+          ],
+          "the_widest": [
+            -0.04295475759754614,
+            0.047173548204746
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "outside"
+          }
+        },
+        "all three at once": {
+          "by_students_t": [
+            -0.045130354488081455,
+            0.04569911054660971
+          ],
+          "by_the_noise_bars_width": [
+            -0.05124089052551018,
+            0.05180964658403844
+          ],
+          "by_blocks": [
+            -0.05291616973577852,
+            0.05920234548919372
+          ],
+          "the_widest": [
+            -0.05291616973577852,
+            0.05920234548919372
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "at the edge"
+          }
+        }
+      },
+      "sp400": {
+        "95%": {
+          "by_students_t": [
+            -0.029816626670778598,
+            0.03696088808078879
+          ],
+          "by_the_noise_bars_width": [
+            -0.031177070583239118,
+            0.03832133199324931
+          ],
+          "by_blocks": [
+            -0.03404991047095299,
+            0.042211710685370975
+          ],
+          "the_widest": [
+            -0.03404991047095299,
+            0.042211710685370975
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "outside"
+          }
+        },
+        "all three at once": {
+          "by_students_t": [
+            -0.03740773944669938,
+            0.04455200085670957
+          ],
+          "by_the_noise_bars_width": [
+            -0.039020803803498885,
+            0.04616506521350908
+          ],
+          "by_blocks": [
+            -0.04165836038301799,
+            0.05118986752719709
+          ],
+          "the_widest": [
+            -0.04165836038301799,
+            0.05118986752719709
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "at the edge"
+          }
+        }
+      }
+    },
+    "WS18-ALL": {
+      "sp500": {
+        "95%": {
+          "by_students_t": [
+            -0.024054175261364875,
+            0.04061311319965173
+          ],
+          "by_the_noise_bars_width": [
+            -0.02871446999586404,
+            0.0452734079341509
+          ],
+          "by_blocks": [
+            -0.030166209449260305,
+            0.047595527988340776
+          ],
+          "the_widest": [
+            -0.030166209449260305,
+            0.047595527988340776
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "outside"
+          }
+        },
+        "all three at once": {
+          "by_students_t": [
+            -0.03140540241390062,
+            0.04796434035218747
+          ],
+          "by_the_noise_bars_width": [
+            -0.03741030243221083,
+            0.05396924037049769
+          ],
+          "by_blocks": [
+            -0.03809963772876425,
+            0.05728840717935653
+          ],
+          "the_widest": [
+            -0.03809963772876425,
+            0.05728840717935653
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "at the edge"
+          }
+        }
+      },
+      "sp400": {
+        "95%": {
+          "by_students_t": [
+            -0.02702897129989188,
+            0.032017340715260446
+          ],
+          "by_the_noise_bars_width": [
+            -0.0290158833828218,
+            0.03400425279819037
+          ],
+          "by_blocks": [
+            -0.029938379266370496,
+            0.03558843154775152
+          ],
+          "the_widest": [
+            -0.029938379266370496,
+            0.03558843154775152
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "outside"
+          }
+        },
+        "all three at once": {
+          "by_students_t": [
+            -0.03374121890564314,
+            0.038729588321011706
+          ],
+          "by_the_noise_bars_width": [
+            -0.03539954301142402,
+            0.040387912426792585
+          ],
+          "by_blocks": [
+            -0.03703836571766105,
+            0.044062380349201714
+          ],
+          "the_widest": [
+            -0.03703836571766105,
+            0.044062380349201714
+          ],
+          "word": {
+            "0.0": "inside",
+            "0.01": "inside",
+            "0.02": "inside",
+            "0.03": "inside",
+            "0.05": "outside"
+          }
+        }
+      }
+    }
+  },
+  "ws18_rdm_another_draw_of_the_noise": {
+    "the_t": 2.1899427587543667,
+    "students_bar": 1.9842169515864172,
+    "the_noise_bar_made_again": 2.399254999999999,
+    "the_reports_own_interval_of_its_bar": [
+      2.338283628545862,
+      2.4539965118953977
+    ],
+    "the_bar_of_each_4000_in_the_order_drawn": [
+      2.399254999999999,
+      2.4087199999999993,
+      2.4208049999999988,
+      2.3432449999999996,
+      2.3593749999999996
+    ],
+    "the_5_percent_bar_of_all_20000": 2.39431,
+    "noise_features_at_or_beyond_the_t": 1477,
+    "of": 20000,
+    "share_at_or_beyond_the_t": 0.07385,
+    "that_share_at_the_low_end_of_its_99_9_percent_interval": 0.06790149072227286,
+    "chance_a_new_draws_bar_is_at_or_below_the_t_at_that_low_end": 1.5519234394898054e-06,
+    "the_same_chance_at_the_share_itself": 6.872479436992058e-10,
+    "the_word": "could not have, short of a chance under 1 in 1,000",
+    "the_others_fail_on_students_bar_alone": {
+      "WS18-OCFP": true,
+      "WS18-ALL": true
+    }
+  },
+  "ws18_all_made_of": {
+    "sp500": {
+      "with_a_value": 37703,
+      "from_both": 14850,
+      "from_rdm_alone": 525,
+      "from_ocfp_alone": 22328,
+      "fewest_names_in_a_month": {
+        "WS18-RDM": 112,
+        "WS18-OCFP": 317
+      },
+      "the_count_holds": true
+    },
+    "sp400": {
+      "with_a_value": 28296,
+      "from_both": 10065,
+      "from_rdm_alone": 507,
+      "from_ocfp_alone": 17724,
+      "fewest_names_in_a_month": {
+        "WS18-RDM": 83,
+        "WS18-OCFP": 232
+      },
+      "the_count_holds": true
+    }
+  },
+  "ws18_rdm_in_the_four_sectors": {
+    "sp500": {
+      "with_a_value": 15375,
+      "in_the_four_sectors": 12822,
+      "every_sector_sums_to_the_total": false,
+      "share_pct": 83.39512195121951
+    },
+    "sp400": {
+      "with_a_value": 10572,
+      "in_the_four_sectors": 9073,
+      "every_sector_sums_to_the_total": true,
+      "share_pct": 85.82103670071888
+    }
+  },
+  "sentences_looked_for": {
+    "the bottom line's t and bars for WS18-RDM": "(t +2.19, bars 1.98 and 2.40)",
+    "the share of the 4,000 noise features with a t as large": "Of those, 7.5% have a t as large as this entry's",
+    "WS18-RDM's share in the four sectors": "hold 83.4% of its values in the S&P 500 and 85.8% in the S&P 400",
+    "the bottom line's chances at 0.01": "an entry clears its bars 0.5% to 4.8% of the time",
+    "the bottom line's chances at 0.03": "with a true rank IC of 0.03 it is 8.8% to 34.8%",
+    "the longer holds that clear both bars": "Of 12 such rows 0 clear both bars"
+  }
+}

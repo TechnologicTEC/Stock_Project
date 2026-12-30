@@ -1,0 +1,101 @@
+{
+  "what": "the checking session's own values of WS-18's entries beside the features' own, every member month; no return is read",
+  "index": "sp400",
+  "commit": "9c3638ac081d2d2bd713becee14ede663e943de5",
+  "the_rule": "the opening text of research/reviews/ws_18/own_values.py, committed at f9c0dd9",
+  "own_values": {
+    "result": "own_values_sp400.json",
+    "made_from_commit": "7196f8a654a56b3a2682003601fd77cdbcaed551",
+    "sha256_of_every_value": "7df7085dd2c4c59664a55f796b3526bebd6b4b24013cea296476b15ef5888996"
+  },
+  "tables": {
+    "filed_figures": {
+      "file": "filed_figures_sp400.parquet",
+      "sha256": "0c6cffe53e74e2d0d07bc436d273c1cd47be4b5294bb3ef89868c3ced5c27e7a",
+      "rows": 3024506
+    },
+    "filed_for": {
+      "file": "filed_for_sp400.parquet",
+      "sha256": "ad1c1de4d881c8096330808431cb100f857b48347768566489561b0fad1993ea",
+      "rows": 52798
+    },
+    "market_caps": {
+      "file": "universe_sp400.parquet",
+      "sha256": "e385cdf0d0a5b8c0344dda41c816129fcdf7180d7ec05f843dfe2247aa63ea17",
+      "rows": 50634
+    },
+    "sic_codes": {
+      "file": "universe_sp400.parquet",
+      "sha256": "e385cdf0d0a5b8c0344dda41c816129fcdf7180d7ec05f843dfe2247aa63ea17",
+      "rows": 52546
+    }
+  },
+  "the_same": true,
+  "each": {
+    "WS18-RDM": {
+      "member_months": 40400,
+      "with_a_value_in_both": 10572,
+      "the_same_to_the_last_digit": 10572,
+      "a value here only": 0,
+      "a value in the features only": 0,
+      "values apart": 0,
+      "ranks apart": 0,
+      "months": 101,
+      "months_the_same": 101,
+      "differences_in_all": 0,
+      "differences": []
+    },
+    "WS18-OCFP": {
+      "member_months": 40400,
+      "with_a_value_in_both": 27789,
+      "the_same_to_the_last_digit": 27789,
+      "a value here only": 0,
+      "a value in the features only": 0,
+      "values apart": 0,
+      "ranks apart": 0,
+      "months": 101,
+      "months_the_same": 101,
+      "differences_in_all": 0,
+      "differences": []
+    },
+    "WS18-ALL": {
+      "member_months": 40400,
+      "with_a_value_in_both": 28296,
+      "the_same_to_the_last_digit": 28296,
+      "a value here only": 0,
+      "a value in the features only": 0,
+      "values apart": 0,
+      "ranks apart": 0,
+      "months": 101,
+      "months_the_same": 101,
+      "differences_in_all": 0,
+      "differences": []
+    }
+  },
+  "the_combination_of_the_features_two": {
+    "member_months": 40400,
+    "with_a_value_in_both": 28296,
+    "the_same_to_the_last_digit": 28296,
+    "a value here only": 0,
+    "a value in the features only": 0,
+    "values apart": 0,
+    "ranks apart": 0,
+    "months": 101,
+    "months_the_same": 101,
+    "differences_in_all": 0,
+    "differences": []
+  },
+  "figures_behind": {
+    "research_and_development": {
+      "with_a_figure_in_both": 10778,
+      "the_same_tag_period_and_day": 10778,
+      "differences": []
+    },
+    "operating_cash_flow": {
+      "with_a_figure_in_both": 37854,
+      "the_same_tag_period_and_day": 37854,
+      "differences": []
+    }
+  },
+  "sha256_of_every_value_of_the_features": "7df7085dd2c4c59664a55f796b3526bebd6b4b24013cea296476b15ef5888996"
+}

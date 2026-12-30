@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS18-RDM",
+  "index": "sp500",
+  "run": 1,
+  "commit": "671aa0994c07bc3d0e9c58b27ac5c00f168fc71b",
+  "registered": {
+    "id": "WS18-RDM",
+    "file": "ws_18.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 18000002,
+    "harness_check": false,
+    "commit": "671aa0994c07bc3d0e9c58b27ac5c00f168fc71b"
+  },
+  "report": "research/workstreams/ws_18/results/WS18-RDM_sp500.json",
+  "started_utc": "2026-12-29T07:48:30+00:00"
+}

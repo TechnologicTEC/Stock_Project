@@ -1,0 +1,189 @@
+{
+  "what": "the twenty values followed by hand (by_hand_followed.csv) held to the draw; no return is read",
+  "drawn": 20,
+  "followed": 20,
+  "followed_and_not_drawn": [],
+  "with_a_problem": 0,
+  "each": [
+    {
+      "index": "sp500",
+      "entry": "WS18-RDM",
+      "month": "2019-10",
+      "key": "AVGO",
+      "value": 0.04079120498586479,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-RDM",
+      "month": "2019-03",
+      "key": "MDT",
+      "value": 0.01912862172017421,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-RDM",
+      "month": "2024-03",
+      "key": "TEL",
+      "value": 0.01337658879308888,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-RDM",
+      "month": "2022-07",
+      "key": "NEM",
+      "value": 0.0035263936389790685,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-RDM",
+      "month": "2024-02",
+      "key": "PANW",
+      "value": 0.01538148706627933,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-OCFP",
+      "month": "2022-04",
+      "key": "GLW",
+      "value": 0.1092878497871714,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-OCFP",
+      "month": "2019-03",
+      "key": "AES",
+      "value": 0.20530241830057328,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-OCFP",
+      "month": "2023-03",
+      "key": "ABBV",
+      "value": 0.0915975908134085,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-OCFP",
+      "month": "2021-07",
+      "key": "ABMD",
+      "value": 0.01942219915174124,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp500",
+      "entry": "WS18-OCFP",
+      "month": "2022-08",
+      "key": "IQV",
+      "value": 0.052954258096719574,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-RDM",
+      "month": "2016-12",
+      "key": "TFX",
+      "value": 0.008610520116696885,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-RDM",
+      "month": "2022-11",
+      "key": "FOXF",
+      "value": 0.014094825725202355,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-RDM",
+      "month": "2021-11",
+      "key": "NVST",
+      "value": 0.01744598419222478,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-RDM",
+      "month": "2016-02",
+      "key": "VYX",
+      "value": 0.06950447173015938,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-RDM",
+      "month": "2017-03",
+      "key": "HRC",
+      "value": 0.030371952061962068,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-OCFP",
+      "month": "2017-03",
+      "key": "CBRL",
+      "value": 0.08661856102458784,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-OCFP",
+      "month": "2018-09",
+      "key": "GMED",
+      "value": 0.0316533300113739,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-OCFP",
+      "month": "2019-09",
+      "key": "HELE",
+      "value": 0.047338856148041404,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-OCFP",
+      "month": "2021-05",
+      "key": "AVNT",
+      "value": 0.0513465872746118,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    },
+    {
+      "index": "sp400",
+      "entry": "WS18-OCFP",
+      "month": "2017-01",
+      "key": "IT",
+      "value": 0.04329865903165321,
+      "problems": [],
+      "shares_times_close_over_the_market_cap": 1.0
+    }
+  ]
+}

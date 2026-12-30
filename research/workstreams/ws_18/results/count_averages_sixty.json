@@ -1,0 +1,1799 @@
+{
+  "what_it_is": "both versions of the condition of ruling F15 on the sixty values held to filings; no return is read",
+  "commit": "296303c79a6c332eb89791ab1266bd729ad96471",
+  "table": "da36160cc42e08c8cce4c24764c94ae2adbb399f1808db43c1dab265c7049dce",
+  "version used": null,
+  "versions": {
+    "1": {
+      "wrong_kept": 1,
+      "right_kept": 35,
+      "wrong_kept_by_name": [
+        "FFIN"
+      ],
+      "right_lost": [
+        "first sp500 6 LUMN",
+        "first sp500 7 LUMN",
+        "first sp500 10 OKE",
+        "first sp500 14 FIS",
+        "first sp500 15 LHX",
+        "first sp500 17 GPN",
+        "first sp500 18 GPN",
+        "first sp500 20 FIS",
+        "first sp400 1 WBS",
+        "first sp400 2 PR",
+        "first sp400 5 WBS",
+        "first sp400 7 MODG",
+        "first sp400 9 SYNH",
+        "first sp400 11 SYNH",
+        "first sp400 14 MDR",
+        "first sp400 16 MDR",
+        "second sp400 4 HTZ",
+        "second sp400 8 AZTA",
+        "second sp400 9 VVV",
+        "second sp400 10 TRN"
+      ]
+    },
+    "2": {
+      "wrong_kept": 1,
+      "right_kept": 48,
+      "wrong_kept_by_name": [
+        "FFIN"
+      ],
+      "right_lost": [
+        "first sp400 2 PR",
+        "first sp400 9 SYNH",
+        "first sp400 11 SYNH",
+        "second sp400 4 HTZ",
+        "second sp400 8 AZTA",
+        "second sp400 9 VVV",
+        "second sp400 10 TRN"
+      ]
+    }
+  },
+  "counts whose report gives no average": {
+    "now": 2,
+    "before": 0
+  },
+  "each": [
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 1,
+      "key": "CTRA",
+      "item": "shares_cover_page",
+      "value": -0.9906591954508928,
+      "verdict": "right",
+      "now": {
+        "day": "2022-08-02",
+        "count": 795595177.0,
+        "average": 803000000.0,
+        "times": 1.0093,
+        "average_start": "2022-04-01",
+        "average_end": "2022-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-07-28",
+        "count": 399664181.0,
+        "average": 399586000.0,
+        "times": 1.0002,
+        "average_start": "2021-04-01",
+        "average_end": "2021-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 2,
+      "key": "WAB",
+      "item": "shares_cover_page",
+      "value": -0.9843148319832951,
+      "verdict": "right",
+      "now": {
+        "day": "2020-02-14",
+        "count": 191711224.0,
+        "average": 170500000.0,
+        "times": 1.1244,
+        "average_start": "2019-01-01",
+        "average_end": "2019-12-31",
+        "borne_out": true,
+        "deal": "2019-02-25"
+      },
+      "before": {
+        "day": "2019-02-20",
+        "count": 96613310.0,
+        "average": 95994000.0,
+        "times": 1.0065,
+        "average_start": "2018-01-01",
+        "average_end": "2018-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 3,
+      "key": "WAB",
+      "item": "shares_cover_page",
+      "value": -0.983983740983512,
+      "verdict": "right",
+      "now": {
+        "day": "2019-10-25",
+        "count": 191682482.0,
+        "average": 189600000.0,
+        "times": 1.011,
+        "average_start": "2019-07-01",
+        "average_end": "2019-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2018-10-24",
+        "count": 96614946.0,
+        "average": 96208000.0,
+        "times": 1.0042,
+        "average_start": "2018-07-01",
+        "average_end": "2018-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 4,
+      "key": "LUMN",
+      "item": "shares_cover_page",
+      "value": -0.9657846806475899,
+      "verdict": "right",
+      "now": {
+        "day": "2018-05-04",
+        "count": 1078846346.0,
+        "average": 1065796000.0,
+        "times": 1.0122,
+        "average_start": "2018-01-01",
+        "average_end": "2018-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-04-27",
+        "count": 548812063.0,
+        "average": 540458000.0,
+        "times": 1.0155,
+        "average_start": "2017-01-01",
+        "average_end": "2017-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 5,
+      "key": "LUMN",
+      "item": "shares_cover_page",
+      "value": -0.9652566434582095,
+      "verdict": "right",
+      "now": {
+        "day": "2018-08-03",
+        "count": 1080123279.0,
+        "average": 1064711000.0,
+        "times": 1.0145,
+        "average_start": "2018-04-01",
+        "average_end": "2018-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-07-27",
+        "count": 549609275.0,
+        "average": 541361000.0,
+        "times": 1.0152,
+        "average_start": "2017-04-01",
+        "average_end": "2017-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 6,
+      "key": "LUMN",
+      "item": "shares_cover_page",
+      "value": -0.9573908305614133,
+      "verdict": "right",
+      "now": {
+        "day": "2018-02-16",
+        "count": 1069861684.0,
+        "average": 627808000.0,
+        "times": 1.7041,
+        "average_start": "2017-01-01",
+        "average_end": "2017-12-31",
+        "borne_out": false,
+        "deal": "2017-11-01"
+      },
+      "before": {
+        "day": "2017-02-16",
+        "count": 546575404.0,
+        "average": 539549000.0,
+        "times": 1.013,
+        "average_start": "2016-01-01",
+        "average_end": "2016-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 7,
+      "key": "LUMN",
+      "item": "shares_cover_page",
+      "value": -0.9554095843295274,
+      "verdict": "right",
+      "now": {
+        "day": "2017-11-02",
+        "count": 1069003333.0,
+        "average": 541521000.0,
+        "times": 1.9741,
+        "average_start": "2017-07-01",
+        "average_end": "2017-09-30",
+        "borne_out": false,
+        "deal": "2017-11-01"
+      },
+      "before": {
+        "day": "2016-10-27",
+        "count": 546690239.0,
+        "average": 539806000.0,
+        "times": 1.0128,
+        "average_start": "2016-07-01",
+        "average_end": "2016-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 8,
+      "key": "WAB",
+      "item": "shares_cover_page",
+      "value": -0.9520925254386826,
+      "verdict": "right",
+      "now": {
+        "day": "2019-07-29",
+        "count": 188155130.0,
+        "average": 177348000.0,
+        "times": 1.0609,
+        "average_start": "2019-04-01",
+        "average_end": "2019-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2018-07-25",
+        "count": 96386379.0,
+        "average": 95992000.0,
+        "times": 1.0041,
+        "average_start": "2018-04-01",
+        "average_end": "2018-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 9,
+      "key": "OKE",
+      "item": "shares_cover_page",
+      "value": -0.9490659509809161,
+      "verdict": "right",
+      "now": {
+        "day": "2018-04-23",
+        "count": 411076188.0,
+        "average": 409676000.0,
+        "times": 1.0034,
+        "average_start": "2018-01-01",
+        "average_end": "2018-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-04-24",
+        "count": 210909327.0,
+        "average": 211619000.0,
+        "times": 1.0034,
+        "average_start": "2017-01-01",
+        "average_end": "2017-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 10,
+      "key": "OKE",
+      "item": "shares_cover_page",
+      "value": -0.9483701922765319,
+      "verdict": "right",
+      "now": {
+        "day": "2018-02-22",
+        "count": 410634227.0,
+        "average": 297477000.0,
+        "times": 1.3804,
+        "average_start": "2017-01-01",
+        "average_end": "2017-12-31",
+        "borne_out": false,
+        "deal": "2017-07-03"
+      },
+      "before": {
+        "day": "2017-02-21",
+        "count": 210757806.0,
+        "average": 211128000.0,
+        "times": 1.0018,
+        "average_start": "2016-01-01",
+        "average_end": "2016-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 11,
+      "key": "LIN",
+      "item": "shares_cover_page",
+      "value": -0.9247093577622082,
+      "verdict": "right",
+      "now": {
+        "day": "2018-09-30",
+        "count": 551054569.0,
+        "average": null,
+        "times": null,
+        "average_start": null,
+        "average_end": null,
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-09-30",
+        "count": 286305341.0,
+        "average": 286467000.0,
+        "times": 1.0006,
+        "average_start": "2017-07-01",
+        "average_end": "2017-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 12,
+      "key": "GPN",
+      "item": "shares_cover_page",
+      "value": -0.9099240933485657,
+      "verdict": "right",
+      "now": {
+        "day": "2020-07-26",
+        "count": 299243280.0,
+        "average": 299140000.0,
+        "times": 1.0003,
+        "average_start": "2020-04-01",
+        "average_end": "2020-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2019-07-25",
+        "count": 156678101.0,
+        "average": 156768000.0,
+        "times": 1.0006,
+        "average_start": "2019-04-01",
+        "average_end": "2019-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 13,
+      "key": "FIS",
+      "item": "shares_cover_page",
+      "value": -0.90907210874587,
+      "verdict": "right",
+      "now": {
+        "day": "2020-05-06",
+        "count": 617833816.0,
+        "average": 616000000.0,
+        "times": 1.003,
+        "average_start": "2020-01-01",
+        "average_end": "2020-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2019-04-29",
+        "count": 323630424.0,
+        "average": 323000000.0,
+        "times": 1.002,
+        "average_start": "2019-01-01",
+        "average_end": "2019-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 14,
+      "key": "FIS",
+      "item": "shares_cover_page",
+      "value": -0.9085857468906349,
+      "verdict": "right",
+      "now": {
+        "day": "2020-02-19",
+        "count": 616321624.0,
+        "average": 445000000.0,
+        "times": 1.385,
+        "average_start": "2019-01-01",
+        "average_end": "2019-12-31",
+        "borne_out": false,
+        "deal": "2019-07-31"
+      },
+      "before": {
+        "day": "2019-02-19",
+        "count": 322920584.0,
+        "average": 328000000.0,
+        "times": 1.0157,
+        "average_start": "2018-01-01",
+        "average_end": "2018-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 15,
+      "key": "LHX",
+      "item": "shares_cover_page",
+      "value": -0.9031304245573943,
+      "verdict": "right",
+      "now": {
+        "day": "2019-08-16",
+        "count": 223280849.0,
+        "average": 118000000.0,
+        "times": 1.8922,
+        "average_start": "2018-06-30",
+        "average_end": "2019-06-28",
+        "borne_out": false,
+        "deal": "2019-07-01"
+      },
+      "before": {
+        "day": "2018-08-24",
+        "count": 117322936.0,
+        "average": 118600000.0,
+        "times": 1.0109,
+        "average_start": "2017-07-01",
+        "average_end": "2018-06-29",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 16,
+      "key": "GPN",
+      "item": "shares_cover_page",
+      "value": -0.9029215617502141,
+      "verdict": "right",
+      "now": {
+        "day": "2020-05-01",
+        "count": 299105721.0,
+        "average": 299388000.0,
+        "times": 1.0009,
+        "average_start": "2020-01-01",
+        "average_end": "2020-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2019-04-30",
+        "count": 157182370.0,
+        "average": 157519000.0,
+        "times": 1.0021,
+        "average_start": "2019-01-01",
+        "average_end": "2019-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 17,
+      "key": "GPN",
+      "item": "shares_cover_page",
+      "value": -0.9011484619637162,
+      "verdict": "right",
+      "now": {
+        "day": "2020-02-19",
+        "count": 299627279.0,
+        "average": 198298000.0,
+        "times": 1.511,
+        "average_start": "2019-01-01",
+        "average_end": "2019-12-31",
+        "borne_out": false,
+        "deal": "2019-09-20"
+      },
+      "before": {
+        "day": "2019-02-19",
+        "count": 157603304.0,
+        "average": 158672000.0,
+        "times": 1.0068,
+        "average_start": "2018-01-01",
+        "average_end": "2018-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 18,
+      "key": "GPN",
+      "item": "shares_cover_page",
+      "value": -0.8996457824617995,
+      "verdict": "right",
+      "now": {
+        "day": "2019-10-27",
+        "count": 300548018.0,
+        "average": 177039000.0,
+        "times": 1.6976,
+        "average_start": "2019-07-01",
+        "average_end": "2019-09-30",
+        "borne_out": false,
+        "deal": "2019-09-20"
+      },
+      "before": {
+        "day": "2018-10-28",
+        "count": 158212663.0,
+        "average": 158168000.0,
+        "times": 1.0003,
+        "average_start": "2018-07-01",
+        "average_end": "2018-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 19,
+      "key": "LHX",
+      "item": "shares_cover_page",
+      "value": -0.8788603453249912,
+      "verdict": "right",
+      "now": {
+        "day": "2019-10-25",
+        "count": 221064649.0,
+        "average": 222600000.0,
+        "times": 1.0069,
+        "average_start": "2019-06-29",
+        "average_end": "2019-09-27",
+        "borne_out": true,
+        "deal": "2019-07-01"
+      },
+      "before": {
+        "day": "2018-10-19",
+        "count": 117658904.0,
+        "average": 117900000.0,
+        "times": 1.002,
+        "average_start": "2018-06-30",
+        "average_end": "2018-09-28",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp500",
+      "number": 20,
+      "key": "FIS",
+      "item": "shares_cover_page",
+      "value": -0.8767093818457032,
+      "verdict": "right",
+      "now": {
+        "day": "2019-11-04",
+        "count": 614600305.0,
+        "average": 516000000.0,
+        "times": 1.1911,
+        "average_start": "2019-07-01",
+        "average_end": "2019-09-30",
+        "borne_out": false,
+        "deal": "2019-07-31"
+      },
+      "before": {
+        "day": "2018-10-29",
+        "count": 327488268.0,
+        "average": 328000000.0,
+        "times": 1.0016,
+        "average_start": "2018-07-01",
+        "average_end": "2018-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 1,
+      "key": "WBS",
+      "item": "shares_cover_page",
+      "value": -0.9890420644002412,
+      "verdict": "right",
+      "now": {
+        "day": "2022-02-18",
+        "count": 179590244.0,
+        "average": 89983000.0,
+        "times": 1.9958,
+        "average_start": "2021-01-01",
+        "average_end": "2021-12-31",
+        "borne_out": false,
+        "deal": "2022-02-01"
+      },
+      "before": {
+        "day": "2021-02-19",
+        "count": 90289817.0,
+        "average": 89967000.0,
+        "times": 1.0036,
+        "average_start": "2020-01-01",
+        "average_end": "2020-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 2,
+      "key": "PR",
+      "item": "shares_cover_page",
+      "value": -0.9853956679989219,
+      "verdict": "right",
+      "now": {
+        "day": "2023-07-31",
+        "count": 565955410.0,
+        "average": 315168000.0,
+        "times": 1.7957,
+        "average_start": "2023-04-01",
+        "average_end": "2023-06-30",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2022-07-31",
+        "count": 285059255.0,
+        "average": 284992000.0,
+        "times": 1.0002,
+        "average_start": "2022-04-01",
+        "average_end": "2022-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 3,
+      "key": "MODG",
+      "item": "shares_cover_page",
+      "value": -0.9750976504484568,
+      "verdict": "right",
+      "now": {
+        "day": "2021-09-30",
+        "count": 186013802.0,
+        "average": 185963000.0,
+        "times": 1.0003,
+        "average_start": "2021-07-01",
+        "average_end": "2021-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2020-09-30",
+        "count": 94179547.0,
+        "average": 94171000.0,
+        "times": 1.0001,
+        "average_start": "2020-07-01",
+        "average_end": "2020-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 4,
+      "key": "MODG",
+      "item": "shares_cover_page",
+      "value": -0.9746164290502914,
+      "verdict": "right",
+      "now": {
+        "day": "2021-06-30",
+        "count": 185936881.0,
+        "average": 185225000.0,
+        "times": 1.0038,
+        "average_start": "2021-04-01",
+        "average_end": "2021-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2020-06-30",
+        "count": 94163544.0,
+        "average": 94141000.0,
+        "times": 1.0002,
+        "average_start": "2020-04-01",
+        "average_end": "2020-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 5,
+      "key": "WBS",
+      "item": "shares_cover_page",
+      "value": -0.9696870014214857,
+      "verdict": "right",
+      "now": {
+        "day": "2022-04-29",
+        "count": 178099467.0,
+        "average": 147394000.0,
+        "times": 1.2083,
+        "average_start": "2022-01-01",
+        "average_end": "2022-03-31",
+        "borne_out": false,
+        "deal": "2022-02-01"
+      },
+      "before": {
+        "day": "2021-04-30",
+        "count": 90420187.0,
+        "average": 89809000.0,
+        "times": 1.0068,
+        "average_start": "2021-01-01",
+        "average_end": "2021-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 6,
+      "key": "MODG",
+      "item": "shares_cover_page",
+      "value": -0.9650214569982452,
+      "verdict": "right",
+      "now": {
+        "day": "2022-01-31",
+        "count": 185187055.0,
+        "average": 169101000.0,
+        "times": 1.0951,
+        "average_start": "2021-01-01",
+        "average_end": "2021-12-31",
+        "borne_out": true,
+        "deal": "2021-03-08"
+      },
+      "before": {
+        "day": "2021-01-31",
+        "count": 94241747.0,
+        "average": 94201000.0,
+        "times": 1.0004,
+        "average_start": "2020-01-01",
+        "average_end": "2020-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 7,
+      "key": "MODG",
+      "item": "shares_cover_page",
+      "value": -0.9623407805021589,
+      "verdict": "right",
+      "now": {
+        "day": "2021-03-31",
+        "count": 184671923.0,
+        "average": 117482000.0,
+        "times": 1.5719,
+        "average_start": "2021-01-01",
+        "average_end": "2021-03-31",
+        "borne_out": false,
+        "deal": "2021-03-08"
+      },
+      "before": {
+        "day": "2020-03-31",
+        "count": 94107978.0,
+        "average": 94309000.0,
+        "times": 1.0021,
+        "average_start": "2020-01-01",
+        "average_end": "2020-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 8,
+      "key": "MODG",
+      "item": "shares_engine_tag",
+      "value": -0.9464113596252819,
+      "verdict": "right",
+      "now": {
+        "day": "2021-12-31",
+        "count": 186171615.0,
+        "average": 169101000.0,
+        "times": 1.1009,
+        "average_start": "2021-01-01",
+        "average_end": "2021-12-31",
+        "borne_out": true,
+        "deal": "2021-03-08"
+      },
+      "before": {
+        "day": "2020-12-31",
+        "count": 95648648.0,
+        "average": 94201000.0,
+        "times": 1.0154,
+        "average_start": "2020-01-01",
+        "average_end": "2020-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 9,
+      "key": "SYNH",
+      "item": "shares_engine_tag",
+      "value": -0.9451204310387851,
+      "verdict": "right",
+      "now": {
+        "day": "2017-09-30",
+        "count": 104219471.0,
+        "average": 87152000.0,
+        "times": 1.1958,
+        "average_start": "2017-07-01",
+        "average_end": "2017-09-30",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2016-09-30",
+        "count": 53579958.0,
+        "average": 54186000.0,
+        "times": 1.0113,
+        "average_start": "2016-07-01",
+        "average_end": "2016-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 10,
+      "key": "WBS",
+      "item": "shares_cover_page",
+      "value": -0.940933473025867,
+      "verdict": "right",
+      "now": {
+        "day": "2022-07-29",
+        "count": 175833610.0,
+        "average": 175845000.0,
+        "times": 1.0001,
+        "average_start": "2022-04-01",
+        "average_end": "2022-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-07-30",
+        "count": 90592291.0,
+        "average": 90027000.0,
+        "times": 1.0063,
+        "average_start": "2021-04-01",
+        "average_end": "2021-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 11,
+      "key": "SYNH",
+      "item": "shares_cover_page",
+      "value": -0.9367058214346804,
+      "verdict": "right",
+      "now": {
+        "day": "2018-02-21",
+        "count": 104584053.0,
+        "average": 74913000.0,
+        "times": 1.3961,
+        "average_start": "2017-01-01",
+        "average_end": "2017-12-31",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-02-21",
+        "count": 54001001.0,
+        "average": 54031000.0,
+        "times": 1.0006,
+        "average_start": "2016-01-01",
+        "average_end": "2016-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 12,
+      "key": "WBS",
+      "item": "shares_engine_tag",
+      "value": -0.9209606668296026,
+      "verdict": "right",
+      "now": {
+        "day": "2022-12-31",
+        "count": 174007573.0,
+        "average": 167452000.0,
+        "times": 1.0391,
+        "average_start": "2022-01-01",
+        "average_end": "2022-12-31",
+        "borne_out": true,
+        "deal": "2022-02-01"
+      },
+      "before": {
+        "day": "2021-12-31",
+        "count": 90583621.0,
+        "average": 89983000.0,
+        "times": 1.0067,
+        "average_start": "2021-01-01",
+        "average_end": "2021-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 13,
+      "key": "WBS",
+      "item": "shares_cover_page",
+      "value": -0.920874023208421,
+      "verdict": "right",
+      "now": {
+        "day": "2022-10-28",
+        "count": 174009423.0,
+        "average": 173868000.0,
+        "times": 1.0008,
+        "average_start": "2022-07-01",
+        "average_end": "2022-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-10-29",
+        "count": 90588670.0,
+        "average": 90038000.0,
+        "times": 1.0061,
+        "average_start": "2021-07-01",
+        "average_end": "2021-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 14,
+      "key": "MDR",
+      "item": "shares_cover_page",
+      "value": -0.9096072694434442,
+      "verdict": "right",
+      "now": {
+        "day": "2019-02-21",
+        "count": 180796580.0,
+        "average": 150000000.0,
+        "times": 1.2053,
+        "average_start": "2018-01-01",
+        "average_end": "2018-12-31",
+        "borne_out": false,
+        "deal": "2018-05-11"
+      },
+      "before": {
+        "day": "2018-02-16",
+        "count": 284032088.0,
+        "average": 273337931.0,
+        "times": 1.0391,
+        "average_start": "2017-01-01",
+        "average_end": "2017-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 15,
+      "key": "MDR",
+      "item": "shares_cover_page",
+      "value": -0.9075198314305518,
+      "verdict": "right",
+      "now": {
+        "day": "2018-10-26",
+        "count": 180584114.0,
+        "average": 180000000.0,
+        "times": 1.0032,
+        "average_start": "2018-07-01",
+        "average_end": "2018-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-10-30",
+        "count": 284008760.0,
+        "average": 283991161.0,
+        "times": 1.0001,
+        "average_start": "2017-07-01",
+        "average_end": "2017-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 16,
+      "key": "MDR",
+      "item": "shares_cover_page",
+      "value": -0.9072437535592431,
+      "verdict": "right",
+      "now": {
+        "day": "2018-07-27",
+        "count": 180536768.0,
+        "average": 144000000.0,
+        "times": 1.2537,
+        "average_start": "2018-04-01",
+        "average_end": "2018-06-30",
+        "borne_out": false,
+        "deal": "2018-05-11"
+      },
+      "before": {
+        "day": "2017-07-21",
+        "count": 283975398.0,
+        "average": 282660314.0,
+        "times": 1.0047,
+        "average_start": "2017-04-01",
+        "average_end": "2017-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 17,
+      "key": "MDR",
+      "item": "shares_cover_page",
+      "value": -0.9061803815102117,
+      "verdict": "right",
+      "now": {
+        "day": "2019-04-25",
+        "count": 181658808.0,
+        "average": 181000000.0,
+        "times": 1.0036,
+        "average_start": "2019-01-01",
+        "average_end": "2019-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2018-04-20",
+        "count": 285899713.0,
+        "average": 284658938.0,
+        "times": 1.0044,
+        "average_start": "2018-01-01",
+        "average_end": "2018-03-31",
+        "borne_out": true,
+        "deal": "2018-04-12"
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 18,
+      "key": "SYNH",
+      "item": "shares_cover_page",
+      "value": -0.8997001936439988,
+      "verdict": "right",
+      "now": {
+        "day": "2018-05-01",
+        "count": 102781233.0,
+        "average": 104449000.0,
+        "times": 1.0162,
+        "average_start": "2018-01-01",
+        "average_end": "2018-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-05-03",
+        "count": 54103923.0,
+        "average": 54015000.0,
+        "times": 1.0016,
+        "average_start": "2017-01-01",
+        "average_end": "2017-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 19,
+      "key": "SYNH",
+      "item": "shares_cover_page",
+      "value": -0.8988551738360948,
+      "verdict": "right",
+      "now": {
+        "day": "2018-07-26",
+        "count": 102882326.0,
+        "average": 102899000.0,
+        "times": 1.0002,
+        "average_start": "2018-04-01",
+        "average_end": "2018-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-07-20",
+        "count": 54181239.0,
+        "average": 54123000.0,
+        "times": 1.0011,
+        "average_start": "2017-04-01",
+        "average_end": "2017-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "first",
+      "index": "sp400",
+      "number": 20,
+      "key": "ETRN",
+      "item": "shares_cover_page",
+      "value": -0.8859198534862426,
+      "verdict": "right",
+      "now": {
+        "day": "2021-04-30",
+        "count": 432498000.0,
+        "average": 432983000.0,
+        "times": 1.0011,
+        "average_start": "2021-01-01",
+        "average_end": "2021-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2020-04-30",
+        "count": 229330000.0,
+        "average": 248591000.0,
+        "times": 1.084,
+        "average_start": "2020-01-01",
+        "average_end": "2020-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 1,
+      "key": "A",
+      "item": "shares_engine_tag",
+      "value": 0.47549019607843135,
+      "verdict": "wrong",
+      "now": {
+        "day": "2017-04-30",
+        "count": 321000000.0,
+        "average": 321000000.0,
+        "times": 1.0,
+        "average_start": "2017-02-01",
+        "average_end": "2017-04-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2016-04-30",
+        "count": 612000000.0,
+        "average": 326000000.0,
+        "times": 1.8773,
+        "average_start": "2016-02-01",
+        "average_end": "2016-04-30",
+        "borne_out": false,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 2,
+      "key": "SEE",
+      "item": "shares_cover_page",
+      "value": 0.31770652284396755,
+      "verdict": "wrong",
+      "now": {
+        "day": "2018-10-31",
+        "count": 156925124.0,
+        "average": 157200000.0,
+        "times": 1.0018,
+        "average_start": "2018-07-01",
+        "average_end": "2018-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2017-10-31",
+        "count": 229996518.0,
+        "average": 186900000.0,
+        "times": 1.2306,
+        "average_start": "2017-07-01",
+        "average_end": "2017-09-30",
+        "borne_out": false,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 3,
+      "key": "DD",
+      "item": "shares_cover_page",
+      "value": 0.2939917954987521,
+      "verdict": "right",
+      "now": {
+        "day": "2021-11-01",
+        "count": 518103842.0,
+        "average": 521500000.0,
+        "times": 1.0066,
+        "average_start": "2021-07-01",
+        "average_end": "2021-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2020-10-28",
+        "count": 733849605.0,
+        "average": 734400000.0,
+        "times": 1.0008,
+        "average_start": "2020-07-01",
+        "average_end": "2020-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 4,
+      "key": "CPAY",
+      "item": "shares_cover_page",
+      "value": 0.29360495574859335,
+      "verdict": "wrong",
+      "now": {
+        "day": "2019-11-01",
+        "count": 86781185.0,
+        "average": 86662000.0,
+        "times": 1.0014,
+        "average_start": "2019-07-01",
+        "average_end": "2019-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2018-11-01",
+        "count": 122850784.0,
+        "average": 88456000.0,
+        "times": 1.3888,
+        "average_start": "2018-07-01",
+        "average_end": "2018-09-30",
+        "borne_out": false,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 5,
+      "key": "DVA",
+      "item": "shares_cover_page",
+      "value": 0.26802884615384615,
+      "verdict": "right",
+      "now": {
+        "day": "2020-05-01",
+        "count": 121800000.0,
+        "average": 124901671.0,
+        "times": 1.0255,
+        "average_start": "2020-01-01",
+        "average_end": "2020-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2019-05-03",
+        "count": 166400000.0,
+        "average": 166387958.0,
+        "times": 1.0001,
+        "average_start": "2019-01-01",
+        "average_end": "2019-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 6,
+      "key": "MPC",
+      "item": "shares_cover_page",
+      "value": 0.23867736885397484,
+      "verdict": "right",
+      "now": {
+        "day": "2022-10-28",
+        "count": 468660833.0,
+        "average": 491000000.0,
+        "times": 1.0477,
+        "average_start": "2022-07-01",
+        "average_end": "2022-09-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-10-29",
+        "count": 615587681.0,
+        "average": 633000000.0,
+        "times": 1.0283,
+        "average_start": "2021-07-01",
+        "average_end": "2021-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 7,
+      "key": "JBHT",
+      "item": "shares_cover_page",
+      "value": 0.2127054959628299,
+      "verdict": "wrong",
+      "now": {
+        "day": "2021-02-16",
+        "count": 83657096.0,
+        "average": 105700000.0,
+        "times": 1.2635,
+        "average_start": "2020-01-01",
+        "average_end": "2020-12-31",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2020-02-18",
+        "count": 106258961.0,
+        "average": 107329000.0,
+        "times": 1.0101,
+        "average_start": "2019-01-01",
+        "average_end": "2019-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 8,
+      "key": "DVN",
+      "item": "shares_cover_page",
+      "value": 0.20672525792892626,
+      "verdict": "right",
+      "now": {
+        "day": "2019-04-17",
+        "count": 415200000.0,
+        "average": null,
+        "times": null,
+        "average_start": null,
+        "average_end": null,
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2018-04-18",
+        "count": 523400000.0,
+        "average": 520000000.0,
+        "times": 1.0065,
+        "average_start": "2018-01-01",
+        "average_end": "2018-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 9,
+      "key": "SIG",
+      "item": "shares_cover_page",
+      "value": 0.2002064966533552,
+      "verdict": "right",
+      "now": {
+        "day": "2017-08-25",
+        "count": 60460721.0,
+        "average": 63800000.0,
+        "times": 1.0552,
+        "average_start": "2017-04-30",
+        "average_end": "2017-07-29",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2016-08-26",
+        "count": 75595414.0,
+        "average": 77100000.0,
+        "times": 1.0199,
+        "average_start": "2016-05-01",
+        "average_end": "2016-07-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp500",
+      "number": 10,
+      "key": "EBAY",
+      "item": "shares_cover_page",
+      "value": 0.19583336427996026,
+      "verdict": "right",
+      "now": {
+        "day": "2020-04-27",
+        "count": 700853258.0,
+        "average": 753000000.0,
+        "times": 1.0744,
+        "average_start": "2020-01-01",
+        "average_end": "2020-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2019-04-22",
+        "count": 871527401.0,
+        "average": 900000000.0,
+        "times": 1.0327,
+        "average_start": "2019-01-01",
+        "average_end": "2019-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 1,
+      "key": "FFIN",
+      "item": "shares_cover_page",
+      "value": 0.47660562950321766,
+      "verdict": "wrong",
+      "now": {
+        "day": "2020-04-24",
+        "count": 142051466.0,
+        "average": 142118864.0,
+        "times": 1.0005,
+        "average_start": "2020-01-01",
+        "average_end": "2020-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2019-04-30",
+        "count": 135702134.0,
+        "average": 135494254.0,
+        "times": 1.0015,
+        "average_start": "2019-01-01",
+        "average_end": "2019-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 2,
+      "key": "CAR",
+      "item": "shares_cover_page",
+      "value": 0.30878767305690796,
+      "verdict": "right",
+      "now": {
+        "day": "2022-04-29",
+        "count": 48287272.0,
+        "average": 53100000.0,
+        "times": 1.0997,
+        "average_start": "2022-01-01",
+        "average_end": "2022-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-04-30",
+        "count": 69858812.0,
+        "average": 69900000.0,
+        "times": 1.0006,
+        "average_start": "2021-01-01",
+        "average_end": "2021-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 3,
+      "key": "LOPE",
+      "item": "shares_cover_page",
+      "value": 0.30263282333808633,
+      "verdict": "right",
+      "now": {
+        "day": "2022-05-02",
+        "count": 32319350.0,
+        "average": 34806000.0,
+        "times": 1.0769,
+        "average_start": "2022-01-01",
+        "average_end": "2022-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-05-03",
+        "count": 46344811.0,
+        "average": 46084000.0,
+        "times": 1.0057,
+        "average_start": "2021-01-01",
+        "average_end": "2021-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 4,
+      "key": "HTZ",
+      "item": "shares_engine_tag",
+      "value": 0.2808007589020419,
+      "verdict": "right",
+      "now": {
+        "day": "2022-12-31",
+        "count": 323483178.0,
+        "average": 379000000.0,
+        "times": 1.1716,
+        "average_start": "2022-01-01",
+        "average_end": "2022-12-31",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-12-31",
+        "count": 449782424.0,
+        "average": 315000000.0,
+        "times": 1.4279,
+        "average_start": "2021-01-01",
+        "average_end": "2021-12-31",
+        "borne_out": false,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 5,
+      "key": "AN",
+      "item": "shares_cover_page",
+      "value": 0.2752882552480467,
+      "verdict": "right",
+      "now": {
+        "day": "2022-04-19",
+        "count": 58324657.0,
+        "average": 62100000.0,
+        "times": 1.0647,
+        "average_start": "2022-01-01",
+        "average_end": "2022-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-04-20",
+        "count": 80479801.0,
+        "average": 83100000.0,
+        "times": 1.0326,
+        "average_start": "2021-01-01",
+        "average_end": "2021-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 6,
+      "key": "XPO",
+      "item": "shares_cover_page",
+      "value": 0.2733091081743321,
+      "verdict": "right",
+      "now": {
+        "day": "2019-07-26",
+        "count": 92181297.0,
+        "average": 92000000.0,
+        "times": 1.002,
+        "average_start": "2019-04-01",
+        "average_end": "2019-06-30",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2018-07-27",
+        "count": 126850767.0,
+        "average": 120700000.0,
+        "times": 1.051,
+        "average_start": "2018-04-01",
+        "average_end": "2018-06-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 7,
+      "key": "BLDR",
+      "item": "shares_cover_page",
+      "value": 0.2581259561940729,
+      "verdict": "right",
+      "now": {
+        "day": "2023-04-27",
+        "count": 128168904.0,
+        "average": 137074000.0,
+        "times": 1.0695,
+        "average_start": "2023-01-01",
+        "average_end": "2023-03-31",
+        "borne_out": true,
+        "deal": null
+      },
+      "before": {
+        "day": "2022-05-05",
+        "count": 172763699.0,
+        "average": 177120000.0,
+        "times": 1.0252,
+        "average_start": "2022-01-01",
+        "average_end": "2022-03-31",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 8,
+      "key": "AZTA",
+      "item": "shares_cover_page",
+      "value": 0.25203947584503045,
+      "verdict": "right",
+      "now": {
+        "day": "2023-11-13",
+        "count": 56112190.0,
+        "average": 66253000.0,
+        "times": 1.1807,
+        "average_start": "2022-10-01",
+        "average_end": "2023-09-30",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2022-11-14",
+        "count": 75020256.0,
+        "average": 74897000.0,
+        "times": 1.0016,
+        "average_start": "2021-10-01",
+        "average_end": "2022-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 9,
+      "key": "VVV",
+      "item": "shares_cover_page",
+      "value": 0.25180498198886403,
+      "verdict": "right",
+      "now": {
+        "day": "2023-11-15",
+        "count": 130650040.0,
+        "average": 161600000.0,
+        "times": 1.2369,
+        "average_start": "2022-10-01",
+        "average_end": "2023-09-30",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2022-11-18",
+        "count": 174620302.0,
+        "average": 179100000.0,
+        "times": 1.0257,
+        "average_start": "2021-10-01",
+        "average_end": "2022-09-30",
+        "borne_out": true,
+        "deal": null
+      }
+    },
+    {
+      "check": "second",
+      "index": "sp400",
+      "number": 10,
+      "key": "TRN",
+      "item": "shares_cover_page",
+      "value": 0.24898163419496297,
+      "verdict": "right",
+      "now": {
+        "day": "2022-02-10",
+        "count": 83342128.0,
+        "average": 101500000.0,
+        "times": 1.2179,
+        "average_start": "2021-01-01",
+        "average_end": "2021-12-31",
+        "borne_out": false,
+        "deal": null
+      },
+      "before": {
+        "day": "2021-02-12",
+        "count": 110972157.0,
+        "average": 115900000.0,
+        "times": 1.0444,
+        "average_start": "2020-01-01",
+        "average_end": "2020-12-31",
+        "borne_out": true,
+        "deal": null
+      }
+    }
+  ]
+}

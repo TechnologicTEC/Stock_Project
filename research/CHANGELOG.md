@@ -10807,6 +10807,23 @@ Written from 12:25pm NZ, from the clock. Approved by the owner in rulings CC and
 
 **Not changed**: any price file as pulled, the review's files, the universe table, the control table, any recorded entry. The day's return for Aimco is the same.
 
+## 2026-12-27 (WHICH WORKSTREAM NEXT: a planning note, its method and its figures; nothing decided)
+
+**Why**: the owner asked which workstream, if any, should come next, with the chance of a clear result worked out as report 02a does. No ruling was given or needed: the note decides nothing.
+
+| What changed | Where | Why |
+|---|---|---|
+| The method, committed before any literature note was read; Section 5a added before any chance was worked out; Section 5b after the review | `research/plans/next-workstream-method.md` | What makes an idea worth testing, and the one figure the workstreams are ranked by |
+| The table of ideas (61 rows, 56 counted) and the years of publication | `phase_2/next_workstream_ideas.csv`, `next_workstream_published.csv` | Each idea's source figure and how it is read |
+| The script and its tests (10) | `phase_2/next_workstream_chances.py`, `tests/research/test_next_workstream_chances.py` | Report 02a's formula, idea by idea and workstream by workstream. It reads recorded reports alone |
+| Three results | `phase_2/results/next_workstream_chances_run1.json` (the first run), `next_workstream_chances.json` (the second, after the review), `next_workstream_chances_labs_slope.json` | The first is kept; the second puts right the cut for publication and one tier |
+| The note | `research/plans/next-workstream.md` | The answer, one table of the workstreams, the reasons, and the review's seven points with what was done |
+
+- At the expected sizes no workstream's best entry clears its bars more than 9% of the time, and none has a fair chance (one in two): `next_workstream_chances.json`.
+- Section 6 is not changed and no change to it is proposed. Two options would need Section 6.3 changed, and the note names them.
+
+**Not changed**: any bar, rule, registry file, lab code or data. `HANDOFF.md` is not touched: the newest is on `lead/returns`.
+
 ## 2026-12-28 (THE LAB'S OWN COPY OF THE STOCK LISTS, AND THE ENGINE PIN)
 
 **The owner's word** (27 Dec 2026): the lab reads its own copy of the two lists, as at `cbb3b65`, and a changed copy is refused. The pin moves to the engine as it stands on `main` after pull request 15, if the baseline's only differences are the allowed ones.
@@ -10869,3 +10886,24 @@ Written from 8:46pm NZ, from the clock, before any file is changed for it. **The
 **Hand-over**: the open decision, the steps left on this branch, and rulings O and P are taken out. O and P stood word for word nowhere else, so they are now in the log's entry of the same night.
 
 **Not changed**: any table, any recorded entry or its report, any result file, any price, any rule.
+
+## 2026-12-30 (morning: WS-18: ruling L7, the words of ruling L5 on the S&P 400, recorded before anything is done under it)
+
+Written from 8:42am NZ, from the clock. **The ruling** (project decision, 30 Dec 2026). It settles a point that WS-18's review left for the lead. Ruling L5 is not applied here.
+
+> L7. In ruling L5, "in the S&P 400" means that index's headline mean IC at 21 trading days, on the predicted side, which is what PROGRAM.md Section 6.4 judges in that index. This was settled on 30 Dec 2026, when every result was known. So the closing report says that, gives the other reading beside it (discovery, validation and the incremental row of the S&P 400 on the predicted side as well), and names each entry that the choice changes. WS18-RDM's incremental row there is -0.0003.
+
+## 2026-12-30 (morning: WS-18, THE FINAL THREE, CLOSED, and the search with it)
+
+Written from 9:10am NZ, from the clock. The figures are in the log's entry of the same morning and in `research/findings/ws_18.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| The findings report says in other words what the review found wrong in nine places; a paragraph and a table of a row with no verdict are struck | `research/findings/ws_18.md`, `workstreams/ws_18/findings_words.md`, `findings.py` | Ruling F22. For issue 2 the words are not the review's: its own were wrong for the tier B entry |
+| Hou, Xue and Zhang's two rows are on file, and a test holds every quote of them | `workstreams/ws_18/paper_rows.csv`, `tests/research/ws_18/test_paper_rows.py` | Ruling F23. Every figure quoted was right |
+| WS-18 is in the program's list of workstreams | `PROGRAM.md`, Section 7 | Ruling F21. Section 6 is frozen and is not touched |
+| The hand-over says that WS-18 and the search are closed, gives the count as 65, and lists what the closing report has to do and what is open for the lead | `HANDOFF.md` | Rulings F3, F20, L5, L6 and L7 |
+
+**Hand-over**: what waited for the pull request of `lead/returns`, "The lead's open list" and WS-18's and WS-01's turn are taken out, since they are done, moved to the top or out of date.
+
+**Not changed**: any verdict, figure, registered word, result file, table, rule or lab code. The review is not edited.

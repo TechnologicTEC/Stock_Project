@@ -372,6 +372,12 @@ All workstreams carry equal weight; none is a priority over another. Hypothesis 
 - Use the Open Source Asset Pricing project (Chen & Zimmermann) as the master list of published predictors with replication code and monthly long-short returns.
 - Output feeds the "prior evidence" field in each registry entry and the Tier A / Tier B decision.
 
+### WS-18: The final three (added 30 Dec 2026; project decisions, 27 to 29 Dec 2026)
+- The last ideas of the search, two of WS-07's and one of WS-01's, weighed in `research/plans/next-workstream.md` and settled by ruling F1: net share issues over a year (Pontiff & Woodgate, 2008), research spending over market value (Chan, Lakonishok & Sougiannis, 2001), and operating cash flow over market value (Desai, Rajgopal & Venkatachalam, 2004).
+- Net share issues was dropped before registration, since its share counts did not pass their check, and was not replaced. The other two and their combination were registered and each ran once in each index.
+- After it the search closes. It opens again only for a new source of data or a longer history, by a new ruling (F3, `research/workstreams/ws_18/LOG.md`).
+- Closed 30 Dec 2026: `research/findings/ws_18.md`.
+
 ### Red team (runs throughout, separate sessions)
 A reviewer that has not seen the work being produced. For every findings report it checks: lookahead (timestamps, restated data, sector labels, index membership), survivorship, data snooping (how many variants were really tried?), the effective-sample and t-distribution handling, coverage gaps (especially sectors) that bias the result, U1/U2 consistency, the locks (was any return computed or read by any route other than the lab's returns function; did any new feature get a return entered in the lockbox, from June 2024, before Phase 3? The lock on 2016-2021 was lifted on 10 Dec 2026 with WS00-H2016's result), and whether the conclusion is stronger than the evidence. It writes `research/reviews/ws_XX_review.md`. (The lock's words reworded 14 Dec 2026 on Delta's ruling on report 01a, 6.13.) A workstream's results can't be promoted until its review is resolved.
 

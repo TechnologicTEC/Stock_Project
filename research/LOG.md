@@ -2755,6 +2755,37 @@ Each also skipped 3. All are under the five-minute line.
 **Waiting on the owner**
 - Nothing in this work. The second half waits for the lab's own copy of the stock lists and the moved engine pin, both on `main`.
 
+## 2026-12-27 · Lead (a planning session) · WHICH WORKSTREAM NEXT: no remaining workstream has a fair chance of a clear result at the expected sizes, and the best three cannot be told apart. Nothing is decided (first commit 2:03pm, written from 3:01pm NZ, from the clock)
+
+**Done** (branch `lead/next-workstream`, from `origin/main` at `a28d74a`; not pushed)
+- `346c58e` the method, before any literature note was read. `7881a14` the table of ideas and the script, before its run, with the method's Section 5a.
+- `b106172` the first run. `6aa7778` the note, before its review. `37c3e29` the first result renamed and the review's two corrections, before the second run.
+- The commit that holds this line: the second run, the run on the lab's own slope, the note corrected, and these records.
+
+**Numbers** (`research/workstreams/phase_2/results/next_workstream_chances.json`; the first run is `_run1`, the lab's own slope `_labs_slope`)
+- At least one entry clearing its tier's bars, at the expected sizes: WS-01 9% to 32%, WS-04 9% to 24%, WS-07 9% to 24%, WS-03 4% to 20%, the other six under 6%. With no effect at all: 8%, 4%, 7% and 9%.
+- If nothing has shrunk since the papers: 22% to 73%, 22% to 64%, 51% to 73% and 9% to 42%.
+- On the lab's own slope, which the method's rule does not use: 15% to 54%, 19% to 47% and 19% to 41% for the first three.
+- A lone discovery needs a t of 3.24 at 62 tests, and 3.46 if all 65 counted ideas and combinations were registered.
+- The first run's order was WS-07, WS-01, WS-04, WS-03; the corrected run's is WS-01, WS-04, WS-07, WS-03.
+
+**The hook, commit by commit**
+- `346c58e`: 3,852 passed, 3 skipped, 204.76 s. `7881a14`: 4,695 passed, 3 skipped, 197.58 s. `b106172`: 3,861 passed, 3 skipped, 173.08 s.
+- `6aa7778`: 3,861 passed, 3 skipped, 165.70 s. `37c3e29`: 4,696 passed, 3 skipped, 203.83 s. This commit's own line is in no file: it is made after this is written.
+
+**Failed, or not as it should be**
+- The conversion from a spread to an IC did not lie near a line in the lab's 21 recorded reports (correlation 0.62 and 0.50, under the 0.8 set beforehand), so it is assumed. The answer leans on that more than on anything else.
+- The review found two faults in the first run: a cut for publication that fell on years already after it, and one idea with a tier the list does not give it. Both changed the order of the first three.
+- The method's Section 5a was written after the notes were read, and it decides much of the order. The note says so.
+- Eight small corrections to the note's first draft were made with a one-line script and not with the file tools, against the rule. The file was checked whole afterwards.
+- `HANDOFF.md` is not touched: the newest one is on `lead/returns`. So this session's last commit is not a hand-over; it is run with every research test asked for by name.
+
+**Not done**
+- No return or result worked out; no entry, gate, baseline or bound run; no call to SEC, Alpaca or Finnhub; the data folder not opened.
+
+**Waiting on the owner**
+- Which workstream next, if any: `research/plans/next-workstream.md`, the options A to H at its end.
+
 ## 2026-12-28 · Lead · THE LAB HAS ITS OWN COPY OF THE STOCK LISTS, AND THE ENGINE PIN HAS MOVED to main after pull request 15; no sector and no figure changed (part 1 on 27 Dec; part 2 from 11:22am, written from 11:57am NZ, from the clock)
 
 **Done** (branch `lead/stock-lists-and-pin`; the hook's line for each commit)
@@ -2896,3 +2927,36 @@ The second also skipped 3. Both are under the five-minute line.
 
 **Waiting on the owner**
 - The merge of this branch's pull request. WS-18 may start after it.
+
+## 2026-12-30 · Lead · WS-18: ruling L7, what "in the S&P 400" means in ruling L5, recorded before anything is done under it (8:42am NZ, from the clock)
+
+On arrival: `research/ws-18-final-three` at `6629a57` with a clean working copy, not on GitHub, and `main` at `c975192`, which the branch holds. The ruling (project decision, 30 Dec 2026):
+
+> L7. In ruling L5, "in the S&P 400" means that index's headline mean IC at 21 trading days, on the predicted side, which is what PROGRAM.md Section 6.4 judges in that index. This was settled on 30 Dec 2026, when every result was known. So the closing report says that, gives the other reading beside it (discovery, validation and the incremental row of the S&P 400 on the predicted side as well), and names each entry that the choice changes. WS18-RDM's incremental row there is -0.0003.
+
+Its figure, checked against the result file: -0.00032 (`research/workstreams/ws_18/results/WS18-RDM_sp400.json`, `by_horizon/21/incremental/ic/mean`). Ruling L5 is not applied here. Rulings F22 and F23, on the red team's review, are in `research/workstreams/ws_18/LOG.md`.
+
+## 2026-12-30 · Lead · WS-18, THE FINAL THREE, CLOSED: none of its three entries is shown, its review is settled, and by ruling F3 the search is closed; the branch is ready for its pull request (first commit 8:42am, written from 9:10am NZ, from the clock)
+
+**Done** (branch `research/ws-18-final-three`)
+- `46c6247` rulings F22, F23 and L7. `be33581` the review's nine issues settled in the findings report. `bcb5b47` Hou, Xue and Zhang's two rows read, and held to every place that quotes them.
+- The commit that holds this line: the hand-over, `PROGRAM.md` Section 7, this entry, the changelog, and WS-18's own hand-over and log.
+
+**Numbers** (`research/workstreams/ws_18/results/`)
+- WS18-RDM +0.0329 (t 2.19) in the S&P 500 and +0.0042 in the S&P 400; WS18-OCFP +0.0003 (t 0.02) and +0.0036; WS18-ALL +0.0083 (t 0.51) and +0.0025. All three read "not shown".
+- The program's count of tests is 65.
+
+**The lead's check** (9:03am): each of the 80 commits from `main` to `be33581`, by the files it touches. Nothing is outside `PROGRAM.md` Section 9's list but the files of `lead/next-workstream`, the pull's manifest (ruling F14) and the lead's own log and changelog. The details are in `research/workstreams/ws_18/LOG.md`.
+
+**The search before the push** (9:09am): the 81 commits from `main` to `bcb5b47`, those of `lead/next-workstream` among them, 121,099 lines of messages and added text, with the repository's own check and a second one for names, paths, session ids, usage figures, accounts and attribution. Nothing was found. The second one was tried on a planted example of each kind first, and saw all eight. The commit that holds this line is searched the same way before the push.
+
+**Failed, or not as it should be**
+- One sentence of the review, issue 2's, was wrong for WS18-ALL. The work stopped on it and went on with new words.
+- The paper was fetched two minutes before the ruling that allows it was written down, and an empty here-document was typed once and refused. Neither changed anything.
+
+**Not done**
+- No entry was run and nothing was registered. Neither the false-discovery step nor ruling L5 is applied. No call was made to SEC, Alpaca or Finnhub. `CLOSED` in `hook_set.py` is left for the closing report's session, since the findings report must be on `main` first.
+- No literature note was moved: WS-18 has none of its own, and what it read is in its design, Section 1.
+
+**Waiting on the owner**
+- The merge of this branch's pull request. The closing report may start after it: `research/HANDOFF.md`, "The closing report: what it has to do".

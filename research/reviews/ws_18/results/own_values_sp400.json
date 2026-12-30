@@ -1,0 +1,138 @@
+{
+  "what": "the checking session's own version of WS-18's values, made before the features' own were read; no return is read",
+  "index": "sp400",
+  "made_from_commit": "7196f8a654a56b3a2682003601fd77cdbcaed551",
+  "months": 101,
+  "first_month": "2016-01",
+  "last_month": "2024-05",
+  "member_months": 40400,
+  "tables": {
+    "filed_figures": {
+      "file": "filed_figures_sp400.parquet",
+      "sha256": "0c6cffe53e74e2d0d07bc436d273c1cd47be4b5294bb3ef89868c3ced5c27e7a",
+      "rows": 3024506
+    },
+    "filed_for": {
+      "file": "filed_for_sp400.parquet",
+      "sha256": "ad1c1de4d881c8096330808431cb100f857b48347768566489561b0fad1993ea",
+      "rows": 52798
+    },
+    "market_caps": {
+      "file": "universe_sp400.parquet",
+      "sha256": "e385cdf0d0a5b8c0344dda41c816129fcdf7180d7ec05f843dfe2247aa63ea17",
+      "rows": 50634
+    },
+    "sic_codes": {
+      "file": "universe_sp400.parquet",
+      "sha256": "e385cdf0d0a5b8c0344dda41c816129fcdf7180d7ec05f843dfe2247aa63ea17",
+      "rows": 52546
+    }
+  },
+  "member_months_with_no_filings": 2,
+  "member_months_with_no_market_cap": 1648,
+  "member_months_with_no_sic_code": 202,
+  "member_months_of_sic_6798": 3347,
+  "member_months_of_sic_6000_to_6999": 9809,
+  "each": {
+    "WS18-RDM": {
+      "member_months_with_a_value": 10572,
+      "share_of_member_months_pct": 26.2,
+      "by_year_pct": {
+        "2016": 22.5,
+        "2017": 25.9,
+        "2018": 25.3,
+        "2019": 25.1,
+        "2020": 26.3,
+        "2021": 27.1,
+        "2022": 27.4,
+        "2023": 28.2,
+        "2024": 29.7
+      },
+      "months_with_20_names_or_more": 100,
+      "fewest_names_in_a_month": 0,
+      "most_names_in_a_month": 133,
+      "first_month_with_a_value": "2016-02",
+      "values_the_other_reading_of_one_day_two_rows_would_change": 0
+    },
+    "WS18-OCFP": {
+      "member_months_with_a_value": 27789,
+      "share_of_member_months_pct": 68.8,
+      "by_year_pct": {
+        "2016": 62.4,
+        "2017": 65.7,
+        "2018": 64.4,
+        "2019": 67.3,
+        "2020": 71.5,
+        "2021": 71.2,
+        "2022": 72.1,
+        "2023": 73.8,
+        "2024": 73.5
+      },
+      "months_with_20_names_or_more": 100,
+      "fewest_names_in_a_month": 0,
+      "most_names_in_a_month": 303,
+      "first_month_with_a_value": "2016-02",
+      "values_the_other_reading_of_one_day_two_rows_would_change": 6
+    },
+    "WS18-ALL": {
+      "member_months_with_a_value": 28296,
+      "share_of_member_months_pct": 70.0,
+      "by_year_pct": {
+        "2016": 63.6,
+        "2017": 68.2,
+        "2018": 66.8,
+        "2019": 69.3,
+        "2020": 72.2,
+        "2021": 71.9,
+        "2022": 72.6,
+        "2023": 74.1,
+        "2024": 74.0
+      },
+      "months_with_20_names_or_more": 100,
+      "fewest_names_in_a_month": 0,
+      "most_names_in_a_month": 304,
+      "first_month_with_a_value": "2016-02",
+      "values_the_other_reading_of_one_day_two_rows_would_change": 2
+    }
+  },
+  "figures": {
+    "research_and_development": {
+      "member_months_by_state": {
+        "blanked": 212,
+        "none": 29410,
+        "value": 10778
+      },
+      "with_a_value_by_tag": {
+        "ResearchAndDevelopmentExpense": 10372,
+        "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost": 406
+      },
+      "blanked_by_kind": {
+        "two bases": 212
+      },
+      "below_zero": 0,
+      "zero": 0
+    },
+    "operating_cash_flow": {
+      "member_months_by_state": {
+        "blanked": 703,
+        "none": 1843,
+        "value": 37854
+      },
+      "with_a_value_by_tag": {
+        "NetCashProvidedByUsedInOperatingActivities": 33082,
+        "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 4772
+      },
+      "blanked_by_kind": {
+        "two bases": 703
+      },
+      "below_zero": 1430,
+      "zero": 0
+    }
+  },
+  "sha256_of_every_value": "7df7085dd2c4c59664a55f796b3526bebd6b4b24013cea296476b15ef5888996",
+  "values_file": {
+    "name": "own_values_sp400.parquet",
+    "sha256": "bb2385834cf6792e8ac2f54f056d3c7056d211404c5d734fb78e34e8d993e62f",
+    "where": "the data folder's scratch/ws_18_review"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "what": "the day the lab's table gives each figure behind a value of WS18-RDM or WS18-OCFP, beside the filing day in SEC's facts on disk; no return is read",
+  "index": "sp400",
+  "commit": "c87b7067d5c653c4c3317845b99f3865f9283158",
+  "the_rule": "the opening text of research/reviews/ws_18/days.py",
+  "own_values": {
+    "result": "own_values_sp400.json",
+    "sha256_of_every_value": "7df7085dd2c4c59664a55f796b3526bebd6b4b24013cea296476b15ef5888996"
+  },
+  "figures": 13107,
+  "figures_by_item": {
+    "operating_cash_flow": 9637,
+    "research_and_development": 3470
+  },
+  "by_what_is_said": {
+    "1 to 10 days after": 5,
+    "more than ten days after": 1,
+    "on the filing day": 13101
+  },
+  "days_from_the_filing_day_to_the_labs_day": {
+    "0": 13101,
+    "1": 4,
+    "8": 1,
+    "111": 1
+  },
+  "values_touched": {
+    "more than ten days after": {
+      "WS18-ALL": 2,
+      "WS18-OCFP": 2
+    }
+  },
+  "companies_with_no_facts_file": [],
+  "named": [
+    {
+      "said": "more than ten days after",
+      "keys": [
+        "NJR"
+      ],
+      "filings": "0000356309",
+      "item": "operating_cash_flow",
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "kind": "twelve months",
+      "period_end": "2016-06-30",
+      "public": "2016-11-22",
+      "filed": "2016-08-03",
+      "days_after": 111,
+      "first_used": "2016-11-30",
+      "values": 2,
+      "values_of_the_combination": 2
+    }
+  ]
+}

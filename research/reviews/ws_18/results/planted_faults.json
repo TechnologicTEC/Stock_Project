@@ -1,0 +1,160 @@
+{
+  "what": "faults planted one at a time, in memory, in WS-18's features, and what its own tests said of each; no lab table is opened and no return is read",
+  "tests": [
+    "tests/research/ws_18/test_the_two.py",
+    "tests/research/ws_18/test_combined.py"
+  ],
+  "with_no_fault": {
+    "failed": 0,
+    "passed": 42,
+    "tests_that_failed": [],
+    "read": true
+  },
+  "faults": 15,
+  "faults_no_test_failed_on": [],
+  "each": {
+    "the newest market cap up to the day, where the day has none": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_the_market_cap_is_the_labs_own_of_the_scoring_day_and_a_name_with_none_is_blank"
+      ],
+      "read": true
+    },
+    "the first market cap in the table, not the day's": {
+      "failed": 34,
+      "passed": 8,
+      "tests_that_failed": [
+        "test_a_figure_is_as_first_filed",
+        "test_a_figure_is_read_as_soon_as_it_is_public_and_the_newest_is_taken",
+        "test_a_figure_the_lab_blanks_for_two_bases_is_not_filled_by_the_second_tag_or_an_older_period",
+        "test_a_filed_zero_is_zero",
+        "test_a_negative_cash_flow_is_kept_and_ranks_lowest",
+        "test_a_report_of_part_of_a_year_alone_is_no_twelve_months",
+        "test_equal_companies_and_one_of_another_size_with_the_same_proportions_have_the_same_value_to_the_last_digit",
+        "test_equal_companies_share_a_place",
+        "test_no_line_filed_is_blank_and_never_zero_even_where_the_lab_says_it_may_be",
+        "test_no_period_that_ended_over_200_days_before_the_scoring_day",
+        "test_nothing_is_trimmed_logged_or_made_relative_to_other_names",
+        "test_nothing_stands_in_for_a_cash_flow_that_was_not_filed",
+        "test_research_spending_below_zero_is_blank_and_the_second_tag_does_not_fill_it",
+        "test_the_market_cap_is_the_labs_own_of_the_scoring_day_and_a_name_with_none_is_blank",
+        "test_the_second_tag_is_used_only_where_the_first_has_no_figure_in_date_even_if_it_is_newer",
+        "test_the_value_is_the_twelve_months_over_the_market_cap",
+        "test_the_values_are_a_series_of_numbers_for_every_name",
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    },
+    "the newest SIC code up to the day, where the day has none": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    },
+    "a name with no SIC code has no value": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    },
+    "a blank is read as zero where the lab says it may be": {
+      "failed": 4,
+      "passed": 38,
+      "tests_that_failed": [
+        "test_a_bank_has_a_value_only_from_research_spending_and_a_property_trust_none",
+        "test_an_entry_with_fewer_than_20_names_is_blank_for_all_and_is_still_counted",
+        "test_no_line_filed_is_blank_and_never_zero_even_where_the_lab_says_it_may_be",
+        "test_the_average_of_the_two_ranks_and_half_of_the_one_where_there_is_one"
+      ],
+      "read": true
+    },
+    "a blank, or a figure the lab blanks, is filled by the second tag": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_a_figure_the_lab_blanks_for_two_bases_is_not_filled_by_the_second_tag_or_an_older_period"
+      ],
+      "read": true
+    },
+    "a figure 201 days old is used": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_no_period_that_ended_over_200_days_before_the_scoring_day"
+      ],
+      "read": true
+    },
+    "research spending below zero is kept": {
+      "failed": 1,
+      "passed": 41,
+      "tests_that_failed": [
+        "test_research_spending_below_zero_is_blank_and_the_second_tag_does_not_fill_it"
+      ],
+      "read": true
+    },
+    "a filed zero of research spending is blank": {
+      "failed": 1,
+      "passed": 41,
+      "tests_that_failed": [
+        "test_a_filed_zero_is_zero"
+      ],
+      "read": true
+    },
+    "a negative cash flow is blank": {
+      "failed": 1,
+      "passed": 41,
+      "tests_that_failed": [
+        "test_a_negative_cash_flow_is_kept_and_ranks_lowest"
+      ],
+      "read": true
+    },
+    "SIC code 6999 has a cash flow value": {
+      "failed": 1,
+      "passed": 41,
+      "tests_that_failed": [
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    },
+    "SIC code 6000 has a cash flow value": {
+      "failed": 1,
+      "passed": 41,
+      "tests_that_failed": [
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    },
+    "only property trusts have no cash flow value": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_a_bank_has_a_value_only_from_research_spending_and_a_property_trust_none",
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    },
+    "property trusts have a research value": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_a_bank_has_a_value_only_from_research_spending_and_a_property_trust_none",
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    },
+    "banks and insurers have no research value": {
+      "failed": 2,
+      "passed": 40,
+      "tests_that_failed": [
+        "test_a_bank_has_a_value_only_from_research_spending_and_a_property_trust_none",
+        "test_who_has_no_value_by_the_code_of_the_scoring_day_and_a_name_with_no_code_is_kept"
+      ],
+      "read": true
+    }
+  }
+}

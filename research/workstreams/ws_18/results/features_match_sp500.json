@@ -1,0 +1,55 @@
+{
+  "what_it_is": "WS-18's features beside the values measured before registration, by the rule in features_match.py; no return is read",
+  "index": "sp500",
+  "commit": "86938b86d6ed8d6edd78707c94c13a3584ee1040",
+  "tables": {
+    "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+    "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+    "market_caps": "7c14a143569fce316b1cfe377898f90b785df8072ab1958471846e4b72bb0652",
+    "sic_codes": "7c14a143569fce316b1cfe377898f90b785df8072ab1958471846e4b72bb0652"
+  },
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "member_months": 50953,
+  "measured_at": "6b0fa5a",
+  "changed_since_the_measure": [],
+  "parts_of_the_measure_not_given_back": [],
+  "the_values_beside_them_are_those_measured": true,
+  "months_made_from_the_whole_tables_too": [
+    "2016-01",
+    "2018-03",
+    "2020-05",
+    "2022-07"
+  ],
+  "every_value_is_the_same": true,
+  "each": {
+    "WS18-RDM": {
+      "rows": 50953,
+      "with_a_value_in_both": 15375,
+      "blank_in_both": 35578,
+      "that_differ": 0,
+      "infinite": 0,
+      "the_same": true
+    },
+    "WS18-OCFP": {
+      "rows": 50953,
+      "with_a_value_in_both": 37178,
+      "blank_in_both": 13775,
+      "that_differ": 0,
+      "infinite": 0,
+      "the_same": true
+    },
+    "WS18-ALL": {
+      "rows": 50953,
+      "with_a_value_in_both": 37703,
+      "blank_in_both": 13250,
+      "that_differ": 0,
+      "infinite": 0,
+      "the_same": true
+    }
+  },
+  "that_differ": []
+}
