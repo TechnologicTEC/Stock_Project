@@ -95,6 +95,8 @@ These are the first things Phase 0 must confirm or rule out. Several of them cou
 | 5 | Rebuild the bot strategies on validated signals | Bots session | Strategy rules and tournament criteria pre-registered; backtested; then deployed to the existing paper accounts |
 | 6 | Platform cleanup and performance | Platform session (can run alongside Phase 2) | Every removal approved by Delta; tests green; measured speedups |
 
+**Where the phases stand (added 30 Dec 2026).** Phases 0 and 1 passed their gates. Phase 2 ran three workstreams, WS-06, WS-02 and WS-18, and is closed with the search (ruling F3). Phase 3 ended with the closing report, `research/reports/03-closing.md`: nothing was promoted, so it has no factor set and no model to approve (ruling L9). Phases 4, 5 and 6 have not started, and there is no new score for Phase 4 to put in.
+
 ### Phase 0: Audit and baseline autopsy
 
 Deliver `research/reports/00-audit.md` containing:
@@ -340,6 +342,7 @@ All workstreams carry equal weight; none is a priority over another. Hypothesis 
 - Secondary offerings, where data allows.
 
 ### WS-14: Combining signals (Phase 3, after the others report)
+- Not made (added 30 Dec 2026, ruling L9): no signal was promoted, so there is nothing to combine. `research/reports/03-closing.md`, Section 2.
 - Compare: equal-weighted z-score composite of promoted factors; IC-weighted; ridge regression; a gradient-boosted ranker (for example LightGBM) with purged, embargoed walk-forward cross-validation (López de Prado).
 - The simple equal-weighted composite, and valuation alone, are the baselines every fancier model must beat out of sample by a margin worth its complexity.
 - Consider separate weights for U1 and U2 only if WS results support it with a pre-registered reason.
@@ -536,6 +539,8 @@ Delta had three market-data connectors and GitHub connected when this was writte
 5. Run the lockbox once. Report everything, good or bad.
 6. Write `research/reports/03-synthesis.md`: final factor set, model, calibrated score mapping, expected performance with uncertainty, what was rejected and why, and a plain-English section the app's "methodology" page can use.
 7. Delta approves before Phase 4. The monthly validation is then pointed at the new score, and its live-forward record starts from that date.
+
+**How it ended (added 30 Dec 2026, by ruling L9).** Step 1 was made: 65 tests counted, and nothing passes the false-discovery step. Nothing is promoted, so steps 2 to 5 have nothing to work on and are not made: no shortlist, no model comparison (WS-14), no freeze and no lockbox run. The lockbox stays closed and unread for a later search. In place of step 6's report stands the closing report, `research/reports/03-closing.md`. The site's score is not changed on this evidence.
 
 ---
 
@@ -745,3 +750,5 @@ line counts.
 - Bots that are simple, backtested portfolio rules on that score, benchmarked against SPY on paper, with honest live tracking.
 - A smaller codebase: unused features removed with Delta's approval, one shared factor package, faster pages, tests green, still on free tiers.
 - A methodology write-up that tells users plainly what the platform can and can't do.
+
+**Where each point stands (added 30 Dec 2026)**: `research/reports/03-closing.md`, Section 12. The Factor Lab is met. The findings reports are met for the three workstreams that ran, and no longer asked for the rest, since the search is closed (ruling F3). The other four are not met.

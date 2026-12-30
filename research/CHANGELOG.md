@@ -10914,3 +10914,20 @@ Written from 8:53pm NZ, from the clock. **The rulings** (project decisions, 30 D
 
 > L8. In the false-discovery step, each of WS-00's 41 tests takes the p its record gives, if it has an S&P 500 headline rank IC at one month with a t: the larger of its Student's p and its noise share, where a noise share was recorded. Any other has a p of 1, as Section 6.4 says of a headline with no t, and is not left out. Beside it the step is made once more with all 41 at a p of 0, the most they could do for the others. If the two readings give another answer for any entry of WS-06, WS-02 or WS-18, the work stops.
 > L9. If nothing passes the step and nothing is promoted, Phase 3 ends with this report. No shortlist, no model comparison (WS-14) and no freeze is made, and the lockbox stays closed and unread for a later search. The site's score is not changed on this evidence.
+
+## 2026-12-30 (night: THE CLOSING REPORT IS WRITTEN, and Phase 3 ends with it; stopped for its check)
+
+Written from 9:24pm NZ, from the clock. The figures and the hook's times are in the log's entry of the same night.
+
+| What changed | Where | Why |
+|---|---|---|
+| The false-discovery step has a rule, a table of what stands for each of WS-00's 41 tests, and one result: nothing passes, in either reading | `research/workstreams/phase_3/false_discovery.py`, `ws00_tests.csv`, `results/false_discovery.json` | Rulings F20, L6 and L8 |
+| The watchlist has a rule and one result: WS02-NOA and WS18-RDM by ruling L5 as L7 reads it, none by the other reading | `phase_3/watchlist.py`, `results/watchlist.json` | Rulings L5 and L7 |
+| The closing report | `research/reports/03-closing.md`, made from `phase_3/closing_words.md` by `closing_report.py` | Rulings F3, L6 and L9 |
+| WS-18 is a closed workstream for the hook, with what its tests read of others. A path that names a workstream can now be listed by itself, since they read one note each of WS-01's and WS-07's | `research/lab/hook_set.py`, `CLOSED`, `READS_TOO` and `can_be_read_by` | Its findings report is on `main` since pull request 19 |
+| The hand-over holds what a later session needs. Its old opening and fifteen sections are in the archive, word for word | `HANDOFF.md`, `archive/closing-handoff.md`, `phase_3/hand_over_archive.py` | The search is closed, so most of it was for sessions that do not start |
+| Four sections say how the program ended and point to the report | `PROGRAM.md`, Sections 5, 7 (WS-14), 10 and 12 | Ruling L9. Section 6 is frozen and is not touched; a test holds it to its hash |
+
+**How ruling L8's "headline" is read**: what a test was registered to measure is itself a mean rank IC. A difference between two is not one, nor is what is left of one after other factors. The second reading covers every other way of reading it.
+
+**Not changed**: any verdict, figure, registered word, result file, registry entry, findings report, review, table, bar or word of the site.
