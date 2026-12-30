@@ -1,0 +1,1337 @@
+{
+  "what_it_is": "\nTHE WATCHLIST'S ONE RULE, ruling L5 as ruling L7 reads it (word for word in research/LOG.md, 28 and 30 Dec 2026). Applied\nonce, to the 24 entries of WS-06, WS-02 and WS-18 together, read from their recorded reports. This text is how the\nruling is carried out, committed before the script is run.\n\nTHE RULING'S CONDITIONS, all of them, for an entry\n  not promoted          It has not both cleared its tier's two bars and passed the false-discovery step\n                        (false_discovery.py's result, \"as_recorded\"). One that had done both would be put to the\n                        owner under Section 6.4 first: the script stops.\n  discovery, validation, incremental row\n                        The mean rank IC at 21 trading days in the S&P 500's report is on the predicted side: times\n                        the registered sign it is above zero. Zero is not.\n  S&P 400 headline      The same of the S&P 400's headline alone (ruling L7).\n  S&P 500 t at or above its line\n                        The headline's t, times the registered sign, is at or above the one-sided 5% value of\n                        Student's t at the entry's own months less one.\n\nTHE OTHER READING, beside it, by ruling L7: discovery, validation and the incremental row of the S&P 400 on the predicted\nside as well. An entry that is on the list in one reading and not in the other is named.\n\nBESIDE IT, DECIDING NOTHING, by ruling L6: each entry whose range of t in the worst-case bound of 28 Dec 2026\n(phase_2/results/returns_d_bound.json, S&P 500) has its two ends on two sides of its line. WS-18 is not in that bound: it\nran on the tables made after it.\n\nWHAT WAS KNOWN WHEN. L5 was written on 28 Dec 2026, when the 21 results of WS-06 and WS-02 were known and those of\nWS-18 were not. L7, on what \"in the S&P 400\" means, was settled on 30 Dec 2026, when every result was known. So was this\ntext.\n\nWHAT BEING ON THE LIST GIVES. L5: \"Being on it gives no second run, no place in the score, the site or a bot, and no\nclaim. It names what to look at first if the search opens again.\"\n\nNO ENTRY IS RUN AND NO RETURN IS READ. The script refuses to run while this text or a file it reads has an uncommitted\nchange, and it writes its result once.\n\n    (from the working copy's top) python -m research.workstreams.phase_3.watchlist\n",
+  "commit": "6bd1079132ebeff0c19aca6dee452313bb695e58",
+  "entries": {
+    "WS06-REV1M": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.022160896209789102,
+          "holds": true
+        },
+        "validation": {
+          "figure": -5.158247406186397e-05,
+          "holds": false
+        },
+        "incremental row": {
+          "figure": 0.0076933084792410395,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.005155080691520866,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.8519721281851927,
+          "line": 1.6605512170657333,
+          "months": 99.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.012879844517810128,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.011789562540339447,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.002324603627421496,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-LOWVOL": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.00524320168181655,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.045493050462445624,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.00661471641418376,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.013212036373987096,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.4512835363297976,
+          "line": 1.6625573494128771,
+          "months": 88.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.0003225854224487938,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": 0.03809827645130469,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.0156542081519944,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-SEASON": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.038971138060496055,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.016427983238207003,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.01922830744220032,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": -0.027512945288722442,
+          "holds": false
+        },
+        "S&P 500 t at or above its line": {
+          "figure": -1.2118770204575653,
+          "line": 1.6625573494128771,
+          "months": 88.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.046675250856728724,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": 0.00772097140083747,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.03707923119529403,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-HIGH52": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.001996935800678118,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.02170452295497162,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.013861089024313756,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.008622973162531853,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.345541920357006,
+          "line": 1.6625573494128771,
+          "months": 88.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.0032394316534883347,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": 0.01852174303399896,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.009987906729924655,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-REVIND": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.019128087463715908,
+          "holds": true
+        },
+        "validation": {
+          "figure": -0.003041845346831627,
+          "holds": false
+        },
+        "incremental row": {
+          "figure": 0.006838816820571202,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 4.951562582388063e-05,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.9204514409269793,
+          "line": 1.6605512170657333,
+          "months": 99.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.0022114306113225225,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.004692749503657012,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.0011010085530314606,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-INDMOM": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.017557852234287904,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.013909578652117296,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.016715279573606318,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.003615767830672093,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.946415680615549,
+          "line": 1.6614036736648987,
+          "months": 94.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.002177559422495134,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": 0.00653857846664463,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.00653923102393836,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-GOLDEN": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.0050506435763211675,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.001320384557217701,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.011224445264645312,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": -0.001978390657503179,
+          "holds": false
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.16454377230668604,
+          "line": 1.6619610840301615,
+          "months": 91.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.004693115387321157,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.014890983002324477,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.009306631476949748,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-RSI": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.020440152539994306,
+          "holds": true
+        },
+        "validation": {
+          "figure": -0.004686458407406019,
+          "holds": false
+        },
+        "incremental row": {
+          "figure": 0.008632269846568454,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.0019648931187002117,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.741870683236875,
+          "line": 1.6610518172772408,
+          "months": 96.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.00860078422902498,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.011949072112625912,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.0002943563051641341,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-MACD": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.005385794982817776,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.00019206677697590355,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.004695581689175161,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": 0.004270245974413733,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.22057205974344155,
+          "line": 1.6610518172772408,
+          "months": 96.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.012300242783405897,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.012566844108956934,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.0012708555008470602,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-BOLL": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.02480384136526351,
+          "holds": true
+        },
+        "validation": {
+          "figure": -0.008386323062165548,
+          "holds": false
+        },
+        "incremental row": {
+          "figure": 0.011084181732331578,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.004551937587412018,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.9780222754652207,
+          "line": 1.6605512170657333,
+          "months": 99.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.011016725394128702,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.009628887278934262,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.0014853523526465833,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-LOWIVOL": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.0003952170701384083,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.04031846110941509,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.018705365443141348,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.016844734664600697,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.7135596705289335,
+          "line": 1.6603911560169906,
+          "months": 100.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.00834406253146146,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": 0.03576558554158802,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.021776358131857233,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-STEADY": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.002543681375325202,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.01068444740947029,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.006025482066888718,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.006267546445005062,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.26634509029126646,
+          "line": 1.6625573494128771,
+          "months": 88.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.0033236272592011193,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": 0.02390293035273901,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.015185731434202536,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS06-RESMOM": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.03461663180510122,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.019662047890633142,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.005604771179992009,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": 0.009565750450718434,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": -0.32382158145334394,
+          "line": 1.6694022217068127,
+          "months": 64.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.008547435493377558,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": 0.010649763147242598,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.004282740625849506,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-GPA": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.006333455491389698,
+          "holds": true
+        },
+        "validation": {
+          "figure": -0.020713478583997115,
+          "holds": false
+        },
+        "incremental row": {
+          "figure": -0.01483185090410515,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": -0.008290138898299855,
+          "holds": false
+        },
+        "S&P 500 t at or above its line": {
+          "figure": -0.1421262785066099,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.01288764739856272,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": 0.0020913319087453317,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.005784805736010262,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-NOA": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.019458386767389077,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.0023206815168659877,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.003990193439496175,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.003951237238850741,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 1.8338989414767797,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": true
+        }
+      },
+      "on_the_list": true,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.012397641744033322,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.015121289063174436,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.004318697260497581,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-INVCH": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.004575670710350353,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.015827646550848794,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.001847756219777885,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": 0.004866884311120714,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.14836870678852002,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.0033541688433485206,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": 0.008282693431896644,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.006810200349518575,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-PACC": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.007292186358908183,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.0018490663253454638,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.006962762756016467,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": -0.0031310533150823395,
+          "holds": false
+        },
+        "S&P 500 t at or above its line": {
+          "figure": -0.4158998707649509,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.006608130989901189,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": -0.025122759810206438,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.005054105192099378,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-ACCR": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.020649385318131076,
+          "holds": false
+        },
+        "validation": {
+          "figure": -0.002397429830893301,
+          "holds": false
+        },
+        "incremental row": {
+          "figure": -0.018108363938007754,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": -0.005280487197872448,
+          "holds": false
+        },
+        "S&P 500 t at or above its line": {
+          "figure": -1.4260456322673145,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.00793762715530167,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": 0.0007195062543870855,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.017389368430070853,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-CFOA": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.02165676783034378,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.009088793015572784,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.012678720944250274,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.008676506712456566,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 1.4371014856844757,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.0033083472490348068,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": 0.02079815711373151,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": 0.012446696249250497,
+          "holds": true
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-DGPA": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.01791196126384326,
+          "holds": false
+        },
+        "validation": {
+          "figure": -0.0039562791280103,
+          "holds": false
+        },
+        "incremental row": {
+          "figure": -0.021220606394055794,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": -0.023022993384740672,
+          "holds": false
+        },
+        "S&P 500 t at or above its line": {
+          "figure": -1.2339603072559782,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.030893507184802355,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": -0.0052508654491175075,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.02095566810735293,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS02-ALL": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.004731839949673722,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.002827846153323861,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.0095612228587804,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": -0.006423240043418391,
+          "holds": false
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.5109734199766601,
+          "line": 1.660234326085339,
+          "months": 101.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.008070380978110895,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": -0.002703889545725648,
+          "holds": false
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.00965386781448248,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS18-RDM": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": 0.03966946223714443,
+          "holds": true
+        },
+        "validation": {
+          "figure": 0.017854584020870694,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": 0.01896814382865969,
+          "holds": true
+        },
+        "S&P 400 headline": {
+          "figure": 0.004228231756496685,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 2.1899427587543667,
+          "line": 1.6603911560169906,
+          "months": 100.0,
+          "holds": true
+        }
+      },
+      "on_the_list": true,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": 0.0010251071043700067,
+          "holds": true
+        },
+        "S&P 400 validation": {
+          "figure": 0.01135776727252058,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.00031916774178117476,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS18-OCFP": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.017667606481662664,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.04024202097293988,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.013412544023001518,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": 0.0035721307050050905,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.015249610697876084,
+          "line": 1.6603911560169906,
+          "months": 100.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.01719965361899593,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": 0.04980610226487834,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.011503394149421808,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    },
+    "WS18-ALL": {
+      "conditions": {
+        "not promoted": {
+          "clears_both_bars": false,
+          "passes_the_false_discovery_step": false,
+          "holds": true
+        },
+        "discovery": {
+          "figure": -0.0035611373181431644,
+          "holds": false
+        },
+        "validation": {
+          "figure": 0.03463436683439425,
+          "holds": true
+        },
+        "incremental row": {
+          "figure": -0.004057343297617679,
+          "holds": false
+        },
+        "S&P 400 headline": {
+          "figure": 0.0024941847076842836,
+          "holds": true
+        },
+        "S&P 500 t at or above its line": {
+          "figure": 0.5080857128751135,
+          "line": 1.6603911560169906,
+          "months": 100.0,
+          "holds": false
+        }
+      },
+      "on_the_list": false,
+      "asked_by_the_other_reading_too": {
+        "S&P 400 discovery": {
+          "figure": -0.014684706317159771,
+          "holds": false
+        },
+        "S&P 400 validation": {
+          "figure": 0.04073107118233719,
+          "holds": true
+        },
+        "S&P 400 incremental row": {
+          "figure": -0.012817556734639421,
+          "holds": false
+        }
+      },
+      "on_the_list_in_the_other_reading": false
+    }
+  },
+  "on_the_list": {
+    "ruling_l5_as_l7_reads_it": [
+      "WS02-NOA",
+      "WS18-RDM"
+    ],
+    "the_other_reading": []
+  },
+  "changed_by_the_choice": [
+    "WS02-NOA",
+    "WS18-RDM"
+  ],
+  "ranges_in_the_bound": {
+    "WS06-REV1M": {
+      "t_lowest": 0.4349205297273055,
+      "t_highest": 1.3370913047828865,
+      "line": 1.6605512170657333,
+      "crosses": false
+    },
+    "WS06-LOWVOL": {
+      "t_lowest": -0.7763639555798618,
+      "t_highest": 1.8400438134623283,
+      "line": 1.6625573494128771,
+      "crosses": true
+    },
+    "WS06-SEASON": {
+      "t_lowest": -4.2760734568668886,
+      "t_highest": 0.9827191227414277,
+      "line": 1.6625573494128771,
+      "crosses": false
+    },
+    "WS06-HIGH52": {
+      "t_lowest": -1.0229027898197367,
+      "t_highest": 1.8494145635860604,
+      "line": 1.6625573494128771,
+      "crosses": true
+    },
+    "WS06-REVIND": {
+      "t_lowest": null,
+      "t_highest": null,
+      "line": 1.6605512170657333,
+      "crosses": true
+    },
+    "WS06-INDMOM": {
+      "t_lowest": null,
+      "t_highest": null,
+      "line": 1.6614036736648987,
+      "crosses": true
+    },
+    "WS06-GOLDEN": {
+      "t_lowest": -1.2132156013795277,
+      "t_highest": 1.6063163786835515,
+      "line": 1.6619610840301615,
+      "crosses": false
+    },
+    "WS06-RSI": {
+      "t_lowest": -0.2526374629108855,
+      "t_highest": 1.9863310861645247,
+      "line": 1.6610518172772408,
+      "crosses": true
+    },
+    "WS06-MACD": {
+      "t_lowest": -0.8468488212425158,
+      "t_highest": 1.3612849693305873,
+      "line": 1.6610518172772408,
+      "crosses": false
+    },
+    "WS06-BOLL": {
+      "t_lowest": 0.46994209905070017,
+      "t_highest": 1.5882156471071225,
+      "line": 1.6605512170657333,
+      "crosses": false
+    },
+    "WS06-LOWIVOL": {
+      "t_lowest": 0.2947960403623921,
+      "t_highest": 1.2028915996608593,
+      "line": 1.6603911560169906,
+      "crosses": false
+    },
+    "WS06-STEADY": {
+      "t_lowest": -1.595613521735072,
+      "t_highest": 2.268745791747708,
+      "line": 1.6625573494128771,
+      "crosses": true
+    },
+    "WS06-RESMOM": {
+      "t_lowest": -5.847131456847321,
+      "t_highest": 4.746183612784619,
+      "line": 1.6694022217068127,
+      "crosses": true
+    },
+    "WS02-GPA": {
+      "t_lowest": -0.49749052829172485,
+      "t_highest": 0.18713734327363002,
+      "line": 1.660234326085339,
+      "crosses": false
+    },
+    "WS02-NOA": {
+      "t_lowest": 1.3021250622464924,
+      "t_highest": 2.4925091901297085,
+      "line": 1.660234326085339,
+      "crosses": true
+    },
+    "WS02-INVCH": {
+      "t_lowest": -0.1467988839797777,
+      "t_highest": 0.4679124418377069,
+      "line": 1.660234326085339,
+      "crosses": false
+    },
+    "WS02-PACC": {
+      "t_lowest": -0.65144238962754,
+      "t_highest": -0.20489592851695398,
+      "line": 1.660234326085339,
+      "crosses": false
+    },
+    "WS02-ACCR": {
+      "t_lowest": -2.6441333822970527,
+      "t_highest": -0.5894566895135682,
+      "line": 1.660234326085339,
+      "crosses": false
+    },
+    "WS02-CFOA": {
+      "t_lowest": 1.212903596165309,
+      "t_highest": 1.6830829973843424,
+      "line": 1.660234326085339,
+      "crosses": true
+    },
+    "WS02-DGPA": {
+      "t_lowest": -1.8754801489001578,
+      "t_highest": -0.7236886320642959,
+      "line": 1.660234326085339,
+      "crosses": false
+    },
+    "WS02-ALL": {
+      "t_lowest": 0.16466245592195283,
+      "t_highest": 0.9266674822050918,
+      "line": 1.660234326085339,
+      "crosses": false
+    }
+  },
+  "ranges_that_cross_the_line": [
+    "WS06-LOWVOL",
+    "WS06-HIGH52",
+    "WS06-REVIND",
+    "WS06-INDMOM",
+    "WS06-RSI",
+    "WS06-STEADY",
+    "WS06-RESMOM",
+    "WS02-NOA",
+    "WS02-CFOA"
+  ],
+  "read": {
+    "research/workstreams/phase_3/watchlist.py": "d3c55008e42611ba732e60269d1018c17fb0df56ff06b14425cfccd4572ff411",
+    "research/workstreams/phase_3/results/false_discovery.json": "1b54fa2d55f77ae08f2b4843e9670708be82ef1cfb3f86cf92f2df0c439a4464",
+    "research/workstreams/phase_2/results/returns_d_bound.json": "5d7a4987fe4cf1c7ad24fd65fe6b0899a1797003f39b02d7f892bc7367a077ca",
+    "research/workstreams/ws_06/results/WS06-REV1M_sp500.json": "7db8e45d442795c6c7eb456019d957ebd5f6adec3f1bd0080943ee22dacf2d80",
+    "research/workstreams/ws_06/results/WS06-REV1M_sp400.json": "2fcbf9d6363be34195d75ece9e6bcd2d1d557298278ce6ab2a9fbb4ee1c47a58",
+    "research/workstreams/ws_06/results/WS06-LOWVOL_sp500.json": "3e0d5a2ea6d2e9bfe4eb438933546e1f9c91942876728e742000ad9342d55e2e",
+    "research/workstreams/ws_06/results/WS06-LOWVOL_sp400.json": "cf0f5f6269ccd8ba94ea31c5e113c915f2da8361cf5d8f391c569a7119bda14c",
+    "research/workstreams/ws_06/results/WS06-SEASON_sp500.json": "13c7c18ebb79d9d07a1b7642ff64501699e9de8e896b576bfa8a7a2b84e1b0a8",
+    "research/workstreams/ws_06/results/WS06-SEASON_sp400.json": "afb383f14bea3469d3e0ca016c2cffe5a79d207ab9985e5a3f83d1a0c90af2dc",
+    "research/workstreams/ws_06/results/WS06-HIGH52_sp500.json": "3c3246bf3f4581e6c37bc7f02ac6162aea8026b2199788ae520613c984661f1d",
+    "research/workstreams/ws_06/results/WS06-HIGH52_sp400.json": "0b7e9825eb7e64c2a3490439846718a4fe0a9b3cafdbce9c03aca58d7430226e",
+    "research/workstreams/ws_06/results/WS06-REVIND_sp500.json": "b9fdb462a75a160cef518e040c159b21077ab5705f0bfcfbe2c6350d63494920",
+    "research/workstreams/ws_06/results/WS06-REVIND_sp400.json": "83480977794c3bb142b37ef0bf5a4a2b8191d52e046253a8b5cb58d7275a8856",
+    "research/workstreams/ws_06/results/WS06-INDMOM_sp500.json": "78e09d28bfda211ef064802dcea30ba9d1918871449ccd12c5927468ca597b86",
+    "research/workstreams/ws_06/results/WS06-INDMOM_sp400.json": "4579cbe586e842a0a100cfa3af92fdaf980dbea3b4e65c38d370a7af89ee417c",
+    "research/workstreams/ws_06/results/WS06-GOLDEN_sp500.json": "a03c28eb426c53eac2583e898a93cb70872bf47594f24dc275974a2120636d0b",
+    "research/workstreams/ws_06/results/WS06-GOLDEN_sp400.json": "56c5c3d0410caf85653dbd9a7723343519b3cb0d1f3c84400a15943b42d769eb",
+    "research/workstreams/ws_06/results/WS06-RSI_sp500.json": "3ab7b6c4093404caf452883c7313ef51e5f1bf36d15ec1ed8da90767a0d71b9f",
+    "research/workstreams/ws_06/results/WS06-RSI_sp400.json": "cfcd918ca14a9d1afe5951170d28fb1deb8564b7bf7f43e4037ff73e89379d39",
+    "research/workstreams/ws_06/results/WS06-MACD_sp500.json": "a16d87abdf612a68b8e071dd26d4d55e7cab79c9c667a3863766b5329ddb43a2",
+    "research/workstreams/ws_06/results/WS06-MACD_sp400.json": "059c206d5a53c45e9c4cb85128002d9e40e88d54487b9d5438162da63a4b8c21",
+    "research/workstreams/ws_06/results/WS06-BOLL_sp500.json": "27e16e90417390f86209fc5f320cecba7b19dcff157c05665e2866b4ef2e65b5",
+    "research/workstreams/ws_06/results/WS06-BOLL_sp400.json": "e7772255134a3efed68ea522198faa460c6b3a34cca909c1a40ed1304f325cdd",
+    "research/workstreams/ws_06/results/WS06-LOWIVOL_sp500.json": "f6c15521948f9814071afea1c594632e39244750e5a698812972b3707ffd2657",
+    "research/workstreams/ws_06/results/WS06-LOWIVOL_sp400.json": "b79557dfed4e6767a5fdd165075b1c9566e54fa79aad2be9004d141f72a4f5bc",
+    "research/workstreams/ws_06/results/WS06-STEADY_sp500.json": "5ae04a45a8db9fc9bd1fe253dae59604745168b26d627a4fd8438663aa6a82c5",
+    "research/workstreams/ws_06/results/WS06-STEADY_sp400.json": "41d1481e66cdbd6b10a947de37daf191988dd6e6f29a078c90c86a8691e10780",
+    "research/workstreams/ws_06/results/WS06-RESMOM_sp500.json": "7edcd5ec49ad97890429de47ceba2ace58ecf5486ca3f4bec76bd96fa258ec80",
+    "research/workstreams/ws_06/results/WS06-RESMOM_sp400.json": "566922895d58ca9bb09fc607536be0057ca8a393fd5ede3a9538926a2dbe7d28",
+    "research/workstreams/ws_02/results/WS02-GPA_sp500.json": "59a3fbec22603ab4f65ce8b96190c5580b9c4c5451c7569cb9f4de04052da28f",
+    "research/workstreams/ws_02/results/WS02-GPA_sp400.json": "8eb4dc187646428752d47e76f0dde836b391ad90408f78b08e89751d1d38eb99",
+    "research/workstreams/ws_02/results/WS02-NOA_sp500.json": "867ec22ee360b4b1d29fae4c7b2c560b0946cf0d1ace5272f3778819225501f2",
+    "research/workstreams/ws_02/results/WS02-NOA_sp400.json": "33566fa3dda6d2723595d697bc93684520732f9fa8aee0c28f212d96be66801a",
+    "research/workstreams/ws_02/results/WS02-INVCH_sp500.json": "d80f147a0dcf3d6e9663f195c30e6dcf284c5e19d3f3e57cb34ec60a40c13150",
+    "research/workstreams/ws_02/results/WS02-INVCH_sp400.json": "561649593e651d6d22dde6cfa32a1d2b42f5ef9c459585de834dc37d06c37094",
+    "research/workstreams/ws_02/results/WS02-PACC_sp500.json": "bc30037f6360bcda26400c5a3aa3d7bef89774950831286f19ed6f10088a9fd7",
+    "research/workstreams/ws_02/results/WS02-PACC_sp400.json": "a67a33c35018611990f53975338a79c2debc521fe639921007e1d8b253feff92",
+    "research/workstreams/ws_02/results/WS02-ACCR_sp500.json": "728e3fd0f91f50bdcc80aecbe9362b2fafba4a9a22f7bed4034c3fe47bbf3e73",
+    "research/workstreams/ws_02/results/WS02-ACCR_sp400.json": "165eaecb23c70128a60be641b751b1d3cd47510076391cec5b1dee6813e4d2c5",
+    "research/workstreams/ws_02/results/WS02-CFOA_sp500.json": "ca863212efd3c5ad60f1f2aec5455b7a570d91286c2c9c9af352e53f52d507f7",
+    "research/workstreams/ws_02/results/WS02-CFOA_sp400.json": "0e0afa64bcfa83ead9f2a413cf6ed266d1479887de9f83aa0ca0bda7c0413468",
+    "research/workstreams/ws_02/results/WS02-DGPA_sp500.json": "d264fe4bc53fada3b2ccc25b6a9607077fd67bd4f6e7b42ca1bc61b0ce10c031",
+    "research/workstreams/ws_02/results/WS02-DGPA_sp400.json": "36694ff5e291ac12dc503acae886e62a43c2d0f2906a64804305ef67a3bf1cce",
+    "research/workstreams/ws_02/results/WS02-ALL_sp500.json": "c1276d55450695f43d413d4723550cbe7f1de8daa649026b31142f7edf7405f3",
+    "research/workstreams/ws_02/results/WS02-ALL_sp400.json": "0bd434a4a40554fab83439fec3216d11dc4dda6487433d4c1cffb7a51b85d726",
+    "research/workstreams/ws_18/results/WS18-RDM_sp500.json": "01b1c494e7f0a39f9d20a664c869434ffc53c169a263c8f6469f133d664ea073",
+    "research/workstreams/ws_18/results/WS18-RDM_sp400.json": "22578a8f6e94841c9cce65e742aa3b6e706b81708afa72a058547ada29ef9290",
+    "research/workstreams/ws_18/results/WS18-OCFP_sp500.json": "2ac901940f3d0205bb6b15dd5f855b5fed0eeb1d885291637fe8bfd3a5adabdb",
+    "research/workstreams/ws_18/results/WS18-OCFP_sp400.json": "6bdd4cc466a93541652639511e8d0b1098b1c37e5e0130a701e95e13696a1088",
+    "research/workstreams/ws_18/results/WS18-ALL_sp500.json": "997a89af91c8fcfe642c799fe0e0512fdf61788e8befd56c01b2be1ea7cfdd8c",
+    "research/workstreams/ws_18/results/WS18-ALL_sp400.json": "e1c402b83da5b903cbd64594f3ebfbd8255e2333b2f215c774fef4ddf05d088d"
+  }
+}
