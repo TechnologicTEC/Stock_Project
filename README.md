@@ -106,10 +106,9 @@ Validation page shows it under a note that says so. Its bar is Student's t at ab
 nothing, and the projection's lean is switched off in the code, whatever a run
 shows.
 
-**Mid caps are no different.** On the companies really in each index, the gap
-between the S&P 500 and the S&P 400 is +0.001 (2021 to 2026). The trading bots have merged the
-S&P 400 into their ranking since November 2026. The bots' returns cannot say
-whether the score works.
+**Mid caps give the same answer.** The score is not shown to predict returns in the
+S&P 400 either. The trading bots have merged the S&P 400 into their ranking since
+November 2026. The bots' returns cannot say whether the score works.
 
 Two findings that changed the roadmap:
 

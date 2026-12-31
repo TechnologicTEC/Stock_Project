@@ -117,6 +117,16 @@ def test_no_page_has_its_own_copy():
             assert own not in text, f"{path.name}: {own}"
 
 
+def test_the_readme_gives_the_same_figures_as_the_pages_and_no_other_gap():
+    """It gave the first audit's gap between the indexes, +0.001, under a table whose own gap is +0.0070."""
+    readme = (REPO / "README.md").read_text(encoding="utf-8")
+    for index, label in _words().LABELS.items():
+        assert f"| {label} | {' | '.join(FIGURES[index])} |" in readme
+    assert "+0.001" not in readme
+    assert ("Mid caps give the same answer. The score is not shown to predict returns in the S&P 400 either. "
+            "The trading bots have merged the S&P 400") in _flat(readme)
+
+
 def test_none_of_the_37_places_still_says_what_it_said():
     with open(RESEARCH / "reviews" / "closing_report" / "site_words.csv", encoding="utf-8", newline="") as handle:
         places = list(csv.DictReader(handle))
