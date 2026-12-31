@@ -1152,8 +1152,8 @@ def get_score_history(ticker: str) -> list[dict]:
 # screener_validation's universe result. Produced by a batch job
 # (scripts/screen_universe.py); the page only reads it.
 #
-# Honesty, carried in the payload so the UI can't quietly drop it: this ranking
-# is exactly what the cross-sectional IC measured (~+0.05). The top of the list
+# Honesty: the score has been tested, and it is not shown to predict returns. The
+# pages say so beside this ranking (app/_score_words.py). The top of the list
 # is where the screener is *most positive right now*, NOT a prediction those
 # names will outperform. Two of the six factors (sentiment, analyst) are live-only
 # and were never validated historically, so they ride on top of a 4-factor core.

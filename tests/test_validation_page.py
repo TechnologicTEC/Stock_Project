@@ -181,9 +181,10 @@ def test_validation_page_handles_empty_result():
     assert any("Couldn't reconstruct any scored dates" in w.value for w in at.warning)
 
 
-def test_a_significant_score_with_no_significant_factor_is_no_reweighting_basis():
+def test_a_significant_stored_run_is_not_proof_and_no_reweighting_basis():
     """With the overall result past the bar, the "not a reweighting mandate"
-    warning stopped showing — while every factor still failed its own test."""
+    warning stopped showing. The stored run overstates the score, so clearing
+    its bar is said to be no proof."""
     from engine import screener_validation
 
     portfolio.add_holding("AAPL", 10, 150.0, date(2022, 1, 1))
@@ -191,11 +192,12 @@ def test_a_significant_score_with_no_significant_factor_is_no_reweighting_basis(
     at = AppTest.from_file(PAGE_PATH)
     at.run(timeout=30)
     assert not at.exception
-    assert any("no single factor does" in i.value for i in at.info)
+    assert any("Clearing this bar is not proof" in w.value for w in at.warning)
     assert not any("justify reweighting" in e.label for e in at.expander)
 
 
-def test_the_note_is_absent_when_a_factor_clears_the_bar():
+def test_the_not_proof_note_stays_when_a_factor_clears_the_bar_too():
+    """Until Dec 2026 nothing at all was said in this state."""
     from engine import screener_validation
 
     portfolio.add_holding("AAPL", 10, 150.0, date(2022, 1, 1))
@@ -204,7 +206,8 @@ def test_the_note_is_absent_when_a_factor_clears_the_bar():
     screener_validation.save_universe_result(_universe_result(factor_ic={"momentum": strong}))
     at = AppTest.from_file(PAGE_PATH)
     at.run(timeout=30)
-    assert not any("no single factor does" in i.value for i in at.info)
+    assert any("Clearing this bar is not proof" in w.value for w in at.warning)
+    assert any("A YES here is not proof" in c.value for c in at.caption)
 
 
 def test_a_factor_that_was_switched_off_reads_not_tested():

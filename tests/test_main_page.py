@@ -167,10 +167,10 @@ def test_from_the_switch_the_dashboard_shows_the_ranking_the_bots_trade(monkeypa
         assert md.index(first) < md.index("BIG" if first == "MID" else "Ranking, not a buy list")
 
 
-def test_beside_a_merged_ranking_the_confidence_panel_gives_the_sp400_result(monkeypatch):
-    """The panel's headline IC is the S&P 500's. Once mid caps fill the top of
-    the leaderboard beside it, the S&P 400's own (much weaker) result has to be
-    there too, or the panel vouches for rows it never measured."""
+def test_the_confidence_panel_gives_both_indexes_corrected_results(monkeypatch):
+    """Mid caps fill the top of the merged leaderboard beside it, so the S&P 400's
+    own result is always there too. Both come from the corrected tests, never
+    from a stored run (tests/test_score_words.py holds the panel's words)."""
     from engine import screener, screener_validation
     from engine.bot.strategies import screener_common
 
@@ -196,13 +196,12 @@ def test_beside_a_merged_ranking_the_confidence_panel_gives_the_sp400_result(mon
         assert not at.exception
         return " ".join(m.value for m in at.markdown)
 
-    # Before the switch: S&P 500 only, so no S&P 400 line.
-    monkeypatch.setattr(screener_common, "MERGE_FROM", datetime(2100, 1, 1).date())
-    assert "S&P 400 rows" not in render()
-
-    monkeypatch.setattr(screener_common, "MERGE_FROM", datetime(2000, 1, 1).date())
-    assert "have not been validated yet" in render()
+    for switch in (datetime(2100, 1, 1).date(), datetime(2000, 1, 1).date()):      # before the merge, and after
+        monkeypatch.setattr(screener_common, "MERGE_FROM", switch)
+        md = render()
+        assert "+0.0275 (t 1.81)" in md and "+0.0205 (t 1.51)" in md
+        assert "+0.051" not in md and "not been validated" not in md
 
     screener_validation.save_universe_result(result("sp400", 0.015, 0.72, False))
     md = render()
-    assert "+0.015" in md and "no measurable edge" in md
+    assert "+0.0205 (t 1.51)" in md and "+0.015" not in md

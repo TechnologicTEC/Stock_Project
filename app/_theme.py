@@ -15,7 +15,7 @@ Design language (see the signed-off mockup):
 - All *data* (tickers, prices, scores) is monospace with tabular figures; prose
   stays in the UI sans. That split is the terminal identity.
 - Uncertainty is rendered as FAINTNESS (dim, dashed), never a false-confidence
-  colour — the app's "faint tilt, not a prediction" personality, made visual.
+  colour — the app's "a ranking, not a prediction" personality, made visual.
 
 Call `apply()` once per page, right after st.set_page_config(). It injects the
 CSS and renders the top bar + sidebar nav. Cheap and idempotent; Streamlit reruns

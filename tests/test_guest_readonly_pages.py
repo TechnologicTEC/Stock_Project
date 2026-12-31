@@ -27,9 +27,7 @@ SCREENER, VALIDATION, BOT = "2_screener.py", "6_validation.py", "11_bot.py"
 
 BANNER = "Demo view: read-only. Running screens and validations is turned off for guests."
 NOT_ADVICE = "Research project, not investment advice"
-AUDIT_LINE = ("A research audit (Dec 2026) found this result overstated by survivorship bias and a market-cap "
-              "error. On corrected data the edge is smaller and not statistically significant. A corrected test "
-              "is being built.")
+AUDIT_LINE = "**The stored monthly run overstates the score, for two reasons.**"
 TURNED_AWAY = "isn't available on your account"
 
 
@@ -167,7 +165,7 @@ def test_an_owner_still_has_every_screener_control_and_no_demo_banner():
 # Validation
 # --------------------------------------------------------------------------
 
-def test_a_guest_sees_the_stored_index_result_under_the_audit_line(guest, no_outside_calls):
+def test_a_guest_sees_the_stored_index_result_under_the_note(guest, no_outside_calls):
     _store_validation(significant=False)
     at = _open(VALIDATION)
     assert not at.exception

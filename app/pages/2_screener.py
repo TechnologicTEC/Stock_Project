@@ -14,7 +14,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from app import _cache, _theme
+from app import _cache, _score_words, _theme
 from app._auth import count_action, demo_banner, gate
 from db.session import current_user_id, init_db
 from engine import portfolio, screener, screener_validation, universe, watchlist
@@ -37,8 +37,8 @@ read_only = demo_banner()
 # --------------------------------------------------------------------------
 # Leaderboards — a live screen of the S&P 500 (and, separately, the S&P 400), ranked. Produced by the
 # weekly batch job (scripts/screen_universe.py); this only reads it. The
-# honest framing is the whole point: this ranking is exactly what the
-# cross-sectional validation measured, so its measured IC sits right beside it.
+# honest framing is the whole point: the corrected tests' result, that the score
+# is not shown to predict returns, sits right beside the ranking.
 # --------------------------------------------------------------------------
 
 def _add_to_watchlist_button(column, ticker: str, watched: set[str], key: str) -> None:
@@ -66,8 +66,8 @@ def _bots_line(before: str, after: str) -> str:
     return after if _bots_trade_sp400() else before
 
 
-# Which leaderboards each view shows. The score's measured edge is on the S&P 500;
-# the bots trade both merged from screener_common.MERGE_FROM ("Both" is that merge).
+# Which leaderboards each view shows. The bots trade both merged from
+# screener_common.MERGE_FROM ("Both" is that merge).
 _LB_VIEWS = {"S&P 500": ("sp500",), "S&P 400": ("sp400",), "Both": ("sp500", "sp400")}
 
 
@@ -81,13 +81,6 @@ def _leaderboard_view(names: tuple[str, ...]) -> tuple[list[dict], list[tuple[st
     if len(names) == 1:
         return (list(parts[0][1].get("rows") or []) if parts else []), parts
     return screener.merge_leaderboards(parts), parts
-
-
-def _hit(overall: dict) -> str:
-    """The hit rate as a percentage, the way the Validation page and dashboard
-    show it — the stored value is a fraction (0.69)."""
-    hit = (overall or {}).get("hit_rate")
-    return f"{hit:.0%}" if hit is not None else "—"
 
 
 def _age_days(generated) -> int | None:
@@ -179,62 +172,27 @@ def _render_leaderboard() -> None:
                 icon="⚠️",
             )
 
-        # The measured track record of THIS ranking, pulled from the universe
-        # validation. Shown up front so "highest-scoring" can't be misread as
-        # "will go up".
-        uni = screener_validation.load_universe_result()
-        ic = (uni or {}).get("overall", {}).get("mean_ic") if uni else None
-        if ic is not None:
-            o = uni["overall"]
-            sig = "distinguishable from zero" if o.get("significant") else "**not** statistically distinguishable from zero"
-            st.warning(
-                f"**What this ranking is worth.** Across the S&P 500 this exact score has a cross-sectional "
-                f"information coefficient of **{ic:+.3f}** (t={o.get('t_stat')}, hit rate "
-                f"{_hit(o)}) — a *faint tilt*, {sig}. The top of the list is where the screener "
-                "is **most positive right now**, not a prediction these names will outperform. Not financial "
-                "advice.",
-                icon="📉",
-            )
-        else:
-            st.warning(
-                "**Not a buy list.** These are the names the screener rates highest right now — a ranking, "
-                "not a prediction. Run the S&P 500 validation to see how predictive this ordering has "
-                "actually been. Not financial advice.",
-                icon="📉",
-            )
+        # What the tests of the score found, shown up front so "highest-scoring"
+        # can't be misread as "will go up". The corrected tests' result, whatever
+        # monthly run is stored: that run carries two known errors.
+        first, second = _score_words.figures("sp500")
+        st.warning(
+            f"**Not a buy list.** {_score_words.TESTED} {_score_words.LUCK}: the S&P 500 gave {first}, then "
+            f"{second}, not statistically significant. {_score_words.COVERED} The top of the list is where the "
+            "screener is **most positive right now**, not a prediction these names will outperform. Not "
+            "financial advice.",
+            icon="📉",
+        )
         if any(n == "sp400" for n, _lb in parts):
-            mid = screener_validation.load_universe_result("sp400")
-            mid_o = (mid or {}).get("overall") or {}
-            if mid_o.get("mean_ic") is None:
-                st.warning(
-                    "**The S&P 400 rows have not been validated.** Every measurement of this score so "
-                    "far was made on S&P 500 companies. Whether it says anything about mid-sized "
-                    "companies hasn't been tested yet, so treat those rows as unproven" + _bots_line(
-                        " — and no bot buys from them.",
-                        ". The bots trade them anyway, as a live test."),
-                    icon="🧪",
-                )
-            elif not mid_o.get("significant"):
-                st.warning(
-                    f"**On S&P 400 companies this score has shown no measurable edge.** Tested over five "
-                    f"years on {mid.get('n_tickers', '—')} mid-sized companies, its information coefficient "
-                    f"was **{mid_o['mean_ic']:+.3f}** (t={mid_o.get('t_stat')}, hit rate "
-                    f"{_hit(mid_o)}) — indistinguishable from chance, where the S&P 500 shows a "
-                    "faint but real tilt. " + _bots_line(
-                        "Treat these rows as a list to browse, not a signal; no bot buys from them.",
-                        "The bots trade them anyway since 1 Nov 2026, as a live test of whether "
-                        "that holds — read their results with that in mind."),
-                    icon="🧪",
-                )
-            else:
-                st.warning(
-                    f"**What this ranking is worth on the S&P 400.** Across {mid.get('n_tickers', '—')} "
-                    f"mid-sized companies this score has an information coefficient of "
-                    f"**{mid_o['mean_ic']:+.3f}** (t={mid_o.get('t_stat')}, hit rate "
-                    f"{_hit(mid_o)}) — a faint tilt, not a prediction. " + _bots_line(
-                        "No bot buys from these rows.", "The bots trade them since 1 Nov 2026."),
-                    icon="🧪",
-                )
+            first, second = _score_words.figures("sp400")
+            st.warning(
+                f"**S&P 400 rows: the same answer.** They gave {first}, then {second}, not statistically "
+                "significant, as in the S&P 500. " + _bots_line(
+                    "No bot buys from these rows.",
+                    f"The bots trade them anyway since 1 Nov 2026. {_score_words.BOTS}"),
+                icon="🧪",
+            )
+        _score_words.validation_link()
 
         top_n = st.radio("Show", [10, 20, 50], horizontal=True, index=1, key="lb_top_n")
         show = rows[:top_n]
@@ -290,7 +248,7 @@ def _render_leaderboard() -> None:
 
             st.caption(
                 "Sentiment (SEN) and Analyst (ANA) are **live-only** factors — not part of the "
-                "historical IC above, which covers the fundamentals-plus-momentum core."
+                "tests above, which cover the fundamentals-plus-momentum core."
             )
 
 def _how_the_score_is_built(expanded: bool = False) -> None:

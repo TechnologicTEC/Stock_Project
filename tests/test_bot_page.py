@@ -639,9 +639,34 @@ def test_the_decile_panel_refuses_a_verdict_before_prices_have_moved():
     assert "did not separate" not in text
 
 
-def test_the_decile_panel_gives_a_verdict_once_there_is_a_window():
-    at = _run(configs=[_config("top_decile_long", target_slots=50)])
-    assert "separated the two ends" in _page_text(at)
+@pytest.mark.parametrize("gap, says", [(0.03, "the top decile is ahead, but"), (-0.02, "the top decile is not ahead, but")])
+def test_the_decile_panel_says_who_is_ahead_and_that_it_settles_nothing(gap, says):
+    """A few weeks of two portfolios can't judge the ranking, whichever way they went."""
+    at = _run(configs=[_config("top_decile_long", target_slots=50)], spread={**_spread(), "spread": gap})
+    text = _page_text(at)
+    assert says in text and "a window this short cannot say whether the ranking works" in text
+    assert "separate" not in text.partition("On this reading")[2].partition("counted")[0]
+
+
+def test_the_composite_panel_says_the_score_it_trades_is_not_shown():
+    at = _run(configs=[_config("composite_rebalance", target_slots=15)])
+    text = _page_text(at)
+    assert "Rebalanced monthly. The score has been tested, and it is not shown to predict returns." in text
+    assert "skill" not in text
+
+
+def test_the_golden_cross_marks_are_crossings_not_trades():
+    """The chart reaches back before the bot started, and the bot has placed no
+    order of its own, so a mark is not an entry or an exit."""
+    at = _run(configs=[_config("golden_cross")])
+    text = _page_text(at)
+    assert "green crossed above, red crossed below" in text and "green entered" not in text
+
+
+def test_the_curves_compare_rules_not_a_signal():
+    at = _run(configs=[_config("composite_rebalance", target_slots=15)])
+    text = _page_text(at)
+    assert "these curves are meant to compare the *rules*, not different sizing schemes" in text
 
 
 def test_the_decile_panel_says_which_close_both_baskets_are_priced_to():

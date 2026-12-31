@@ -27,7 +27,7 @@ fan of outcomes that widens with the square root of time.
 Two honest caveats, surfaced in the UI:
   * The central (median) line is FLAT at today's value — past direction is not
     carried forward. The only thing that can lean it is the optional Screener
-    outlook below, sized from what the score has actually been worth.
+    outlook below, which is switched off (OUTLOOK_LEAN_LOCKED).
   * The *portfolio* projection values today's holdings held constant across
     the lookback (plus today's cash), so it describes the current mix, not the
     one you had in the past.
@@ -47,19 +47,22 @@ TRADING_DAYS_PER_YEAR = 252            # matches engine/health.py
 DEFAULT_LOOKBACK_DAYS = 365            # how much history estimates drift/volatility ("the past year")
 MIN_RETURN_POINTS = 30                 # below this the drift/vol estimate is too noisy to project from
 
-# --- Outlook tilt (optional): let the Screener's score lean the median, sized
-# by what a score point has ACTUALLY been worth — measured, not assumed. This is
-# the ONE place the projection stops being direction-agnostic. There is
-# deliberately no baseline/market drift: a 50 stays flat.
+# --- Outlook tilt (optional, and switched off below): let the Screener's score
+# lean the median. This is the ONE place the projection stops being
+# direction-agnostic. There is deliberately no baseline/market drift: a 50 stays
+# flat.
 #
-# Measured 27 Oct 2026 on the S&P 500 walk-forward (wf_points, 61 monthly dates
+# THE RATE IS NOT A FINDING. It was worked out on 27 Oct 2026 on the monthly
+# run's figures, with both of that run's errors in, and on corrected data the
+# score is not shown to predict returns. How it was worked out, kept as a record:
+# the S&P 500 walk-forward (wf_points, 61 monthly dates
 # Jun 2021 - Jun 2026, 29,760 point-in-time scores, 91-day forward returns minus
-# that date's average): each point of score was worth +0.069% per 91 days over
+# that date's average): each point of score went with +0.069% per 91 days over
 # the average stock, about +0.28% a year. By band: 75+ about +7.8%/yr, 70-75
 # +7.1%, 60-70 +2.4%, 50-60 -2.2%, 40-50 -4.3%, under 40 -3.1%. It replaced a
 # guessed ±25%/yr at the ends (score 80 got +11 to +15%/yr; measured ~+8.5%).
 # Caveats: that score leaves out news sentiment and analyst confidence, and
-# today's index omits companies that failed (it flatters returns, not slopes).
+# today's index omits companies that failed.
 TILT_PER_POINT = 0.0028                # annual lean per score point away from 50
 VALIDATION_IC_TTL_SECONDS = 120 * 24 * 60 * 60   # a remembered IC stays usable ~4 months
 
@@ -69,16 +72,16 @@ VALIDATION_IC_TTL_SECONDS = 120 * 24 * 60 * 60   # a remembered IC stays usable 
 #
 # Why: the lean follows the stored S&P 500 validation, and the December 2026
 # research audit found that result overstated by survivorship bias and a
-# market-cap error. On corrected data the edge is smaller and not statistically
-# significant. The stored result stood at t 2.05 against a bar of 2.09, so one
-# monthly run could have switched the lean on for everyone, on a number known to
-# be too kind.
+# market-cap error. The stored result stood at t 2.05 against a bar of 2.09, so
+# one monthly run could have switched the lean on for everyone, on a number known
+# to be too kind. The corrected tests have since run (Dec 2026), and the score is
+# not shown to predict returns, so there is no measured rate to lean by.
 #
-# Set this to False only when the monthly validation uses the corrected method,
-# in the same change that says so. The self-disabling rule below is unchanged
-# and takes over again from that point.
+# Correcting the monthly validation is not by itself a reason to set this to
+# False. The Health page's words say that the lean is off, so they change in the
+# same change. The self-disabling rule below is unchanged.
 OUTLOOK_LEAN_LOCKED = True
-LEAN_LOCKED_REASON = "the lean is switched off until the monthly validation uses the corrected method"
+LEAN_LOCKED_REASON = "the lean is switched off, because the score is not shown to predict returns"
 
 # The percentiles that define the fan, with their standard-normal quantiles
 # (z-values) hard-coded — these are the only ones we ever need, so we avoid a
@@ -111,13 +114,13 @@ class ProjectionResult:
     horizon_returns_pct: dict[int, float] = field(default_factory=dict)  # percentile -> return % at the horizon
     insufficient_data: bool = False
     # --- Optional "outlook" tilt: the median leans by the Screener's score, at
-    # the per-point rate measured on the S&P 500 (TILT_PER_POINT), where that
-    # measurement applies (outlook_evidence). All zero/None unless requested.
+    # the per-point rate in TILT_PER_POINT, where outlook_evidence allows it
+    # (nowhere while the lean is locked). All zero/None unless requested.
     outlook_applied: bool = False
     outlook_score: float | None = None            # Screener overall score driving the tilt
     outlook_recommendation: str | None = None
     outlook_ic: float | None = None               # the S&P 500 validation IC behind it (None = none stored)
-    outlook_confidence: float = 0.0               # share of the subject the measured edge applies to, 0..1
+    outlook_confidence: float = 0.0               # share of the subject the lean applies to, 0..1
     applied_annual_tilt_pct: float = 0.0          # the annualized drift applied to the median
     outlook_detail: str = ""                      # short human note: what was blended, or why no lean
 
@@ -220,7 +223,7 @@ def project_from_returns(
 
 # --------------------------------------------------------------------------
 # Outlook tilt — turn the Screener's score into an annual drift for the median,
-# at the rate measured on the S&P 500, where that measurement applies. Small so the mapping
+# at the rate in TILT_PER_POINT, where outlook_evidence allows it. Small so the mapping
 # is testable without touching the Screener or DB.
 # --------------------------------------------------------------------------
 
@@ -268,19 +271,20 @@ def last_validation_record(ticker: str) -> dict | None:
 
 
 def outlook_evidence(ticker: str) -> tuple[float, float | None, str]:
-    """(confidence 0 or 1, the S&P 500 IC, why) — does the measured edge apply here?
+    """(confidence 0 or 1, the S&P 500 IC, why) — may the lean apply here?
 
-    Only where it was measured: an S&P 500 company, with a STATISTICALLY
-    SIGNIFICANT S&P 500 validation on record. Everything else gets no lean —
-    the S&P 400 run found no edge (+0.015, t=0.72), and nothing outside the two
-    indexes has been tested at all. A single ticker's own walk-forward IC is not
+    Nowhere while OUTLOOK_LEAN_LOCKED. Were it unlocked: only an S&P 500
+    company, with a STATISTICALLY SIGNIFICANT S&P 500 validation on record.
+    Everything else gets no lean: the score is not shown to predict returns in
+    the S&P 400 either, and nothing outside the two indexes has been tested at
+    all. A single ticker's own walk-forward IC is not
     used: ~22 overlapping points from one stock is noise, as the Validation
     page itself says, and it used to swing the lean between full and none.
     """
     from engine import screener_validation, universe
 
     if ticker.upper() not in set(universe.tickers("sp500")):
-        return 0.0, None, "not an S&P 500 company, and the score's edge was only measured there"
+        return 0.0, None, "not an S&P 500 company, and the score is not shown to predict returns"
     overall = (screener_validation.load_universe_result("sp500") or {}).get("overall") or {}
     ic = overall.get("mean_ic")
     if OUTLOOK_LEAN_LOCKED:
@@ -316,8 +320,8 @@ def _apply_outlook_fields(result: ProjectionResult, *, score, recommendation, ic
 
 
 def _ticker_outlook(ticker: str) -> dict:
-    """Run the live Screener for one ticker and check whether the measured edge
-    applies to it. Returns everything needed to both tilt the fan and explain it."""
+    """Run the live Screener for one ticker and check whether the lean applies
+    to it. Returns everything needed to both tilt the fan and explain it."""
     from engine import screener  # local: keeps screener/pandas_ta off module import
 
     ticker = ticker.upper()
@@ -381,18 +385,18 @@ def _portfolio_outlook(as_of: date) -> dict:
 
 def _portfolio_outlook_detail(n_scored: int, n_sp500: int, n_backed: int, sp500_why: str) -> str:
     """Why the portfolio leans or doesn't, counting S&P 500 holdings separately
-    from the ones the edge applies to. One number for both read as "you hold no
+    from the ones the lean applies to. One number for both read as "you hold no
     S&P 500 companies" when the real reason was an insignificant validation."""
     holdings = "holding" if n_scored == 1 else "holdings"
     if n_backed:
         return (f"value-weighted blend of {n_scored} scored {holdings}, {n_backed} of them "
-                "S&P 500 companies the measured edge applies to")
+                "S&P 500 companies the lean applies to")
     if not n_sp500:
-        return (f"none of the {n_scored} scored {holdings} is an S&P 500 company, and the score's edge "
-                "was only measured there")
+        return (f"none of the {n_scored} scored {holdings} is an S&P 500 company, and the score "
+                "is not shown to predict returns")
     verb, noun = ("is an", "company") if n_sp500 == 1 else ("are", "companies")
     return (f"{n_sp500} of {n_scored} scored {holdings} {verb} S&P 500 {noun}, but "
-            f"{sp500_why or 'the measured edge does not apply to them'}")
+            f"{sp500_why or 'the lean does not apply to them'}")
 
 
 # --------------------------------------------------------------------------

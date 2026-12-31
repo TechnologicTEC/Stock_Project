@@ -14,8 +14,8 @@ it belongs in a scheduled job, never a page request. Everything it fetches lands
 in the shared caches, so it also warms the app for those tickers.
 
 Honesty is not this script's to decide — it's baked into what the page shows next
-to the ranking: this is the exact ordering whose cross-sectional IC we measured at
-~+0.05, i.e. a faint tilt, not a prediction. The script just produces the ranking.
+to the ranking: the score has been tested, and it is not shown to predict returns.
+The script just produces the ranking.
 
 Run:
     DATABASE_URL=<postgres URL> PRICE_HISTORY_SOURCE=alpaca \
@@ -176,8 +176,8 @@ def main() -> None:
     for row in payload["rows"][:15]:
         print(f"  {row['rank']:>3}. {row['ticker']:6} {row['score']:5.1f}  {row['recommendation']}", flush=True)
     print("\nSaved to the shared cache; the Screener page's leaderboard reads it.", flush=True)
-    print("Ranking only — the page shows the measured IC (~+0.05) alongside, so it "
-          "reads as a faint tilt, not a buy list.", flush=True)
+    print("Ranking only, not a buy list — the score is not shown to predict returns, and "
+          "the page says so beside it.", flush=True)
 
 
 if __name__ == "__main__":

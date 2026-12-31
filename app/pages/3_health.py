@@ -14,6 +14,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from app import _cache
+from app import _score_words
 from app import _theme
 from app._auth import gate
 from db.session import current_user_id, init_db
@@ -145,9 +146,8 @@ st.caption(
     "**A statistical projection, not a prediction.** This does *not* forecast where anything is headed. It "
     "takes how much this stock (or your portfolio) has moved day-to-day over the past year — its **volatility** "
     "— and spreads that forward with the lognormal/geometric-Brownian-motion math behind options pricing. The "
-    "band's *width* is pure volatility. Its *centre* can lean with the **Screener's score** (toggle below), by "
-    "what a point of score has actually been worth on the S&P 500 — about +0.28%/yr per point above 50. Only "
-    "S&P 500 companies lean, because that is the only place the edge was measured; everything else stays flat. "
+    "band's *width* is pure volatility, and its *centre* stays flat at today's value. The lean on the "
+    f"**Screener's score** is switched off. {_score_words.TESTED} "
     "The real future can still land anywhere, including outside the band."
 )
 
@@ -160,13 +160,11 @@ proj_horizon_label = p2.selectbox("Horizon", list(health.LOOKBACK_OPTIONS.keys()
 proj_horizon_days = health.LOOKBACK_OPTIONS[proj_horizon_label]
 
 apply_outlook = st.checkbox(
-    "Tilt the median by the Screener's outlook (runs the Screener)",
+    "Show the Screener's score (the lean is switched off)",
     value=True,
-    help="On: an S&P 500 company's median leans by its Screener score — about +0.28%/yr for each point above "
-         "50 (score 80 → about +8.4%/yr), and the same down below 50. That rate was measured: across five years "
-         "of S&P 500 history, higher scores beat the average stock by about that much. Other companies stay "
-         "flat — the S&P 400 test found no edge, and nothing else has been tested. Off: a pure volatility cone "
-         "with a flat median. Runs the Screener for the subject, so the first run can take a moment.",
+    help=f"The lean is switched off, because the score is {_score_words.NOT_SHOWN}. On: the Screener runs and its "
+         "score is shown, and the median stays flat. Off: the same range without the score. The first run can "
+         "take a moment.",
 )
 
 with st.spinner(f"Projecting {subject} {proj_horizon_label} forward…"):
@@ -250,18 +248,16 @@ else:
         else:
             reco = f" ({projection.outlook_recommendation})" if projection.outlook_recommendation else ""
             if projection.outlook_confidence <= 0:
-                why = projection.outlook_detail or "the measured edge doesn't apply here"
+                why = projection.outlook_detail or "the lean is switched off"
                 st.info(f"📈 **No Screener lean.** Score **{projection.outlook_score:.0f}/100**{reco}, but "
                         f"the median stays flat: {why}.")
             else:
-                ic = (f" (S&P 500 validation IC {projection.outlook_ic:+.3f})"
-                      if projection.outlook_ic is not None else "")
                 blend = f" — {projection.outlook_detail}" if projection.outlook_detail else ""
                 st.info(
                     f"📈 **Screener outlook applied.** Score **{projection.outlook_score:.0f}/100**{reco}{blend}, "
-                    f"tilting the median by **{projection.applied_annual_tilt_pct:+.1f}%/yr** — the rate a "
-                    f"point of score has been worth on the S&P 500{ic}. Only the centre line moves — the band's "
-                    "width still comes purely from volatility, so the outcome can easily land the other way."
+                    f"tilting the median by **{projection.applied_annual_tilt_pct:+.1f}%/yr**. Only the centre "
+                    "line moves — the band's width still comes purely from volatility, so the outcome can easily "
+                    "land the other way."
                 )
 
     st.markdown(projections.describe(projection, proj_horizon_label, "year"))

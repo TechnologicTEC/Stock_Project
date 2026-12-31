@@ -25,12 +25,13 @@ from datetime import datetime
 MAX_LEADERBOARD_AGE_DAYS = 14
 
 # The S&P 400 (mid caps) joins the ranking the bots trade from this date: the owner's
-# call on 27 Oct 2026, to start at the November rebalance. Made knowing the
-# measurement: on the S&P 400 the composite score showed NO edge (IC +0.015,
-# t=0.72, 5 years, 399 names, vs +0.051 / t=2.15 on the S&P 500). The medians are
+# call on 27 Oct 2026, to start at the November rebalance. The monthly runs then
+# read IC +0.015 (t=0.72) on the S&P 400 and +0.051 (t=2.15) on the S&P 500. Both
+# carried errors: on corrected data the score is not shown to predict returns in
+# either index (Dec 2026). The medians are
 # alike (56.5 vs 56.2, first full S&P 400 run, 27 Oct 2026), but mid caps crowd the
 # TOP: 10 of the merged top 15, 29 of the top 50, 12 of the 19 names scoring 75+.
-# The paper accounts become the live test of whether that holds.
+# The bots' returns cannot say whether the score works.
 #
 # Merging by score is honest because scoring is ABSOLUTE (fixed curves, never
 # relative to the other names), and the S&P 1500 indices share no names. A

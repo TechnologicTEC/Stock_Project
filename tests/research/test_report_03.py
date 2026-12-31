@@ -6,6 +6,7 @@ import csv
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -21,7 +22,13 @@ def load(path: str) -> dict:
     return json.loads((AT / path).read_text(encoding="utf-8"))
 
 
+# The report is a record of its day: what it quotes from the site is read as the site's files stood when it was written.
+SITE, WRITTEN_AT = ("README.md", "app/", "engine/"), "2c9844d"
+
+
 def text(path: str) -> str:
+    if path.startswith(SITE):
+        return " ".join(subprocess.run(["git", "show", f"{WRITTEN_AT}:{path}"], cwd=REPO, capture_output=True, check=True).stdout.decode("utf-8").split())
     return " ".join((REPO / path).read_text(encoding="utf-8").split())
 
 
@@ -272,7 +279,7 @@ def test_the_bots_table_is_report_00s(raw):
 @pytest.mark.parametrize("path, says", [
     ("README.md", ["Real, but faint", "About **two-thirds is genuine stock selection**", "The composite works"]),
     ("app/pages/2_screener.py", ["where the S&P 500 shows a \" \"faint but real tilt"]), ("app/pages/6_validation.py", ["A corrected test \" \"is being built."])])
-def test_the_sites_words_it_quotes_are_the_files_own_today(path, says):
+def test_the_sites_words_it_quotes_are_the_files_own_on_its_day(path, says):
     assert all(one in text(path) for one in says)
 
 

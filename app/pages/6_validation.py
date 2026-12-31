@@ -16,7 +16,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from app import _theme
+from app import _score_words, _theme
 from app._auth import count_action, demo_banner, gate
 from db.session import init_db
 from engine import portfolio, projections, screener_validation as validation, watchlist
@@ -26,21 +26,36 @@ _theme.apply()
 init_db()
 gate("validation")  # open to the guest demo since 3 Dec 2026, read-only (see demo_banner)
 
+# The corrected tests' result. At the top of the page for every viewer, whatever
+# is stored: a signed-in user with no ticker picked never reaches the index run.
+CORRECTED_NOTE = (
+    f"**{_score_words.TESTED}** The corrected tests are finished. {_score_words.LUCK} "
+    "(a perfect ranking scores 1, a random one 0):\n\n"
+    f"{_score_words.table_markdown()}\n\n"
+    "Not statistically significant: each needs a t of about 2. That is not proof the score is worthless, because "
+    f"a small real effect could have been missed. {_score_words.COVERED}\n\n"
+    "**The stored monthly run overstates the score, for two reasons.** It uses today's list of companies for "
+    "every past date, so those that failed or were bought are missing (survivorship bias). And later share "
+    "splits leaked into its market values. It also measures three-month returns, where the corrected tests "
+    "use one month."
+)
+
 _theme.page_header("Screener Validation", eyebrow="Research")
 st.caption(
     "Personal, educational tool — not financial advice. This checks whether the Screener's scores "
     "have historically preceded better returns — it is not a prediction of future performance."
 )
+st.warning(CORRECTED_NOTE, icon="🔎")
 
 with st.expander("ℹ️ What this checks (and its limits)", expanded=False):
     st.markdown(
         "The live Screener uses *today's* fundamentals, so it can't be replayed in the past directly. "
-        "Instead this **reconstructs** what it would have scored on past dates using only data knowable "
+        "Instead this **reconstructs** what it would have scored on past dates, aiming to use only data knowable "
         "then, run through the **exact same scoring curves**, then pairs each past score with the stock's "
         "**actual return over the following months** and asks: did higher scores tend to precede higher "
         "returns?\n\n"
         "All six factors are reconstructed point-in-time: **fundamentals** (P/E, margins, growth, …) from "
-        "**SEC EDGAR**, respecting each filing's date so there's no look-ahead; **momentum** from the "
+        "**SEC EDGAR**, respecting each filing's date so no filing is used before it was public; **momentum** from the "
         "historical price; **analyst** consensus approximated from the dated stream of rating changes; and "
         "**news sentiment** from **GDELT** article tone over the prior 30 days.\n\n"
         "**Read it as suggestive, not proof.** It's a single ticker and a small sample (the rigorous "
@@ -49,12 +64,6 @@ with st.expander("ℹ️ What this checks (and its limits)", expanded=False):
         "The **information coefficient** below is a rank correlation from **−1 to +1** — above 0 means "
         "higher scores tended to precede higher returns; 0 means no relationship."
     )
-
-# What the research audit found about the stored index result. Shown above it to
-# every viewer until the corrected test replaces it (the owner, 3 Dec 2026).
-AUDIT_NOTE = ("A research audit (Dec 2026) found this result overstated by survivorship bias and a market-cap "
-              "error. On corrected data the edge is smaller and not statistically significant. A corrected test "
-              "is being built.")
 
 
 def _index_validation(expanded: bool) -> None:
@@ -73,8 +82,8 @@ def _index_validation(expanded: bool) -> None:
                 "makes the answer mean something."
             )
         else:
-            # Above the stored result, for every viewer (the owner, 3 Dec 2026).
-            st.warning(AUDIT_NOTE, icon="🔎")
+            # Right above the stored figures, for every viewer.
+            st.warning("**This run overstates the score**: see the note at the top of the page.", icon="🔎")
             o = uni["overall"]
             from engine import universe as _universes
 
@@ -114,13 +123,12 @@ def _index_validation(expanded: bool) -> None:
                     "mandate yet.",
                     icon="📉",
                 )
-            elif not any(f.get("significant") for f in uni["factor_ic"].values()):
-                # The combined score clearing the bar says nothing about which factor
-                # earns it — and that is the question reweighting needs answered.
-                st.info(
-                    "**The combined score clears the bar; no single factor does.** That supports using "
-                    "the score as a whole as a faint tilt. It is not a basis for reweighting the factors: "
-                    "none of them, on its own, beats zero at the multiple-test bar in the table below.",
+            else:
+                # Whether or not a factor clears its own bar too: this run carries two
+                # known errors, so nothing it clears may read as the score proven.
+                st.warning(
+                    f"**Clearing this bar is not proof.** {_score_words.NO_FACTOR}, so this is no basis for "
+                    "reweighting.",
                     icon="⚖️",
                 )
 
@@ -167,6 +175,9 @@ def _index_validation(expanded: bool) -> None:
                 f"<tbody>{''.join(body)}</tbody></table></div>",
                 tag=f"bar |t| > {uni.get('t_threshold', 1.96)}",
             )
+            if any(f.get("significant") for f in uni["factor_ic"].values()):
+                st.caption(f"**A YES here is not proof.** {_score_words.NO_FACTOR}, in either period or either "
+                           "index, so this is no basis for reweighting.")
             thr, n_tests = uni.get("t_threshold"), uni.get("n_tests")
             single = uni.get("t_single", 1.96)
             if thr:
@@ -197,8 +208,9 @@ def _index_validation(expanded: bool) -> None:
                                        "between the two, the personal-holdings number is the one to distrust**, "
                                        "because those are stocks you chose.") + "\n\n"
                 "Caveats, honestly: the universe is **today's** index, so failed companies are missing "
-                "(survivorship bias — it inflates return *levels*, but hits every factor alike, which is why "
-                "comparing factors is still fair). It covers one macro regime. " + analyst_note
+                "(survivorship bias — it inflates return *levels*, and it does not hit every factor alike: it raised "
+                "valuation's figure, so comparing factors here is not fair either). It covers one macro regime. "
+                + analyst_note
             )
 
 
@@ -306,8 +318,8 @@ with st.expander("📊 Validate across ALL your tickers — which factors predic
         "It reuses the look-back / horizon / news settings above.\n\n"
         "**This is not a reweighting basis, despite how it looks.** It measures the Screener on the stocks "
         "you already picked (a biased sample), and ~10 names with overlapping return windows leave so few "
-        "independent observations that every factor's error bar swallows its score. Use the **S&P 500 "
-        "section above** for that question; treat this as a description of your own book."
+        "independent observations that every factor's error bar swallows its score. The corrected tests give no "
+        "reason to reweight either; treat this as a description of your own book."
     )
     pooled_key = validation.pooled_cache_key(
         known, lookback_days=LOOKBACKS[lookback_label], horizon_days=horizon_days,
@@ -459,7 +471,7 @@ m2.metric(
     "Information coefficient", f"{ic:+.2f}" if ic is not None else "—",
     help="Spearman rank correlation between the score and the subsequent return, from −1 to +1. "
          "Above 0 means higher scores tended to precede higher returns; near 0 means no relationship; "
-         "below 0 is the opposite. Real single-name ICs are small — consistently above ~+0.05 is notable.",
+         "below 0 is the opposite. One stock's own dates are too few to judge the score by.",
 )
 m3.metric("Forward horizon", f"{result['horizon_days']} days")
 

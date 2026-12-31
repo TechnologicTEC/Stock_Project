@@ -21,8 +21,8 @@ A personal, multi-user investment research tool — browser-based, running entir
 on free-tier data, deployed live. It scores stocks with an explainable factor
 model, then honestly measures whether that score has actually predicted anything.
 
-**It now has an answer: a small, marginally-significant edge — and a documented
-list of things that didn't work.**
+**It now has an answer: the score has been tested, and it is not shown to predict
+returns — and a documented list of things that didn't work.**
 
 > Personal, educational tool. **Not financial advice**, and nothing here places
 > trades with real money.
@@ -81,41 +81,50 @@ new rule acts from the first run after its pull request was merged.
 
 ## What it found
 
-Across **S&P 500 names over five years** (493 names, 29,760 point-in-time
-reconstructions in the Oct 2026 run; +0.046, t = 2.17 on 499 names before), the
-composite score has a cross-sectional information coefficient of **+0.051
-(t = 2.15)**, positive on 69% of dates. Real, but faint — roughly what
-professional equity factor models achieve, and nothing like a stock picker.
-About **two-thirds is genuine stock selection**; the rest is sector tilt.
+**The score has been tested, and it is not shown to predict returns.** In two
+corrected tests its ranking could not be told from luck (rank correlation with the
+next month's return, and its t):
 
-**Borderline, not settled.** Five years of 3-month returns give only about 20
-independent dates, so the honest bar is Student's t at 19 degrees of freedom —
-**|t| > 2.09**, not the large-sample 1.96 (the app used 1.96 until 3 Nov 2026).
-The Oct run clears it narrowly (p ≈ 0.045); the 1 Nov run, **+0.049 (t = 1.99)**
-on 498 names over the same years, does not (p ≈ 0.06). The pages now say
-"not statistically significant" for that run, and the projection's lean is off
-until a run clears the bar.
+| | 2016 to 2021 | 2021 to 2026 |
+|---|---|---|
+| S&P 500 | -0.0066 (t -0.44) | +0.0275 (t 1.81) |
+| S&P 400 | -0.0192 (t -1.34) | +0.0205 (t 1.51) |
 
-**It did not replicate on mid caps.** The same test on the S&P 400 (399 names,
-five years, Oct 2026) found **+0.015 (t = 0.72)** — no measurable edge. The
-trading bots merge the S&P 400 into their ranking from November 2026 anyway,
-as a live test, and the pages say so beside those rows.
+A result counts at a t of about 2, up or down. The tests covered four of the
+score's six parts: news sentiment and analyst view were not tested. "Not shown" is
+not proof that the score is worthless, because a small real effect could have been
+missed. The full account is
+[`research/reports/03-closing.md`](research/reports/03-closing.md).
+
+**The first answer was too high.** The monthly run read +0.051 (t = 2.15) on the
+S&P 500 in October 2026. It used today's list of companies for every past date, so
+those that failed or were bought were missing, and later share splits leaked into
+its market values. The stored monthly run still carries both errors, so the
+Validation page shows it under a note that says so. Its bar is Student's t at about
+20 independent dates, **|t| > 2.09**, not the large-sample 1.96, and the pages say
+"not statistically significant" when a run is under it. Clearing it would prove
+nothing, and the projection's lean is switched off in the code, whatever a run
+shows.
+
+**Mid caps are no different.** On the companies really in each index, the gap
+between the S&P 500 and the S&P 400 is +0.001 (2021 to 2026). The trading bots have merged the
+S&P 400 into their ranking since November 2026. The bots' returns cannot say
+whether the score works.
 
 Two findings that changed the roadmap:
 
-- **The composite works; none of its four measurable factors does** (all inside
-  the noise band). It's an ensemble of weak signals — so factor reweighting was
-  **rejected on evidence** rather than opinion. The 1 Nov 2026 run is the one
-  exception: **valuation alone, t = 3.08**, clears the multiple-test bar. It
-  covers the same five years as the runs before it, so it is a re-measurement,
-  not an independent replication, and reweighting stays rejected.
-- **Two pre-registered scoring changes were tested and both failed**, one
-  significantly worse. Absolute, sector-aware curves beat both cross-sectional and
-  sector-relative percentile scoring. Both failed on the 2021–2026 development
-  years, so neither went on to the planned 2016–2021 holdout test. That period is
-  still not a clean test for the current score: the research plan records it as
-  looked at twice ([`research/PROGRAM.md`](research/PROGRAM.md), Section 4), so
-  for the existing six factors the only clean test left is live forward data.
+- **Neither the score nor any of its four measurable factors is shown to predict
+  returns**, in either period or either index. The 1 Nov 2026 monthly run had
+  valuation alone at t = 3.08 on the S&P 500; with both errors put right it is 1.17
+  at one month.
+  So there is no measured reason to reweight the factors, and reweighting stays
+  rejected.
+- **Two pre-registered scoring changes were tested and neither helped**, one
+  scoring significantly worse. They were tried on the 2021–2026 years, on data with
+  both errors in, and neither went on to the planned 2016–2021 test. The current
+  score has since had its one test on 2016–2021, a period already looked at twice
+  ([`research/PROGRAM.md`](research/PROGRAM.md), Section 4), and it is not shown
+  there either.
   Full write-up: [`docs/scoring-experiment-plan.md`](docs/scoring-experiment-plan.md).
 
 ## What's actually hard about it
@@ -128,7 +137,8 @@ Two findings that changed the roadmap:
 2. **Point-in-time correctness.** Validating honestly means reconstructing what
    you'd have known *on that date* — SEC facts by filed date, prices as-of, no
    restated figures. That's the difference between a backtest and a lie, and no
-   free vendor sells it, so it's rebuilt from raw XBRL.
+   free vendor sells it, so it's rebuilt from raw XBRL. It still went wrong twice:
+   the list of companies was today's, and the market values had later splits in.
 3. **Cloud IPs are second-class citizens.** YouTube blocks its caption endpoint
    from every major cloud — 15/15 videos blocked from a GitHub runner, all working
    from a laptop. Yahoo blocks datacenter IPs too, which silently cost an
@@ -142,8 +152,7 @@ Two findings that changed the roadmap:
 6. **Honesty engineering.** A tool that says "Buy" invites false confidence on
    data that doesn't deserve it. Projections are ranges; news is "context, not
    cause"; creator mentions are "attention, not endorsement"; and the screener's
-   rating carries its own measured track record — including, bluntly, "this score
-   has worked against you for this ticker."
+   ranking says beside it that the score is not shown to predict returns.
 7. **Measuring your own tool without fooling yourself** — harder than the
    engineering, and every trap got walked into first. Rank correlation is
    invariant to monotonic rescaling, so "tuning the 0–100 curves" is provably a
@@ -357,10 +366,8 @@ pricing — takes the subject's daily volatility over the past year and projects
 widening **fan chart** of percentile bands **centred on today's value (no assumed
 drift)**, with a 90% and middle-half range and a plain-English explanation. The
 trailing realized return is shown as *context only* — never carried forward as a
-trend. For S&P 500 companies the median then **tilts by the Screener's score**
-(on by default, toggleable) at the rate a point of score has actually been
-worth — about +0.28%/yr per point above 50, measured on five years of S&P 500
-history — and stays flat for everything else, where no edge was measured. For a single ticker
+trend. The median can lean with the Screener's score, but that lean is **switched
+off**: the score has been tested, and it is not shown to predict returns. For a single ticker
 it also pairs the band with recent **news sentiment** (context only — it does not
 move the range) and, on demand, a **historical calibration**: replaying the exact
 model over past windows (no look-ahead) to show how often the actual subsequent
@@ -832,23 +839,17 @@ range, percentile — never "predict" or "forecast").
   number and a hedged verdict. Validated against synthetic GBM data (where the
   model is correctly specified) as a sanity check that coverage lands near
   nominal.
-- **Screener outlook tilt** (on by default, toggleable). The median *leans* by
-  the live Screener score at a **measured** rate: `TILT_PER_POINT`, about
-  +0.28%/yr for each point above 50 (and the same down below it), from the S&P
-  500 walk-forward — 61 monthly dates, 29,760 point-in-time scores, 91-day
-  returns over the average stock (score 80 → ~+8.4%/yr). It applies only where
-  that was measured: an S&P 500 company, with a significant S&P 500 validation
-  on record. Everything else stays flat — the S&P 400 showed no edge and nothing
-  else has been tested. It replaced a guessed ±25%/yr curve shrunk by the
-  ticker's own walk-forward IC, which overstated the lean ~1.3–1.8x and let ~22
-  noisy points from one stock switch it fully on or off. There is deliberately
-  **no baseline/market drift** — nothing moves without the score to back it. The
-  band's *width* never changes — only the centre line moves. For the portfolio
-  the tilt is a value-weighted blend of each holding's lean, with cash and
-  untested names contributing zero.
+- **Screener outlook tilt** (switched off in the code, `OUTLOOK_LEAN_LOCKED`). The
+  median could lean with the live Screener score. It does not: the score has been
+  tested, and it is not shown to predict returns. The rate it would use,
+  `TILT_PER_POINT`, about +0.28%/yr for each point above 50, was worked out on the
+  monthly run's figures with both errors in, so it is not a finding. The page
+  still shows the score beside the range, and says why the median stays flat.
+  There is deliberately **no baseline/market drift** either, and the band's
+  *width* never depends on the score.
 
-**Honest limits, stated on the page:** the median is flat unless the Screener's
-score tilts it (and even then it's a measured lean, not a forecast); the band is
+**Honest limits, stated on the page:** the median is flat, because the lean is
+switched off; the band is
 the real uncertainty and the outcome can land outside it; the trailing return is
 shown as context, never extrapolated; and the *whole-portfolio* projection values
 today's holdings held constant (plus cash), so it isn't distorted by
@@ -1018,8 +1019,8 @@ note (leans + its "does not move the range"
 disclaimer), the walk-forward calibration (full coverage on a flat series, the
 50%-band-nests-inside-90% invariant, near-nominal coverage on GBM data, and the
 insufficient/none paths), the verdict wording, and the **outlook tilt**
-(the measured per-point rate, that only S&P 500 companies with a significant
-validation lean, that a single ticker's own IC no longer moves it, the
+(that it is locked off whatever is stored, and, with the lock lifted, the
+per-point rate and who it applies to, that a single ticker's own IC no longer moves it, the
 IC-remember/read round-trip, and that a high/low Screener score tilts the median
 up/down while off keeps it flat); `test_health_page.py` gains projection-section
 tests (the band + framing render, subject-switch calls `project_ticker`, the
@@ -1098,8 +1099,8 @@ factor is now wired to that pipeline (`_score_sentiment()` →
 `news.analyze_ticker`). **Phase 5** (the Backtesting Engine), the off-blueprint
 **Screener Validation** phase, and **Phase 5.5** (Forward-Looking Projections —
 a statistical price-range, explicitly not a prediction, with its methodology
-validated against real historical outcomes via walk-forward calibration, and an
-optional Screener-driven median tilt at the rate measured on the S&P 500) are all
+validated against real historical outcomes via walk-forward calibration; its
+Screener-driven median tilt is switched off) are all
 done, as is **Phase 6** (Paper Trading via Alpaca — the paper account, positions,
 order ticket, and cancels) and **Phase 7** (the AI Chat Assistant — the
 tool-calling layer, the template responder, *and* the optional Gemini LLM path
@@ -1111,21 +1112,15 @@ Supabase Postgres with RLS, **deployment to Hugging Face Spaces** (done — the 
 below is kept for the reasoning), **Creator Signals**, the weekly **S&P 500
 leaderboard**, and the **cross-sectional validation** work — which is where the
 project stopped adding features and started measuring whether the ones it has
-actually work. The honest answer (IC +0.046 to +0.051 on the S&P 500, none on
-the S&P 400, no single factor significant until valuation's t = 3.08 on the
-1 Nov 2026 re-run of the same years, two
-scoring "improvements" that failed) is summarised at the top and written up in
-[`docs/scoring-experiment-plan.md`](docs/scoring-experiment-plan.md).
+actually work. The honest answer is that the score has been tested, and it is not
+shown to predict returns, in large companies or mid-sized ones. It is summarised at
+the top and written up in
+[`research/reports/03-closing.md`](research/reports/03-closing.md).
 
-The replication that this section used to call the next step has been run: on
-the S&P 400 the score showed **no edge** (+0.015, t = 0.72), so the S&P 500
-result (+0.051, t = 2.15) is a large-cap finding, not a general one. No
-untouched **period** is left for the current score: the 2016–2021 holdout has
-been looked at twice (see [`research/PROGRAM.md`](research/PROGRAM.md),
-Section 4). What is still open is the paper trading bots' own results, which are
-the first out-of-sample test of the ranking with real (paper) fills, and any
-other live forward data. New features can still get a proper lockbox
-(PROGRAM.md, Section 6.3).
+24 further signals were tested by rules fixed beforehand, and none was shown. That
+search is closed until there is a new source of data or a longer history
+([`research/PROGRAM.md`](research/PROGRAM.md)). The bots' returns cannot say
+whether the score works.
 
 **Deployment note (settled before Phase 4):** FinBERT needs ~0.5–1.5 GB RAM,
 which exceeds Streamlit Community Cloud's 1 GB free tier — so the deploy target
