@@ -167,7 +167,9 @@ def _golden_cross(cfg: dict, view: dict) -> None:
         state = "above" if (last["fast"] or 0) > (last["slow"] or 0) else "below"
         st.caption(
             f"The {golden_cross.FAST}-day is **{state}** the {golden_cross.SLOW}-day: "
-            f"{_money(last['fast'])} vs {_money(last['slow'])}. Invested while it is above, "
+            # Escaped: two bare dollar signs in one caption are read as maths.
+            f"{_money(last['fast'])} vs {_money(last['slow'])}. ".replace("$", r"\$")
+            + f"Invested while it is above, "
             f"in cash otherwise. {len(crosses)} crossover(s) in this window — green crossed above, "
             "red crossed below."
         )

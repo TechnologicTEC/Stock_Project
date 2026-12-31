@@ -663,6 +663,15 @@ def test_the_golden_cross_marks_are_crossings_not_trades():
     assert "green crossed above, red crossed below" in text and "green entered" not in text
 
 
+def test_the_golden_cross_caption_shows_both_averages_as_plain_text():
+    """Two bare dollar signs in one caption are read as maths: the first amount lost
+    its sign and came out as code."""
+    at = _run(configs=[_config("golden_cross")])
+    caption = next(c.value for c in at.caption if "Invested while it is above" in c.value)
+    assert r"\$869.00 vs \$849.00" in caption
+    assert not re.search(r"(?<!\\)\$", caption)
+
+
 def test_the_curves_compare_rules_not_a_signal():
     at = _run(configs=[_config("composite_rebalance", target_slots=15)])
     text = _page_text(at)
