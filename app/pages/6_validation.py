@@ -119,8 +119,8 @@ def _index_validation(expanded: bool) -> None:
                     "**Not statistically significant.** The binding constraint is *independent time "
                     f"periods*, not tickers: {o['n_dates']} sampled dates collapse to **{o['n_dates_eff']}** "
                     "once overlapping windows are removed. More names sharpen each date's estimate, but only a "
-                    "longer look-back (or a shorter horizon) buys more independent periods. Not a reweighting "
-                    "mandate yet.",
+                    "longer look-back (or a shorter horizon) buys more independent periods. This is no basis "
+                    "for reweighting.",
                     icon="📉",
                 )
             else:
@@ -168,7 +168,7 @@ def _index_validation(expanded: bool) -> None:
                 )
             _theme.panel(
                 "Per-factor information coefficient",
-                '<div class="cp-scroll"><table class="cp-table"><thead><tr>'
+                '<div class="cp-scroll"><table class="cp-table cp-fit"><thead><tr>'
                 '<th>Factor</th><th class="num">Mean IC</th><th class="num">t</th>'
                 '<th class="num">IC-IR</th><th class="num">Hit</th>'
                 '<th>Beats zero?</th><th class="num">Dates</th></tr></thead>'
@@ -429,7 +429,7 @@ with st.expander("📊 Validate across ALL your tickers — which factors predic
                 )
             _theme.panel(
                 "Per-factor IC — your holdings",
-                '<div class="cp-scroll"><table class="cp-table"><thead><tr>'
+                '<div class="cp-scroll"><table class="cp-table cp-fit"><thead><tr>'
                 '<th>Factor</th><th class="num">IC</th><th class="num">95% CI</th>'
                 '<th>Beats zero?</th><th class="num">Obs</th>'
                 '<th class="num">Indep.</th></tr></thead>'

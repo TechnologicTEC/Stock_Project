@@ -158,7 +158,7 @@ with left:
     if rows:
         _theme.panel(
             "Your holdings",
-            '<table class="cp-table"><thead><tr><th>Ticker</th><th>Value</th>'
+            '<table class="cp-table cp-fit"><thead><tr><th>Ticker</th><th>Value</th>'
             f'<th>Weight</th><th>{_theme.move_label()}</th><th>Screener</th></tr></thead>'
             f"<tbody>{''.join(rows)}</tbody></table>"
             + ("" if ratings else
@@ -198,8 +198,8 @@ with right:
         "Signal confidence",
         f'<div class="cp-verdict">◆ {_score_words.HEADLINE} — not statistically significant</div>'
         f'<div style="margin-top:11px">{_score_words.table_html()}</div>'
-        f'<div class="cp-note">{_score_words.LUCK}. A perfect ranking scores 1, a random one 0, and a '
-        f"result counts at a t of about 2, up or down. {_score_words.COVERED}</div>"
+        f'<div class="cp-note">{_score_words.LUCK}. A perfect ranking scores 1, a random one 0, and '
+        f"{_score_words.COUNTS}. {_score_words.COVERED}</div>"
         '<div class="cp-note">The top of any list is where the screener is <b>most positive right now</b>, '
         "not a forecast.</div>",
         tag="corrected tests",

@@ -166,7 +166,7 @@ def _store(state: str) -> None:
 
 def _text(at: AppTest) -> str:
     """Everything the page wrote for a reader (its style sheet is markdown too)."""
-    return " ".join(str(e.value) for kind in ("markdown", "caption", "info", "warning", "error", "success")
+    return " ".join(str(e.value).replace(" ", " ") for kind in ("markdown", "caption", "info", "warning", "error", "success")
                     for e in getattr(at, kind) if "<style" not in str(e.value))
 
 
@@ -226,6 +226,8 @@ def test_the_screener_note_gives_the_corrected_result_whatever_is_stored(state, 
     assert all(one in warnings for index in INDEXES for one in FIGURES[index])
     assert "not a prediction these names will outperform" in warnings and "Not financial advice" in warnings
     assert "cannot say whether the score works" in warnings                # the S&P 400 rows the bots trade
+    assert (f"{FIGURES['sp500'][1]}, not statistically significant. A result counts at a t of about 2, "
+            "up or down.") in warnings
     assert "0.051" not in warnings
     _claims_nothing(_text(at))
 
@@ -237,7 +239,7 @@ def test_the_validation_page_opens_with_the_corrected_result(state, viewer):
     _store(state)
     at = AppTest.from_file(str(PAGES / "6_validation.py")).run(timeout=60)
     assert not at.exception
-    note = at.warning[0].value
+    note = at.warning[0].value.replace(" ", " ")
     assert note.startswith(f"**{TESTED}**") and COVERED in note
     assert "The corrected tests are finished" in note and "Not statistically significant" in note
     assert all(one in note for index in INDEXES for one in FIGURES[index])
@@ -257,11 +259,47 @@ def test_a_stored_run_is_never_called_proof(state, viewer):
     assert "This run overstates the score" in text                         # beside the stored figures, always
     assert ("**Clearing this bar is not proof.**" in text) is significant
     assert ("The binding constraint is *independent time" in text) is not significant   # today's warning stays
+    assert ("buys more independent periods. This is no basis for reweighting." in text) is not significant
+    assert "mandate" not in text                                           # "not yet" said it might come
     assert ("**A YES here is not proof.**" in text) is factor
     if significant or factor:
         assert "clears its bar" in text and "no basis for reweighting" in text
     assert any(m.label == "Cross-sectional IC" and m.value == "+0.051" for m in at.metric)   # the run is kept
     _claims_nothing(text)
+
+
+@pytest.mark.parametrize("ic", [0.20, 0.05, 0.0, -0.12])
+def test_one_stocks_record_has_the_same_neutral_icon_whatever_it_says(ic):
+    """The words say that one stock is too noisy to judge by. A green or a red light said otherwise."""
+    portfolio.add_holding("AAPL", 10, 100.0, date(2025, 1, 2))
+    projections.remember_validation_ic("AAPL", ic, n=22)
+    result = screener.ScreenerResult("AAPL", 66.0, "Buy", {}, [])
+    with patch("engine.screener.screen_tickers", return_value=[result]):
+        at = AppTest.from_file(str(PAGES / "2_screener.py")).run(timeout=60)
+        next(b for b in at.button if "Run screener" in b.label).click()
+        at.run(timeout=60)
+    assert not at.exception
+    line = next(m.value for m in at.markdown if "**Track record:**" in m.value)
+    assert line.startswith("⚪ **Track record:** this Screener score ")
+    assert screener_validation.track_record("AAPL")["text"] in line       # the words are as they were
+
+
+def test_the_tables_of_the_dashboard_and_validation_page_fit_a_phone():
+    """At 390 pixels the per-factor table was cut off before its 'Beats zero?' column, and the
+    dashboard's holdings ran over their panel. The class
+    is what tightens a table on a narrow screen (app/_theme.py); the look itself was checked by eye."""
+    from app import _theme
+
+    css = Path(_theme.__file__).read_text(encoding="utf-8")
+    assert re.search(r"@media \(max-width: 640px\) \{\{[^@]*\.cp-table\.cp-fit", css)
+    for path, tables in ((PAGES / "6_validation.py", 2), (MAIN, 1)):
+        assert path.read_text(encoding="utf-8").count('class="cp-table cp-fit"') == tables, path.name
+
+
+def test_the_note_keeps_each_figure_in_one_piece():
+    """On a phone '(t -0.44)' and 'S&P 500' were split over two lines."""
+    table = _words().table_markdown()
+    assert "S&P 500" in table and "-0.0066 (t -0.44)" in table
 
 
 def test_the_health_page_says_the_lean_is_switched_off():

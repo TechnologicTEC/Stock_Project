@@ -26,6 +26,7 @@ LUCK = ("In two corrected tests, 2016 to 2021 and 2021 to 2026, "
 COVERED = ("The tests covered four of the score's six parts: "
            "news sentiment and analyst view were not tested.")
 NO_FACTOR = "On corrected data neither the score nor any of its four measured factors clears its bar"
+COUNTS = "a result counts at a t of about 2, up or down"
 BOTS = "The bots' returns cannot say whether the score works."
 
 PERIODS = ("2016 to 2021", "2021 to 2026")
@@ -55,8 +56,11 @@ def table_html() -> str:
 
 
 def table_markdown() -> str:
-    """The same four figures, for a note written in markdown."""
-    rows = "\n".join(f"| {LABELS[index]} | {' | '.join(figures(index))} |" for index in CORRECTED)
+    """The same four figures, for a note written in markdown. Non-breaking spaces keep
+    '(t -0.44)' and 'S&P 500' in one piece on a phone."""
+    rows = "\n".join(
+        f"| {LABELS[index]} | {' | '.join(figures(index))} |".replace("(t ", "(t\u00a0").replace("S&P ", "S&P\u00a0")
+        for index in CORRECTED)
     return f"| | {' | '.join(PERIODS)} |\n|---|---|---|\n{rows}"
 
 

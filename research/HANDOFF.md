@@ -12,10 +12,8 @@ Brought up to date on 31 Dec 2026, from 9:55am NZ (from the clock), by the sessi
 
 ## What comes next
 
-After the merge of `lead/closing-report`, in this order. Each is the owner's to start, and neither has a starter prompt yet.
-
-1. **The site's words.** The list is `research/reviews/closing_report/site_words.csv`: 37 places in `README.md`, `app/` and `engine/` where the site says more than the evidence carries, each with its file, lines and reason. What the site may say, claim by claim, is the closing report's Section 6. It is production work.
-2. **The bots, Phase 5.** What the program gives that work and what it does not is the closing report's Section 7. The rules already decided for it are `phase_5_conventions` in `research/registry/ws-00.yaml`.
+1. **The site's words are done**, on branch `site/score-wording`, and wait for the merge. All 37 places of `research/reviews/closing_report/site_words.csv` were changed.
+2. **The bots, Phase 5, are next.** It is the owner's to start, and has no starter prompt yet. What the program gives that work and what it does not is the closing report's Section 7. The rules already decided for it are `phase_5_conventions` in `research/registry/ws-00.yaml`.
 
 Nothing else of the search is waiting.
 

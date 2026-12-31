@@ -178,9 +178,9 @@ def _render_leaderboard() -> None:
         first, second = _score_words.figures("sp500")
         st.warning(
             f"**Not a buy list.** {_score_words.TESTED} {_score_words.LUCK}: the S&P 500 gave {first}, then "
-            f"{second}, not statistically significant. {_score_words.COVERED} The top of the list is where the "
-            "screener is **most positive right now**, not a prediction these names will outperform. Not "
-            "financial advice.",
+            f"{second}, not statistically significant. {_score_words.COUNTS.capitalize()}. {_score_words.COVERED} "
+            "The top of the list is where the screener is **most positive right now**, not a prediction these "
+            "names will outperform. Not financial advice.",
             icon="📉",
         )
         if any(n == "sp400" for n, _lb in parts):
@@ -461,7 +461,8 @@ st.subheader("Why each score? (factor breakdown)")
 
 _how_the_score_is_built()
 
-_TRACK_ICON = {"positive": "🟢", "weak": "🟡", "none": "⚪", "negative": "🔴"}
+# The same for every result: the words beside it say one stock is too noisy to judge by.
+_TRACK_ICON = "⚪"
 
 for r in results:
     label = f"{r.ticker} — {r.overall_score:.1f} ({r.recommendation})" if r.overall_score is not None else f"{r.ticker} — Insufficient data"
@@ -470,7 +471,7 @@ for r in results:
         track = screener_validation.track_record(r.ticker)
         if track:
             st.markdown(
-                f"{_TRACK_ICON[track['stance']]} **Track record:** this Screener score {track['text']} "
+                f"{_TRACK_ICON} **Track record:** this Screener score {track['text']} "
                 f"(validation IC **{track['ic']:+.2f}**"
                 + (f", n={track['n']}" if track["n"] else "")
                 + (f", as of {track['as_of']}" if track["as_of"] else "") + ")."
