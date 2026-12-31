@@ -12,10 +12,8 @@ Brought up to date on 31 Dec 2026, from 9:55am NZ (from the clock), by the sessi
 
 ## What comes next
 
-After the merge of `lead/closing-report`, in this order. Each is the owner's to start, and neither has a starter prompt yet.
-
-1. **The site's words.** The list is `research/reviews/closing_report/site_words.csv`: 37 places in `README.md`, `app/` and `engine/` where the site says more than the evidence carries, each with its file, lines and reason. What the site may say, claim by claim, is the closing report's Section 6. It is production work.
-2. **The bots, Phase 5.** What the program gives that work and what it does not is the closing report's Section 7. The rules already decided for it are `phase_5_conventions` in `research/registry/ws-00.yaml`.
+1. **The site's words are done**, on branch `site/score-wording`, and wait for the merge. All 37 places of `research/reviews/closing_report/site_words.csv` were changed.
+2. **The bots, Phase 5, are next.** It is the owner's to start, and has no starter prompt yet. What the program gives that work and what it does not is the closing report's Section 7. The rules already decided for it are `phase_5_conventions` in `research/registry/ws-00.yaml`.
 
 Nothing else of the search is waiting.
 
@@ -51,7 +49,8 @@ Nothing else of the search is waiting.
 
 None touches a recorded result.
 
-- **The closing report quotes the site's words as they stood on 30 Dec 2026, and its tests hold those quotes to the files.** When the site's words are changed, tests of `tests/research/test_report_03.py` that read `README.md`, `app/` and `engine/` fail. The report is a record of its day: it is the tests that then need the old words from git.
+- **The site's words were changed on 31 Dec 2026** (branch `site/score-wording`), at all 37 places of `site_words.csv` and others like them. The closing report is a record of its day and was not changed. The tests of `tests/research/test_report_03.py` that hold its quotes to `README.md`, `app/` and `engine/` now read those files as they were at `2c9844d`, from git.
+- **`engine/` has changed since the lab's pin** (`403f7325`): words only, no code and no number. The pin was not moved, so a lab run made after the merge says that it is off its pinned engine until the lead's check is done ("When a change to `engine/` reaches `main`", below).
 - **`PROGRAM.md` still says "until Phase 3" of the lockbox outside Section 6**: Section 3, principle 5, and the prompt in Section 11.2. Ruling L11 names three other files, so these were not changed.
 - **Report 00's first page says that all five bots trail SPY**, and its own table has golden cross 0.41 points ahead. It is a record of its day and was not changed. The closing report says four.
 - **The date of Salesforce's report.** The table of filed figures was made on 24 Dec 2026 and the older filing lists were fetched on 25 Dec. They give the report filed on 1 June 2020 (0001108524-22-000007) an acceptance day of 24 February 2022, so a table made again today would date its figures 20 months later. The table in use carries no such date behind a value of WS-18's.

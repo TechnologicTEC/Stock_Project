@@ -1057,7 +1057,7 @@ for tab, r in zip(tabs, tab_rows):
                 "account in cash (since 26 Dec 2026; before that, half either way). The size grows "
                 "with the account instead of being pinned to a dollar figure. The same rule "
                 f"runs on all {n_trading} trading strategies on purpose — these curves are meant "
-                "to test the *signals*, not different sizing schemes.\n\n"
+                "to compare the *rules*, not different sizing schemes.\n\n"
                 f"**Unfilled slots stay in cash.** {held_now} of {slots} are working. A slot "
                 "stays empty for one of two reasons, and the journal below says which: nothing "
                 "qualifies (the strategy declining to buy something it doesn't rate), or a name "

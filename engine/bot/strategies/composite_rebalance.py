@@ -3,13 +3,13 @@ Composite rebalance: the top 15 by screener rank (the S&P 500, and from November
 2026 the S&P 500 + S&P 400 merged by score — screener_common.MERGE_FROM), equal-weighted,
 refreshed once a month.
 
-**The one with evidence behind it.** The validation run measured this composite's
-cross-sectional IC on the S&P 500 at +0.046 to +0.051 (t = 2.15-2.17 across runs;
-+0.051 in Oct 2026) on 3-month (91-day) forward returns, re-scored about every 30
-days — which is why the cadence here is monthly rather than whatever the
-leaderboard's own refresh happens to be. Running it weekly would be trading a
-signal at a cadence nobody measured. On the S&P 400 the same score showed no edge
-(+0.015, t = 0.72); the mid caps are traded from November regardless, as a test.
+**The score has been tested, and it is not shown to predict returns.** This
+strategy was built on an earlier reading, a cross-sectional IC of +0.046 to +0.051
+on the S&P 500 (t = 2.15-2.17 across runs), which carried two errors. Put right, no
+result clears its bar, on the S&P 500 or the S&P 400. The run behind that reading
+re-scored about every 30 days, on 3-month (91-day) forward returns — which is why
+the cadence here is monthly rather than whatever the leaderboard's own refresh
+happens to be. The mid caps are traded from November 2026 too, by choice.
 
 Two design choices carry most of the behaviour:
 

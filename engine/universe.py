@@ -13,15 +13,15 @@ scraping Wikipedia at 3am.
 
 There is a second universe, the S&P MidCap 400 (engine/data/sp400.txt), screened
 into its own leaderboard. From the November 2026 rebalance the screener bots trade
-it merged with the S&P 500 (screener_common.MERGE_FROM); the score's measured edge
-is on the S&P 500 only. Every function here defaults to "sp500", so existing
-callers are unchanged.
+it merged with the S&P 500 (screener_common.MERGE_FROM). On corrected data the
+score is not shown to predict returns in either index. Every function here
+defaults to "sp500", so existing callers are unchanged.
 
 Honest caveat, repeated from the data file because it matters: this is TODAY's
 index, so it carries **survivorship bias** — the companies that failed out of it
-aren't here. That's tolerable for ranking factors against each other (the bias
-hits every factor equally) but it means absolute return levels off this universe
-are optimistic and shouldn't be quoted.
+aren't here. It does not hit every factor alike (it raised valuation's figure), so
+this universe is no fair ground for comparing factors, and absolute return levels
+off it are optimistic and shouldn't be quoted.
 """
 from __future__ import annotations
 

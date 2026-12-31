@@ -486,16 +486,16 @@ def test_portfolio_with_no_sp500_names_says_that_is_why_it_stays_flat():
 
     assert result.applied_annual_tilt_pct == 0.0
     assert "none of the 1 scored holding is an S&P 500 company" in result.outlook_detail
-    assert "only measured there" in result.outlook_detail
+    assert "the score is not shown to predict returns" in result.outlook_detail
 
 
 # --------------------------------------------------------------------------
 # The lean is locked off (the owner, 3 Dec 2026). The research audit found the
 # stored S&P 500 validation overstated by survivorship bias and a market-cap
-# error; on corrected data the edge is not significant. The stored result sat
-# at t 2.05 against a bar of 2.09, so one monthly run could have switched the
-# lean on for every viewer. Until the monthly validation uses the corrected
-# method, no stored result may switch it on.
+# error. The stored result sat at t 2.05 against a bar of 2.09, so one monthly
+# run could have switched the lean on for every viewer. The corrected tests have
+# since run, and the score is not shown to predict returns, so no stored result
+# may switch it on.
 # --------------------------------------------------------------------------
 
 def test_the_lean_is_locked_off_as_shipped():
@@ -507,14 +507,14 @@ def test_a_significant_stored_validation_cannot_switch_the_lean_on_while_it_is_l
     conf, ic, why = proj.outlook_evidence("AAPL")
     assert conf == 0.0
     assert ic == 0.09                                           # the measurement is still reported
-    assert "switched off until the monthly validation uses the corrected method" in why
+    assert why == "the lean is switched off, because the score is not shown to predict returns"
 
 
 def test_the_lock_gives_its_own_reason_whatever_is_stored():
     for stored in (None, False, True):
         if stored is not None:
             _store_sp500_validation(significant=stored)
-        assert "switched off until the monthly validation uses the corrected method" in proj.outlook_evidence("AAPL")[2]
+        assert "switched off, because the score is not shown" in proj.outlook_evidence("AAPL")[2]
     # A name outside the index keeps its own, more basic reason.
     assert "not an S&P 500 company" in proj.outlook_evidence("ASML")[2]
 
@@ -532,4 +532,4 @@ def test_a_locked_portfolio_projection_stays_flat_and_says_the_lean_is_switched_
 
     assert result.applied_annual_tilt_pct == 0.0
     assert result.outlook_confidence == 0.0
-    assert "switched off until the monthly validation uses the corrected method" in result.outlook_detail
+    assert "switched off, because the score is not shown" in result.outlook_detail

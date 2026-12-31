@@ -1,5 +1,14 @@
 # Cross-sectional scoring — experiment plan
 
+> **Note added 31 Dec 2026.** The score has been tested, and it is not shown to
+> predict returns. This plan is a record of July 2026 and its text is left as it
+> was. Its figures (the +0.046 and everything built on it) come from runs that
+> used today's list of companies for every past date, and whose market values had
+> later share splits in them. So where it speaks of "a small edge", or splits that
+> edge between stocks and sectors, it says more than the evidence carries. The
+> corrected result is in [`research/reports/03-closing.md`](../research/reports/03-closing.md),
+> Section 6.
+
 **Status:** planned, not started. Nothing below has been run against holdout data.
 **Question:** can we raise the Screener's cross-sectional IC by changing *what it
 measures against*, rather than by tuning numbers until the metric looks good?

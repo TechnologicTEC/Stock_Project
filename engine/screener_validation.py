@@ -4,9 +4,13 @@ Walk-forward validation of the fundamental Screener — step 5.
 For a ticker, compute the point-in-time Screener score (engine/screener_history.py)
 at a sequence of past dates, and pair each score with the stock's ACTUAL return
 over a horizon *after* that date. If the Screener carries signal, higher scores
-should tend to precede higher forward returns. This is out-of-sample by
-construction: each score uses only data filed on/before its date, and each
-outcome is measured strictly afterward.
+should tend to precede higher forward returns. Each score uses only filings made
+on/before its date, and each outcome is measured strictly afterward.
+
+The index run built on this overstates the score, for two reasons found in Dec
+2026: it uses today's list of companies for every past date, and later share
+splits leak into its market values. On corrected data the score is not shown to
+predict returns (research/reports/03-closing.md).
 
 Honest limitations (surfaced, not hidden):
 - **Single-ticker, small-sample.** This measures "did high scores for *this*
@@ -151,8 +155,8 @@ def walk_forward(ticker: str, start: date, end: date,
 # Interpreting a remembered IC as a plain-English track record (review #6).
 # Thresholds are deliberately conservative — single-name ICs are small and noisy.
 _IC_TIERS = [
-    (0.10, "positive", "has shown decent predictive power for this ticker"),
-    (0.03, "weak", "has shown weak-but-positive predictive power here"),
+    (0.10, "positive", "went with higher returns on this stock's own past dates"),
+    (0.03, "weak", "went with slightly higher returns on this stock's own past dates"),
     (-0.03, "none", "has shown little to no predictive power here — treat the rating cautiously"),
 ]
 
@@ -184,12 +188,13 @@ def track_record(ticker: str) -> dict | None:
     # A single stock's IC is too noisy to judge it by (audit, 3 Nov 2026): ~22
     # monthly scores against 3-month returns overlap down to a handful of
     # independent periods, and the verdict ("worked against you") read as a
-    # finding. The S&P 500 run is the test with power; say so beside it.
+    # finding. The corrected index tests are the ones to judge by; say so beside it.
     n = rec.get("n")
     independent = round(n * DEFAULT_STEP_DAYS / DEFAULT_HORIZON_DAYS) if n else None
     scope_note += (
         f" One stock is a small sample{f' — about {independent} independent 3-month periods' if independent else ''}"
-        " — so this is too noisy to judge the rating by; the S&P 500 validation is the test that can."
+        " — so this is too noisy to judge the rating by; the corrected index tests can, and there "
+        "the score is not shown to predict returns."
     )
     return {"ic": round(ic, 3), "n": rec.get("n"), "as_of": rec.get("as_of"),
             "stance": stance, "text": text, "covers_news": covers_news, "scope_note": scope_note}

@@ -16,9 +16,9 @@ run-name: >-
 # only their HISTORICAL sources that are blocked, which is validate-universe's
 # problem, not this one). See scripts/screen_universe.py.
 #
-# The page shows this ranking's measured cross-sectional IC (~+0.05) right beside
-# it, so it reads as a faint tilt rather than a buy list — the honesty lives in
-# the UI, not here.
+# The page says right beside this ranking that the score has been tested, and it
+# is not shown to predict returns, so it does not read as a buy list — the
+# honesty lives in the UI, not here.
 
 on:
   schedule:

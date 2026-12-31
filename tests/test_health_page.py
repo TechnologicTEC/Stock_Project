@@ -302,8 +302,8 @@ def test_health_page_calibration_toggle_runs_coverage():
 
 
 def test_health_page_outlook_toggle_on_by_default_and_can_be_disabled():
-    """The Screener-outlook tilt is on by default (the user asked to always see
-    the rating reflected); unticking it passes apply_outlook=False through."""
+    """The Screener's score is shown by default (the user asked to always see
+    the rating); unticking it passes apply_outlook=False through."""
     portfolio.add_holding("AAPL", 10, 100.0, date.today() - timedelta(days=400))
 
     with patch("engine.portfolio.finnhub_client.get_quote", side_effect=lambda t: _fake_quote(t)), \
@@ -315,7 +315,7 @@ def test_health_page_outlook_toggle_on_by_default_and_can_be_disabled():
         at.run(timeout=30)
         assert mock_pp.call_args.kwargs.get("apply_outlook") is True    # default on
 
-        next(cb for cb in at.checkbox if "Screener's outlook" in cb.label).set_value(False)
+        next(cb for cb in at.checkbox if "Screener's score" in cb.label).set_value(False)
         at.run(timeout=30)
         assert mock_pp.call_args.kwargs.get("apply_outlook") is False
 
@@ -346,6 +346,8 @@ def test_health_page_renders_outlook_tilt_explanation():
     info_text = " ".join(el.value for el in at.info)
     assert "Screener outlook applied" in info_text
     assert "+12.0%/yr" in info_text
+    # Not reachable while the lean is locked; if it ever is, it claims no measured rate.
+    assert "has been worth" not in info_text
 
 
 def test_health_page_explains_the_numbers_are_time_weighted():

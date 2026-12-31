@@ -15,7 +15,7 @@ Design language (see the signed-off mockup):
 - All *data* (tickers, prices, scores) is monospace with tabular figures; prose
   stays in the UI sans. That split is the terminal identity.
 - Uncertainty is rendered as FAINTNESS (dim, dashed), never a false-confidence
-  colour — the app's "faint tilt, not a prediction" personality, made visual.
+  colour — the app's "a ranking, not a prediction" personality, made visual.
 
 Call `apply()` once per page, right after st.set_page_config(). It injects the
 CSS and renders the top bar + sidebar nav. Cheap and idempotent; Streamlit reruns
@@ -391,6 +391,21 @@ hr {{ border-color: var(--cp-line-soft); margin: 1.4rem 0; }}
 .cp-scroll {{ overflow-x: auto; }}
 .cp-table td.num, .cp-table th.num {{ font-family: var(--cp-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }}
 .cp-table .dim {{ color: var(--cp-muted); }}
+/* A table that has to be read whole on a phone: closer columns and smaller type,
+   headings and badges on two lines if need be, every column in view. Scrolling
+   hid the columns that matter, with nothing to say they were there. */
+@media (max-width: 640px) {{
+  .cp-table.cp-fit th, .cp-table.cp-fit td {{ padding-left: 0; padding-right: 6px; }}
+  .cp-table.cp-fit th:last-child, .cp-table.cp-fit td:last-child {{ padding-right: 0; }}
+  .cp-table.cp-fit thead th, .cp-table.cp-fit thead th.num {{
+    font-size: 9px; letter-spacing: .02em; white-space: normal; vertical-align: bottom;
+  }}
+  .cp-table.cp-fit tbody td, .cp-table.cp-fit tbody td.num {{ font-size: 11px; }}
+  .cp-table.cp-fit .cp-badge {{
+    display: inline-block; font-size: 10px; line-height: 1.25; padding: 1px 5px; white-space: normal;
+  }}
+  .cp-table.cp-fit .cp-wbar {{ min-width: 28px; }}
+}}
 .cp-wbar {{ height: 5px; border-radius: 3px; background: var(--cp-line); overflow: hidden; min-width: 46px; display:inline-block; vertical-align: middle; }}
 .cp-wbar > i {{ display:block; height:100%; background: linear-gradient(90deg, var(--cp-accent-dim), var(--cp-accent)); }}
 

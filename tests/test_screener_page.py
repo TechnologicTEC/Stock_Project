@@ -196,9 +196,9 @@ def test_leaderboard_shows_empty_prompt_when_no_run_stored():
     assert any("**Leaderboards (weekly live screen)**" in el.value for el in at.info)
 
 
-def test_leaderboard_renders_ranking_with_the_measured_ic():
-    # Store a leaderboard AND its validation record; the page must show the ranking
-    # and staple the IC to it so it can't read as a buy list.
+def test_leaderboard_renders_ranking_with_the_corrected_result():
+    # Store a leaderboard AND a validation run; the page must show the ranking and
+    # staple the CORRECTED result to it, never the stored run's overstated figure.
     lb = screener.build_leaderboard([
         screener.ScreenerResult("AAA", 88.0, "Strong Buy",
                                 _full_factors(90.0), []),
@@ -216,12 +216,11 @@ def test_leaderboard_renders_ranking_with_the_measured_ic():
     assert not at.exception
 
     blob = " ".join(w.value for w in at.markdown) + " ".join(getattr(w, "value", "") for w in at.warning)
-    assert "+0.046" in blob                       # the measured IC is shown...
+    assert "+0.0275 (t 1.81)" in blob             # the corrected figure is shown...
+    assert "+0.046" not in blob
     assert "not a prediction" in blob.lower()     # ...with the honest framing
     # the ranking now renders as a terminal table, not a dataframe
     assert "AAA" in blob and "Highest-scoring right now" in blob
-    # The stored hit rate is a fraction; shown as a percentage like everywhere else.
-    assert "hit rate 69%" in blob and "hit rate 0.69" not in blob
 
 
 def test_the_page_does_not_call_its_thresholds_sector_agnostic():
@@ -404,7 +403,7 @@ def test_screener_page_warns_on_large_candidate_lists():
 
 # --------------------------------------------------------------------------
 # The S&P 400 leaderboard (mid caps): its own ranking, on this page only. The
-# score was validated on the S&P 500 alone, so its view must say so.
+# corrected tests covered it, so its view gives its own result.
 # --------------------------------------------------------------------------
 
 def _save_both_universes():
@@ -431,7 +430,7 @@ def test_the_index_switch_defaults_to_the_sp500():
     assert _lb_tickers(at) == ["AAA", "BBB"]
 
 
-def test_the_sp400_view_shows_its_own_ranking_and_says_it_is_unvalidated():
+def test_the_sp400_view_shows_its_own_ranking_and_its_corrected_result():
     _save_both_universes()
     at = AppTest.from_file(PAGE_PATH)
     at.run(timeout=30)
@@ -439,7 +438,7 @@ def test_the_sp400_view_shows_its_own_ranking_and_says_it_is_unvalidated():
     assert not at.exception
     assert _lb_tickers(at) == ["MID"]
     warnings = " ".join(getattr(w, "value", "") for w in at.warning)
-    assert "not been validated" in warnings
+    assert "S&P 400 rows: the same answer" in warnings and "+0.0205 (t 1.51)" in warnings
     assert any("S&P 400 names" in c.value for c in at.caption)
 
 
@@ -464,12 +463,12 @@ def test_both_merges_by_score_and_labels_each_row_with_its_index():
     assert _lb_tickers(at) == ["MID", "AAA", "BBB"]
     md = " ".join(m.value for m in at.markdown)
     assert "S&amp;P 400" in md or "S&P 400" in md
-    assert "not been validated" in " ".join(getattr(w, "value", "") for w in at.warning)
+    assert "S&P 400 rows: the same answer" in " ".join(getattr(w, "value", "") for w in at.warning)
 
 
-def test_the_sp400_view_shows_its_measured_result_once_one_exists():
-    """After the S&P 400 validation runs, its number replaces "not tested yet" —
-    and a result that is not significant is said plainly."""
+def test_a_stored_sp400_run_does_not_replace_the_corrected_result():
+    """The monthly S&P 400 run is stored too. Its figure carries the same errors
+    as the S&P 500's, so the note stays on the corrected one."""
     _save_both_universes()
     screener_validation.save_universe_result({
         "universe": "sp400", "n_tickers": 399, "horizon_days": 91, "factor_ic": {},
@@ -480,8 +479,8 @@ def test_the_sp400_view_shows_its_measured_result_once_one_exists():
     at.radio(key="lb_universe").set_value("S&P 400").run(timeout=30)
     assert not at.exception
     warnings = " ".join(getattr(w, "value", "") for w in at.warning)
-    assert "+0.015" in warnings and "no measurable edge" in warnings
-    assert "not been validated" not in warnings
+    assert "+0.0205 (t 1.51)" in warnings and "+0.015" not in warnings
+    assert "not statistically significant" in warnings
 
 
 def test_from_the_switch_date_the_sp400_note_says_the_bots_trade_it(monkeypatch):
@@ -492,8 +491,8 @@ def test_from_the_switch_date_the_sp400_note_says_the_bots_trade_it(monkeypatch)
         "universe": "sp400", "n_tickers": 399, "horizon_days": 91, "factor_ic": {},
         "overall": {"mean_ic": 0.015, "t_stat": 0.72, "hit_rate": 0.57, "significant": False},
     })
-    for switch, expected, absent in ((date.today() + timedelta(days=1), "no bot buys", "trade them anyway"),
-                                     (date.today(), "trade them anyway", "no bot buys")):
+    for switch, expected, absent in ((date.today() + timedelta(days=1), "No bot buys", "trade them anyway"),
+                                     (date.today(), "trade them anyway", "No bot buys")):
         monkeypatch.setattr(screener_common, "MERGE_FROM", switch)
         at = AppTest.from_file(PAGE_PATH)
         at.run(timeout=30)

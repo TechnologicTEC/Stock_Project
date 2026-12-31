@@ -29,7 +29,7 @@ from datetime import date, datetime, timedelta, timezone
 import plotly.graph_objects as go
 import streamlit as st
 
-from app import _cache, _theme
+from app import _cache, _score_words, _theme
 
 
 # Days of prices before the spread is worth interpreting. Below this the two
@@ -167,9 +167,11 @@ def _golden_cross(cfg: dict, view: dict) -> None:
         state = "above" if (last["fast"] or 0) > (last["slow"] or 0) else "below"
         st.caption(
             f"The {golden_cross.FAST}-day is **{state}** the {golden_cross.SLOW}-day: "
-            f"{_money(last['fast'])} vs {_money(last['slow'])}. Invested while it is above, "
-            f"in cash otherwise. {len(crosses)} crossover(s) in this window — green entered, "
-            "red exited."
+            # Escaped: two bare dollar signs in one caption are read as maths.
+            f"{_money(last['fast'])} vs {_money(last['slow'])}. ".replace("$", r"\$")
+            + f"Invested while it is above, "
+            f"in cash otherwise. {len(crosses)} crossover(s) in this window — green crossed above, "
+            "red crossed below."
         )
 
 
@@ -220,7 +222,7 @@ def _composite(cfg: dict, view: dict) -> None:
         + f'<p class="cp-note">Names enter at rank {slots} or better and are only sold once '
           f'they fall past rank {comp.EXIT_RANK} — the dimmed rows are that buffer. Without it '
           "a name drifting a point or two of composite would round-trip every month. "
-          "Rebalanced monthly — the ranking's skill was measured on 3-month returns, re-scored about monthly."
+          f"Rebalanced monthly. {_score_words.TESTED}"
           "</p>",
         tag=f"{len(ranked)} ranked",
     )
@@ -421,9 +423,9 @@ def _top_decile(cfg: dict, view: dict) -> None:
         verdict = (f"it is far too early to read — {days} day(s) of prices cannot separate "
                    "two 50-name baskets")
     elif (gap or 0) > 0:
-        verdict = "the ranking separated the two ends, which is the result this strategy exists to find"
+        verdict = "the top decile is ahead, but a window this short cannot say whether the ranking works"
     else:
-        verdict = "the ranking did not separate the two ends over this window"
+        verdict = "the top decile is not ahead, but a window this short cannot say whether the ranking works"
     _theme.panel(
         "Top-minus-bottom decile spread",
         '<div class="cp-scroll"><table class="cp-table"><thead><tr><th>Decile</th>'
